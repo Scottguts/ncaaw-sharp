@@ -1,8 +1,14 @@
 # NCAAW Betting Card — 2026-11-29
 
-## NO PLAYS
+**1 play(s) · 1u total**
 
-Nothing cleared the gates today. A quiet day is a correct day.
+## Memphis Tigers +24.5 (-112 ballybet)
+
+- **Game:** Memphis Tigers @ Ole Miss Rebels
+- **Market:** spread · **Fair:** 55.3% (-124) · **Edge:** 4.7%
+- **Confidence:** 10/10 · **Size:** 1.0u (Standard)
+- **Why:** Model margin +15.1 vs market +24.5 (home); Anchored fair margin +23.0 vs line +24.5 (away)
+- **Pass if:** Key player ruled out after card is posted; Line moves through our fair value before tip; Confirmed lineup/coaching news that invalidates the Torvik profile
 
 ---
 
@@ -55,11 +61,11 @@ Nothing cleared the gates today. A quiet day is a correct day.
 - **Pittsburgh Panthers @ Liberty Flames** — model 65-57 (margin -8.3 home, total 121.6) · market: no line · PASS: no market line (nothing to anchor against)
 - **Wake Forest Demon Deacons @ Arizona State Sun Devils** — model 57-71 (margin +14.6 home, total 127.8) · market: no line · PASS: no market line (nothing to anchor against)
 - **Texas Longhorns @ Southeast Missouri State Redhawks** — model 86-48 (margin -38.5 home, total 133.9) · market: no line · PASS: no market line (nothing to anchor against)
-- **Memphis Tigers @ Ole Miss Rebels** — model 58-73 (margin +15.1 home, total 131.4) · market: no line · PASS: no market line (nothing to anchor against)
+- **Memphis Tigers @ Ole Miss Rebels** — model 58-73 (margin +15.1 home, total 131.4) · market: home -24.5 (consensus) · total 131.5 (consensus)
 - **Toledo Rockets @ Milwaukee Panthers** — model 65-59 (margin -5.7 home, total 124.3) · market: no line · PASS: no market line (nothing to anchor against)
 - **Louisiana Tech Lady Techsters @ Arkansas Razorbacks** — model 70-76 (margin +6.4 home, total 145.6) · market: no line · PASS: no market line (nothing to anchor against)
 - **Mississippi Valley State Devilettes @ UAB Blazers** — model 58-80 (margin +21.4 home, total 138.2) · market: no line · PASS: no market line (nothing to anchor against)
-- **Bucknell Bison @ DePaul Blue Demons** — model 62-78 (margin +15.3 home, total 139.6) · market: no line · PASS: no market line (nothing to anchor against)
+- **Bucknell Bison @ DePaul Blue Demons** — model 62-78 (margin +15.3 home, total 139.6) · market: home -15.5 (consensus) · total 136.5 (consensus) · PASS: no edge cleared the gates
 - **Brown Bears @ North Carolina Tar Heels** — model 49-82 (margin +33.7 home, total 130.8) · market: no line · PASS: no market line (nothing to anchor against)
 - **Creighton Bluejays @ Florida Gulf Coast Eagles** — model 67-65 (margin -1.8 home, total 131.7) · market: no line · PASS: no market line (nothing to anchor against)
 - **Our Lady of the Lake Saints @ Incarnate Word Cardinals** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
@@ -79,4 +85,4 @@ Nothing cleared the gates today. A quiet day is a correct day.
 - **Tennessee Lady Volunteers @ Houston Cougars** — model 85-73 (margin -11.5 home, total 158.0) · market: no line · PASS: no market line (nothing to anchor against)
 - **San Diego State Aztecs @ Columbia Lions** — model 61-67 (margin +6.8 home, total 127.9) · market: no line · PASS: no market line (nothing to anchor against)
 
-_Generated 2026-11-29T07:10:18Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
+_Generated 2026-11-29T14:32:01Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_

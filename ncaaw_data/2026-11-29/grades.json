@@ -1,17 +1,44 @@
 {
   "date": "2026-11-29",
-  "generated_at": "2026-11-29T07:10:18.503232Z",
+  "generated_at": "2026-11-29T14:32:01.026240Z",
   "market_bias": {
-    "n_spread_lines": 0,
-    "n_total_lines": 0,
-    "mean_spread_delta": null,
-    "mean_total_delta": null
+    "n_spread_lines": 2,
+    "n_total_lines": 2,
+    "mean_spread_delta": -4.8,
+    "mean_total_delta": 1.5
   },
   "odds_available": true,
   "n_games": 70,
-  "n_cards": 0,
-  "total_units": 0,
-  "cards": [],
+  "n_cards": 1,
+  "total_units": 1.0,
+  "cards": [
+    {
+      "bet_label": "Memphis Tigers +24.5",
+      "market": "spread",
+      "side": "away",
+      "book": "ballybet",
+      "price_american": -112,
+      "line": 24.5,
+      "fair_prob": 0.553,
+      "fair_american": -124,
+      "edge": 0.0467,
+      "confidence": 10,
+      "unit_size": 1.0,
+      "risk": "Standard",
+      "reasoning": [
+        "Model margin +15.1 vs market +24.5 (home)",
+        "Anchored fair margin +23.0 vs line +24.5 (away)"
+      ],
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "espn_event_id": "401924635",
+      "matchup": "Memphis Tigers @ Ole Miss Rebels",
+      "start": "2026-11-29T20:00Z"
+    }
+  ],
   "shadow_cards": [],
   "games": [
     {
@@ -1256,11 +1283,36 @@
       "start": "2026-11-29T20:00Z",
       "neutral_site": false,
       "status": "graded",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
+      "cards": [
+        {
+          "bet_label": "Memphis Tigers +24.5",
+          "market": "spread",
+          "side": "away",
+          "book": "ballybet",
+          "price_american": -112,
+          "line": 24.5,
+          "fair_prob": 0.553,
+          "fair_american": -124,
+          "edge": 0.0467,
+          "confidence": 10,
+          "unit_size": 1.0,
+          "risk": "Standard",
+          "reasoning": [
+            "Model margin +15.1 vs market +24.5 (home)",
+            "Anchored fair margin +23.0 vs line +24.5 (away)"
+          ],
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "espn_event_id": "401924635",
+          "matchup": "Memphis Tigers @ Ole Miss Rebels",
+          "start": "2026-11-29T20:00Z"
+        }
       ],
+      "shadow": [],
+      "pass_reasons": [],
       "model": {
         "away_score": 58.2,
         "home_score": 73.2,
@@ -1276,6 +1328,24 @@
         "p3_away": 27.954545454545457,
         "p2_home": 49.72,
         "p2_away": 46.736363636363635
+      },
+      "market": {
+        "spread_home": -24.5,
+        "total": 131.5,
+        "spread_src": "consensus",
+        "total_src": "consensus",
+        "pinnacle_fair_home_ml": null
+      },
+      "sigma": {
+        "spread": 11.27,
+        "total": 15.94
+      },
+      "anchored": {
+        "margin_home": 23.0,
+        "spread_shift": -1.5,
+        "total": 133.0,
+        "total_shift": 1.5,
+        "season_bias_applied": 1.89
       }
     },
     {
@@ -1379,7 +1449,7 @@
       "cards": [],
       "shadow": [],
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "model": {
         "away_score": 62.2,
@@ -1396,6 +1466,24 @@
         "p3_away": 30.06666666666667,
         "p2_home": 49.0,
         "p2_away": 48.2
+      },
+      "market": {
+        "spread_home": -15.5,
+        "total": 136.5,
+        "spread_src": "consensus",
+        "total_src": "consensus",
+        "pinnacle_fair_home_ml": null
+      },
+      "sigma": {
+        "spread": 11.28,
+        "total": 16.36
+      },
+      "anchored": {
+        "margin_home": 15.3,
+        "spread_shift": -0.2,
+        "total": 138.0,
+        "total_shift": 1.5,
+        "season_bias_applied": 1.89
       }
     },
     {

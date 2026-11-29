@@ -1,5 +1,32 @@
 {
-  "cards": [],
+  "cards": [
+    {
+      "bet_label": "Memphis Tigers +24.5",
+      "book": "ballybet",
+      "confidence": 10,
+      "edge": 0.0467,
+      "espn_event_id": "401924635",
+      "fair_american": -124,
+      "fair_prob": 0.553,
+      "line": 24.5,
+      "market": "spread",
+      "matchup": "Memphis Tigers @ Ole Miss Rebels",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -112,
+      "reasoning": [
+        "Model margin +15.1 vs market +24.5 (home)",
+        "Anchored fair margin +23.0 vs line +24.5 (away)"
+      ],
+      "risk": "Standard",
+      "side": "away",
+      "start": "2026-11-29T20:00Z",
+      "unit_size": 1.0
+    }
+  ],
   "date": "2026-11-29",
   "games": [
     {
@@ -1237,10 +1264,51 @@
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": 23.0,
+        "season_bias_applied": 1.89,
+        "spread_shift": -1.5,
+        "total": 133.0,
+        "total_shift": 1.5
+      },
       "away_short": "Memphis",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "Memphis Tigers +24.5",
+          "book": "ballybet",
+          "confidence": 10,
+          "edge": 0.0467,
+          "espn_event_id": "401924635",
+          "fair_american": -124,
+          "fair_prob": 0.553,
+          "line": 24.5,
+          "market": "spread",
+          "matchup": "Memphis Tigers @ Ole Miss Rebels",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -112,
+          "reasoning": [
+            "Model margin +15.1 vs market +24.5 (home)",
+            "Anchored fair margin +23.0 vs line +24.5 (away)"
+          ],
+          "risk": "Standard",
+          "side": "away",
+          "start": "2026-11-29T20:00Z",
+          "unit_size": 1.0
+        }
+      ],
       "espn_event_id": "401924635",
       "home_short": "Ole Miss",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -24.5,
+        "spread_src": "consensus",
+        "total": 131.5,
+        "total_src": "consensus"
+      },
       "matchup": "Memphis Tigers @ Ole Miss Rebels",
       "model": {
         "away_score": 58.2,
@@ -1259,10 +1327,12 @@
         "total": 131.4
       },
       "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
+      "pass_reasons": [],
       "shadow": [],
+      "sigma": {
+        "spread": 11.27,
+        "total": 15.94
+      },
       "start": "2026-11-29T20:00Z",
       "status": "graded"
     },
@@ -1357,10 +1427,24 @@
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": 15.3,
+        "season_bias_applied": 1.89,
+        "spread_shift": -0.2,
+        "total": 138.0,
+        "total_shift": 1.5
+      },
       "away_short": "Bucknell",
       "cards": [],
       "espn_event_id": "401913051",
       "home_short": "DePaul",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -15.5,
+        "spread_src": "consensus",
+        "total": 136.5,
+        "total_src": "consensus"
+      },
       "matchup": "Bucknell Bison @ DePaul Blue Demons",
       "model": {
         "away_score": 62.2,
@@ -1380,9 +1464,13 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "shadow": [],
+      "sigma": {
+        "spread": 11.28,
+        "total": 16.36
+      },
       "start": "2026-11-29T20:00Z",
       "status": "graded"
     },
@@ -1863,16 +1951,16 @@
       "status": "graded"
     }
   ],
-  "generated_at": "2026-11-29T07:10:18.503232Z",
+  "generated_at": "2026-11-29T14:32:01.026240Z",
   "market_bias": {
-    "mean_spread_delta": null,
-    "mean_total_delta": null,
-    "n_spread_lines": 0,
-    "n_total_lines": 0
+    "mean_spread_delta": -4.8,
+    "mean_total_delta": 1.5,
+    "n_spread_lines": 2,
+    "n_total_lines": 2
   },
-  "n_cards": 0,
+  "n_cards": 1,
   "n_games": 70,
   "odds_available": true,
   "shadow_cards": [],
-  "total_units": 0
+  "total_units": 1.0
 }
