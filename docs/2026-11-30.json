@@ -1,5 +1,58 @@
 {
-  "cards": [],
+  "cards": [
+    {
+      "bet_label": "Coppin State Eagles +42.5",
+      "book": "draftkings",
+      "confidence": 9,
+      "edge": 0.0433,
+      "espn_event_id": "401907168",
+      "fair_american": -121,
+      "fair_prob": 0.5465,
+      "line": 42.5,
+      "market": "spread",
+      "matchup": "Coppin State Eagles @ West Virginia Mountaineers",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -110,
+      "reasoning": [
+        "Model margin +36.5 vs market +42.5 (home)",
+        "Anchored fair margin +41.0 vs line +42.5 (away)"
+      ],
+      "risk": "Standard",
+      "side": "away",
+      "start": "2026-12-01T00:00Z",
+      "unit_size": 1.0
+    },
+    {
+      "bet_label": "Northwestern Wildcats +4.5",
+      "book": "ballybet",
+      "confidence": 6,
+      "edge": 0.0261,
+      "espn_event_id": "401919695",
+      "fair_american": -124,
+      "fair_prob": 0.5532,
+      "line": 4.5,
+      "market": "spread",
+      "matchup": "Illinois State Redbirds @ Northwestern Wildcats",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -117,
+      "reasoning": [
+        "Model margin -2.7 vs market -4.5 (home)",
+        "Anchored fair margin -3.0 vs line +4.5 (home)"
+      ],
+      "risk": "Lean",
+      "side": "home",
+      "start": "2026-12-01T00:00Z",
+      "unit_size": 0.5
+    }
+  ],
   "date": "2026-11-30",
   "games": [
     {
@@ -253,10 +306,24 @@
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": 43.0,
+        "season_bias_applied": 2.12,
+        "spread_shift": -1.5,
+        "total": 138.12,
+        "total_shift": 0.62
+      },
       "away_short": "Southern Indiana",
       "cards": [],
       "espn_event_id": "401927071",
       "home_short": "Michigan",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -44.5,
+        "spread_src": "consensus",
+        "total": 137.5,
+        "total_src": "consensus"
+      },
       "matchup": "Southern Indiana Screaming Eagles @ Michigan Wolverines",
       "model": {
         "away_score": 50.5,
@@ -276,17 +343,62 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "shadow": [],
+      "sigma": {
+        "spread": 12.84,
+        "total": 16.19
+      },
       "start": "2026-12-01T00:00Z",
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": 41.0,
+        "season_bias_applied": 2.12,
+        "spread_shift": -1.5,
+        "total": 136.92,
+        "total_shift": 1.42
+      },
       "away_short": "Coppin State",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "Coppin State Eagles +42.5",
+          "book": "draftkings",
+          "confidence": 9,
+          "edge": 0.0433,
+          "espn_event_id": "401907168",
+          "fair_american": -121,
+          "fair_prob": 0.5465,
+          "line": 42.5,
+          "market": "spread",
+          "matchup": "Coppin State Eagles @ West Virginia Mountaineers",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -110,
+          "reasoning": [
+            "Model margin +36.5 vs market +42.5 (home)",
+            "Anchored fair margin +41.0 vs line +42.5 (away)"
+          ],
+          "risk": "Standard",
+          "side": "away",
+          "start": "2026-12-01T00:00Z",
+          "unit_size": 1.0
+        }
+      ],
       "espn_event_id": "401907168",
       "home_short": "West Virginia",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -42.5,
+        "spread_src": "consensus",
+        "total": 135.5,
+        "total_src": "consensus"
+      },
       "matchup": "Coppin State Eagles @ West Virginia Mountaineers",
       "model": {
         "away_score": 49.2,
@@ -305,10 +417,39 @@
         "total": 134.8
       },
       "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
+      "pass_reasons": [],
+      "shadow": [
+        {
+          "bet_label": "Over 135.5",
+          "book": "draftkings",
+          "confidence": 5,
+          "edge": 0.0216,
+          "espn_event_id": "401907168",
+          "fair_american": -115,
+          "fair_prob": 0.5351,
+          "line": 135.5,
+          "market": "total",
+          "matchup": "Coppin State Eagles @ West Virginia Mountaineers",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -110,
+          "reasoning": [
+            "Model total 134.8 vs market 135.5",
+            "Anchored fair total 136.9 vs line 135.5"
+          ],
+          "risk": "Shadow",
+          "side": "over",
+          "start": "2026-12-01T00:00Z",
+          "unit_size": 0.5
+        }
       ],
-      "shadow": [],
+      "sigma": {
+        "spread": 12.84,
+        "total": 16.13
+      },
       "start": "2026-12-01T00:00Z",
       "status": "graded"
     },
@@ -341,10 +482,51 @@
       "status": "skipped"
     },
     {
+      "anchored": {
+        "margin_home": -3.0,
+        "season_bias_applied": 2.12,
+        "spread_shift": 1.5,
+        "total": 135.12,
+        "total_shift": -1.38
+      },
       "away_short": "Illinois State",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "Northwestern Wildcats +4.5",
+          "book": "ballybet",
+          "confidence": 6,
+          "edge": 0.0261,
+          "espn_event_id": "401919695",
+          "fair_american": -124,
+          "fair_prob": 0.5532,
+          "line": 4.5,
+          "market": "spread",
+          "matchup": "Illinois State Redbirds @ Northwestern Wildcats",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -117,
+          "reasoning": [
+            "Model margin -2.7 vs market -4.5 (home)",
+            "Anchored fair margin -3.0 vs line +4.5 (home)"
+          ],
+          "risk": "Lean",
+          "side": "home",
+          "start": "2026-12-01T00:00Z",
+          "unit_size": 0.5
+        }
+      ],
       "espn_event_id": "401919695",
       "home_short": "Northwestern",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": 4.5,
+        "spread_src": "consensus",
+        "total": 136.5,
+        "total_src": "consensus"
+      },
       "matchup": "Illinois State Redbirds @ Northwestern Wildcats",
       "model": {
         "away_score": 67.8,
@@ -363,10 +545,12 @@
         "total": 133.0
       },
       "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
+      "pass_reasons": [],
       "shadow": [],
+      "sigma": {
+        "spread": 11.21,
+        "total": 16.03
+      },
       "start": "2026-12-01T00:00Z",
       "status": "graded"
     },
@@ -577,16 +761,43 @@
       "status": "skipped"
     }
   ],
-  "generated_at": "2026-11-30T12:40:37.839054Z",
+  "generated_at": "2026-11-30T16:23:34.675136Z",
   "market_bias": {
-    "mean_spread_delta": null,
-    "mean_total_delta": null,
-    "n_spread_lines": 0,
-    "n_total_lines": 0
+    "mean_spread_delta": -4.57,
+    "mean_total_delta": -1.9,
+    "n_spread_lines": 3,
+    "n_total_lines": 3
   },
-  "n_cards": 0,
+  "n_cards": 2,
   "n_games": 25,
   "odds_available": true,
-  "shadow_cards": [],
-  "total_units": 0
+  "shadow_cards": [
+    {
+      "bet_label": "Over 135.5",
+      "book": "draftkings",
+      "confidence": 5,
+      "edge": 0.0216,
+      "espn_event_id": "401907168",
+      "fair_american": -115,
+      "fair_prob": 0.5351,
+      "line": 135.5,
+      "market": "total",
+      "matchup": "Coppin State Eagles @ West Virginia Mountaineers",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -110,
+      "reasoning": [
+        "Model total 134.8 vs market 135.5",
+        "Anchored fair total 136.9 vs line 135.5"
+      ],
+      "risk": "Shadow",
+      "side": "over",
+      "start": "2026-12-01T00:00Z",
+      "unit_size": 0.5
+    }
+  ],
+  "total_units": 1.5
 }
