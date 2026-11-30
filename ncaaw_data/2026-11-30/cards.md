@@ -1,6 +1,14 @@
 # NCAAW Betting Card — 2026-11-30
 
-**2 play(s) · 1.5u total**
+**3 play(s) · 2.5u total**
+
+## Southern Indiana Screaming Eagles +44.5 (-110 draftkings)
+
+- **Game:** Southern Indiana Screaming Eagles @ Michigan Wolverines
+- **Market:** spread · **Fair:** 54.6% (-121) · **Edge:** 4.3%
+- **Confidence:** 9/10 · **Size:** 1.0u (Standard)
+- **Why:** Model margin +35.0 vs market +44.5 (home); Anchored fair margin +43.0 vs line +44.5 (away)
+- **Pass if:** Key player ruled out after card is posted; Line moves through our fair value before tip; Confirmed lineup/coaching news that invalidates the Torvik profile
 
 ## Coppin State Eagles +42.5 (-110 draftkings)
 
@@ -33,7 +41,7 @@
 - **Auburn Montgomery Senators @ Alabama State Lady Hornets** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **Mount St. Mary's Mountaineers @ Maryland Eastern Shore Hawks** — model 64-71 (margin +6.7 home, total 135.0) · market: no line · PASS: no market line (nothing to anchor against)
 - **Cornell Big Red @ Siena Saints** — model 57-67 (margin +10.5 home, total 123.9) · market: no line · PASS: no market line (nothing to anchor against)
-- **Southern Indiana Screaming Eagles @ Michigan Wolverines** — model 50-86 (margin +35.0 home, total 136.0) · market: home -44.5 (consensus) · total 137.5 (consensus) · PASS: no edge cleared the gates
+- **Southern Indiana Screaming Eagles @ Michigan Wolverines** — model 50-86 (margin +35.0 home, total 136.0) · market: home -44.5 (consensus) · total 137.5 (consensus)
 - **Coppin State Eagles @ West Virginia Mountaineers** — model 49-86 (margin +36.5 home, total 134.8) · market: home -42.5 (consensus) · total 135.5 (consensus)
 - **Hannibal LaGrange Trojans @ Western Illinois Leathernecks** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **UNT Dallas Trailblazers @ Prairie View A&M Lady Panthers** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
@@ -48,4 +56,4 @@
 - **Hope International Royals @ Long Beach State Beach** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **Park University Gilbert Buccaneers @ Utah Tech Trailblazers** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 
-_Generated 2026-11-30T16:23:34Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
+_Generated 2026-11-30T17:24:52Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_

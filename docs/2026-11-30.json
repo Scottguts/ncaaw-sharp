@@ -1,6 +1,32 @@
 {
   "cards": [
     {
+      "bet_label": "Southern Indiana Screaming Eagles +44.5",
+      "book": "draftkings",
+      "confidence": 9,
+      "edge": 0.0433,
+      "espn_event_id": "401927071",
+      "fair_american": -121,
+      "fair_prob": 0.5465,
+      "line": 44.5,
+      "market": "spread",
+      "matchup": "Southern Indiana Screaming Eagles @ Michigan Wolverines",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -110,
+      "reasoning": [
+        "Model margin +35.0 vs market +44.5 (home)",
+        "Anchored fair margin +43.0 vs line +44.5 (away)"
+      ],
+      "risk": "Standard",
+      "side": "away",
+      "start": "2026-12-01T00:00Z",
+      "unit_size": 1.0
+    },
+    {
       "bet_label": "Coppin State Eagles +42.5",
       "book": "draftkings",
       "confidence": 9,
@@ -308,13 +334,40 @@
     {
       "anchored": {
         "margin_home": 43.0,
-        "season_bias_applied": 2.12,
+        "season_bias_applied": 2.1,
         "spread_shift": -1.5,
-        "total": 138.12,
-        "total_shift": 0.62
+        "total": 138.1,
+        "total_shift": 0.6
       },
       "away_short": "Southern Indiana",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "Southern Indiana Screaming Eagles +44.5",
+          "book": "draftkings",
+          "confidence": 9,
+          "edge": 0.0433,
+          "espn_event_id": "401927071",
+          "fair_american": -121,
+          "fair_prob": 0.5465,
+          "line": 44.5,
+          "market": "spread",
+          "matchup": "Southern Indiana Screaming Eagles @ Michigan Wolverines",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -110,
+          "reasoning": [
+            "Model margin +35.0 vs market +44.5 (home)",
+            "Anchored fair margin +43.0 vs line +44.5 (away)"
+          ],
+          "risk": "Standard",
+          "side": "away",
+          "start": "2026-12-01T00:00Z",
+          "unit_size": 1.0
+        }
+      ],
       "espn_event_id": "401927071",
       "home_short": "Michigan",
       "market": {
@@ -342,9 +395,7 @@
         "total": 136.0
       },
       "neutral_site": false,
-      "pass_reasons": [
-        "no edge cleared the gates"
-      ],
+      "pass_reasons": [],
       "shadow": [],
       "sigma": {
         "spread": 12.84,
@@ -356,10 +407,10 @@
     {
       "anchored": {
         "margin_home": 41.0,
-        "season_bias_applied": 2.12,
+        "season_bias_applied": 2.1,
         "spread_shift": -1.5,
-        "total": 136.92,
-        "total_shift": 1.42
+        "total": 136.9,
+        "total_shift": 1.4
       },
       "away_short": "Coppin State",
       "cards": [
@@ -423,10 +474,10 @@
           "bet_label": "Over 135.5",
           "book": "draftkings",
           "confidence": 5,
-          "edge": 0.0216,
+          "edge": 0.0206,
           "espn_event_id": "401907168",
           "fair_american": -115,
-          "fair_prob": 0.5351,
+          "fair_prob": 0.5346,
           "line": 135.5,
           "market": "total",
           "matchup": "Coppin State Eagles @ West Virginia Mountaineers",
@@ -484,10 +535,10 @@
     {
       "anchored": {
         "margin_home": -3.0,
-        "season_bias_applied": 2.12,
+        "season_bias_applied": 2.1,
         "spread_shift": 1.5,
-        "total": 135.12,
-        "total_shift": -1.38
+        "total": 135.1,
+        "total_shift": -1.4
       },
       "away_short": "Illinois State",
       "cards": [
@@ -761,14 +812,14 @@
       "status": "skipped"
     }
   ],
-  "generated_at": "2026-11-30T16:23:34.675136Z",
+  "generated_at": "2026-11-30T17:24:52.539311Z",
   "market_bias": {
     "mean_spread_delta": -4.57,
     "mean_total_delta": -1.9,
     "n_spread_lines": 3,
     "n_total_lines": 3
   },
-  "n_cards": 2,
+  "n_cards": 3,
   "n_games": 25,
   "odds_available": true,
   "shadow_cards": [
@@ -776,10 +827,10 @@
       "bet_label": "Over 135.5",
       "book": "draftkings",
       "confidence": 5,
-      "edge": 0.0216,
+      "edge": 0.0206,
       "espn_event_id": "401907168",
       "fair_american": -115,
-      "fair_prob": 0.5351,
+      "fair_prob": 0.5346,
       "line": 135.5,
       "market": "total",
       "matchup": "Coppin State Eagles @ West Virginia Mountaineers",
@@ -799,5 +850,5 @@
       "unit_size": 0.5
     }
   ],
-  "total_units": 1.5
+  "total_units": 2.5
 }
