@@ -1,14 +1,14 @@
 {
   "cards": [
     {
-      "bet_label": "Southern Indiana Screaming Eagles +44.5",
+      "bet_label": "Southern Indiana Screaming Eagles +45.5",
       "book": "draftkings",
       "confidence": 9,
       "edge": 0.0433,
       "espn_event_id": "401927071",
       "fair_american": -121,
       "fair_prob": 0.5465,
-      "line": 44.5,
+      "line": 45.5,
       "market": "spread",
       "matchup": "Southern Indiana Screaming Eagles @ Michigan Wolverines",
       "pass_triggers": [
@@ -18,34 +18,8 @@
       ],
       "price_american": -110,
       "reasoning": [
-        "Model margin +35.0 vs market +44.5 (home)",
-        "Anchored fair margin +43.0 vs line +44.5 (away)"
-      ],
-      "risk": "Standard",
-      "side": "away",
-      "start": "2026-12-01T00:00Z",
-      "unit_size": 1.0
-    },
-    {
-      "bet_label": "Coppin State Eagles +42.5",
-      "book": "draftkings",
-      "confidence": 9,
-      "edge": 0.0433,
-      "espn_event_id": "401907168",
-      "fair_american": -121,
-      "fair_prob": 0.5465,
-      "line": 42.5,
-      "market": "spread",
-      "matchup": "Coppin State Eagles @ West Virginia Mountaineers",
-      "pass_triggers": [
-        "Key player ruled out after card is posted",
-        "Line moves through our fair value before tip",
-        "Confirmed lineup/coaching news that invalidates the Torvik profile"
-      ],
-      "price_american": -110,
-      "reasoning": [
-        "Model margin +36.5 vs market +42.5 (home)",
-        "Anchored fair margin +41.0 vs line +42.5 (away)"
+        "Model margin +35.0 vs market +45.5 (home)",
+        "Anchored fair margin +44.0 vs line +45.5 (away)"
       ],
       "risk": "Standard",
       "side": "away",
@@ -96,10 +70,24 @@
       "status": "skipped"
     },
     {
+      "anchored": {
+        "margin_home": -6.0,
+        "season_bias_applied": 2.1,
+        "spread_shift": 1.5,
+        "total": 118.0,
+        "total_shift": -1.5
+      },
       "away_short": "Hampton",
       "cards": [],
       "espn_event_id": "401909675",
       "home_short": "Winthrop",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": 7.5,
+        "spread_src": "consensus",
+        "total": 119.5,
+        "total_src": "consensus"
+      },
       "matchup": "Hampton Lady Pirates @ Winthrop Eagles",
       "model": {
         "away_score": 55.2,
@@ -119,9 +107,40 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
-      "shadow": [],
+      "shadow": [
+        {
+          "bet_label": "Under 119.5",
+          "book": "betmgm",
+          "confidence": 6,
+          "edge": 0.0304,
+          "espn_event_id": "401909675",
+          "fair_american": -117,
+          "fair_prob": 0.5397,
+          "line": 119.5,
+          "market": "total",
+          "matchup": "Hampton Lady Pirates @ Winthrop Eagles",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -110,
+          "reasoning": [
+            "Model total 115.9 vs market 119.5",
+            "Anchored fair total 118.0 vs line 119.5"
+          ],
+          "risk": "Shadow",
+          "side": "under",
+          "start": "2026-11-30T22:00Z",
+          "unit_size": 0.5
+        }
+      ],
+      "sigma": {
+        "spread": 11.17,
+        "total": 15.03
+      },
       "start": "2026-11-30T22:00Z",
       "status": "graded"
     },
@@ -150,7 +169,7 @@
         "missing Torvik data (non-D-I opponent?)"
       ],
       "shadow": [],
-      "start": "2026-11-30T23:00Z",
+      "start": "2026-11-30T23:30Z",
       "status": "skipped"
     },
     {
@@ -333,7 +352,7 @@
     },
     {
       "anchored": {
-        "margin_home": 43.0,
+        "margin_home": 44.0,
         "season_bias_applied": 2.1,
         "spread_shift": -1.5,
         "total": 138.1,
@@ -342,14 +361,14 @@
       "away_short": "Southern Indiana",
       "cards": [
         {
-          "bet_label": "Southern Indiana Screaming Eagles +44.5",
+          "bet_label": "Southern Indiana Screaming Eagles +45.5",
           "book": "draftkings",
           "confidence": 9,
           "edge": 0.0433,
           "espn_event_id": "401927071",
           "fair_american": -121,
           "fair_prob": 0.5465,
-          "line": 44.5,
+          "line": 45.5,
           "market": "spread",
           "matchup": "Southern Indiana Screaming Eagles @ Michigan Wolverines",
           "pass_triggers": [
@@ -359,8 +378,8 @@
           ],
           "price_american": -110,
           "reasoning": [
-            "Model margin +35.0 vs market +44.5 (home)",
-            "Anchored fair margin +43.0 vs line +44.5 (away)"
+            "Model margin +35.0 vs market +45.5 (home)",
+            "Anchored fair margin +44.0 vs line +45.5 (away)"
           ],
           "risk": "Standard",
           "side": "away",
@@ -372,7 +391,7 @@
       "home_short": "Michigan",
       "market": {
         "pinnacle_fair_home_ml": null,
-        "spread_home": -44.5,
+        "spread_home": -45.5,
         "spread_src": "consensus",
         "total": 137.5,
         "total_src": "consensus"
@@ -413,34 +432,7 @@
         "total_shift": 1.4
       },
       "away_short": "Coppin State",
-      "cards": [
-        {
-          "bet_label": "Coppin State Eagles +42.5",
-          "book": "draftkings",
-          "confidence": 9,
-          "edge": 0.0433,
-          "espn_event_id": "401907168",
-          "fair_american": -121,
-          "fair_prob": 0.5465,
-          "line": 42.5,
-          "market": "spread",
-          "matchup": "Coppin State Eagles @ West Virginia Mountaineers",
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "price_american": -110,
-          "reasoning": [
-            "Model margin +36.5 vs market +42.5 (home)",
-            "Anchored fair margin +41.0 vs line +42.5 (away)"
-          ],
-          "risk": "Standard",
-          "side": "away",
-          "start": "2026-12-01T00:00Z",
-          "unit_size": 1.0
-        }
-      ],
+      "cards": [],
       "espn_event_id": "401907168",
       "home_short": "West Virginia",
       "market": {
@@ -468,7 +460,9 @@
         "total": 134.8
       },
       "neutral_site": false,
-      "pass_reasons": [],
+      "pass_reasons": [
+        "no edge cleared the gates"
+      ],
       "shadow": [
         {
           "bet_label": "Over 135.5",
@@ -812,17 +806,43 @@
       "status": "skipped"
     }
   ],
-  "generated_at": "2026-11-30T17:24:52.539311Z",
+  "generated_at": "2026-11-30T22:45:37.926619Z",
   "market_bias": {
-    "mean_spread_delta": -4.57,
-    "mean_total_delta": -1.9,
-    "n_spread_lines": 3,
-    "n_total_lines": 3
+    "mean_spread_delta": -0.43,
+    "mean_total_delta": -2.32,
+    "n_spread_lines": 4,
+    "n_total_lines": 4
   },
-  "n_cards": 3,
+  "n_cards": 2,
   "n_games": 25,
   "odds_available": true,
   "shadow_cards": [
+    {
+      "bet_label": "Under 119.5",
+      "book": "betmgm",
+      "confidence": 6,
+      "edge": 0.0304,
+      "espn_event_id": "401909675",
+      "fair_american": -117,
+      "fair_prob": 0.5397,
+      "line": 119.5,
+      "market": "total",
+      "matchup": "Hampton Lady Pirates @ Winthrop Eagles",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -110,
+      "reasoning": [
+        "Model total 115.9 vs market 119.5",
+        "Anchored fair total 118.0 vs line 119.5"
+      ],
+      "risk": "Shadow",
+      "side": "under",
+      "start": "2026-11-30T22:00Z",
+      "unit_size": 0.5
+    },
     {
       "bet_label": "Over 135.5",
       "book": "draftkings",
@@ -850,5 +870,5 @@
       "unit_size": 0.5
     }
   ],
-  "total_units": 2.5
+  "total_units": 1.5
 }
