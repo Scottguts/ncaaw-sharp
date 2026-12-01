@@ -17,16 +17,23 @@
       "status": "skipped"
     },
     {
+      "anchored": {
+        "margin_home": -15.0,
+        "season_bias_applied": 1.54,
+        "spread_shift": 1.5,
+        "total": 137.0,
+        "total_shift": 1.5
+      },
       "away_short": "Villanova",
       "cards": [],
       "espn_event_id": "401923472",
       "home_short": "Temple",
       "market": {
         "pinnacle_fair_home_ml": null,
-        "spread_home": null,
-        "spread_src": null,
-        "total": null,
-        "total_src": null
+        "spread_home": 16.5,
+        "spread_src": "consensus",
+        "total": 135.5,
+        "total_src": "consensus"
       },
       "matchup": "Villanova Wildcats @ Temple Owls",
       "model": {
@@ -47,12 +54,12 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market spread quoted by target/sharp books"
+        "no edge cleared the gates"
       ],
       "shadow": [],
       "sigma": {
         "spread": 11.14,
-        "total": 16.74
+        "total": 16.73
       },
       "start": "2026-12-01T16:00Z",
       "status": "graded"
@@ -162,7 +169,7 @@
     {
       "anchored": {
         "margin_home": 29.0,
-        "season_bias_applied": 1.72,
+        "season_bias_applied": 1.54,
         "spread_shift": -1.5,
         "total": 151.0,
         "total_shift": 1.5
@@ -199,34 +206,7 @@
       "pass_reasons": [
         "no edge cleared the gates"
       ],
-      "shadow": [
-        {
-          "bet_label": "Over 149.5",
-          "book": "betmgm",
-          "confidence": 6,
-          "edge": 0.0225,
-          "espn_event_id": "401918921",
-          "fair_american": -115,
-          "fair_prob": 0.5356,
-          "line": 149.5,
-          "market": "total",
-          "matchup": "Ball State Cardinals @ Maryland Terrapins",
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "price_american": -110,
-          "reasoning": [
-            "Model total 151.4 vs market 149.5",
-            "Anchored fair total 151.0 vs line 149.5"
-          ],
-          "risk": "Shadow",
-          "side": "over",
-          "start": "2026-12-01T23:30Z",
-          "unit_size": 0.5
-        }
-      ],
+      "shadow": [],
       "sigma": {
         "spread": 12.43,
         "total": 16.8
@@ -237,7 +217,7 @@
     {
       "anchored": {
         "margin_home": -30.7,
-        "season_bias_applied": 1.72,
+        "season_bias_applied": 1.54,
         "spread_shift": 0.8,
         "total": 139.0,
         "total_shift": 1.5
@@ -277,7 +257,7 @@
       "shadow": [],
       "sigma": {
         "spread": 12.84,
-        "total": 16.32
+        "total": 16.31
       },
       "start": "2026-12-02T00:00Z",
       "status": "graded"
@@ -639,43 +619,16 @@
       "status": "graded"
     }
   ],
-  "generated_at": "2026-12-01T15:54:47.331073Z",
+  "generated_at": "2026-12-01T16:24:46.422917Z",
   "market_bias": {
-    "mean_spread_delta": -1.6,
-    "mean_total_delta": 1.65,
-    "n_spread_lines": 2,
-    "n_total_lines": 2
+    "mean_spread_delta": 2.13,
+    "mean_total_delta": 5.0,
+    "n_spread_lines": 3,
+    "n_total_lines": 3
   },
   "n_cards": 0,
   "n_games": 23,
   "odds_available": true,
-  "shadow_cards": [
-    {
-      "bet_label": "Over 149.5",
-      "book": "betmgm",
-      "confidence": 6,
-      "edge": 0.0225,
-      "espn_event_id": "401918921",
-      "fair_american": -115,
-      "fair_prob": 0.5356,
-      "line": 149.5,
-      "market": "total",
-      "matchup": "Ball State Cardinals @ Maryland Terrapins",
-      "pass_triggers": [
-        "Key player ruled out after card is posted",
-        "Line moves through our fair value before tip",
-        "Confirmed lineup/coaching news that invalidates the Torvik profile"
-      ],
-      "price_american": -110,
-      "reasoning": [
-        "Model total 151.4 vs market 149.5",
-        "Anchored fair total 151.0 vs line 149.5"
-      ],
-      "risk": "Shadow",
-      "side": "over",
-      "start": "2026-12-01T23:30Z",
-      "unit_size": 0.5
-    }
-  ],
+  "shadow_cards": [],
   "total_units": 0
 }

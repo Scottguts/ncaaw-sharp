@@ -1,45 +1,18 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T15:54:47.331073Z",
+  "generated_at": "2026-12-01T16:24:46.422917Z",
   "market_bias": {
-    "n_spread_lines": 2,
-    "n_total_lines": 2,
-    "mean_spread_delta": -1.6,
-    "mean_total_delta": 1.65
+    "n_spread_lines": 3,
+    "n_total_lines": 3,
+    "mean_spread_delta": 2.13,
+    "mean_total_delta": 5.0
   },
   "odds_available": true,
   "n_games": 23,
   "n_cards": 0,
   "total_units": 0,
   "cards": [],
-  "shadow_cards": [
-    {
-      "bet_label": "Over 149.5",
-      "market": "total",
-      "side": "over",
-      "book": "betmgm",
-      "price_american": -110,
-      "line": 149.5,
-      "fair_prob": 0.5356,
-      "fair_american": -115,
-      "edge": 0.0225,
-      "confidence": 6,
-      "unit_size": 0.5,
-      "risk": "Shadow",
-      "reasoning": [
-        "Model total 151.4 vs market 149.5",
-        "Anchored fair total 151.0 vs line 149.5"
-      ],
-      "pass_triggers": [
-        "Key player ruled out after card is posted",
-        "Line moves through our fair value before tip",
-        "Confirmed lineup/coaching news that invalidates the Torvik profile"
-      ],
-      "espn_event_id": "401918921",
-      "matchup": "Ball State Cardinals @ Maryland Terrapins",
-      "start": "2026-12-01T23:30Z"
-    }
-  ],
+  "shadow_cards": [],
   "games": [
     {
       "espn_event_id": "401930571",
@@ -66,7 +39,7 @@
       "cards": [],
       "shadow": [],
       "pass_reasons": [
-        "no market spread quoted by target/sharp books"
+        "no edge cleared the gates"
       ],
       "model": {
         "away_score": 77.0,
@@ -85,15 +58,22 @@
         "p2_away": 47.56666666666666
       },
       "market": {
-        "spread_home": null,
-        "total": null,
-        "spread_src": null,
-        "total_src": null,
+        "spread_home": 16.5,
+        "total": 135.5,
+        "spread_src": "consensus",
+        "total_src": "consensus",
         "pinnacle_fair_home_ml": null
       },
       "sigma": {
         "spread": 11.14,
-        "total": 16.74
+        "total": 16.73
+      },
+      "anchored": {
+        "margin_home": -15.0,
+        "spread_shift": 1.5,
+        "total": 137.0,
+        "total_shift": 1.5,
+        "season_bias_applied": 1.54
       }
     },
     {
@@ -207,34 +187,7 @@
       "neutral_site": false,
       "status": "graded",
       "cards": [],
-      "shadow": [
-        {
-          "bet_label": "Over 149.5",
-          "market": "total",
-          "side": "over",
-          "book": "betmgm",
-          "price_american": -110,
-          "line": 149.5,
-          "fair_prob": 0.5356,
-          "fair_american": -115,
-          "edge": 0.0225,
-          "confidence": 6,
-          "unit_size": 0.5,
-          "risk": "Shadow",
-          "reasoning": [
-            "Model total 151.4 vs market 149.5",
-            "Anchored fair total 151.0 vs line 149.5"
-          ],
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "espn_event_id": "401918921",
-          "matchup": "Ball State Cardinals @ Maryland Terrapins",
-          "start": "2026-12-01T23:30Z"
-        }
-      ],
+      "shadow": [],
       "pass_reasons": [
         "no edge cleared the gates"
       ],
@@ -270,7 +223,7 @@
         "spread_shift": -1.5,
         "total": 151.0,
         "total_shift": 1.5,
-        "season_bias_applied": 1.72
+        "season_bias_applied": 1.54
       }
     },
     {
@@ -311,14 +264,14 @@
       },
       "sigma": {
         "spread": 12.84,
-        "total": 16.32
+        "total": 16.31
       },
       "anchored": {
         "margin_home": -30.7,
         "spread_shift": 0.8,
         "total": 139.0,
         "total_shift": 1.5,
-        "season_bias_applied": 1.72
+        "season_bias_applied": 1.54
       }
     },
     {

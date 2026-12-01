@@ -9,7 +9,7 @@ Nothing cleared the gates today. A quiet day is a correct day.
 ### Full slate
 
 - **Washington Adventist Shock @ Delaware State Hornets** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
-- **Villanova Wildcats @ Temple Owls** — model 77-70 (margin -6.9 home, total 147.2) · market: no line · PASS: no market spread quoted by target/sharp books
+- **Villanova Wildcats @ Temple Owls** — model 77-70 (margin -6.9 home, total 147.2) · market: home +16.5 (consensus) · total 135.5 (consensus) · PASS: no edge cleared the gates
 - **Murray State Racers @ UAB Blazers** — model 79-69 (margin -10.5 home, total 148.3) · market: no line · PASS: no market line (nothing to anchor against)
 - **McMurry War Hawks @ Abilene Christian Wildcats** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **Norfolk State Spartans @ Iowa State Cyclones** — model 50-78 (margin +27.1 home, total 128.0) · market: no line · PASS: no market line (nothing to anchor against)
@@ -32,4 +32,4 @@ Nothing cleared the gates today. A quiet day is a correct day.
 - **Utah State Aggies @ Utah Utes** — model 56-78 (margin +21.9 home, total 134.2) · market: no line · PASS: no market line (nothing to anchor against)
 - **Washington State Cougars @ Nevada Wolf Pack** — model 68-58 (margin -9.8 home, total 125.8) · market: no line · PASS: no market line (nothing to anchor against)
 
-_Generated 2026-12-01T15:54:47Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
+_Generated 2026-12-01T16:24:46Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
