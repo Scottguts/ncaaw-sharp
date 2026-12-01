@@ -1,6 +1,58 @@
 {
   "cards": [
     {
+      "bet_label": "Under 131.5",
+      "book": "betmgm",
+      "confidence": 9,
+      "edge": 0.0514,
+      "espn_event_id": "401914495",
+      "fair_american": -117,
+      "fair_prob": 0.5385,
+      "line": 131.5,
+      "market": "total",
+      "matchup": "Cornell Big Red @ Siena Saints",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -105,
+      "reasoning": [
+        "Model total 123.9 vs market 131.5",
+        "Anchored fair total 130.0 vs line 131.5"
+      ],
+      "risk": "Strong",
+      "side": "under",
+      "start": "2026-11-30T23:00Z",
+      "unit_size": 1.5
+    },
+    {
+      "bet_label": "Dartmouth Big Green ML",
+      "book": "espnbet",
+      "confidence": 10,
+      "edge": 0.05,
+      "espn_event_id": "401921396",
+      "fair_american": -100,
+      "fair_prob": 0.5,
+      "line": null,
+      "market": "moneyline",
+      "matchup": "Dartmouth Big Green @ New Haven Chargers",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": 110,
+      "reasoning": [
+        "Model margin -8.3 vs market +1.5 (home)",
+        "Anchored fair margin +0.0, sigma 11.1"
+      ],
+      "risk": "Strong",
+      "side": "away",
+      "start": "2026-11-30T23:00Z",
+      "unit_size": 1.5
+    },
+    {
       "bet_label": "Southern Indiana Screaming Eagles +45.5",
       "book": "draftkings",
       "confidence": 9,
@@ -56,26 +108,12 @@
   "date": "2026-11-30",
   "games": [
     {
-      "away_short": "Western Connecticut State",
-      "cards": [],
-      "espn_event_id": "401917188",
-      "home_short": "Yale",
-      "matchup": "Western Connecticut State Colonials @ Yale Bulldogs",
-      "neutral_site": false,
-      "pass_reasons": [
-        "missing Torvik data (non-D-I opponent?)"
-      ],
-      "shadow": [],
-      "start": "2026-11-30T22:00Z",
-      "status": "skipped"
-    },
-    {
       "anchored": {
-        "margin_home": -6.0,
-        "season_bias_applied": 2.1,
+        "margin_home": -17.0,
+        "season_bias_applied": 2.15,
         "spread_shift": 1.5,
-        "total": 118.0,
-        "total_shift": -1.5
+        "total": 112.0,
+        "total_shift": 1.5
       },
       "away_short": "Hampton",
       "cards": [],
@@ -83,9 +121,9 @@
       "home_short": "Winthrop",
       "market": {
         "pinnacle_fair_home_ml": null,
-        "spread_home": 7.5,
+        "spread_home": 18.5,
         "spread_src": "consensus",
-        "total": 119.5,
+        "total": 110.5,
         "total_src": "consensus"
       },
       "matchup": "Hampton Lady Pirates @ Winthrop Eagles",
@@ -109,34 +147,7 @@
       "pass_reasons": [
         "no edge cleared the gates"
       ],
-      "shadow": [
-        {
-          "bet_label": "Under 119.5",
-          "book": "betmgm",
-          "confidence": 6,
-          "edge": 0.0304,
-          "espn_event_id": "401909675",
-          "fair_american": -117,
-          "fair_prob": 0.5397,
-          "line": 119.5,
-          "market": "total",
-          "matchup": "Hampton Lady Pirates @ Winthrop Eagles",
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "price_american": -110,
-          "reasoning": [
-            "Model total 115.9 vs market 119.5",
-            "Anchored fair total 118.0 vs line 119.5"
-          ],
-          "risk": "Shadow",
-          "side": "under",
-          "start": "2026-11-30T22:00Z",
-          "unit_size": 0.5
-        }
-      ],
+      "shadow": [],
       "sigma": {
         "spread": 11.17,
         "total": 15.03
@@ -159,24 +170,24 @@
       "status": "skipped"
     },
     {
-      "away_short": "King (TN)",
-      "cards": [],
-      "espn_event_id": "401928195",
-      "home_short": "Chattanooga",
-      "matchup": "King (TN) Tornado @ Chattanooga Mocs",
-      "neutral_site": false,
-      "pass_reasons": [
-        "missing Torvik data (non-D-I opponent?)"
-      ],
-      "shadow": [],
-      "start": "2026-11-30T23:30Z",
-      "status": "skipped"
-    },
-    {
+      "anchored": {
+        "margin_home": 7.9,
+        "season_bias_applied": 2.15,
+        "spread_shift": 1.4,
+        "total": 160.5,
+        "total_shift": -1.5
+      },
       "away_short": "Old Dominion",
       "cards": [],
       "espn_event_id": "401926089",
       "home_short": "Navy",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -6.5,
+        "spread_src": "consensus",
+        "total": 162.0,
+        "total_src": "consensus"
+      },
       "matchup": "Old Dominion Monarchs @ Navy Midshipmen",
       "model": {
         "away_score": 68.5,
@@ -196,17 +207,62 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "shadow": [],
+      "sigma": {
+        "spread": 11.11,
+        "total": 16.65
+      },
       "start": "2026-11-30T23:00Z",
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": 0.0,
+        "season_bias_applied": 2.15,
+        "spread_shift": -1.5,
+        "total": 106.0,
+        "total_shift": 1.5
+      },
       "away_short": "Dartmouth",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "Dartmouth Big Green ML",
+          "book": "espnbet",
+          "confidence": 10,
+          "edge": 0.05,
+          "espn_event_id": "401921396",
+          "fair_american": -100,
+          "fair_prob": 0.5,
+          "line": null,
+          "market": "moneyline",
+          "matchup": "Dartmouth Big Green @ New Haven Chargers",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": 110,
+          "reasoning": [
+            "Model margin -8.3 vs market +1.5 (home)",
+            "Anchored fair margin +0.0, sigma 11.1"
+          ],
+          "risk": "Strong",
+          "side": "away",
+          "start": "2026-11-30T23:00Z",
+          "unit_size": 1.5
+        }
+      ],
       "espn_event_id": "401921396",
       "home_short": "New Haven",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -1.5,
+        "spread_src": "consensus",
+        "total": 104.5,
+        "total_src": "consensus"
+      },
       "matchup": "Dartmouth Big Green @ New Haven Chargers",
       "model": {
         "away_score": 58.3,
@@ -225,10 +281,12 @@
         "total": 108.2
       },
       "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
+      "pass_reasons": [],
       "shadow": [],
+      "sigma": {
+        "spread": 11.1,
+        "total": 14.85
+      },
       "start": "2026-11-30T23:00Z",
       "status": "graded"
     },
@@ -247,10 +305,24 @@
       "status": "skipped"
     },
     {
+      "anchored": {
+        "margin_home": 3.3,
+        "season_bias_applied": 2.15,
+        "spread_shift": -1.2,
+        "total": 135.0,
+        "total_shift": 1.5
+      },
       "away_short": "Ohio",
       "cards": [],
       "espn_event_id": "401918662",
       "home_short": "Marshall",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -4.5,
+        "spread_src": "consensus",
+        "total": 133.5,
+        "total_src": "consensus"
+      },
       "matchup": "Ohio Bobcats @ Marshall Thundering Herd",
       "model": {
         "away_score": 66.1,
@@ -270,9 +342,40 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
-      "shadow": [],
+      "shadow": [
+        {
+          "bet_label": "Over 133.5",
+          "book": "espnbet",
+          "confidence": 8,
+          "edge": 0.0251,
+          "espn_event_id": "401918662",
+          "fair_american": -116,
+          "fair_prob": 0.537,
+          "line": 133.5,
+          "market": "total",
+          "matchup": "Ohio Bobcats @ Marshall Thundering Herd",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -110,
+          "reasoning": [
+            "Model total 135.5 vs market 133.5",
+            "Anchored fair total 135.0 vs line 133.5"
+          ],
+          "risk": "Shadow",
+          "side": "over",
+          "start": "2026-11-30T23:00Z",
+          "unit_size": 0.5
+        }
+      ],
+      "sigma": {
+        "spread": 11.21,
+        "total": 16.16
+      },
       "start": "2026-11-30T23:00Z",
       "status": "graded"
     },
@@ -321,10 +424,51 @@
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": 11.0,
+        "season_bias_applied": 2.15,
+        "spread_shift": -1.5,
+        "total": 130.0,
+        "total_shift": -1.5
+      },
       "away_short": "Cornell",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "Under 131.5",
+          "book": "betmgm",
+          "confidence": 9,
+          "edge": 0.0514,
+          "espn_event_id": "401914495",
+          "fair_american": -117,
+          "fair_prob": 0.5385,
+          "line": 131.5,
+          "market": "total",
+          "matchup": "Cornell Big Red @ Siena Saints",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -105,
+          "reasoning": [
+            "Model total 123.9 vs market 131.5",
+            "Anchored fair total 130.0 vs line 131.5"
+          ],
+          "risk": "Strong",
+          "side": "under",
+          "start": "2026-11-30T23:00Z",
+          "unit_size": 1.5
+        }
+      ],
       "espn_event_id": "401914495",
       "home_short": "Siena",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -12.5,
+        "spread_src": "consensus",
+        "total": 131.5,
+        "total_src": "consensus"
+      },
       "matchup": "Cornell Big Red @ Siena Saints",
       "model": {
         "away_score": 56.7,
@@ -343,20 +487,50 @@
         "total": 123.9
       },
       "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
+      "pass_reasons": [],
       "shadow": [],
+      "sigma": {
+        "spread": 11.04,
+        "total": 15.52
+      },
       "start": "2026-11-30T23:00Z",
       "status": "graded"
     },
     {
+      "away_short": "King (TN)",
+      "cards": [],
+      "espn_event_id": "401928195",
+      "home_short": "Chattanooga",
+      "matchup": "King (TN) Tornado @ Chattanooga Mocs",
+      "neutral_site": false,
+      "pass_reasons": [
+        "missing Torvik data (non-D-I opponent?)"
+      ],
+      "shadow": [],
+      "start": "2026-11-30T23:30Z",
+      "status": "skipped"
+    },
+    {
+      "away_short": "Western Connecticut State",
+      "cards": [],
+      "espn_event_id": "401917188",
+      "home_short": "Yale",
+      "matchup": "Western Connecticut State Colonials @ Yale Bulldogs",
+      "neutral_site": false,
+      "pass_reasons": [
+        "missing Torvik data (non-D-I opponent?)"
+      ],
+      "shadow": [],
+      "start": "2026-11-30T22:00Z",
+      "status": "skipped"
+    },
+    {
       "anchored": {
         "margin_home": 44.0,
-        "season_bias_applied": 2.1,
+        "season_bias_applied": 2.15,
         "spread_shift": -1.5,
-        "total": 138.1,
-        "total_shift": 0.6
+        "total": 138.15,
+        "total_shift": 0.65
       },
       "away_short": "Southern Indiana",
       "cards": [
@@ -426,10 +600,10 @@
     {
       "anchored": {
         "margin_home": 41.0,
-        "season_bias_applied": 2.1,
+        "season_bias_applied": 2.15,
         "spread_shift": -1.5,
-        "total": 136.9,
-        "total_shift": 1.4
+        "total": 136.95,
+        "total_shift": 1.45
       },
       "away_short": "Coppin State",
       "cards": [],
@@ -468,10 +642,10 @@
           "bet_label": "Over 135.5",
           "book": "draftkings",
           "confidence": 5,
-          "edge": 0.0206,
+          "edge": 0.0228,
           "espn_event_id": "401907168",
           "fair_american": -115,
-          "fair_prob": 0.5346,
+          "fair_prob": 0.5357,
           "line": 135.5,
           "market": "total",
           "matchup": "Coppin State Eagles @ West Virginia Mountaineers",
@@ -529,10 +703,10 @@
     {
       "anchored": {
         "margin_home": -3.0,
-        "season_bias_applied": 2.1,
+        "season_bias_applied": 2.15,
         "spread_shift": 1.5,
-        "total": 135.1,
-        "total_shift": -1.4
+        "total": 135.15,
+        "total_shift": -1.35
       },
       "away_short": "Illinois State",
       "cards": [
@@ -594,16 +768,28 @@
       "shadow": [],
       "sigma": {
         "spread": 11.21,
-        "total": 16.03
+        "total": 16.04
       },
       "start": "2026-12-01T00:00Z",
       "status": "graded"
     },
     {
+      "anchored": {
+        "season_bias_applied": 2.15,
+        "total": 113.05,
+        "total_shift": -0.45
+      },
       "away_short": "Holy Cross",
       "cards": [],
       "espn_event_id": "401919441",
       "home_short": "Sacred Heart",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": null,
+        "spread_src": null,
+        "total": 113.5,
+        "total_src": "consensus"
+      },
       "matchup": "Holy Cross Crusaders @ Sacred Heart Pioneers",
       "model": {
         "away_score": 57.3,
@@ -623,17 +809,33 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no market spread quoted by target/sharp books"
       ],
       "shadow": [],
+      "sigma": {
+        "spread": 11.21,
+        "total": 14.85
+      },
       "start": "2026-12-01T00:00Z",
       "status": "graded"
     },
     {
+      "anchored": {
+        "season_bias_applied": 2.15,
+        "total": 139.0,
+        "total_shift": 1.5
+      },
       "away_short": "Grand Canyon",
       "cards": [],
       "espn_event_id": "401917731",
       "home_short": "San Francisco",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": null,
+        "spread_src": null,
+        "total": 137.5,
+        "total_src": "consensus"
+      },
       "matchup": "Grand Canyon Lopes @ San Francisco Dons",
       "model": {
         "away_score": 72.4,
@@ -653,9 +855,13 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no market spread quoted by target/sharp books"
       ],
       "shadow": [],
+      "sigma": {
+        "spread": 11.21,
+        "total": 16.45
+      },
       "start": "2026-12-01T00:00Z",
       "status": "graded"
     },
@@ -806,28 +1012,28 @@
       "status": "skipped"
     }
   ],
-  "generated_at": "2026-11-30T22:45:37.926619Z",
+  "generated_at": "2026-12-01T00:00:01.831876Z",
   "market_bias": {
-    "mean_spread_delta": -0.43,
-    "mean_total_delta": -2.32,
-    "n_spread_lines": 4,
-    "n_total_lines": 4
+    "mean_spread_delta": -0.29,
+    "mean_total_delta": -1.83,
+    "n_spread_lines": 8,
+    "n_total_lines": 10
   },
-  "n_cards": 2,
+  "n_cards": 4,
   "n_games": 25,
   "odds_available": true,
   "shadow_cards": [
     {
-      "bet_label": "Under 119.5",
-      "book": "betmgm",
-      "confidence": 6,
-      "edge": 0.0304,
-      "espn_event_id": "401909675",
-      "fair_american": -117,
-      "fair_prob": 0.5397,
-      "line": 119.5,
+      "bet_label": "Over 133.5",
+      "book": "espnbet",
+      "confidence": 8,
+      "edge": 0.0251,
+      "espn_event_id": "401918662",
+      "fair_american": -116,
+      "fair_prob": 0.537,
+      "line": 133.5,
       "market": "total",
-      "matchup": "Hampton Lady Pirates @ Winthrop Eagles",
+      "matchup": "Ohio Bobcats @ Marshall Thundering Herd",
       "pass_triggers": [
         "Key player ruled out after card is posted",
         "Line moves through our fair value before tip",
@@ -835,22 +1041,22 @@
       ],
       "price_american": -110,
       "reasoning": [
-        "Model total 115.9 vs market 119.5",
-        "Anchored fair total 118.0 vs line 119.5"
+        "Model total 135.5 vs market 133.5",
+        "Anchored fair total 135.0 vs line 133.5"
       ],
       "risk": "Shadow",
-      "side": "under",
-      "start": "2026-11-30T22:00Z",
+      "side": "over",
+      "start": "2026-11-30T23:00Z",
       "unit_size": 0.5
     },
     {
       "bet_label": "Over 135.5",
       "book": "draftkings",
       "confidence": 5,
-      "edge": 0.0206,
+      "edge": 0.0228,
       "espn_event_id": "401907168",
       "fair_american": -115,
-      "fair_prob": 0.5346,
+      "fair_prob": 0.5357,
       "line": 135.5,
       "market": "total",
       "matchup": "Coppin State Eagles @ West Virginia Mountaineers",
@@ -870,5 +1076,5 @@
       "unit_size": 0.5
     }
   ],
-  "total_units": 1.5
+  "total_units": 4.5
 }
