@@ -21,6 +21,13 @@
       "cards": [],
       "espn_event_id": "401923472",
       "home_short": "Temple",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": null,
+        "spread_src": null,
+        "total": null,
+        "total_src": null
+      },
       "matchup": "Villanova Wildcats @ Temple Owls",
       "model": {
         "away_score": 77.0,
@@ -40,9 +47,13 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no market spread quoted by target/sharp books"
       ],
       "shadow": [],
+      "sigma": {
+        "spread": 11.14,
+        "total": 16.74
+      },
       "start": "2026-12-01T16:00Z",
       "status": "graded"
     },
@@ -149,10 +160,24 @@
       "status": "skipped"
     },
     {
+      "anchored": {
+        "margin_home": 29.0,
+        "season_bias_applied": 1.72,
+        "spread_shift": -1.5,
+        "total": 151.0,
+        "total_shift": 1.5
+      },
       "away_short": "Ball State",
       "cards": [],
       "espn_event_id": "401918921",
       "home_short": "Maryland",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -30.5,
+        "spread_src": "consensus",
+        "total": 149.5,
+        "total_src": "consensus"
+      },
       "matchup": "Ball State Cardinals @ Maryland Terrapins",
       "model": {
         "away_score": 62.4,
@@ -172,17 +197,62 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
-      "shadow": [],
+      "shadow": [
+        {
+          "bet_label": "Over 149.5",
+          "book": "betmgm",
+          "confidence": 6,
+          "edge": 0.0225,
+          "espn_event_id": "401918921",
+          "fair_american": -115,
+          "fair_prob": 0.5356,
+          "line": 149.5,
+          "market": "total",
+          "matchup": "Ball State Cardinals @ Maryland Terrapins",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -110,
+          "reasoning": [
+            "Model total 151.4 vs market 149.5",
+            "Anchored fair total 151.0 vs line 149.5"
+          ],
+          "risk": "Shadow",
+          "side": "over",
+          "start": "2026-12-01T23:30Z",
+          "unit_size": 0.5
+        }
+      ],
+      "sigma": {
+        "spread": 12.43,
+        "total": 16.8
+      },
       "start": "2026-12-01T23:30Z",
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": -30.7,
+        "season_bias_applied": 1.72,
+        "spread_shift": 0.8,
+        "total": 139.0,
+        "total_shift": 1.5
+      },
       "away_short": "Iowa",
       "cards": [],
       "espn_event_id": "401919678",
       "home_short": "Drake",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": 31.5,
+        "spread_src": "consensus",
+        "total": 137.5,
+        "total_src": "consensus"
+      },
       "matchup": "Iowa Hawkeyes @ Drake Bulldogs",
       "model": {
         "away_score": 84.8,
@@ -202,9 +272,13 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "shadow": [],
+      "sigma": {
+        "spread": 12.84,
+        "total": 16.32
+      },
       "start": "2026-12-02T00:00Z",
       "status": "graded"
     },
@@ -565,16 +639,43 @@
       "status": "graded"
     }
   ],
-  "generated_at": "2026-12-01T12:43:29.114843Z",
+  "generated_at": "2026-12-01T15:54:47.331073Z",
   "market_bias": {
-    "mean_spread_delta": null,
-    "mean_total_delta": null,
-    "n_spread_lines": 0,
-    "n_total_lines": 0
+    "mean_spread_delta": -1.6,
+    "mean_total_delta": 1.65,
+    "n_spread_lines": 2,
+    "n_total_lines": 2
   },
   "n_cards": 0,
   "n_games": 23,
   "odds_available": true,
-  "shadow_cards": [],
+  "shadow_cards": [
+    {
+      "bet_label": "Over 149.5",
+      "book": "betmgm",
+      "confidence": 6,
+      "edge": 0.0225,
+      "espn_event_id": "401918921",
+      "fair_american": -115,
+      "fair_prob": 0.5356,
+      "line": 149.5,
+      "market": "total",
+      "matchup": "Ball State Cardinals @ Maryland Terrapins",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -110,
+      "reasoning": [
+        "Model total 151.4 vs market 149.5",
+        "Anchored fair total 151.0 vs line 149.5"
+      ],
+      "risk": "Shadow",
+      "side": "over",
+      "start": "2026-12-01T23:30Z",
+      "unit_size": 0.5
+    }
+  ],
   "total_units": 0
 }
