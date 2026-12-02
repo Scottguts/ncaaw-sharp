@@ -82,4 +82,4 @@ Nothing cleared the gates today. A quiet day is a correct day.
 - **Pepperdine Waves @ San José State Spartans** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **Southern Jaguars @ Oregon Ducks** — model 53-78 (margin +25.3 home, total 130.5) · market: no line · PASS: no market line (nothing to anchor against)
 
-_Generated 2026-12-02T13:02:05Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
+_Generated 2026-12-02T13:44:28Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
