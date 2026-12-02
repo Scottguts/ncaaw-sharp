@@ -1,213 +1,72 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T22:47:53.152169Z",
+  "generated_at": "2026-12-02T00:18:37.619145Z",
   "market_bias": {
-    "n_spread_lines": 2,
-    "n_total_lines": 2,
-    "mean_spread_delta": -1.6,
-    "mean_total_delta": 1.75
+    "n_spread_lines": 3,
+    "n_total_lines": 3,
+    "mean_spread_delta": 1.5,
+    "mean_total_delta": 5.63
   },
   "odds_available": true,
   "n_games": 23,
-  "n_cards": 0,
-  "total_units": 0,
-  "cards": [],
-  "shadow_cards": [],
-  "games": [
+  "n_cards": 2,
+  "total_units": 1.5,
+  "cards": [
     {
-      "espn_event_id": "401925626",
-      "matchup": "Carolina University Bruins @ North Carolina Central Eagles",
-      "home_short": "North Carolina Central",
-      "away_short": "Carolina University",
-      "start": "2026-12-01T22:00Z",
-      "neutral_site": false,
-      "status": "skipped",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "missing Torvik data (non-D-I opponent?)"
-      ]
-    },
-    {
-      "espn_event_id": "401930571",
-      "matchup": "Washington Adventist Shock @ Delaware State Hornets",
-      "home_short": "Delaware State",
-      "away_short": "Washington Adventist",
-      "start": "2026-12-01T16:00Z",
-      "neutral_site": false,
-      "status": "skipped",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "missing Torvik data (non-D-I opponent?)"
-      ]
-    },
-    {
-      "espn_event_id": "401923472",
-      "matchup": "Villanova Wildcats @ Temple Owls",
-      "home_short": "Temple",
-      "away_short": "Villanova",
-      "start": "2026-12-01T16:00Z",
-      "neutral_site": false,
-      "status": "graded",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
+      "bet_label": "Maryland Terrapins -10.5",
+      "market": "spread",
+      "side": "home",
+      "book": "hardrockbet",
+      "price_american": -110,
+      "line": -10.5,
+      "fair_prob": 0.548,
+      "fair_american": -121,
+      "edge": 0.0463,
+      "confidence": 10,
+      "unit_size": 1.0,
+      "risk": "Standard",
+      "reasoning": [
+        "Model margin +26.5 vs market +10.5 (home)",
+        "Anchored fair margin +12.0 vs line -10.5 (home)"
       ],
-      "model": {
-        "away_score": 76.7,
-        "home_score": 70.6,
-        "spread": 6.1,
-        "total": 147.3,
-        "proj_poss": 72.5,
-        "margin_home": -6.1,
-        "games_home": 7,
-        "games_away": 9,
-        "rank_home": 104,
-        "rank_away": 47,
-        "p3_home": 31.51818181818182,
-        "p3_away": 32.91538461538461,
-        "p2_home": 42.872727272727275,
-        "p2_away": 47.753846153846155
-      }
-    },
-    {
-      "espn_event_id": "401919713",
-      "matchup": "Murray State Racers @ UAB Blazers",
-      "home_short": "UAB",
-      "away_short": "Murray State",
-      "start": "2026-12-01T17:00Z",
-      "neutral_site": false,
-      "status": "graded",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
       ],
-      "model": {
-        "away_score": 80.7,
-        "home_score": 70.3,
-        "spread": 10.4,
-        "total": 150.9,
-        "proj_poss": 72.7,
-        "margin_home": -10.4,
-        "games_home": 8,
-        "games_away": 9,
-        "rank_home": 226,
-        "rank_away": 84,
-        "p3_home": 34.46666666666667,
-        "p3_away": 34.03076923076923,
-        "p2_home": 42.86666666666667,
-        "p2_away": 48.11538461538461
-      }
-    },
-    {
-      "espn_event_id": "401918546",
-      "matchup": "McMurry War Hawks @ Abilene Christian Wildcats",
-      "home_short": "Abilene Christian",
-      "away_short": "McMurry",
-      "start": "2026-12-01T17:00Z",
-      "neutral_site": false,
-      "status": "skipped",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "missing Torvik data (non-D-I opponent?)"
-      ]
-    },
-    {
-      "espn_event_id": "401917935",
-      "matchup": "Norfolk State Spartans @ Iowa State Cyclones",
-      "home_short": "Iowa State",
-      "away_short": "Norfolk State",
-      "start": "2026-12-01T17:00Z",
-      "neutral_site": false,
-      "status": "graded",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
-      "model": {
-        "away_score": 49.5,
-        "home_score": 78.0,
-        "spread": -28.5,
-        "total": 127.4,
-        "proj_poss": 69.8,
-        "margin_home": 28.5,
-        "games_home": 10,
-        "games_away": 10,
-        "rank_home": 50,
-        "rank_away": 291,
-        "p3_home": 32.08571428571429,
-        "p3_away": 25.914285714285715,
-        "p2_home": 55.38571428571429,
-        "p2_away": 34.91428571428572
-      }
-    },
-    {
-      "espn_event_id": "401920248",
-      "matchup": "Chadron State Eagles @ Air Force Falcons",
-      "home_short": "Air Force",
-      "away_short": "Chadron State",
-      "start": "2026-12-01T23:00Z",
-      "neutral_site": false,
-      "status": "skipped",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "missing Torvik data (non-D-I opponent?)"
-      ]
-    },
-    {
       "espn_event_id": "401918921",
       "matchup": "Ball State Cardinals @ Maryland Terrapins",
-      "home_short": "Maryland",
-      "away_short": "Ball State",
-      "start": "2026-12-01T23:30Z",
-      "neutral_site": false,
-      "status": "graded",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "no edge cleared the gates"
-      ],
-      "model": {
-        "away_score": 62.5,
-        "home_score": 89.0,
-        "spread": -26.5,
-        "total": 151.5,
-        "proj_poss": 73.4,
-        "margin_home": 26.5,
-        "games_home": 7,
-        "games_away": 7,
-        "rank_home": 17,
-        "rank_away": 135,
-        "p3_home": 34.4,
-        "p3_away": 28.53636363636364,
-        "p2_home": 51.18181818181818,
-        "p2_away": 48.2
-      },
-      "market": {
-        "spread_home": -30.5,
-        "total": 149.5,
-        "spread_src": "consensus",
-        "total_src": "consensus",
-        "pinnacle_fair_home_ml": null
-      },
-      "sigma": {
-        "spread": 12.43,
-        "total": 16.8
-      },
-      "anchored": {
-        "margin_home": 29.0,
-        "spread_shift": -1.5,
-        "total": 151.0,
-        "total_shift": 1.5,
-        "season_bias_applied": 1.2
-      }
+      "start": "2026-12-01T23:30Z"
     },
+    {
+      "bet_label": "Texas Southern Tigers +46.5",
+      "market": "spread",
+      "side": "away",
+      "book": "ballybet",
+      "price_american": -113,
+      "line": 46.5,
+      "fair_prob": 0.5465,
+      "fair_american": -121,
+      "edge": 0.0301,
+      "confidence": 9,
+      "unit_size": 0.5,
+      "risk": "Lean",
+      "reasoning": [
+        "Model margin +34.2 vs market +46.5 (home)",
+        "Anchored fair margin +45.0 vs line +46.5 (away)"
+      ],
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "espn_event_id": "401918945",
+      "matchup": "Texas Southern Tigers @ Texas Tech Lady Raiders",
+      "start": "2026-12-02T00:00Z"
+    }
+  ],
+  "shadow_cards": [],
+  "games": [
     {
       "espn_event_id": "401919678",
       "matchup": "Iowa Hawkeyes @ Drake Bulldogs",
@@ -239,22 +98,109 @@
       },
       "market": {
         "spread_home": 31.5,
-        "total": 137.5,
+        "total": 130.5,
         "spread_src": "consensus",
         "total_src": "consensus",
         "pinnacle_fair_home_ml": null
       },
       "sigma": {
         "spread": 12.84,
-        "total": 16.3
+        "total": 16.31
       },
       "anchored": {
         "margin_home": -30.7,
         "spread_shift": 0.8,
-        "total": 139.0,
+        "total": 132.0,
         "total_shift": 1.5,
-        "season_bias_applied": 1.2
+        "season_bias_applied": 1.54
       }
+    },
+    {
+      "espn_event_id": "401918921",
+      "matchup": "Ball State Cardinals @ Maryland Terrapins",
+      "home_short": "Maryland",
+      "away_short": "Ball State",
+      "start": "2026-12-01T23:30Z",
+      "neutral_site": false,
+      "status": "graded",
+      "cards": [
+        {
+          "bet_label": "Maryland Terrapins -10.5",
+          "market": "spread",
+          "side": "home",
+          "book": "hardrockbet",
+          "price_american": -110,
+          "line": -10.5,
+          "fair_prob": 0.548,
+          "fair_american": -121,
+          "edge": 0.0463,
+          "confidence": 10,
+          "unit_size": 1.0,
+          "risk": "Standard",
+          "reasoning": [
+            "Model margin +26.5 vs market +10.5 (home)",
+            "Anchored fair margin +12.0 vs line -10.5 (home)"
+          ],
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "espn_event_id": "401918921",
+          "matchup": "Ball State Cardinals @ Maryland Terrapins",
+          "start": "2026-12-01T23:30Z"
+        }
+      ],
+      "shadow": [],
+      "pass_reasons": [],
+      "model": {
+        "away_score": 62.5,
+        "home_score": 89.0,
+        "spread": -26.5,
+        "total": 151.5,
+        "proj_poss": 73.4,
+        "margin_home": 26.5,
+        "games_home": 7,
+        "games_away": 7,
+        "rank_home": 17,
+        "rank_away": 135,
+        "p3_home": 34.4,
+        "p3_away": 28.53636363636364,
+        "p2_home": 51.18181818181818,
+        "p2_away": 48.2
+      },
+      "market": {
+        "spread_home": -10.5,
+        "total": 137.0,
+        "spread_src": "consensus",
+        "total_src": "consensus",
+        "pinnacle_fair_home_ml": null
+      },
+      "sigma": {
+        "spread": 12.43,
+        "total": 16.8
+      },
+      "anchored": {
+        "margin_home": 12.0,
+        "spread_shift": 1.5,
+        "total": 138.5,
+        "total_shift": 1.5,
+        "season_bias_applied": 1.54
+      }
+    },
+    {
+      "espn_event_id": "401920248",
+      "matchup": "Chadron State Eagles @ Air Force Falcons",
+      "home_short": "Air Force",
+      "away_short": "Chadron State",
+      "start": "2026-12-01T23:00Z",
+      "neutral_site": false,
+      "status": "skipped",
+      "cards": [],
+      "shadow": [],
+      "pass_reasons": [
+        "missing Torvik data (non-D-I opponent?)"
+      ]
     },
     {
       "espn_event_id": "401927968",
@@ -382,11 +328,36 @@
       "start": "2026-12-02T00:00Z",
       "neutral_site": false,
       "status": "graded",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
+      "cards": [
+        {
+          "bet_label": "Texas Southern Tigers +46.5",
+          "market": "spread",
+          "side": "away",
+          "book": "ballybet",
+          "price_american": -113,
+          "line": 46.5,
+          "fair_prob": 0.5465,
+          "fair_american": -121,
+          "edge": 0.0301,
+          "confidence": 9,
+          "unit_size": 0.5,
+          "risk": "Lean",
+          "reasoning": [
+            "Model margin +34.2 vs market +46.5 (home)",
+            "Anchored fair margin +45.0 vs line +46.5 (away)"
+          ],
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "espn_event_id": "401918945",
+          "matchup": "Texas Southern Tigers @ Texas Tech Lady Raiders",
+          "start": "2026-12-02T00:00Z"
+        }
       ],
+      "shadow": [],
+      "pass_reasons": [],
       "model": {
         "away_score": 46.6,
         "home_score": 80.8,
@@ -402,6 +373,24 @@
         "p3_away": 22.066666666666666,
         "p2_home": 49.92307692307692,
         "p2_away": 34.2
+      },
+      "market": {
+        "spread_home": -46.5,
+        "total": 133.5,
+        "spread_src": "consensus",
+        "total_src": "consensus",
+        "pinnacle_fair_home_ml": null
+      },
+      "sigma": {
+        "spread": 12.84,
+        "total": 15.69
+      },
+      "anchored": {
+        "margin_home": 45.0,
+        "spread_shift": -1.5,
+        "total": 132.0,
+        "total_shift": -1.5,
+        "season_bias_applied": 1.54
       }
     },
     {
@@ -433,6 +422,138 @@
         "p2_home": 47.84615384615384,
         "p2_away": 43.599999999999994
       }
+    },
+    {
+      "espn_event_id": "401930571",
+      "matchup": "Washington Adventist Shock @ Delaware State Hornets",
+      "home_short": "Delaware State",
+      "away_short": "Washington Adventist",
+      "start": "2026-12-01T16:00Z",
+      "neutral_site": false,
+      "status": "skipped",
+      "cards": [],
+      "shadow": [],
+      "pass_reasons": [
+        "missing Torvik data (non-D-I opponent?)"
+      ]
+    },
+    {
+      "espn_event_id": "401923472",
+      "matchup": "Villanova Wildcats @ Temple Owls",
+      "home_short": "Temple",
+      "away_short": "Villanova",
+      "start": "2026-12-01T16:00Z",
+      "neutral_site": false,
+      "status": "graded",
+      "cards": [],
+      "shadow": [],
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
+      ],
+      "model": {
+        "away_score": 76.7,
+        "home_score": 70.6,
+        "spread": 6.1,
+        "total": 147.3,
+        "proj_poss": 72.5,
+        "margin_home": -6.1,
+        "games_home": 7,
+        "games_away": 9,
+        "rank_home": 104,
+        "rank_away": 47,
+        "p3_home": 31.51818181818182,
+        "p3_away": 32.91538461538461,
+        "p2_home": 42.872727272727275,
+        "p2_away": 47.753846153846155
+      }
+    },
+    {
+      "espn_event_id": "401919713",
+      "matchup": "Murray State Racers @ UAB Blazers",
+      "home_short": "UAB",
+      "away_short": "Murray State",
+      "start": "2026-12-01T17:00Z",
+      "neutral_site": false,
+      "status": "graded",
+      "cards": [],
+      "shadow": [],
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
+      ],
+      "model": {
+        "away_score": 80.7,
+        "home_score": 70.3,
+        "spread": 10.4,
+        "total": 150.9,
+        "proj_poss": 72.7,
+        "margin_home": -10.4,
+        "games_home": 8,
+        "games_away": 9,
+        "rank_home": 226,
+        "rank_away": 84,
+        "p3_home": 34.46666666666667,
+        "p3_away": 34.03076923076923,
+        "p2_home": 42.86666666666667,
+        "p2_away": 48.11538461538461
+      }
+    },
+    {
+      "espn_event_id": "401918546",
+      "matchup": "McMurry War Hawks @ Abilene Christian Wildcats",
+      "home_short": "Abilene Christian",
+      "away_short": "McMurry",
+      "start": "2026-12-01T17:00Z",
+      "neutral_site": false,
+      "status": "skipped",
+      "cards": [],
+      "shadow": [],
+      "pass_reasons": [
+        "missing Torvik data (non-D-I opponent?)"
+      ]
+    },
+    {
+      "espn_event_id": "401917935",
+      "matchup": "Norfolk State Spartans @ Iowa State Cyclones",
+      "home_short": "Iowa State",
+      "away_short": "Norfolk State",
+      "start": "2026-12-01T17:00Z",
+      "neutral_site": false,
+      "status": "graded",
+      "cards": [],
+      "shadow": [],
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
+      ],
+      "model": {
+        "away_score": 49.5,
+        "home_score": 78.0,
+        "spread": -28.5,
+        "total": 127.4,
+        "proj_poss": 69.8,
+        "margin_home": 28.5,
+        "games_home": 10,
+        "games_away": 10,
+        "rank_home": 50,
+        "rank_away": 291,
+        "p3_home": 32.08571428571429,
+        "p3_away": 25.914285714285715,
+        "p2_home": 55.38571428571429,
+        "p2_away": 34.91428571428572
+      }
+    },
+    {
+      "espn_event_id": "401925626",
+      "matchup": "Carolina University Bruins @ North Carolina Central Eagles",
+      "home_short": "North Carolina Central",
+      "away_short": "Carolina University",
+      "start": "2026-12-01T22:00Z",
+      "neutral_site": false,
+      "status": "skipped",
+      "cards": [],
+      "shadow": [],
+      "pass_reasons": [
+        "missing Torvik data (non-D-I opponent?)"
+      ]
     },
     {
       "espn_event_id": "401920009",
