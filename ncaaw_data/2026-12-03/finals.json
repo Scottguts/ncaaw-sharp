@@ -1,16 +1,24 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T17:59:04.612909Z",
+  "generated_at": "2026-12-03T22:40:24.988889Z",
   "calibration": [
     {
-      "p": 0.553,
+      "p": 0.546,
+      "hit": true
+    },
+    {
+      "p": 0.554,
+      "hit": true
+    },
+    {
+      "p": 0.446,
       "hit": false
     }
   ],
   "summary": {
-    "n": 2,
-    "spread_mae": 11.8,
-    "total_mae": 22.3,
+    "n": 6,
+    "spread_mae": 5.05,
+    "total_mae": 14.8,
     "su_pct": 100.0,
     "fired": {
       "w": 0,
@@ -20,6 +28,74 @@
     }
   },
   "games": [
+    {
+      "matchup": "Belmont Bruins @ Lipscomb Bisons",
+      "away_short": "Belmont",
+      "home_short": "Lipscomb",
+      "model_away": 68.2,
+      "model_home": 60.0,
+      "act_away": 68,
+      "act_home": 60,
+      "model_margin_home": -8.1,
+      "act_margin_home": -8,
+      "model_total": 128.2,
+      "act_total": 128,
+      "spread_err": -0.1,
+      "total_err": 0.2,
+      "side_right": true,
+      "had_card": false
+    },
+    {
+      "matchup": "Marshall Thundering Herd @ Tennessee Tech Golden Eagles",
+      "away_short": "Marshall",
+      "home_short": "Tennessee Tech",
+      "model_away": 69.8,
+      "model_home": 63.0,
+      "act_away": 80,
+      "act_home": 73,
+      "model_margin_home": -6.8,
+      "act_margin_home": -7,
+      "model_total": 132.9,
+      "act_total": 153,
+      "spread_err": 0.2,
+      "total_err": -20.1,
+      "side_right": true,
+      "had_card": false
+    },
+    {
+      "matchup": "Southern Indiana Screaming Eagles @ Middle Tennessee Blue Raiders",
+      "away_short": "Southern Indiana",
+      "home_short": "Middle Tennessee",
+      "model_away": 54.7,
+      "model_home": 61.1,
+      "act_away": 58,
+      "act_home": 65,
+      "model_margin_home": 6.4,
+      "act_margin_home": 7,
+      "model_total": 115.8,
+      "act_total": 123,
+      "spread_err": -0.6,
+      "total_err": -7.2,
+      "side_right": true,
+      "had_card": false
+    },
+    {
+      "matchup": "Texas Southern Tigers @ Houston Cougars",
+      "away_short": "Texas Southern",
+      "home_short": "Houston",
+      "model_away": 54.5,
+      "model_home": 89.2,
+      "act_away": 49,
+      "act_home": 78,
+      "model_margin_home": 34.8,
+      "act_margin_home": 29,
+      "model_total": 143.7,
+      "act_total": 127,
+      "spread_err": 5.8,
+      "total_err": 16.7,
+      "side_right": true,
+      "had_card": false
+    },
     {
       "matchup": "Bowling Green Falcons @ UNC Wilmington Seahawks",
       "away_short": "Bowling Green",
