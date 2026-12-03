@@ -22,13 +22,13 @@
 
 ### Full slate
 
-- **Bowling Green Falcons @ UNC Wilmington Seahawks** — model 60-66 (margin +6.9 home, total 126.1) · market: total 91.5 (consensus) · PASS: no market spread quoted by target/sharp books
-- **Fairfield Stags @ Lehigh Mountain Hawks** — model 68-62 (margin -5.5 home, total 130.5) · market: home +10.5 (consensus) · total 132 (consensus) · PASS: no edge cleared the gates
-- **Southern Indiana Screaming Eagles @ Middle Tennessee Blue Raiders** — model 55-61 (margin +6.4 home, total 115.8) · market: total 134.5 (consensus) · PASS: no market spread quoted by target/sharp books
-- **Texas Southern Tigers @ Houston Cougars** — model 54-89 (margin +34.8 home, total 143.7) · market: home -21.5 (consensus) · total 130.5 (consensus) · PASS: no edge cleared the gates
+- **Southern Indiana Screaming Eagles @ Middle Tennessee Blue Raiders** — model 55-61 (margin +6.4 home, total 115.8) · market: total 125.5 (consensus) · PASS: no market spread quoted by target/sharp books
+- **Texas Southern Tigers @ Houston Cougars** — model 54-89 (margin +34.8 home, total 143.7) · market: home -24.5 (consensus) · total 132.5 (consensus) · PASS: no edge cleared the gates
 - **Concordia (MN) Cobbers @ North Dakota State Bison** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
-- **Marshall Thundering Herd @ Tennessee Tech Golden Eagles** — model 70-63 (margin -6.8 home, total 132.9) · market: home +12.5 (consensus) · total 128 (consensus) · PASS: no edge cleared the gates
-- **Belmont Bruins @ Lipscomb Bisons** — model 68-60 (margin -8.1 home, total 128.2) · market: home -4.5 (consensus) · total 136.5 (consensus) · PASS: no edge cleared the gates
+- **Marshall Thundering Herd @ Tennessee Tech Golden Eagles** — model 70-63 (margin -6.8 home, total 132.9) · market: home +8.5 (consensus) · total 119.5 (consensus) · PASS: no edge cleared the gates
+- **Belmont Bruins @ Lipscomb Bisons** — model 68-60 (margin -8.1 home, total 128.2) · market: home -6.5 (consensus) · total 144 (consensus) · PASS: no edge cleared the gates
+- **Bowling Green Falcons @ UNC Wilmington Seahawks** — model 60-66 (margin +6.9 home, total 126.1) · market: total 83.5 (consensus) · PASS: no market spread quoted by target/sharp books
+- **Fairfield Stags @ Lehigh Mountain Hawks** — model 68-62 (margin -5.5 home, total 130.5) · market: no line · PASS: no market line (nothing to anchor against)
 - **Chicago State Cougars @ Winthrop Eagles** — model 60-72 (margin +12.7 home, total 131.8) · market: no line · PASS: no market line (nothing to anchor against)
 - **Northeastern Huskies @ New Haven Chargers** — model 62-54 (margin -7.7 home, total 116.1) · market: no line · PASS: no market line (nothing to anchor against)
 - **Arcadia Knights @ Drexel Dragons** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
@@ -77,7 +77,7 @@
 - **UC Irvine Anteaters @ UC Riverside Highlanders** — model 68-53 (margin -14.6 home, total 120.8) · market: no line · PASS: no market line (nothing to anchor against)
 - **Cal State Bakersfield Roadrunners @ UC Santa Barbara Gauchos** — model 49-67 (margin +17.9 home, total 115.3) · market: no line · PASS: no market line (nothing to anchor against)
 - **Cal State Northridge Matadors @ Cal Poly Mustangs** — model 64-69 (margin +4.5 home, total 132.6) · market: no line · PASS: no market line (nothing to anchor against)
-- **Virginia Cavaliers @ Mississippi State Bulldogs** — model 71-75 (margin +3.8 home, total 145.6) · market: home -8 (consensus) · total 145.5 (consensus) · PASS: no edge cleared the gates
+- **Virginia Cavaliers @ Mississippi State Bulldogs** — model 71-75 (margin +3.8 home, total 145.6) · market: home -7.5 (consensus) · total 145.5 (consensus) · PASS: no edge cleared the gates
 - **Northern Arizona Lumberjacks @ Montana Lady Griz** — model 69-77 (margin +8.3 home, total 146.3) · market: no line · PASS: no market line (nothing to anchor against)
 - **Southern Utah Thunderbirds @ Idaho State Bengals** — model 64-63 (margin -1.1 home, total 127.6) · market: no line · PASS: no market line (nothing to anchor against)
 - **Northern Colorado Bears @ Idaho Vandals** — model 61-69 (margin +7.8 home, total 130.0) · market: no line · PASS: no market line (nothing to anchor against)
@@ -88,4 +88,4 @@
 - **Cal State Fullerton Titans @ Sacramento State Hornets** — model 57-73 (margin +15.9 home, total 130.0) · market: no line · PASS: no market line (nothing to anchor against)
 - **San Diego State Aztecs @ Santa Clara Broncos** — model 65-75 (margin +9.5 home, total 140.2) · market: no line · PASS: no market line (nothing to anchor against)
 
-_Generated 2026-12-03T17:37:16Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
+_Generated 2026-12-03T17:59:04Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
