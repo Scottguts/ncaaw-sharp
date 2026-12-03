@@ -1,5 +1,110 @@
 {
-  "cards": [],
+  "cards": [
+    {
+      "bet_label": "Memphis Tigers +17.5",
+      "book": "draftkings",
+      "confidence": 6,
+      "edge": 0.0553,
+      "espn_event_id": "401918006",
+      "fair_american": -124,
+      "fair_prob": 0.5528,
+      "line": 17.5,
+      "market": "spread",
+      "matchup": "TCU Horned Frogs @ Memphis Tigers",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -110,
+      "reasoning": [
+        "Model margin -15.6 vs market -17.5 (home)",
+        "Anchored fair margin -16.0 vs line +17.5 (home)"
+      ],
+      "risk": "Lean",
+      "side": "home",
+      "start": "2026-12-04T00:00Z",
+      "unit_size": 0.5
+    },
+    {
+      "bet_label": "Over 122.5",
+      "book": "ballybet",
+      "confidence": 8,
+      "edge": 0.0467,
+      "espn_event_id": "401915891",
+      "fair_american": -117,
+      "fair_prob": 0.5386,
+      "line": 122.5,
+      "market": "total",
+      "matchup": "Clemson Tigers @ Kentucky Wildcats",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -106,
+      "reasoning": [
+        "Model total 124.6 vs market 122.5",
+        "Anchored fair total 124.0 vs line 122.5"
+      ],
+      "risk": "Standard",
+      "side": "over",
+      "start": "2026-12-04T00:00Z",
+      "unit_size": 1.0
+    },
+    {
+      "bet_label": "Over 134.5",
+      "book": "ballybet",
+      "confidence": 9,
+      "edge": 0.0331,
+      "espn_event_id": "401915911",
+      "fair_american": -116,
+      "fair_prob": 0.5364,
+      "line": 134.5,
+      "market": "total",
+      "matchup": "South Carolina Gamecocks @ Duke Blue Devils",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -108,
+      "reasoning": [
+        "Model total 141.6 vs market 134.5",
+        "Anchored fair total 136.0 vs line 134.5"
+      ],
+      "risk": "Lean",
+      "side": "over",
+      "start": "2026-12-04T00:00Z",
+      "unit_size": 0.5
+    },
+    {
+      "bet_label": "Syracuse Orange +11.5",
+      "book": "draftkings",
+      "confidence": 6,
+      "edge": 0.0303,
+      "espn_event_id": "401921392",
+      "fair_american": -117,
+      "fair_prob": 0.5397,
+      "line": 11.5,
+      "market": "spread",
+      "matchup": "Oklahoma Sooners @ Syracuse Orange",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -110,
+      "reasoning": [
+        "Model margin -10.4 vs market -11.5 (home)",
+        "Anchored fair margin -10.4 vs line +11.5 (home)"
+      ],
+      "risk": "Lean",
+      "side": "home",
+      "start": "2026-12-04T00:00Z",
+      "unit_size": 0.5
+    }
+  ],
   "date": "2026-12-03",
   "games": [
     {
@@ -477,10 +582,51 @@
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": -7.2,
+        "season_bias_applied": 0.72,
+        "spread_shift": -0.7,
+        "total": 136.0,
+        "total_shift": 1.5
+      },
       "away_short": "South Carolina",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "Over 134.5",
+          "book": "ballybet",
+          "confidence": 9,
+          "edge": 0.0331,
+          "espn_event_id": "401915911",
+          "fair_american": -116,
+          "fair_prob": 0.5364,
+          "line": 134.5,
+          "market": "total",
+          "matchup": "South Carolina Gamecocks @ Duke Blue Devils",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -108,
+          "reasoning": [
+            "Model total 141.6 vs market 134.5",
+            "Anchored fair total 136.0 vs line 134.5"
+          ],
+          "risk": "Lean",
+          "side": "over",
+          "start": "2026-12-04T00:00Z",
+          "unit_size": 0.5
+        }
+      ],
       "espn_event_id": "401915911",
       "home_short": "Duke",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": 6.5,
+        "spread_src": "consensus",
+        "total": 134.5,
+        "total_src": "consensus"
+      },
       "matchup": "South Carolina Gamecocks @ Duke Blue Devils",
       "model": {
         "away_score": 74.4,
@@ -499,18 +645,61 @@
         "total": 141.6
       },
       "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
+      "pass_reasons": [],
       "shadow": [],
+      "sigma": {
+        "spread": 11.13,
+        "total": 16.4
+      },
       "start": "2026-12-04T00:00Z",
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": 13.0,
+        "season_bias_applied": 0.72,
+        "spread_shift": -0.5,
+        "total": 124.0,
+        "total_shift": 1.5
+      },
       "away_short": "Clemson",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "Over 122.5",
+          "book": "ballybet",
+          "confidence": 8,
+          "edge": 0.0467,
+          "espn_event_id": "401915891",
+          "fair_american": -117,
+          "fair_prob": 0.5386,
+          "line": 122.5,
+          "market": "total",
+          "matchup": "Clemson Tigers @ Kentucky Wildcats",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -106,
+          "reasoning": [
+            "Model total 124.6 vs market 122.5",
+            "Anchored fair total 124.0 vs line 122.5"
+          ],
+          "risk": "Standard",
+          "side": "over",
+          "start": "2026-12-04T00:00Z",
+          "unit_size": 1.0
+        }
+      ],
       "espn_event_id": "401915891",
       "home_short": "Kentucky",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -13.5,
+        "spread_src": "consensus",
+        "total": 122.5,
+        "total_src": "consensus"
+      },
       "matchup": "Clemson Tigers @ Kentucky Wildcats",
       "model": {
         "away_score": 55.8,
@@ -529,18 +718,61 @@
         "total": 124.6
       },
       "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
+      "pass_reasons": [],
       "shadow": [],
+      "sigma": {
+        "spread": 11.09,
+        "total": 15.47
+      },
       "start": "2026-12-04T00:00Z",
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": -10.4,
+        "season_bias_applied": 0.72,
+        "spread_shift": 1.1,
+        "total": 154.0,
+        "total_shift": 1.5
+      },
       "away_short": "Oklahoma",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "Syracuse Orange +11.5",
+          "book": "draftkings",
+          "confidence": 6,
+          "edge": 0.0303,
+          "espn_event_id": "401921392",
+          "fair_american": -117,
+          "fair_prob": 0.5397,
+          "line": 11.5,
+          "market": "spread",
+          "matchup": "Oklahoma Sooners @ Syracuse Orange",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -110,
+          "reasoning": [
+            "Model margin -10.4 vs market -11.5 (home)",
+            "Anchored fair margin -10.4 vs line +11.5 (home)"
+          ],
+          "risk": "Lean",
+          "side": "home",
+          "start": "2026-12-04T00:00Z",
+          "unit_size": 0.5
+        }
+      ],
       "espn_event_id": "401921392",
       "home_short": "Syracuse",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": 11.5,
+        "spread_src": "consensus",
+        "total": 152.5,
+        "total_src": "consensus"
+      },
       "matchup": "Oklahoma Sooners @ Syracuse Orange",
       "model": {
         "away_score": 83.0,
@@ -559,18 +791,114 @@
         "total": 155.5
       },
       "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
+      "pass_reasons": [],
+      "shadow": [
+        {
+          "bet_label": "Over 152.5",
+          "book": "draftkings",
+          "confidence": 6,
+          "edge": 0.0225,
+          "espn_event_id": "401921392",
+          "fair_american": -115,
+          "fair_prob": 0.5356,
+          "line": 152.5,
+          "market": "total",
+          "matchup": "Oklahoma Sooners @ Syracuse Orange",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -110,
+          "reasoning": [
+            "Model total 155.5 vs market 152.5",
+            "Anchored fair total 154.0 vs line 152.5"
+          ],
+          "risk": "Shadow",
+          "side": "over",
+          "start": "2026-12-04T00:00Z",
+          "unit_size": 0.5
+        }
       ],
-      "shadow": [],
+      "sigma": {
+        "spread": 11.05,
+        "total": 16.8
+      },
       "start": "2026-12-04T00:00Z",
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": -16.0,
+        "season_bias_applied": 0.72,
+        "spread_shift": 1.5,
+        "total": 136.0,
+        "total_shift": 1.5
+      },
       "away_short": "TCU",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "Memphis Tigers +17.5",
+          "book": "draftkings",
+          "confidence": 6,
+          "edge": 0.0553,
+          "espn_event_id": "401918006",
+          "fair_american": -124,
+          "fair_prob": 0.5528,
+          "line": 17.5,
+          "market": "spread",
+          "matchup": "TCU Horned Frogs @ Memphis Tigers",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -110,
+          "reasoning": [
+            "Model margin -15.6 vs market -17.5 (home)",
+            "Anchored fair margin -16.0 vs line +17.5 (home)"
+          ],
+          "risk": "Lean",
+          "side": "home",
+          "start": "2026-12-04T00:00Z",
+          "unit_size": 0.5
+        },
+        {
+          "bet_label": "Over 134.5",
+          "book": "ballybet",
+          "confidence": 8,
+          "edge": 0.0383,
+          "espn_event_id": "401918006",
+          "fair_american": -116,
+          "fair_prob": 0.5367,
+          "line": 134.5,
+          "market": "total",
+          "matchup": "TCU Horned Frogs @ Memphis Tigers",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -107,
+          "reasoning": [
+            "Model total 139.3 vs market 134.5",
+            "Anchored fair total 136.0 vs line 134.5"
+          ],
+          "risk": "Shadow(cap-cut)",
+          "side": "over",
+          "start": "2026-12-04T00:00Z",
+          "unit_size": 0.5
+        }
+      ],
       "espn_event_id": "401918006",
       "home_short": "Memphis",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": 17.5,
+        "spread_src": "consensus",
+        "total": 134.5,
+        "total_src": "consensus"
+      },
       "matchup": "TCU Horned Frogs @ Memphis Tigers",
       "model": {
         "away_score": 77.5,
@@ -589,10 +917,12 @@
         "total": 139.3
       },
       "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
+      "pass_reasons": [],
       "shadow": [],
+      "sigma": {
+        "spread": 11.31,
+        "total": 16.29
+      },
       "start": "2026-12-04T00:00Z",
       "status": "graded"
     },
@@ -1325,10 +1655,24 @@
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": 1.3,
+        "season_bias_applied": 0.72,
+        "spread_shift": -0.2,
+        "total": 154.82,
+        "total_shift": 0.32
+      },
       "away_short": "Notre Dame",
       "cards": [],
       "espn_event_id": "401918834",
       "home_short": "Vanderbilt",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -1.5,
+        "spread_src": "consensus",
+        "total": 154.5,
+        "total_src": "consensus"
+      },
       "matchup": "Notre Dame Fighting Irish @ Vanderbilt Commodores",
       "model": {
         "away_score": 76.4,
@@ -1348,9 +1692,13 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "shadow": [],
+      "sigma": {
+        "spread": 11.21,
+        "total": 16.8
+      },
       "start": "2026-12-04T02:00Z",
       "status": "graded"
     },
@@ -1745,16 +2093,69 @@
       "status": "graded"
     }
   ],
-  "generated_at": "2026-12-03T05:34:41.726312Z",
+  "generated_at": "2026-12-03T13:15:04.107112Z",
   "market_bias": {
-    "mean_spread_delta": null,
-    "mean_total_delta": null,
-    "n_spread_lines": 0,
-    "n_total_lines": 0
+    "mean_spread_delta": 0.32,
+    "mean_total_delta": 3.32,
+    "n_spread_lines": 5,
+    "n_total_lines": 5
   },
-  "n_cards": 0,
+  "n_cards": 4,
   "n_games": 65,
   "odds_available": true,
-  "shadow_cards": [],
-  "total_units": 0
+  "shadow_cards": [
+    {
+      "bet_label": "Over 152.5",
+      "book": "draftkings",
+      "confidence": 6,
+      "edge": 0.0225,
+      "espn_event_id": "401921392",
+      "fair_american": -115,
+      "fair_prob": 0.5356,
+      "line": 152.5,
+      "market": "total",
+      "matchup": "Oklahoma Sooners @ Syracuse Orange",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -110,
+      "reasoning": [
+        "Model total 155.5 vs market 152.5",
+        "Anchored fair total 154.0 vs line 152.5"
+      ],
+      "risk": "Shadow",
+      "side": "over",
+      "start": "2026-12-04T00:00Z",
+      "unit_size": 0.5
+    },
+    {
+      "bet_label": "Over 134.5",
+      "book": "ballybet",
+      "confidence": 8,
+      "edge": 0.0383,
+      "espn_event_id": "401918006",
+      "fair_american": -116,
+      "fair_prob": 0.5367,
+      "line": 134.5,
+      "market": "total",
+      "matchup": "TCU Horned Frogs @ Memphis Tigers",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -107,
+      "reasoning": [
+        "Model total 139.3 vs market 134.5",
+        "Anchored fair total 136.0 vs line 134.5"
+      ],
+      "risk": "Shadow(cap-cut)",
+      "side": "over",
+      "start": "2026-12-04T00:00Z",
+      "unit_size": 0.5
+    }
+  ],
+  "total_units": 2.5
 }
