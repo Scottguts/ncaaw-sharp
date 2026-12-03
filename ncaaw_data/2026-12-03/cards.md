@@ -1,6 +1,6 @@
 # NCAAW Betting Card — 2026-12-03
 
-**4 play(s) · 2.5u total**
+**3 play(s) · 2u total**
 
 ## Memphis Tigers +17.5 (-110 draftkings)
 
@@ -26,14 +26,6 @@
 - **Why:** Model total 141.6 vs market 134.5; Anchored fair total 136.0 vs line 134.5
 - **Pass if:** Key player ruled out after card is posted; Line moves through our fair value before tip; Confirmed lineup/coaching news that invalidates the Torvik profile
 
-## Syracuse Orange +11.5 (-110 draftkings)
-
-- **Game:** Oklahoma Sooners @ Syracuse Orange
-- **Market:** spread · **Fair:** 54.0% (-117) · **Edge:** 3.0%
-- **Confidence:** 6/10 · **Size:** 0.5u (Lean)
-- **Why:** Model margin -10.4 vs market -11.5 (home); Anchored fair margin -10.4 vs line +11.5 (home)
-- **Pass if:** Key player ruled out after card is posted; Line moves through our fair value before tip; Confirmed lineup/coaching news that invalidates the Torvik profile
-
 ---
 
 ### Full slate
@@ -41,7 +33,7 @@
 - **Bowling Green Falcons @ UNC Wilmington Seahawks** — model 60-66 (margin +6.8 home, total 126.2) · market: no line · PASS: no market line (nothing to anchor against)
 - **Fairfield Stags @ Lehigh Mountain Hawks** — model 68-63 (margin -5.7 home, total 131.1) · market: no line · PASS: no market line (nothing to anchor against)
 - **Southern Indiana Screaming Eagles @ Middle Tennessee Blue Raiders** — model 55-61 (margin +6.5 home, total 116.3) · market: no line · PASS: no market line (nothing to anchor against)
-- **Texas Southern Tigers @ Houston Cougars** — model 55-89 (margin +34.5 home, total 144.2) · market: no line · PASS: no market line (nothing to anchor against)
+- **Texas Southern Tigers @ Houston Cougars** — model 55-89 (margin +34.5 home, total 144.2) · market: no line · PASS: no market spread quoted by target/sharp books
 - **Concordia (MN) Cobbers @ North Dakota State Bison** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **Marshall Thundering Herd @ Tennessee Tech Golden Eagles** — model 70-63 (margin -6.9 home, total 133.3) · market: no line · PASS: no market line (nothing to anchor against)
 - **Belmont Bruins @ Lipscomb Bisons** — model 68-60 (margin -8.1 home, total 128.7) · market: no line · PASS: no market line (nothing to anchor against)
@@ -59,7 +51,7 @@
 - **Milwaukee Panthers @ Youngstown State Penguins** — model 57-67 (margin +9.8 home, total 124.4) · market: no line · PASS: no market line (nothing to anchor against)
 - **South Carolina Gamecocks @ Duke Blue Devils** — model 74-67 (margin -7.2 home, total 141.6) · market: home +6.5 (consensus) · total 134.5 (consensus)
 - **Clemson Tigers @ Kentucky Wildcats** — model 56-69 (margin +13.0 home, total 124.6) · market: home -13.5 (consensus) · total 122.5 (consensus)
-- **Oklahoma Sooners @ Syracuse Orange** — model 83-72 (margin -10.4 home, total 155.5) · market: home +11.5 (consensus) · total 152.5 (consensus)
+- **Oklahoma Sooners @ Syracuse Orange** — model 83-72 (margin -10.4 home, total 155.5) · market: home +11.5 (consensus) · total 152.5 (consensus) · PASS: no edge cleared the gates
 - **TCU Horned Frogs @ Memphis Tigers** — model 78-62 (margin -15.6 home, total 139.3) · market: home +17.5 (consensus) · total 134.5 (consensus)
 - **Mount St. Mary's Mountaineers @ West Virginia Mountaineers** — model 49-87 (margin +38.6 home, total 136.2) · market: no line · PASS: no market line (nothing to anchor against)
 - **Rhode Island Rams @ Saint Joseph's Hawks** — model 61-59 (margin -1.9 home, total 120.6) · market: no line · PASS: no market line (nothing to anchor against)
@@ -77,8 +69,8 @@
 - **Detroit Mercy Titans @ Wright State Raiders** — model 68-64 (margin -4.4 home, total 132.4) · market: no line · PASS: no market line (nothing to anchor against)
 - **Northern Kentucky Norse @ Cleveland State Vikings** — model 59-66 (margin +7.6 home, total 124.8) · market: no line · PASS: no market line (nothing to anchor against)
 - **Kansas City Roos @ Austin Peay Governors** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
-- **Missouri Tigers @ Florida State Seminoles** — model 69-79 (margin +9.8 home, total 148.2) · market: no line · PASS: no market line (nothing to anchor against)
-- **Georgia Tech Yellow Jackets @ Alabama Crimson Tide** — model 64-77 (margin +13.2 home, total 141.1) · market: no line · PASS: no market line (nothing to anchor against)
+- **Missouri Tigers @ Florida State Seminoles** — model 69-79 (margin +9.8 home, total 148.2) · market: home -7.5 (consensus) · total 147.5 (consensus) · PASS: no edge cleared the gates
+- **Georgia Tech Yellow Jackets @ Alabama Crimson Tide** — model 64-77 (margin +13.2 home, total 141.1) · market: home -13.5 (consensus) · total 140.5 (consensus) · PASS: no edge cleared the gates
 - **Texas A&M-Corpus Christi Islanders @ LSU New Orleans Privateers** — model 70-64 (margin -5.7 home, total 134.0) · market: no line · PASS: no market line (nothing to anchor against)
 - **Incarnate Word Cardinals @ McNeese Cowgirls** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **East Texas A&M Lions @ Lamar Cardinals** — model 62-60 (margin -2.3 home, total 122.5) · market: no line · PASS: no market line (nothing to anchor against)
@@ -93,15 +85,15 @@
 - **UC Irvine Anteaters @ UC Riverside Highlanders** — model 68-53 (margin -14.7 home, total 121.1) · market: no line · PASS: no market line (nothing to anchor against)
 - **Cal State Bakersfield Roadrunners @ UC Santa Barbara Gauchos** — model 49-67 (margin +17.9 home, total 115.8) · market: no line · PASS: no market line (nothing to anchor against)
 - **Cal State Northridge Matadors @ Cal Poly Mustangs** — model 64-69 (margin +4.4 home, total 132.8) · market: no line · PASS: no market line (nothing to anchor against)
-- **Virginia Cavaliers @ Mississippi State Bulldogs** — model 71-75 (margin +4.0 home, total 145.7) · market: no line · PASS: no market line (nothing to anchor against)
+- **Virginia Cavaliers @ Mississippi State Bulldogs** — model 71-75 (margin +4.0 home, total 145.7) · market: home -5.5 (consensus) · total 145.5 (consensus) · PASS: no edge cleared the gates
 - **Northern Arizona Lumberjacks @ Montana Lady Griz** — model 69-78 (margin +8.4 home, total 146.6) · market: no line · PASS: no market line (nothing to anchor against)
 - **Southern Utah Thunderbirds @ Idaho State Bengals** — model 64-63 (margin -1.1 home, total 127.9) · market: no line · PASS: no market line (nothing to anchor against)
 - **Northern Colorado Bears @ Idaho Vandals** — model 61-69 (margin +7.9 home, total 130.5) · market: no line · PASS: no market line (nothing to anchor against)
 - **Portland State Vikings @ Eastern Washington Eagles** — model 62-76 (margin +13.6 home, total 138.0) · market: no line · PASS: no market line (nothing to anchor against)
-- **Tennessee Lady Volunteers @ Virginia Tech Hokies** — model 81-78 (margin -3.4 home, total 158.5) · market: no line · PASS: no market line (nothing to anchor against)
-- **Wake Forest Demon Deacons @ Arkansas Razorbacks** — model 71-79 (margin +8.0 home, total 150.1) · market: no line · PASS: no market line (nothing to anchor against)
-- **Texas A&M Aggies @ California Golden Bears** — model 60-71 (margin +11.0 home, total 131.3) · market: no line · PASS: no market line (nothing to anchor against)
+- **Tennessee Lady Volunteers @ Virginia Tech Hokies** — model 81-78 (margin -3.4 home, total 158.5) · market: home +6.5 (consensus) · total 157.5 (consensus) · PASS: no edge cleared the gates
+- **Wake Forest Demon Deacons @ Arkansas Razorbacks** — model 71-79 (margin +8.0 home, total 150.1) · market: home -7.5 (consensus) · total 152.5 (consensus) · PASS: no edge cleared the gates
+- **Texas A&M Aggies @ California Golden Bears** — model 60-71 (margin +11.0 home, total 131.3) · market: home -15.5 (consensus) · total 129.5 (consensus) · PASS: no edge cleared the gates
 - **Cal State Fullerton Titans @ Sacramento State Hornets** — model 57-73 (margin +15.9 home, total 130.0) · market: no line · PASS: no market line (nothing to anchor against)
 - **San Diego State Aztecs @ Santa Clara Broncos** — model 66-75 (margin +9.6 home, total 140.7) · market: no line · PASS: no market line (nothing to anchor against)
 
-_Generated 2026-12-03T13:15:04Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
+_Generated 2026-12-03T14:00:33Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
