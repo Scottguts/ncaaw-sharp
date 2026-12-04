@@ -1,40 +1,7 @@
 {
   "date": "2026-12-04",
-  "fetched_at": "2026-12-04T16:21:38.562955Z",
+  "fetched_at": "2026-12-04T19:40:29.406489Z",
   "games": [
-    {
-      "espn_event_id": "401923014",
-      "start": "2026-12-04T16:00Z",
-      "et_date": "2026-12-04",
-      "name": "Marquette Golden Eagles at Xavier Musketeers",
-      "neutral_site": false,
-      "conference_game": true,
-      "status": "STATUS_IN_PROGRESS",
-      "completed": false,
-      "home": {
-        "espn_id": "2752",
-        "location": "Xavier",
-        "display_name": "Xavier Musketeers",
-        "canon": "xavier",
-        "conf": "Big East",
-        "record": "5-3",
-        "score": "13",
-        "winner": null
-      },
-      "away": {
-        "espn_id": "269",
-        "location": "Marquette",
-        "display_name": "Marquette Golden Eagles",
-        "canon": "marquette",
-        "conf": "Big East",
-        "record": "5-4",
-        "score": "9",
-        "winner": null
-      },
-      "torvik_home": true,
-      "torvik_away": true,
-      "odds_event_id": "fd59fcb3ecfa84c54dc8ace64f1f08f7"
-    },
     {
       "espn_event_id": "401923119",
       "start": "2026-12-04T19:00Z",
@@ -42,7 +9,7 @@
       "name": "Providence Friars at St. John's Red Storm",
       "neutral_site": false,
       "conference_game": true,
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_IN_PROGRESS",
       "completed": false,
       "home": {
         "espn_id": "2599",
@@ -51,7 +18,7 @@
         "canon": "st johns ny",
         "conf": "Big East",
         "record": "5-3",
-        "score": "0",
+        "score": "30",
         "winner": null
       },
       "away": {
@@ -61,12 +28,45 @@
         "canon": "providence",
         "conf": "Big East",
         "record": "3-6",
-        "score": "0",
+        "score": "14",
         "winner": null
       },
       "torvik_home": true,
       "torvik_away": true,
       "odds_event_id": "08e8e49fcfe1ebed5c7f84ac0c5d6829"
+    },
+    {
+      "espn_event_id": "401923014",
+      "start": "2026-12-04T16:00Z",
+      "et_date": "2026-12-04",
+      "name": "Marquette Golden Eagles at Xavier Musketeers",
+      "neutral_site": false,
+      "conference_game": true,
+      "status": "STATUS_FINAL",
+      "completed": true,
+      "home": {
+        "espn_id": "2752",
+        "location": "Xavier",
+        "display_name": "Xavier Musketeers",
+        "canon": "xavier",
+        "conf": "Big East",
+        "record": "6-3",
+        "score": "66",
+        "winner": true
+      },
+      "away": {
+        "espn_id": "269",
+        "location": "Marquette",
+        "display_name": "Marquette Golden Eagles",
+        "canon": "marquette",
+        "conf": "Big East",
+        "record": "5-5",
+        "score": "59",
+        "winner": false
+      },
+      "torvik_home": true,
+      "torvik_away": true,
+      "odds_event_id": null
     },
     {
       "espn_event_id": "401916191",
@@ -132,7 +132,7 @@
       },
       "torvik_home": true,
       "torvik_away": true,
-      "odds_event_id": null
+      "odds_event_id": "f7b93c152208f25353d9a593ab9c133e"
     },
     {
       "espn_event_id": "401927939",
