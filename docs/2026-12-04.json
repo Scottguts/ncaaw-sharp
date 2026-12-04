@@ -1,12 +1,53 @@
 {
-  "cards": [],
+  "cards": [
+    {
+      "bet_label": "Providence Friars +19.5",
+      "book": "ballybet",
+      "confidence": 7,
+      "edge": 0.0331,
+      "espn_event_id": "401923119",
+      "fair_american": -123,
+      "fair_prob": 0.5526,
+      "line": 19.5,
+      "market": "spread",
+      "matchup": "Providence Friars @ St. John's Red Storm",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -115,
+      "reasoning": [
+        "Model margin +16.1 vs market +19.5 (home)",
+        "Anchored fair margin +18.0 vs line +19.5 (away)"
+      ],
+      "risk": "Lean",
+      "side": "away",
+      "start": "2026-12-04T19:00Z",
+      "unit_size": 0.5
+    }
+  ],
   "date": "2026-12-04",
   "games": [
     {
+      "anchored": {
+        "margin_home": 4.0,
+        "season_bias_applied": 0.1,
+        "spread_shift": -1.5,
+        "total": 124.5,
+        "total_shift": 1.5
+      },
       "away_short": "Marquette",
       "cards": [],
       "espn_event_id": "401923014",
       "home_short": "Xavier",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -5.5,
+        "spread_src": "consensus",
+        "total": 123.0,
+        "total_src": "consensus"
+      },
       "matchup": "Marquette Golden Eagles @ Xavier Musketeers",
       "model": {
         "away_score": 66.5,
@@ -26,17 +67,62 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "shadow": [],
+      "sigma": {
+        "spread": 11.21,
+        "total": 15.93
+      },
       "start": "2026-12-04T16:00Z",
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": 18.0,
+        "season_bias_applied": 0.1,
+        "spread_shift": -1.5,
+        "total": 118.0,
+        "total_shift": -1.5
+      },
       "away_short": "Providence",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "Providence Friars +19.5",
+          "book": "ballybet",
+          "confidence": 7,
+          "edge": 0.0331,
+          "espn_event_id": "401923119",
+          "fair_american": -123,
+          "fair_prob": 0.5526,
+          "line": 19.5,
+          "market": "spread",
+          "matchup": "Providence Friars @ St. John's Red Storm",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -115,
+          "reasoning": [
+            "Model margin +16.1 vs market +19.5 (home)",
+            "Anchored fair margin +18.0 vs line +19.5 (away)"
+          ],
+          "risk": "Lean",
+          "side": "away",
+          "start": "2026-12-04T19:00Z",
+          "unit_size": 0.5
+        }
+      ],
       "espn_event_id": "401923119",
       "home_short": "St. John's",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -19.5,
+        "spread_src": "consensus",
+        "total": 119.5,
+        "total_src": "consensus"
+      },
       "matchup": "Providence Friars @ St. John's Red Storm",
       "model": {
         "away_score": 50.1,
@@ -55,10 +141,39 @@
         "total": 116.3
       },
       "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
+      "pass_reasons": [],
+      "shadow": [
+        {
+          "bet_label": "Under 119.5",
+          "book": "ballybet",
+          "confidence": 7,
+          "edge": 0.0309,
+          "espn_event_id": "401923119",
+          "fair_american": -117,
+          "fair_prob": 0.54,
+          "line": 119.5,
+          "market": "total",
+          "matchup": "Providence Friars @ St. John's Red Storm",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -110,
+          "reasoning": [
+            "Model total 116.3 vs market 119.5",
+            "Anchored fair total 118.0 vs line 119.5"
+          ],
+          "risk": "Shadow",
+          "side": "under",
+          "start": "2026-12-04T19:00Z",
+          "unit_size": 0.5
+        }
       ],
-      "shadow": [],
+      "sigma": {
+        "spread": 11.35,
+        "total": 14.94
+      },
       "start": "2026-12-04T19:00Z",
       "status": "graded"
     },
@@ -391,16 +506,43 @@
       "status": "graded"
     }
   ],
-  "generated_at": "2026-12-04T13:35:19.820643Z",
+  "generated_at": "2026-12-04T16:21:38.575037Z",
   "market_bias": {
-    "mean_spread_delta": null,
-    "mean_total_delta": null,
-    "n_spread_lines": 0,
-    "n_total_lines": 0
+    "mean_spread_delta": -4.55,
+    "mean_total_delta": 3.35,
+    "n_spread_lines": 2,
+    "n_total_lines": 2
   },
-  "n_cards": 0,
+  "n_cards": 1,
   "n_games": 14,
   "odds_available": true,
-  "shadow_cards": [],
-  "total_units": 0
+  "shadow_cards": [
+    {
+      "bet_label": "Under 119.5",
+      "book": "ballybet",
+      "confidence": 7,
+      "edge": 0.0309,
+      "espn_event_id": "401923119",
+      "fair_american": -117,
+      "fair_prob": 0.54,
+      "line": 119.5,
+      "market": "total",
+      "matchup": "Providence Friars @ St. John's Red Storm",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -110,
+      "reasoning": [
+        "Model total 116.3 vs market 119.5",
+        "Anchored fair total 118.0 vs line 119.5"
+      ],
+      "risk": "Shadow",
+      "side": "under",
+      "start": "2026-12-04T19:00Z",
+      "unit_size": 0.5
+    }
+  ],
+  "total_units": 0.5
 }
