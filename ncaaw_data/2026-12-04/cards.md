@@ -23,4 +23,4 @@ Nothing cleared the gates today. A quiet day is a correct day.
 - **Boise State Broncos @ San Francisco Dons** — model 66-76 (margin +9.3 home, total 142.4) · market: no line · PASS: no market line (nothing to anchor against)
 - **Yale Bulldogs @ Gonzaga Bulldogs** — model 58-73 (margin +14.6 home, total 131.5) · market: no line · PASS: no market line (nothing to anchor against)
 
-_Generated 2026-12-04T13:31:57Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
+_Generated 2026-12-04T13:35:19Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
