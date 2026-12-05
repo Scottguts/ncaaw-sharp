@@ -37,7 +37,7 @@
 - **Western Carolina Catamounts @ Presbyterian Blue Hose** — model 65-55 (margin -10.5 home, total 119.9) · market: no line · PASS: no market line (nothing to anchor against)
 - **Jacksonville Dolphins @ Little Rock Trojans** — model 68-63 (margin -5.1 home, total 131.5) · market: no line · PASS: no market line (nothing to anchor against)
 - **Furman Paladins @ Longwood Lancers** — model 70-66 (margin -4.0 home, total 135.9) · market: no line · PASS: no market line (nothing to anchor against)
-- **Indiana Hoosiers @ Northwestern Wildcats** — model 71-60 (margin -11.2 home, total 130.4) · market: home +11.5 (consensus) · total 126.5 (consensus) · PASS: no edge cleared the gates
+- **Indiana Hoosiers @ Northwestern Wildcats** — model 71-60 (margin -11.2 home, total 130.4) · market: home +13.5 (consensus) · total 128.5 (consensus) · PASS: no edge cleared the gates
 - **Texas A&M-Corpus Christi Islanders @ Nicholls Colonels** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **North Carolina Central Eagles @ High Point Panthers** — model 53-80 (margin +27.6 home, total 133.1) · market: no line · PASS: no market line (nothing to anchor against)
 - **Houston Christian Huskies @ McNeese Cowgirls** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
@@ -88,4 +88,4 @@
 - **Northern Arizona Lumberjacks @ Montana State Bobcats** — model 59-80 (margin +20.4 home, total 138.9) · market: no line · PASS: no market line (nothing to anchor against)
 - **Arizona Wildcats @ New Mexico Lobos** — model 69-65 (margin -3.8 home, total 133.8) · market: no line · PASS: no market line (nothing to anchor against)
 
-_Generated 2026-12-05T14:41:37Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
+_Generated 2026-12-05T16:25:09Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_

@@ -1,11 +1,11 @@
 {
   "date": "2026-12-05",
-  "generated_at": "2026-12-05T14:41:37.551294Z",
+  "generated_at": "2026-12-05T16:25:09.636012Z",
   "market_bias": {
     "n_spread_lines": 8,
     "n_total_lines": 8,
-    "mean_spread_delta": 0.95,
-    "mean_total_delta": 1.75
+    "mean_spread_delta": 1.2,
+    "mean_total_delta": 1.5
   },
   "odds_available": true,
   "n_games": 65,
@@ -67,6 +67,58 @@
   ],
   "shadow_cards": [
     {
+      "bet_label": "Over 128.5",
+      "market": "total",
+      "side": "over",
+      "book": "draftkings",
+      "price_american": -110,
+      "line": 128.5,
+      "fair_prob": 0.5379,
+      "fair_american": -116,
+      "edge": 0.0268,
+      "confidence": 6,
+      "unit_size": 0.5,
+      "risk": "Shadow",
+      "reasoning": [
+        "Model total 130.4 vs market 128.5",
+        "Anchored fair total 130.0 vs line 128.5"
+      ],
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "espn_event_id": "401921847",
+      "matchup": "Indiana Hoosiers @ Northwestern Wildcats",
+      "start": "2026-12-05T19:00Z"
+    },
+    {
+      "bet_label": "Under 141.5",
+      "market": "total",
+      "side": "under",
+      "book": "draftkings",
+      "price_american": -110,
+      "line": 141.5,
+      "fair_prob": 0.5367,
+      "fair_american": -116,
+      "edge": 0.0246,
+      "confidence": 5,
+      "unit_size": 0.5,
+      "risk": "Shadow",
+      "reasoning": [
+        "Model total 140.0 vs market 141.5",
+        "Anchored fair total 140.0 vs line 141.5"
+      ],
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "espn_event_id": "401921851",
+      "matchup": "Illinois Fighting Illini @ Wisconsin Badgers",
+      "start": "2026-12-05T20:00Z"
+    },
+    {
       "bet_label": "Over 139.5",
       "market": "total",
       "side": "over",
@@ -75,7 +127,7 @@
       "line": 139.5,
       "fair_prob": 0.5363,
       "fair_american": -116,
-      "edge": 0.0282,
+      "edge": 0.0283,
       "confidence": 8,
       "unit_size": 0.5,
       "risk": "Shadow",
@@ -101,7 +153,7 @@
       "line": 141.5,
       "fair_prob": 0.5363,
       "fair_american": -116,
-      "edge": 0.0238,
+      "edge": 0.0239,
       "confidence": 5,
       "unit_size": 0.5,
       "risk": "Shadow",
@@ -265,14 +317,14 @@
       },
       "sigma": {
         "spread": 11.02,
-        "total": 16.69
+        "total": 16.68
       },
       "anchored": {
         "margin_home": -12.0,
         "spread_shift": 1.5,
         "total": 147.0,
         "total_shift": 1.5,
-        "season_bias_applied": 0.19
+        "season_bias_applied": -0.01
       }
     },
     {
@@ -466,9 +518,9 @@
       "anchored": {
         "margin_home": -9.1,
         "spread_shift": -0.6,
-        "total": 158.69,
-        "total_shift": 0.19,
-        "season_bias_applied": 0.19
+        "total": 158.49,
+        "total_shift": -0.01,
+        "season_bias_applied": -0.01
       }
     },
     {
@@ -644,7 +696,34 @@
       "neutral_site": false,
       "status": "graded",
       "cards": [],
-      "shadow": [],
+      "shadow": [
+        {
+          "bet_label": "Over 128.5",
+          "market": "total",
+          "side": "over",
+          "book": "draftkings",
+          "price_american": -110,
+          "line": 128.5,
+          "fair_prob": 0.5379,
+          "fair_american": -116,
+          "edge": 0.0268,
+          "confidence": 6,
+          "unit_size": 0.5,
+          "risk": "Shadow",
+          "reasoning": [
+            "Model total 130.4 vs market 128.5",
+            "Anchored fair total 130.0 vs line 128.5"
+          ],
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "espn_event_id": "401921847",
+          "matchup": "Indiana Hoosiers @ Northwestern Wildcats",
+          "start": "2026-12-05T19:00Z"
+        }
+      ],
       "pass_reasons": [
         "no edge cleared the gates"
       ],
@@ -665,22 +744,22 @@
         "p2_away": 52.92857142857143
       },
       "market": {
-        "spread_home": 11.5,
-        "total": 126.5,
+        "spread_home": 13.5,
+        "total": 128.5,
         "spread_src": "consensus",
         "total_src": "consensus",
         "pinnacle_fair_home_ml": null
       },
       "sigma": {
         "spread": 11.03,
-        "total": 15.79
+        "total": 15.78
       },
       "anchored": {
-        "margin_home": -11.2,
-        "spread_shift": 0.3,
-        "total": 128.0,
+        "margin_home": -12.0,
+        "spread_shift": 1.5,
+        "total": 130.0,
         "total_shift": 1.5,
-        "season_bias_applied": 0.19
+        "season_bias_applied": -0.01
       }
     },
     {
@@ -854,7 +933,34 @@
       "neutral_site": false,
       "status": "graded",
       "cards": [],
-      "shadow": [],
+      "shadow": [
+        {
+          "bet_label": "Under 141.5",
+          "market": "total",
+          "side": "under",
+          "book": "draftkings",
+          "price_american": -110,
+          "line": 141.5,
+          "fair_prob": 0.5367,
+          "fair_american": -116,
+          "edge": 0.0246,
+          "confidence": 5,
+          "unit_size": 0.5,
+          "risk": "Shadow",
+          "reasoning": [
+            "Model total 140.0 vs market 141.5",
+            "Anchored fair total 140.0 vs line 141.5"
+          ],
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "espn_event_id": "401921851",
+          "matchup": "Illinois Fighting Illini @ Wisconsin Badgers",
+          "start": "2026-12-05T20:00Z"
+        }
+      ],
       "pass_reasons": [
         "no edge cleared the gates"
       ],
@@ -883,14 +989,14 @@
       },
       "sigma": {
         "spread": 11.05,
-        "total": 16.29
+        "total": 16.28
       },
       "anchored": {
         "margin_home": -10.1,
         "spread_shift": 1.4,
-        "total": 140.19,
-        "total_shift": -1.31,
-        "season_bias_applied": 0.19
+        "total": 140.0,
+        "total_shift": -1.5,
+        "season_bias_applied": -0.01
       }
     },
     {
@@ -1559,14 +1665,14 @@
       },
       "sigma": {
         "spread": 11.02,
-        "total": 16.47
+        "total": 16.46
       },
       "anchored": {
         "margin_home": -13.0,
         "spread_shift": 1.5,
-        "total": 143.69,
-        "total_shift": 1.19,
-        "season_bias_applied": 0.19
+        "total": 143.49,
+        "total_shift": 0.99,
+        "season_bias_applied": -0.01
       }
     },
     {
@@ -1607,14 +1713,14 @@
       },
       "sigma": {
         "spread": 11.13,
-        "total": 16.0
+        "total": 15.99
       },
       "anchored": {
         "margin_home": -7.0,
         "spread_shift": -1.5,
         "total": 133.5,
         "total_shift": 1.5,
-        "season_bias_applied": 0.19
+        "season_bias_applied": -0.01
       }
     },
     {
@@ -2010,7 +2116,7 @@
           "line": 139.5,
           "fair_prob": 0.5363,
           "fair_american": -116,
-          "edge": 0.0282,
+          "edge": 0.0283,
           "confidence": 8,
           "unit_size": 0.5,
           "risk": "Shadow",
@@ -2056,14 +2162,14 @@
       },
       "sigma": {
         "spread": 11.21,
-        "total": 16.48
+        "total": 16.47
       },
       "anchored": {
         "margin_home": -4.0,
         "spread_shift": 1.5,
         "total": 141.0,
         "total_shift": 1.5,
-        "season_bias_applied": 0.19
+        "season_bias_applied": -0.01
       }
     },
     {
@@ -2112,7 +2218,7 @@
           "line": 141.5,
           "fair_prob": 0.5363,
           "fair_american": -116,
-          "edge": 0.0238,
+          "edge": 0.0239,
           "confidence": 5,
           "unit_size": 0.5,
           "risk": "Shadow",
@@ -2156,14 +2262,14 @@
       },
       "sigma": {
         "spread": 11.15,
-        "total": 16.46
+        "total": 16.45
       },
       "anchored": {
         "margin_home": 6.5,
         "spread_shift": 1.0,
         "total": 143.0,
         "total_shift": 1.5,
-        "season_bias_applied": 0.19
+        "season_bias_applied": -0.01
       }
     },
     {
