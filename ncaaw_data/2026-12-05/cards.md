@@ -2,12 +2,12 @@
 
 **2 play(s) · 1u total**
 
-## Rutgers Scarlet Knights +13.5 (-110 draftkings)
+## Indiana Hoosiers -9.5 (-110 draftkings)
 
-- **Game:** Ohio State Buckeyes @ Rutgers Scarlet Knights
+- **Game:** Indiana Hoosiers @ Northwestern Wildcats
 - **Market:** spread · **Fair:** 55.4% (-124) · **Edge:** 5.8%
 - **Confidence:** 6/10 · **Size:** 0.5u (Lean)
-- **Why:** Model margin -11.6 vs market -13.5 (home); Anchored fair margin -12.0 vs line +13.5 (home)
+- **Why:** Model margin -11.2 vs market -9.5 (home); Anchored fair margin -11.0 vs line -9.5 (away)
 - **Pass if:** Key player ruled out after card is posted; Line moves through our fair value before tip; Confirmed lineup/coaching news that invalidates the Torvik profile
 
 ## Iowa Hawkeyes -5.5 (-109 ballybet)
@@ -22,22 +22,19 @@
 
 ### Full slate
 
-- **Iona Gaels @ Dartmouth Big Green** — model 57-58 (margin +0.7 home, total 115.0) · market: no line · PASS: no market line (nothing to anchor against)
-- **Ohio State Buckeyes @ Rutgers Scarlet Knights** — model 80-68 (margin -11.6 home, total 147.8) · market: home +13.5 (consensus) · total 145.5 (consensus)
-- **Incarnate Word Cardinals @ SE Louisiana Lady Lions** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
+- **Oklahoma Sooners @ Michigan Wolverines** — model 75-84 (margin +9.1 home, total 158.5) · market: home -9.5 (consensus) · total 159.5 (consensus) · PASS: no edge cleared the gates
 - **Florida Atlantic Owls @ Florida International Panthers** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **Massachusetts Minutewomen @ Binghamton Bearcats** — model 66-62 (margin -3.8 home, total 128.9) · market: no line · PASS: no market line (nothing to anchor against)
 - **UNLV Lady Rebels @ Boston University Terriers** — model 71-54 (margin -17.4 home, total 124.4) · market: no line · PASS: no market line (nothing to anchor against)
 - **Radford Highlanders @ Ohio Bobcats** — model 63-68 (margin +5.1 home, total 131.0) · market: no line · PASS: no market line (nothing to anchor against)
 - **George Washington Revolutionaries @ Brown Bears** — model 70-60 (margin -11.0 home, total 130.0) · market: no line · PASS: no market line (nothing to anchor against)
-- **Michigan Wolverines @ Oklahoma Sooners** — model 84-75 (margin -9.1 home, total 158.5) · market: home +8.5 (consensus) · total 158.5 (consensus) · PASS: no edge cleared the gates
 - **San José State Spartans @ Utah State Aggies** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **North Alabama Lions @ UT Martin Skyhawks** — model 66-65 (margin -0.7 home, total 130.5) · market: no line · PASS: no market line (nothing to anchor against)
 - **Samford Bulldogs @ South Carolina Upstate Spartans** — model 62-60 (margin -1.6 home, total 121.4) · market: no line · PASS: no market line (nothing to anchor against)
 - **Western Carolina Catamounts @ Presbyterian Blue Hose** — model 65-55 (margin -10.5 home, total 119.9) · market: no line · PASS: no market line (nothing to anchor against)
 - **Jacksonville Dolphins @ Little Rock Trojans** — model 68-63 (margin -5.1 home, total 131.5) · market: no line · PASS: no market line (nothing to anchor against)
 - **Furman Paladins @ Longwood Lancers** — model 70-66 (margin -4.0 home, total 135.9) · market: no line · PASS: no market line (nothing to anchor against)
-- **Indiana Hoosiers @ Northwestern Wildcats** — model 71-60 (margin -11.2 home, total 130.4) · market: home +13.5 (consensus) · total 128.5 (consensus) · PASS: no edge cleared the gates
+- **Indiana Hoosiers @ Northwestern Wildcats** — model 71-60 (margin -11.2 home, total 130.4) · market: home +9.5 (consensus) · total 129.5 (consensus)
 - **Texas A&M-Corpus Christi Islanders @ Nicholls Colonels** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **North Carolina Central Eagles @ High Point Panthers** — model 53-80 (margin +27.6 home, total 133.1) · market: no line · PASS: no market line (nothing to anchor against)
 - **Houston Christian Huskies @ McNeese Cowgirls** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
@@ -45,6 +42,9 @@
 - **UAlbany Great Danes @ Siena Saints** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **NJIT Highlanders @ Manhattan Jaspers** — model 63-57 (margin -6.7 home, total 119.9) · market: no line · PASS: no market line (nothing to anchor against)
 - **Wofford Terriers @ Winthrop Eagles** — model 60-64 (margin +3.9 home, total 124.2) · market: no line · PASS: no market line (nothing to anchor against)
+- **Ohio State Buckeyes @ Rutgers Scarlet Knights** — model 80-68 (margin -11.6 home, total 147.8) · market: total 104.5 (consensus) · PASS: no market spread quoted by target/sharp books
+- **Iona Gaels @ Dartmouth Big Green** — model 57-58 (margin +0.7 home, total 115.0) · market: no line · PASS: no market line (nothing to anchor against)
+- **Incarnate Word Cardinals @ SE Louisiana Lady Lions** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **Illinois Fighting Illini @ Wisconsin Badgers** — model 75-65 (margin -10.1 home, total 140.0) · market: home +11.5 (consensus) · total 141.5 (consensus) · PASS: no edge cleared the gates
 - **SIU Edwardsville Cougars @ Murray State Racers** — model 65-83 (margin +17.4 home, total 148.2) · market: no line · PASS: no market line (nothing to anchor against)
 - **Southern Jaguars @ Colorado State Rams** — model 49-65 (margin +16.1 home, total 113.6) · market: no line · PASS: no market line (nothing to anchor against)
@@ -88,4 +88,4 @@
 - **Northern Arizona Lumberjacks @ Montana State Bobcats** — model 59-80 (margin +20.4 home, total 138.9) · market: no line · PASS: no market line (nothing to anchor against)
 - **Arizona Wildcats @ New Mexico Lobos** — model 69-65 (margin -3.8 home, total 133.8) · market: no line · PASS: no market line (nothing to anchor against)
 
-_Generated 2026-12-05T16:25:09Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
+_Generated 2026-12-05T19:11:19Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
