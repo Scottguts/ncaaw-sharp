@@ -25,6 +25,32 @@
       "side": "home",
       "start": "2026-12-05T17:00Z",
       "unit_size": 0.5
+    },
+    {
+      "bet_label": "Iowa Hawkeyes -5.5",
+      "book": "ballybet",
+      "confidence": 6,
+      "edge": 0.0273,
+      "espn_event_id": "401921848",
+      "fair_american": -115,
+      "fair_prob": 0.5357,
+      "line": -5.5,
+      "market": "spread",
+      "matchup": "Nebraska Cornhuskers @ Iowa Hawkeyes",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -109,
+      "reasoning": [
+        "Model margin +6.5 vs market +5.5 (home)",
+        "Anchored fair margin +6.5 vs line -5.5 (home)"
+      ],
+      "risk": "Lean",
+      "side": "home",
+      "start": "2026-12-05T23:00Z",
+      "unit_size": 0.5
     }
   ],
   "date": "2026-12-05",
@@ -62,7 +88,7 @@
     {
       "anchored": {
         "margin_home": -12.0,
-        "season_bias_applied": 0.23,
+        "season_bias_applied": 0.19,
         "spread_shift": 1.5,
         "total": 147.0,
         "total_shift": 1.5
@@ -153,7 +179,7 @@
       "shadow": [],
       "sigma": {
         "spread": 11.02,
-        "total": 16.7
+        "total": 16.69
       },
       "start": "2026-12-05T17:00Z",
       "status": "graded"
@@ -309,10 +335,10 @@
     {
       "anchored": {
         "margin_home": -9.1,
-        "season_bias_applied": 0.23,
+        "season_bias_applied": 0.19,
         "spread_shift": -0.6,
-        "total": 158.73,
-        "total_shift": 0.23
+        "total": 158.69,
+        "total_shift": 0.19
       },
       "away_short": "Michigan",
       "cards": [],
@@ -519,10 +545,24 @@
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": -11.2,
+        "season_bias_applied": 0.19,
+        "spread_shift": 0.3,
+        "total": 128.0,
+        "total_shift": 1.5
+      },
       "away_short": "Indiana",
       "cards": [],
       "espn_event_id": "401921847",
       "home_short": "Northwestern",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": 11.5,
+        "spread_src": "consensus",
+        "total": 126.5,
+        "total_src": "consensus"
+      },
       "matchup": "Indiana Hoosiers @ Northwestern Wildcats",
       "model": {
         "away_score": 70.8,
@@ -542,9 +582,13 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "shadow": [],
+      "sigma": {
+        "spread": 11.03,
+        "total": 15.79
+      },
       "start": "2026-12-05T19:00Z",
       "status": "graded"
     },
@@ -713,10 +757,10 @@
     {
       "anchored": {
         "margin_home": -10.1,
-        "season_bias_applied": 0.23,
-        "spread_shift": 0.4,
-        "total": 140.23,
-        "total_shift": -1.27
+        "season_bias_applied": 0.19,
+        "spread_shift": 1.4,
+        "total": 140.19,
+        "total_shift": -1.31
       },
       "away_short": "Illinois",
       "cards": [],
@@ -724,7 +768,7 @@
       "home_short": "Wisconsin",
       "market": {
         "pinnacle_fair_home_ml": null,
-        "spread_home": 10.5,
+        "spread_home": 11.5,
         "spread_src": "consensus",
         "total": 141.5,
         "total_src": "consensus"
@@ -753,7 +797,7 @@
       "shadow": [],
       "sigma": {
         "spread": 11.05,
-        "total": 16.3
+        "total": 16.29
       },
       "start": "2026-12-05T20:00Z",
       "status": "graded"
@@ -1389,10 +1433,10 @@
     {
       "anchored": {
         "margin_home": -13.0,
-        "season_bias_applied": 0.23,
+        "season_bias_applied": 0.19,
         "spread_shift": 1.5,
-        "total": 143.73,
-        "total_shift": 1.23
+        "total": 143.69,
+        "total_shift": 1.19
       },
       "away_short": "UConn",
       "cards": [],
@@ -1429,16 +1473,30 @@
       "shadow": [],
       "sigma": {
         "spread": 11.02,
-        "total": 16.48
+        "total": 16.47
       },
       "start": "2026-12-05T21:30Z",
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": -7.0,
+        "season_bias_applied": 0.19,
+        "spread_shift": -1.5,
+        "total": 133.5,
+        "total_shift": 1.5
+      },
       "away_short": "BYU",
       "cards": [],
       "espn_event_id": "401916157",
       "home_short": "Oregon State",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": 5.5,
+        "spread_src": "consensus",
+        "total": 132.0,
+        "total_src": "consensus"
+      },
       "matchup": "BYU Cougars @ Oregon State Beavers",
       "model": {
         "away_score": 70.8,
@@ -1458,9 +1516,13 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "shadow": [],
+      "sigma": {
+        "spread": 11.13,
+        "total": 16.0
+      },
       "start": "2026-12-05T21:30Z",
       "status": "graded"
     },
@@ -1839,10 +1901,24 @@
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": -4.0,
+        "season_bias_applied": 0.19,
+        "spread_shift": 1.5,
+        "total": 141.0,
+        "total_shift": 1.5
+      },
       "away_short": "USC",
       "cards": [],
       "espn_event_id": "401921850",
       "home_short": "Washington",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": 5.5,
+        "spread_src": "consensus",
+        "total": 139.5,
+        "total_src": "consensus"
+      },
       "matchup": "USC Trojans @ Washington Huskies",
       "model": {
         "away_score": 73.5,
@@ -1862,17 +1938,89 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
-      "shadow": [],
+      "shadow": [
+        {
+          "bet_label": "Over 139.5",
+          "book": "ballybet",
+          "confidence": 8,
+          "edge": 0.0282,
+          "espn_event_id": "401921850",
+          "fair_american": -116,
+          "fair_prob": 0.5363,
+          "line": 139.5,
+          "market": "total",
+          "matchup": "USC Trojans @ Washington Huskies",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -109,
+          "reasoning": [
+            "Model total 143.7 vs market 139.5",
+            "Anchored fair total 141.0 vs line 139.5"
+          ],
+          "risk": "Shadow",
+          "side": "over",
+          "start": "2026-12-05T23:00Z",
+          "unit_size": 0.5
+        }
+      ],
+      "sigma": {
+        "spread": 11.21,
+        "total": 16.48
+      },
       "start": "2026-12-05T23:00Z",
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": 6.5,
+        "season_bias_applied": 0.19,
+        "spread_shift": 1.0,
+        "total": 143.0,
+        "total_shift": 1.5
+      },
       "away_short": "Nebraska",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "Iowa Hawkeyes -5.5",
+          "book": "ballybet",
+          "confidence": 6,
+          "edge": 0.0273,
+          "espn_event_id": "401921848",
+          "fair_american": -115,
+          "fair_prob": 0.5357,
+          "line": -5.5,
+          "market": "spread",
+          "matchup": "Nebraska Cornhuskers @ Iowa Hawkeyes",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -109,
+          "reasoning": [
+            "Model margin +6.5 vs market +5.5 (home)",
+            "Anchored fair margin +6.5 vs line -5.5 (home)"
+          ],
+          "risk": "Lean",
+          "side": "home",
+          "start": "2026-12-05T23:00Z",
+          "unit_size": 0.5
+        }
+      ],
       "espn_event_id": "401921848",
       "home_short": "Iowa",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -5.5,
+        "spread_src": "consensus",
+        "total": 141.5,
+        "total_src": "consensus"
+      },
       "matchup": "Nebraska Cornhuskers @ Iowa Hawkeyes",
       "model": {
         "away_score": 68.4,
@@ -1891,10 +2039,39 @@
         "total": 143.3
       },
       "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
+      "pass_reasons": [],
+      "shadow": [
+        {
+          "bet_label": "Over 141.5",
+          "book": "draftkings",
+          "confidence": 5,
+          "edge": 0.0238,
+          "espn_event_id": "401921848",
+          "fair_american": -116,
+          "fair_prob": 0.5363,
+          "line": 141.5,
+          "market": "total",
+          "matchup": "Nebraska Cornhuskers @ Iowa Hawkeyes",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -110,
+          "reasoning": [
+            "Model total 143.3 vs market 141.5",
+            "Anchored fair total 143.0 vs line 141.5"
+          ],
+          "risk": "Shadow",
+          "side": "over",
+          "start": "2026-12-05T23:00Z",
+          "unit_size": 0.5
+        }
       ],
-      "shadow": [],
+      "sigma": {
+        "spread": 11.15,
+        "total": 16.46
+      },
       "start": "2026-12-05T23:00Z",
       "status": "graded"
     },
@@ -1959,17 +2136,69 @@
       "status": "graded"
     }
   ],
-  "generated_at": "2026-12-05T12:42:54.668444Z",
+  "generated_at": "2026-12-05T14:41:37.551294Z",
   "market_bias": {
-    "mean_spread_delta": 1.18,
-    "mean_total_delta": 0.45,
-    "n_spread_lines": 4,
-    "n_total_lines": 4
+    "mean_spread_delta": 0.95,
+    "mean_total_delta": 1.75,
+    "n_spread_lines": 8,
+    "n_total_lines": 8
   },
-  "n_cards": 1,
+  "n_cards": 2,
   "n_games": 65,
   "odds_available": true,
   "shadow_cards": [
+    {
+      "bet_label": "Over 139.5",
+      "book": "ballybet",
+      "confidence": 8,
+      "edge": 0.0282,
+      "espn_event_id": "401921850",
+      "fair_american": -116,
+      "fair_prob": 0.5363,
+      "line": 139.5,
+      "market": "total",
+      "matchup": "USC Trojans @ Washington Huskies",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -109,
+      "reasoning": [
+        "Model total 143.7 vs market 139.5",
+        "Anchored fair total 141.0 vs line 139.5"
+      ],
+      "risk": "Shadow",
+      "side": "over",
+      "start": "2026-12-05T23:00Z",
+      "unit_size": 0.5
+    },
+    {
+      "bet_label": "Over 141.5",
+      "book": "draftkings",
+      "confidence": 5,
+      "edge": 0.0238,
+      "espn_event_id": "401921848",
+      "fair_american": -116,
+      "fair_prob": 0.5363,
+      "line": 141.5,
+      "market": "total",
+      "matchup": "Nebraska Cornhuskers @ Iowa Hawkeyes",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -110,
+      "reasoning": [
+        "Model total 143.3 vs market 141.5",
+        "Anchored fair total 143.0 vs line 141.5"
+      ],
+      "risk": "Shadow",
+      "side": "over",
+      "start": "2026-12-05T23:00Z",
+      "unit_size": 0.5
+    },
     {
       "bet_label": "Over 145.5",
       "book": "ballybet",
@@ -1997,5 +2226,5 @@
       "unit_size": 0.5
     }
   ],
-  "total_units": 0.5
+  "total_units": 1.0
 }

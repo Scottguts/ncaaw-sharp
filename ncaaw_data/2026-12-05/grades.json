@@ -1,16 +1,16 @@
 {
   "date": "2026-12-05",
-  "generated_at": "2026-12-05T12:42:54.668444Z",
+  "generated_at": "2026-12-05T14:41:37.551294Z",
   "market_bias": {
-    "n_spread_lines": 4,
-    "n_total_lines": 4,
-    "mean_spread_delta": 1.18,
-    "mean_total_delta": 0.45
+    "n_spread_lines": 8,
+    "n_total_lines": 8,
+    "mean_spread_delta": 0.95,
+    "mean_total_delta": 1.75
   },
   "odds_available": true,
   "n_games": 65,
-  "n_cards": 1,
-  "total_units": 0.5,
+  "n_cards": 2,
+  "total_units": 1.0,
   "cards": [
     {
       "bet_label": "Rutgers Scarlet Knights +13.5",
@@ -37,9 +37,87 @@
       "espn_event_id": "401921849",
       "matchup": "Ohio State Buckeyes @ Rutgers Scarlet Knights",
       "start": "2026-12-05T17:00Z"
+    },
+    {
+      "bet_label": "Iowa Hawkeyes -5.5",
+      "market": "spread",
+      "side": "home",
+      "book": "ballybet",
+      "price_american": -109,
+      "line": -5.5,
+      "fair_prob": 0.5357,
+      "fair_american": -115,
+      "edge": 0.0273,
+      "confidence": 6,
+      "unit_size": 0.5,
+      "risk": "Lean",
+      "reasoning": [
+        "Model margin +6.5 vs market +5.5 (home)",
+        "Anchored fair margin +6.5 vs line -5.5 (home)"
+      ],
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "espn_event_id": "401921848",
+      "matchup": "Nebraska Cornhuskers @ Iowa Hawkeyes",
+      "start": "2026-12-05T23:00Z"
     }
   ],
   "shadow_cards": [
+    {
+      "bet_label": "Over 139.5",
+      "market": "total",
+      "side": "over",
+      "book": "ballybet",
+      "price_american": -109,
+      "line": 139.5,
+      "fair_prob": 0.5363,
+      "fair_american": -116,
+      "edge": 0.0282,
+      "confidence": 8,
+      "unit_size": 0.5,
+      "risk": "Shadow",
+      "reasoning": [
+        "Model total 143.7 vs market 139.5",
+        "Anchored fair total 141.0 vs line 139.5"
+      ],
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "espn_event_id": "401921850",
+      "matchup": "USC Trojans @ Washington Huskies",
+      "start": "2026-12-05T23:00Z"
+    },
+    {
+      "bet_label": "Over 141.5",
+      "market": "total",
+      "side": "over",
+      "book": "draftkings",
+      "price_american": -110,
+      "line": 141.5,
+      "fair_prob": 0.5363,
+      "fair_american": -116,
+      "edge": 0.0238,
+      "confidence": 5,
+      "unit_size": 0.5,
+      "risk": "Shadow",
+      "reasoning": [
+        "Model total 143.3 vs market 141.5",
+        "Anchored fair total 143.0 vs line 141.5"
+      ],
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "espn_event_id": "401921848",
+      "matchup": "Nebraska Cornhuskers @ Iowa Hawkeyes",
+      "start": "2026-12-05T23:00Z"
+    },
     {
       "bet_label": "Over 145.5",
       "market": "total",
@@ -187,14 +265,14 @@
       },
       "sigma": {
         "spread": 11.02,
-        "total": 16.7
+        "total": 16.69
       },
       "anchored": {
         "margin_home": -12.0,
         "spread_shift": 1.5,
         "total": 147.0,
         "total_shift": 1.5,
-        "season_bias_applied": 0.23
+        "season_bias_applied": 0.19
       }
     },
     {
@@ -388,9 +466,9 @@
       "anchored": {
         "margin_home": -9.1,
         "spread_shift": -0.6,
-        "total": 158.73,
-        "total_shift": 0.23,
-        "season_bias_applied": 0.23
+        "total": 158.69,
+        "total_shift": 0.19,
+        "season_bias_applied": 0.19
       }
     },
     {
@@ -568,7 +646,7 @@
       "cards": [],
       "shadow": [],
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "model": {
         "away_score": 70.8,
@@ -585,6 +663,24 @@
         "p3_away": 34.642857142857146,
         "p2_home": 48.128571428571426,
         "p2_away": 52.92857142857143
+      },
+      "market": {
+        "spread_home": 11.5,
+        "total": 126.5,
+        "spread_src": "consensus",
+        "total_src": "consensus",
+        "pinnacle_fair_home_ml": null
+      },
+      "sigma": {
+        "spread": 11.03,
+        "total": 15.79
+      },
+      "anchored": {
+        "margin_home": -11.2,
+        "spread_shift": 0.3,
+        "total": 128.0,
+        "total_shift": 1.5,
+        "season_bias_applied": 0.19
       }
     },
     {
@@ -779,7 +875,7 @@
         "p2_away": 53.78
       },
       "market": {
-        "spread_home": 10.5,
+        "spread_home": 11.5,
         "total": 141.5,
         "spread_src": "consensus",
         "total_src": "consensus",
@@ -787,14 +883,14 @@
       },
       "sigma": {
         "spread": 11.05,
-        "total": 16.3
+        "total": 16.29
       },
       "anchored": {
         "margin_home": -10.1,
-        "spread_shift": 0.4,
-        "total": 140.23,
-        "total_shift": -1.27,
-        "season_bias_applied": 0.23
+        "spread_shift": 1.4,
+        "total": 140.19,
+        "total_shift": -1.31,
+        "season_bias_applied": 0.19
       }
     },
     {
@@ -1463,14 +1559,14 @@
       },
       "sigma": {
         "spread": 11.02,
-        "total": 16.48
+        "total": 16.47
       },
       "anchored": {
         "margin_home": -13.0,
         "spread_shift": 1.5,
-        "total": 143.73,
-        "total_shift": 1.23,
-        "season_bias_applied": 0.23
+        "total": 143.69,
+        "total_shift": 1.19,
+        "season_bias_applied": 0.19
       }
     },
     {
@@ -1484,7 +1580,7 @@
       "cards": [],
       "shadow": [],
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "model": {
         "away_score": 70.8,
@@ -1501,6 +1597,24 @@
         "p3_away": 31.128571428571426,
         "p2_home": 50.19230769230769,
         "p2_away": 53.8
+      },
+      "market": {
+        "spread_home": 5.5,
+        "total": 132.0,
+        "spread_src": "consensus",
+        "total_src": "consensus",
+        "pinnacle_fair_home_ml": null
+      },
+      "sigma": {
+        "spread": 11.13,
+        "total": 16.0
+      },
+      "anchored": {
+        "margin_home": -7.0,
+        "spread_shift": -1.5,
+        "total": 133.5,
+        "total_shift": 1.5,
+        "season_bias_applied": 0.19
       }
     },
     {
@@ -1886,9 +2000,36 @@
       "neutral_site": false,
       "status": "graded",
       "cards": [],
-      "shadow": [],
+      "shadow": [
+        {
+          "bet_label": "Over 139.5",
+          "market": "total",
+          "side": "over",
+          "book": "ballybet",
+          "price_american": -109,
+          "line": 139.5,
+          "fair_prob": 0.5363,
+          "fair_american": -116,
+          "edge": 0.0282,
+          "confidence": 8,
+          "unit_size": 0.5,
+          "risk": "Shadow",
+          "reasoning": [
+            "Model total 143.7 vs market 139.5",
+            "Anchored fair total 141.0 vs line 139.5"
+          ],
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "espn_event_id": "401921850",
+          "matchup": "USC Trojans @ Washington Huskies",
+          "start": "2026-12-05T23:00Z"
+        }
+      ],
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "model": {
         "away_score": 73.5,
@@ -1905,6 +2046,24 @@
         "p3_away": 30.93333333333333,
         "p2_home": 55.3,
         "p2_away": 56.166666666666664
+      },
+      "market": {
+        "spread_home": 5.5,
+        "total": 139.5,
+        "spread_src": "consensus",
+        "total_src": "consensus",
+        "pinnacle_fair_home_ml": null
+      },
+      "sigma": {
+        "spread": 11.21,
+        "total": 16.48
+      },
+      "anchored": {
+        "margin_home": -4.0,
+        "spread_shift": 1.5,
+        "total": 141.0,
+        "total_shift": 1.5,
+        "season_bias_applied": 0.19
       }
     },
     {
@@ -1915,11 +2074,63 @@
       "start": "2026-12-05T23:00Z",
       "neutral_site": false,
       "status": "graded",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
+      "cards": [
+        {
+          "bet_label": "Iowa Hawkeyes -5.5",
+          "market": "spread",
+          "side": "home",
+          "book": "ballybet",
+          "price_american": -109,
+          "line": -5.5,
+          "fair_prob": 0.5357,
+          "fair_american": -115,
+          "edge": 0.0273,
+          "confidence": 6,
+          "unit_size": 0.5,
+          "risk": "Lean",
+          "reasoning": [
+            "Model margin +6.5 vs market +5.5 (home)",
+            "Anchored fair margin +6.5 vs line -5.5 (home)"
+          ],
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "espn_event_id": "401921848",
+          "matchup": "Nebraska Cornhuskers @ Iowa Hawkeyes",
+          "start": "2026-12-05T23:00Z"
+        }
       ],
+      "shadow": [
+        {
+          "bet_label": "Over 141.5",
+          "market": "total",
+          "side": "over",
+          "book": "draftkings",
+          "price_american": -110,
+          "line": 141.5,
+          "fair_prob": 0.5363,
+          "fair_american": -116,
+          "edge": 0.0238,
+          "confidence": 5,
+          "unit_size": 0.5,
+          "risk": "Shadow",
+          "reasoning": [
+            "Model total 143.3 vs market 141.5",
+            "Anchored fair total 143.0 vs line 141.5"
+          ],
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "espn_event_id": "401921848",
+          "matchup": "Nebraska Cornhuskers @ Iowa Hawkeyes",
+          "start": "2026-12-05T23:00Z"
+        }
+      ],
+      "pass_reasons": [],
       "model": {
         "away_score": 68.4,
         "home_score": 74.9,
@@ -1935,6 +2146,24 @@
         "p3_away": 35.7,
         "p2_home": 59.830769230769235,
         "p2_away": 58.43333333333334
+      },
+      "market": {
+        "spread_home": -5.5,
+        "total": 141.5,
+        "spread_src": "consensus",
+        "total_src": "consensus",
+        "pinnacle_fair_home_ml": null
+      },
+      "sigma": {
+        "spread": 11.15,
+        "total": 16.46
+      },
+      "anchored": {
+        "margin_home": 6.5,
+        "spread_shift": 1.0,
+        "total": 143.0,
+        "total_shift": 1.5,
+        "season_bias_applied": 0.19
       }
     },
     {
