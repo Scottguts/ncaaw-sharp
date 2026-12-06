@@ -1,6 +1,6 @@
 # NCAAW Betting Card — 2026-12-06
 
-**2 play(s) · 2u total**
+**1 play(s) · 1.5u total**
 
 ## Oregon Ducks +10.5 (-110 draftkings)
 
@@ -10,25 +10,17 @@
 - **Why:** Model margin -7.7 vs market -10.5 (home); Anchored fair margin -9.0 vs line +10.5 (home)
 - **Pass if:** Key player ruled out after card is posted; Line moves through our fair value before tip; Confirmed lineup/coaching news that invalidates the Torvik profile
 
-## Gonzaga Bulldogs +24.5 (-117 ballybet)
-
-- **Game:** Gonzaga Bulldogs @ Arizona State Sun Devils
-- **Market:** spread · **Fair:** 55.4% (-124) · **Edge:** 2.7%
-- **Confidence:** 9/10 · **Size:** 0.5u (Lean)
-- **Why:** Model margin +13.6 vs market +24.5 (home); Anchored fair margin +23.0 vs line +24.5 (away)
-- **Pass if:** Key player ruled out after card is posted; Line moves through our fair value before tip; Confirmed lineup/coaching news that invalidates the Torvik profile
-
 ---
 
 ### Full slate
 
-- **Oklahoma State Cowgirls @ South Carolina Gamecocks** — model 68-85 (margin +16.4 home, total 153.0) · market: home -26.5 (consensus) · total 172 (consensus) · PASS: no edge cleared the gates
-- **Eastern Kentucky Colonels @ Louisville Cardinals** — model 54-88 (margin +33.5 home, total 141.9) · market: home -50.5 (consensus) · total 147.5 (consensus) · PASS: no edge cleared the gates
-- **TCU Horned Frogs @ Texas Longhorns** — model 66-74 (margin +7.6 home, total 139.7) · market: home -6.5 (consensus) · total 134 (consensus) · PASS: no edge cleared the gates
-- **Penn State Lady Lions @ Michigan State Spartans** — model 59-85 (margin +26.5 home, total 143.7) · market: home -31.5 (consensus) · total 126.5 (consensus) · PASS: no edge cleared the gates
+- **Oklahoma State Cowgirls @ South Carolina Gamecocks** — model 68-85 (margin +16.4 home, total 153.0) · market: home -27.5 (consensus) · total 172.5 (consensus) · PASS: no edge cleared the gates
+- **Eastern Kentucky Colonels @ Louisville Cardinals** — model 54-88 (margin +33.5 home, total 141.9) · market: home -50.5 (consensus) · total 149.5 (consensus) · PASS: no edge cleared the gates
+- **TCU Horned Frogs @ Texas Longhorns** — model 66-74 (margin +7.6 home, total 139.7) · market: home -8 (consensus) · total 135 (consensus) · PASS: no edge cleared the gates
+- **Penn State Lady Lions @ Michigan State Spartans** — model 59-85 (margin +26.5 home, total 143.7) · market: home -31.5 (consensus) · total 123.5 (consensus) · PASS: no edge cleared the gates
 - **Denver Pioneers @ Utah Utes** — model 50-80 (margin +30.3 home, total 129.8) · market: no line · PASS: no market line (nothing to anchor against)
 - **UC Santa Cruz Banana Slugs @ Santa Clara Broncos** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
-- **Gonzaga Bulldogs @ Arizona State Sun Devils** — model 60-74 (margin +13.6 home, total 134.3) · market: home -24.5 (consensus) · total 134.5 (consensus)
+- **Gonzaga Bulldogs @ Arizona State Sun Devils** — model 60-74 (margin +13.6 home, total 134.3) · market: home -25.5 (consensus) · total 139.5 (consensus) · PASS: no edge cleared the gates
 - **Temple Owls @ Pennsylvania Quakers** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **Chico State Wildcats @ UC Davis Aggies** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **Boise State Broncos @ Pepperdine Waves** — model 64-67 (margin +3.4 home, total 130.4) · market: no line · PASS: no market line (nothing to anchor against)
@@ -106,4 +98,4 @@
 - **Wake Forest Demon Deacons @ Auburn Tigers** — model 59-70 (margin +10.4 home, total 128.6) · market: total 127.5 (consensus) · PASS: no market spread quoted by target/sharp books
 - **Northern Iowa Panthers @ North Dakota State Bison** — model 56-66 (margin +9.8 home, total 122.9) · market: no line · PASS: no market line (nothing to anchor against)
 
-_Generated 2026-12-06T22:42:23Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
+_Generated 2026-12-06T22:43:42Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
