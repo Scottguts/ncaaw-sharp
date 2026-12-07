@@ -1,5 +1,58 @@
 {
-  "cards": [],
+  "cards": [
+    {
+      "bet_label": "Lehigh Mountain Hawks +32.5",
+      "book": "ballybet",
+      "confidence": 9,
+      "edge": 0.0554,
+      "espn_event_id": "401918922",
+      "fair_american": -121,
+      "fair_prob": 0.548,
+      "line": 32.5,
+      "market": "spread",
+      "matchup": "Lehigh Mountain Hawks @ Maryland Terrapins",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -108,
+      "reasoning": [
+        "Model margin +26.6 vs market +32.5 (home)",
+        "Anchored fair margin +31.0 vs line +32.5 (away)"
+      ],
+      "risk": "Strong",
+      "side": "away",
+      "start": "2026-12-08T00:00Z",
+      "unit_size": 1.5
+    },
+    {
+      "bet_label": "Kent State Golden Flashes +57.5",
+      "book": "draftkings",
+      "confidence": 9,
+      "edge": 0.0433,
+      "espn_event_id": "401927073",
+      "fair_american": -121,
+      "fair_prob": 0.5465,
+      "line": 57.5,
+      "market": "spread",
+      "matchup": "Kent State Golden Flashes @ Michigan Wolverines",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -110,
+      "reasoning": [
+        "Model margin +49.1 vs market +57.5 (home)",
+        "Anchored fair margin +56.0 vs line +57.5 (away)"
+      ],
+      "risk": "Standard",
+      "side": "away",
+      "start": "2026-12-08T00:00Z",
+      "unit_size": 1.0
+    }
+  ],
   "date": "2026-12-07",
   "games": [
     {
@@ -257,10 +310,51 @@
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": 56.0,
+        "season_bias_applied": -0.01,
+        "spread_shift": -1.5,
+        "total": 151.5,
+        "total_shift": -1.5
+      },
       "away_short": "Kent State",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "Kent State Golden Flashes +57.5",
+          "book": "draftkings",
+          "confidence": 9,
+          "edge": 0.0433,
+          "espn_event_id": "401927073",
+          "fair_american": -121,
+          "fair_prob": 0.5465,
+          "line": 57.5,
+          "market": "spread",
+          "matchup": "Kent State Golden Flashes @ Michigan Wolverines",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -110,
+          "reasoning": [
+            "Model margin +49.1 vs market +57.5 (home)",
+            "Anchored fair margin +56.0 vs line +57.5 (away)"
+          ],
+          "risk": "Standard",
+          "side": "away",
+          "start": "2026-12-08T00:00Z",
+          "unit_size": 1.0
+        }
+      ],
       "espn_event_id": "401927073",
       "home_short": "Michigan",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -57.5,
+        "spread_src": "consensus",
+        "total": 153.0,
+        "total_src": "consensus"
+      },
       "matchup": "Kent State Golden Flashes @ Michigan Wolverines",
       "model": {
         "away_score": 49.6,
@@ -279,18 +373,61 @@
         "total": 148.3
       },
       "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
+      "pass_reasons": [],
       "shadow": [],
+      "sigma": {
+        "spread": 12.84,
+        "total": 16.71
+      },
       "start": "2026-12-08T00:00Z",
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": 31.0,
+        "season_bias_applied": -0.01,
+        "spread_shift": -1.5,
+        "total": 143.0,
+        "total_shift": -1.5
+      },
       "away_short": "Lehigh",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "Lehigh Mountain Hawks +32.5",
+          "book": "ballybet",
+          "confidence": 9,
+          "edge": 0.0554,
+          "espn_event_id": "401918922",
+          "fair_american": -121,
+          "fair_prob": 0.548,
+          "line": 32.5,
+          "market": "spread",
+          "matchup": "Lehigh Mountain Hawks @ Maryland Terrapins",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -108,
+          "reasoning": [
+            "Model margin +26.6 vs market +32.5 (home)",
+            "Anchored fair margin +31.0 vs line +32.5 (away)"
+          ],
+          "risk": "Strong",
+          "side": "away",
+          "start": "2026-12-08T00:00Z",
+          "unit_size": 1.5
+        }
+      ],
       "espn_event_id": "401918922",
       "home_short": "Maryland",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -32.5,
+        "spread_src": "consensus",
+        "total": 144.5,
+        "total_src": "consensus"
+      },
       "matchup": "Lehigh Mountain Hawks @ Maryland Terrapins",
       "model": {
         "away_score": 58.0,
@@ -309,10 +446,39 @@
         "total": 142.6
       },
       "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
+      "pass_reasons": [],
+      "shadow": [
+        {
+          "bet_label": "Under 144.5",
+          "book": "draftkings",
+          "confidence": 5,
+          "edge": 0.024,
+          "espn_event_id": "401918922",
+          "fair_american": -116,
+          "fair_prob": 0.5364,
+          "line": 144.5,
+          "market": "total",
+          "matchup": "Lehigh Mountain Hawks @ Maryland Terrapins",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -110,
+          "reasoning": [
+            "Model total 142.6 vs market 144.5",
+            "Anchored fair total 143.0 vs line 144.5"
+          ],
+          "risk": "Shadow",
+          "side": "under",
+          "start": "2026-12-08T00:00Z",
+          "unit_size": 0.5
+        }
       ],
-      "shadow": [],
+      "sigma": {
+        "spread": 12.44,
+        "total": 16.42
+      },
       "start": "2026-12-08T00:00Z",
       "status": "graded"
     },
@@ -511,16 +677,43 @@
       "status": "graded"
     }
   ],
-  "generated_at": "2026-12-07T12:57:43.884987Z",
+  "generated_at": "2026-12-07T16:23:16.322998Z",
   "market_bias": {
-    "mean_spread_delta": null,
-    "mean_total_delta": null,
-    "n_spread_lines": 0,
-    "n_total_lines": 0
+    "mean_spread_delta": -7.15,
+    "mean_total_delta": -3.3,
+    "n_spread_lines": 2,
+    "n_total_lines": 2
   },
-  "n_cards": 0,
+  "n_cards": 2,
   "n_games": 18,
   "odds_available": true,
-  "shadow_cards": [],
-  "total_units": 0
+  "shadow_cards": [
+    {
+      "bet_label": "Under 144.5",
+      "book": "draftkings",
+      "confidence": 5,
+      "edge": 0.024,
+      "espn_event_id": "401918922",
+      "fair_american": -116,
+      "fair_prob": 0.5364,
+      "line": 144.5,
+      "market": "total",
+      "matchup": "Lehigh Mountain Hawks @ Maryland Terrapins",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -110,
+      "reasoning": [
+        "Model total 142.6 vs market 144.5",
+        "Anchored fair total 143.0 vs line 144.5"
+      ],
+      "risk": "Shadow",
+      "side": "under",
+      "start": "2026-12-08T00:00Z",
+      "unit_size": 0.5
+    }
+  ],
+  "total_units": 2.5
 }
