@@ -22,8 +22,8 @@
 
 ### Full slate
 
-- **Charleston Southern Buccaneers @ Georgia Southern Eagles** — model 55-73 (margin +18.4 home, total 128.2) · market: no line · PASS: no market line (nothing to anchor against)
 - **Chicago State Cougars @ Illinois Fighting Illini** — model 46-100 (margin +54.0 home, total 145.3) · market: no line · PASS: no market line (nothing to anchor against)
+- **Charleston Southern Buccaneers @ Georgia Southern Eagles** — model 55-73 (margin +18.4 home, total 128.2) · market: no line · PASS: no market line (nothing to anchor against)
 - **Prairie View A&M Lady Panthers @ Lamar Cardinals** — model 54-69 (margin +15.2 home, total 122.6) · market: no line · PASS: no market line (nothing to anchor against)
 - **George Mason Patriots @ Navy Midshipmen** — model 74-69 (margin -4.4 home, total 142.7) · market: no line · PASS: no market line (nothing to anchor against)
 - **Holy Cross Crusaders @ Massachusetts Minutewomen** — model 58-69 (margin +11.2 home, total 127.5) · market: no line · PASS: no market line (nothing to anchor against)
@@ -41,4 +41,4 @@
 - **Southeast Missouri State Redhawks @ Grand Canyon Lopes** — model 58-77 (margin +19.0 home, total 135.3) · market: no line · PASS: no market line (nothing to anchor against)
 - **California Golden Bears @ Loyola Marymount Lions** — model 74-65 (margin -8.1 home, total 138.9) · market: no line · PASS: no market line (nothing to anchor against)
 
-_Generated 2026-12-07T16:23:16Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
+_Generated 2026-12-07T17:30:38Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
