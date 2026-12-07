@@ -1,98 +1,18 @@
 {
   "date": "2026-12-06",
-  "generated_at": "2026-12-06T22:43:42.560421Z",
+  "generated_at": "2026-12-07T04:07:35.751774Z",
   "market_bias": {
-    "n_spread_lines": 7,
-    "n_total_lines": 8,
-    "mean_spread_delta": -6.09,
-    "mean_total_delta": -0.14
+    "n_spread_lines": 0,
+    "n_total_lines": 0,
+    "mean_spread_delta": null,
+    "mean_total_delta": null
   },
   "odds_available": true,
   "n_games": 83,
-  "n_cards": 1,
-  "total_units": 1.5,
-  "cards": [
-    {
-      "bet_label": "Oregon Ducks +10.5",
-      "market": "spread",
-      "side": "home",
-      "book": "draftkings",
-      "price_american": -110,
-      "line": 10.5,
-      "fair_prob": 0.5537,
-      "fair_american": -124,
-      "edge": 0.057,
-      "confidence": 8,
-      "unit_size": 1.5,
-      "risk": "Strong",
-      "reasoning": [
-        "Model margin -7.7 vs market -10.5 (home)",
-        "Anchored fair margin -9.0 vs line +10.5 (home)"
-      ],
-      "pass_triggers": [
-        "Key player ruled out after card is posted",
-        "Line moves through our fair value before tip",
-        "Confirmed lineup/coaching news that invalidates the Torvik profile"
-      ],
-      "espn_event_id": "401921854",
-      "matchup": "UCLA Bruins @ Oregon Ducks",
-      "start": "2026-12-06T23:00Z"
-    }
-  ],
-  "shadow_cards": [
-    {
-      "bet_label": "Over 133.5",
-      "market": "total",
-      "side": "over",
-      "book": "draftkings",
-      "price_american": -110,
-      "line": 133.5,
-      "fair_prob": 0.5371,
-      "fair_american": -116,
-      "edge": 0.0254,
-      "confidence": 7,
-      "unit_size": 0.5,
-      "risk": "Shadow",
-      "reasoning": [
-        "Model total 136.4 vs market 133.5",
-        "Anchored fair total 135.0 vs line 133.5"
-      ],
-      "pass_triggers": [
-        "Key player ruled out after card is posted",
-        "Line moves through our fair value before tip",
-        "Confirmed lineup/coaching news that invalidates the Torvik profile"
-      ],
-      "espn_event_id": "401921854",
-      "matchup": "UCLA Bruins @ Oregon Ducks",
-      "start": "2026-12-06T23:00Z"
-    },
-    {
-      "bet_label": "Over 126.5",
-      "market": "total",
-      "side": "over",
-      "book": "draftkings",
-      "price_american": -110,
-      "line": 126.5,
-      "fair_prob": 0.5381,
-      "fair_american": -117,
-      "edge": 0.0273,
-      "confidence": 7,
-      "unit_size": 0.5,
-      "risk": "Shadow",
-      "reasoning": [
-        "Model total 128.8 vs market 126.5",
-        "Anchored fair total 128.0 vs line 126.5"
-      ],
-      "pass_triggers": [
-        "Key player ruled out after card is posted",
-        "Line moves through our fair value before tip",
-        "Confirmed lineup/coaching news that invalidates the Torvik profile"
-      ],
-      "espn_event_id": "401913741",
-      "matchup": "Davidson Wildcats @ NC State Wolfpack",
-      "start": "2026-12-06T23:00Z"
-    }
-  ],
+  "n_cards": 0,
+  "total_units": 0,
+  "cards": [],
+  "shadow_cards": [],
   "games": [
     {
       "espn_event_id": "401907095",
@@ -105,7 +25,7 @@
       "cards": [],
       "shadow": [],
       "pass_reasons": [
-        "no edge cleared the gates"
+        "no market line (nothing to anchor against)"
       ],
       "model": {
         "away_score": 68.3,
@@ -122,24 +42,6 @@
         "p3_away": 38.193333333333335,
         "p2_home": 53.55714285714286,
         "p2_away": 56.86666666666667
-      },
-      "market": {
-        "spread_home": -27.5,
-        "total": 172.5,
-        "spread_src": "consensus",
-        "total_src": "consensus",
-        "pinnacle_fair_home_ml": null
-      },
-      "sigma": {
-        "spread": 11.37,
-        "total": 16.8
-      },
-      "anchored": {
-        "margin_home": 26.0,
-        "spread_shift": -1.5,
-        "total": 171.0,
-        "total_shift": -1.5,
-        "season_bias_applied": -0.1
       }
     },
     {
@@ -153,7 +55,7 @@
       "cards": [],
       "shadow": [],
       "pass_reasons": [
-        "no edge cleared the gates"
+        "no market line (nothing to anchor against)"
       ],
       "model": {
         "away_score": 54.2,
@@ -170,24 +72,6 @@
         "p3_away": 26.085714285714282,
         "p2_home": 57.525,
         "p2_away": 47.17142857142857
-      },
-      "market": {
-        "spread_home": -50.5,
-        "total": 149.5,
-        "spread_src": "consensus",
-        "total_src": "consensus",
-        "pinnacle_fair_home_ml": null
-      },
-      "sigma": {
-        "spread": 12.84,
-        "total": 16.38
-      },
-      "anchored": {
-        "margin_home": 49.0,
-        "spread_shift": -1.5,
-        "total": 148.0,
-        "total_shift": -1.5,
-        "season_bias_applied": -0.1
       }
     },
     {
@@ -201,7 +85,7 @@
       "cards": [],
       "shadow": [],
       "pass_reasons": [
-        "no edge cleared the gates"
+        "no market line (nothing to anchor against)"
       ],
       "model": {
         "away_score": 66.0,
@@ -218,222 +102,6 @@
         "p3_away": 36.406666666666666,
         "p2_home": 55.57692307692308,
         "p2_away": 58.18666666666667
-      },
-      "market": {
-        "spread_home": -8.0,
-        "total": 135.0,
-        "spread_src": "consensus",
-        "total_src": "consensus",
-        "pinnacle_fair_home_ml": null
-      },
-      "sigma": {
-        "spread": 11.12,
-        "total": 16.26
-      },
-      "anchored": {
-        "margin_home": 7.6,
-        "spread_shift": -0.4,
-        "total": 136.5,
-        "total_shift": 1.5,
-        "season_bias_applied": -0.1
-      }
-    },
-    {
-      "espn_event_id": "401921853",
-      "matchup": "Penn State Lady Lions @ Michigan State Spartans",
-      "home_short": "Michigan State",
-      "away_short": "Penn State",
-      "start": "2026-12-06T21:00Z",
-      "neutral_site": false,
-      "status": "graded",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "no edge cleared the gates"
-      ],
-      "model": {
-        "away_score": 58.6,
-        "home_score": 85.1,
-        "spread": -26.5,
-        "total": 143.7,
-        "proj_poss": 72.8,
-        "margin_home": 26.5,
-        "games_home": 9,
-        "games_away": 9,
-        "rank_home": 28,
-        "rank_away": 202,
-        "p3_home": 30.9,
-        "p3_away": 33.93846153846154,
-        "p2_home": 55.53076923076923,
-        "p2_away": 43.79230769230769
-      },
-      "market": {
-        "spread_home": -31.5,
-        "total": 123.5,
-        "spread_src": "consensus",
-        "total_src": "consensus",
-        "pinnacle_fair_home_ml": null
-      },
-      "sigma": {
-        "spread": 12.43,
-        "total": 16.47
-      },
-      "anchored": {
-        "margin_home": 30.0,
-        "spread_shift": -1.5,
-        "total": 125.0,
-        "total_shift": 1.5,
-        "season_bias_applied": -0.1
-      }
-    },
-    {
-      "espn_event_id": "401918937",
-      "matchup": "Denver Pioneers @ Utah Utes",
-      "home_short": "Utah",
-      "away_short": "Denver",
-      "start": "2026-12-06T21:00Z",
-      "neutral_site": false,
-      "status": "graded",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
-      "model": {
-        "away_score": 49.7,
-        "home_score": 80.0,
-        "spread": -30.3,
-        "total": 129.8,
-        "proj_poss": 68.4,
-        "margin_home": 30.3,
-        "games_home": 9,
-        "games_away": 9,
-        "rank_home": 40,
-        "rank_away": 300,
-        "p3_home": 35.900000000000006,
-        "p3_away": 26.107692307692307,
-        "p2_home": 56.41538461538462,
-        "p2_away": 39.45384615384616
-      }
-    },
-    {
-      "espn_event_id": "401917743",
-      "matchup": "UC Santa Cruz Banana Slugs @ Santa Clara Broncos",
-      "home_short": "Santa Clara",
-      "away_short": "UC Santa Cruz",
-      "start": "2026-12-06T21:00Z",
-      "neutral_site": false,
-      "status": "skipped",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "missing Torvik data (non-D-I opponent?)"
-      ]
-    },
-    {
-      "espn_event_id": "401916088",
-      "matchup": "Gonzaga Bulldogs @ Arizona State Sun Devils",
-      "home_short": "Arizona State",
-      "away_short": "Gonzaga",
-      "start": "2026-12-06T21:00Z",
-      "neutral_site": false,
-      "status": "graded",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "no edge cleared the gates"
-      ],
-      "model": {
-        "away_score": 60.3,
-        "home_score": 73.9,
-        "spread": -13.6,
-        "total": 134.3,
-        "proj_poss": 69.6,
-        "margin_home": 13.6,
-        "games_home": 9,
-        "games_away": 10,
-        "rank_home": 32,
-        "rank_away": 82,
-        "p3_home": 30.01538461538462,
-        "p3_away": 35.77142857142857,
-        "p2_home": 52.06153846153846,
-        "p2_away": 47.15714285714286
-      },
-      "market": {
-        "spread_home": -25.5,
-        "total": 139.5,
-        "spread_src": "consensus",
-        "total_src": "consensus",
-        "pinnacle_fair_home_ml": null
-      },
-      "sigma": {
-        "spread": 11.14,
-        "total": 15.99
-      },
-      "anchored": {
-        "margin_home": 24.0,
-        "spread_shift": -1.5,
-        "total": 138.0,
-        "total_shift": -1.5,
-        "season_bias_applied": -0.1
-      }
-    },
-    {
-      "espn_event_id": "401930982",
-      "matchup": "Temple Owls @ Pennsylvania Quakers",
-      "home_short": "Pennsylvania",
-      "away_short": "Temple",
-      "start": "2026-12-06T21:50Z",
-      "neutral_site": true,
-      "status": "skipped",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "missing Torvik data (non-D-I opponent?)"
-      ]
-    },
-    {
-      "espn_event_id": "401920470",
-      "matchup": "Chico State Wildcats @ UC Davis Aggies",
-      "home_short": "UC Davis",
-      "away_short": "Chico State",
-      "start": "2026-12-06T22:00Z",
-      "neutral_site": false,
-      "status": "skipped",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "missing Torvik data (non-D-I opponent?)"
-      ]
-    },
-    {
-      "espn_event_id": "401917744",
-      "matchup": "Boise State Broncos @ Pepperdine Waves",
-      "home_short": "Pepperdine",
-      "away_short": "Boise State",
-      "start": "2026-12-06T22:00Z",
-      "neutral_site": false,
-      "status": "graded",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
-      "model": {
-        "away_score": 63.5,
-        "home_score": 66.9,
-        "spread": -3.4,
-        "total": 130.4,
-        "proj_poss": 69.8,
-        "margin_home": 3.4,
-        "games_home": 8,
-        "games_away": 9,
-        "rank_home": 174,
-        "rank_away": 177,
-        "p3_home": 29.866666666666667,
-        "p3_away": 36.569230769230764,
-        "p2_home": 48.13333333333334,
-        "p2_away": 47.07692307692307
       }
     },
     {
@@ -494,6 +162,36 @@
         "p3_away": 29.785714285714285,
         "p2_home": 52.02307692307693,
         "p2_away": 49.77142857142857
+      }
+    },
+    {
+      "espn_event_id": "401921854",
+      "matchup": "UCLA Bruins @ Oregon Ducks",
+      "home_short": "Oregon",
+      "away_short": "UCLA",
+      "start": "2026-12-06T23:00Z",
+      "neutral_site": false,
+      "status": "graded",
+      "cards": [],
+      "shadow": [],
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
+      ],
+      "model": {
+        "away_score": 72.1,
+        "home_score": 64.4,
+        "spread": 7.7,
+        "total": 136.4,
+        "proj_poss": 69.6,
+        "margin_home": -7.7,
+        "games_home": 11,
+        "games_away": 8,
+        "rank_home": 37,
+        "rank_away": 9,
+        "p3_home": 33.22,
+        "p3_away": 34.199999999999996,
+        "p2_home": 51.96666666666667,
+        "p2_away": 53.36666666666666
       }
     },
     {
@@ -2351,103 +2049,165 @@
       }
     },
     {
-      "espn_event_id": "401921854",
-      "matchup": "UCLA Bruins @ Oregon Ducks",
-      "home_short": "Oregon",
-      "away_short": "UCLA",
-      "start": "2026-12-06T23:00Z",
+      "espn_event_id": "401921853",
+      "matchup": "Penn State Lady Lions @ Michigan State Spartans",
+      "home_short": "Michigan State",
+      "away_short": "Penn State",
+      "start": "2026-12-06T21:00Z",
       "neutral_site": false,
       "status": "graded",
-      "cards": [
-        {
-          "bet_label": "Oregon Ducks +10.5",
-          "market": "spread",
-          "side": "home",
-          "book": "draftkings",
-          "price_american": -110,
-          "line": 10.5,
-          "fair_prob": 0.5537,
-          "fair_american": -124,
-          "edge": 0.057,
-          "confidence": 8,
-          "unit_size": 1.5,
-          "risk": "Strong",
-          "reasoning": [
-            "Model margin -7.7 vs market -10.5 (home)",
-            "Anchored fair margin -9.0 vs line +10.5 (home)"
-          ],
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "espn_event_id": "401921854",
-          "matchup": "UCLA Bruins @ Oregon Ducks",
-          "start": "2026-12-06T23:00Z"
-        }
+      "cards": [],
+      "shadow": [],
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
       ],
-      "shadow": [
-        {
-          "bet_label": "Over 133.5",
-          "market": "total",
-          "side": "over",
-          "book": "draftkings",
-          "price_american": -110,
-          "line": 133.5,
-          "fair_prob": 0.5371,
-          "fair_american": -116,
-          "edge": 0.0254,
-          "confidence": 7,
-          "unit_size": 0.5,
-          "risk": "Shadow",
-          "reasoning": [
-            "Model total 136.4 vs market 133.5",
-            "Anchored fair total 135.0 vs line 133.5"
-          ],
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "espn_event_id": "401921854",
-          "matchup": "UCLA Bruins @ Oregon Ducks",
-          "start": "2026-12-06T23:00Z"
-        }
-      ],
-      "pass_reasons": [],
       "model": {
-        "away_score": 72.1,
-        "home_score": 64.4,
-        "spread": 7.7,
-        "total": 136.4,
+        "away_score": 58.6,
+        "home_score": 85.1,
+        "spread": -26.5,
+        "total": 143.7,
+        "proj_poss": 72.8,
+        "margin_home": 26.5,
+        "games_home": 9,
+        "games_away": 9,
+        "rank_home": 28,
+        "rank_away": 202,
+        "p3_home": 30.9,
+        "p3_away": 33.93846153846154,
+        "p2_home": 55.53076923076923,
+        "p2_away": 43.79230769230769
+      }
+    },
+    {
+      "espn_event_id": "401918937",
+      "matchup": "Denver Pioneers @ Utah Utes",
+      "home_short": "Utah",
+      "away_short": "Denver",
+      "start": "2026-12-06T21:00Z",
+      "neutral_site": false,
+      "status": "graded",
+      "cards": [],
+      "shadow": [],
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
+      ],
+      "model": {
+        "away_score": 49.7,
+        "home_score": 80.0,
+        "spread": -30.3,
+        "total": 129.8,
+        "proj_poss": 68.4,
+        "margin_home": 30.3,
+        "games_home": 9,
+        "games_away": 9,
+        "rank_home": 40,
+        "rank_away": 300,
+        "p3_home": 35.900000000000006,
+        "p3_away": 26.107692307692307,
+        "p2_home": 56.41538461538462,
+        "p2_away": 39.45384615384616
+      }
+    },
+    {
+      "espn_event_id": "401917743",
+      "matchup": "UC Santa Cruz Banana Slugs @ Santa Clara Broncos",
+      "home_short": "Santa Clara",
+      "away_short": "UC Santa Cruz",
+      "start": "2026-12-06T21:00Z",
+      "neutral_site": false,
+      "status": "skipped",
+      "cards": [],
+      "shadow": [],
+      "pass_reasons": [
+        "missing Torvik data (non-D-I opponent?)"
+      ]
+    },
+    {
+      "espn_event_id": "401916088",
+      "matchup": "Gonzaga Bulldogs @ Arizona State Sun Devils",
+      "home_short": "Arizona State",
+      "away_short": "Gonzaga",
+      "start": "2026-12-06T21:00Z",
+      "neutral_site": false,
+      "status": "graded",
+      "cards": [],
+      "shadow": [],
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
+      ],
+      "model": {
+        "away_score": 60.3,
+        "home_score": 73.9,
+        "spread": -13.6,
+        "total": 134.3,
         "proj_poss": 69.6,
-        "margin_home": -7.7,
-        "games_home": 11,
-        "games_away": 8,
-        "rank_home": 37,
-        "rank_away": 9,
-        "p3_home": 33.22,
-        "p3_away": 34.199999999999996,
-        "p2_home": 51.96666666666667,
-        "p2_away": 53.36666666666666
-      },
-      "market": {
-        "spread_home": 10.5,
-        "total": 133.5,
-        "spread_src": "consensus",
-        "total_src": "consensus",
-        "pinnacle_fair_home_ml": null
-      },
-      "sigma": {
-        "spread": 11.12,
-        "total": 16.1
-      },
-      "anchored": {
-        "margin_home": -9.0,
-        "spread_shift": 1.5,
-        "total": 135.0,
-        "total_shift": 1.5,
-        "season_bias_applied": -0.1
+        "margin_home": 13.6,
+        "games_home": 9,
+        "games_away": 10,
+        "rank_home": 32,
+        "rank_away": 82,
+        "p3_home": 30.01538461538462,
+        "p3_away": 35.77142857142857,
+        "p2_home": 52.06153846153846,
+        "p2_away": 47.15714285714286
+      }
+    },
+    {
+      "espn_event_id": "401930982",
+      "matchup": "Temple Owls @ Pennsylvania Quakers",
+      "home_short": "Pennsylvania",
+      "away_short": "Temple",
+      "start": "2026-12-06T21:50Z",
+      "neutral_site": true,
+      "status": "skipped",
+      "cards": [],
+      "shadow": [],
+      "pass_reasons": [
+        "missing Torvik data (non-D-I opponent?)"
+      ]
+    },
+    {
+      "espn_event_id": "401920470",
+      "matchup": "Chico State Wildcats @ UC Davis Aggies",
+      "home_short": "UC Davis",
+      "away_short": "Chico State",
+      "start": "2026-12-06T22:00Z",
+      "neutral_site": false,
+      "status": "skipped",
+      "cards": [],
+      "shadow": [],
+      "pass_reasons": [
+        "missing Torvik data (non-D-I opponent?)"
+      ]
+    },
+    {
+      "espn_event_id": "401917744",
+      "matchup": "Boise State Broncos @ Pepperdine Waves",
+      "home_short": "Pepperdine",
+      "away_short": "Boise State",
+      "start": "2026-12-06T22:00Z",
+      "neutral_site": false,
+      "status": "graded",
+      "cards": [],
+      "shadow": [],
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
+      ],
+      "model": {
+        "away_score": 63.5,
+        "home_score": 66.9,
+        "spread": -3.4,
+        "total": 130.4,
+        "proj_poss": 69.8,
+        "margin_home": 3.4,
+        "games_home": 8,
+        "games_away": 9,
+        "rank_home": 174,
+        "rank_away": 177,
+        "p3_home": 29.866666666666667,
+        "p3_away": 36.569230769230764,
+        "p2_home": 48.13333333333334,
+        "p2_away": 47.07692307692307
       }
     },
     {
@@ -2473,36 +2233,9 @@
       "neutral_site": false,
       "status": "graded",
       "cards": [],
-      "shadow": [
-        {
-          "bet_label": "Over 126.5",
-          "market": "total",
-          "side": "over",
-          "book": "draftkings",
-          "price_american": -110,
-          "line": 126.5,
-          "fair_prob": 0.5381,
-          "fair_american": -117,
-          "edge": 0.0273,
-          "confidence": 7,
-          "unit_size": 0.5,
-          "risk": "Shadow",
-          "reasoning": [
-            "Model total 128.8 vs market 126.5",
-            "Anchored fair total 128.0 vs line 126.5"
-          ],
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "espn_event_id": "401913741",
-          "matchup": "Davidson Wildcats @ NC State Wolfpack",
-          "start": "2026-12-06T23:00Z"
-        }
-      ],
+      "shadow": [],
       "pass_reasons": [
-        "no edge cleared the gates"
+        "no market line (nothing to anchor against)"
       ],
       "model": {
         "away_score": 56.2,
@@ -2519,24 +2252,6 @@
         "p3_away": 29.49230769230769,
         "p2_home": 52.57142857142857,
         "p2_away": 48.392307692307696
-      },
-      "market": {
-        "spread_home": -16.5,
-        "total": 126.5,
-        "spread_src": "consensus",
-        "total_src": "consensus",
-        "pinnacle_fair_home_ml": null
-      },
-      "sigma": {
-        "spread": 11.38,
-        "total": 15.68
-      },
-      "anchored": {
-        "margin_home": 16.5,
-        "spread_shift": 0.0,
-        "total": 128.0,
-        "total_shift": 1.5,
-        "season_bias_applied": -0.1
       }
     },
     {
@@ -2574,13 +2289,13 @@
       "matchup": "Wake Forest Demon Deacons @ Auburn Tigers",
       "home_short": "Auburn",
       "away_short": "Wake Forest",
-      "start": "2026-12-07T00:00Z",
+      "start": "2026-12-07T00:45Z",
       "neutral_site": false,
       "status": "graded",
       "cards": [],
       "shadow": [],
       "pass_reasons": [
-        "no market spread quoted by target/sharp books"
+        "no market line (nothing to anchor against)"
       ],
       "model": {
         "away_score": 59.1,
@@ -2597,22 +2312,6 @@
         "p3_away": 34.51428571428571,
         "p2_home": 46.514285714285705,
         "p2_away": 51.47142857142857
-      },
-      "market": {
-        "spread_home": null,
-        "total": 127.5,
-        "spread_src": null,
-        "total_src": "consensus",
-        "pinnacle_fair_home_ml": null
-      },
-      "sigma": {
-        "spread": 11.05,
-        "total": 15.66
-      },
-      "anchored": {
-        "total": 128.5,
-        "total_shift": 1.0,
-        "season_bias_applied": -0.1
       }
     },
     {

@@ -1,31 +1,19 @@
 # NCAAW Betting Card — 2026-12-06
 
-**1 play(s) · 1.5u total**
+## NO PLAYS
 
-## Oregon Ducks +10.5 (-110 draftkings)
-
-- **Game:** UCLA Bruins @ Oregon Ducks
-- **Market:** spread · **Fair:** 55.4% (-124) · **Edge:** 5.7%
-- **Confidence:** 8/10 · **Size:** 1.5u (Strong)
-- **Why:** Model margin -7.7 vs market -10.5 (home); Anchored fair margin -9.0 vs line +10.5 (home)
-- **Pass if:** Key player ruled out after card is posted; Line moves through our fair value before tip; Confirmed lineup/coaching news that invalidates the Torvik profile
+Nothing cleared the gates today. A quiet day is a correct day.
 
 ---
 
 ### Full slate
 
-- **Oklahoma State Cowgirls @ South Carolina Gamecocks** — model 68-85 (margin +16.4 home, total 153.0) · market: home -27.5 (consensus) · total 172.5 (consensus) · PASS: no edge cleared the gates
-- **Eastern Kentucky Colonels @ Louisville Cardinals** — model 54-88 (margin +33.5 home, total 141.9) · market: home -50.5 (consensus) · total 149.5 (consensus) · PASS: no edge cleared the gates
-- **TCU Horned Frogs @ Texas Longhorns** — model 66-74 (margin +7.6 home, total 139.7) · market: home -8 (consensus) · total 135 (consensus) · PASS: no edge cleared the gates
-- **Penn State Lady Lions @ Michigan State Spartans** — model 59-85 (margin +26.5 home, total 143.7) · market: home -31.5 (consensus) · total 123.5 (consensus) · PASS: no edge cleared the gates
-- **Denver Pioneers @ Utah Utes** — model 50-80 (margin +30.3 home, total 129.8) · market: no line · PASS: no market line (nothing to anchor against)
-- **UC Santa Cruz Banana Slugs @ Santa Clara Broncos** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
-- **Gonzaga Bulldogs @ Arizona State Sun Devils** — model 60-74 (margin +13.6 home, total 134.3) · market: home -25.5 (consensus) · total 139.5 (consensus) · PASS: no edge cleared the gates
-- **Temple Owls @ Pennsylvania Quakers** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
-- **Chico State Wildcats @ UC Davis Aggies** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
-- **Boise State Broncos @ Pepperdine Waves** — model 64-67 (margin +3.4 home, total 130.4) · market: no line · PASS: no market line (nothing to anchor against)
+- **Oklahoma State Cowgirls @ South Carolina Gamecocks** — model 68-85 (margin +16.4 home, total 153.0) · market: no line · PASS: no market line (nothing to anchor against)
+- **Eastern Kentucky Colonels @ Louisville Cardinals** — model 54-88 (margin +33.5 home, total 141.9) · market: no line · PASS: no market line (nothing to anchor against)
+- **TCU Horned Frogs @ Texas Longhorns** — model 66-74 (margin +7.6 home, total 139.7) · market: no line · PASS: no market line (nothing to anchor against)
 - **LSU Tigers @ Northwestern State Lady Demons** — model 93-50 (margin -43.2 home, total 143.0) · market: no line · PASS: no market line (nothing to anchor against)
 - **Virginia Tech Hokies @ Duke Blue Devils** — model 63-72 (margin +9.5 home, total 135.0) · market: no line · PASS: no market line (nothing to anchor against)
+- **UCLA Bruins @ Oregon Ducks** — model 72-64 (margin -7.7 home, total 136.4) · market: no line · PASS: no market line (nothing to anchor against)
 - **Bellarmine Knights @ Kentucky Wildcats** — model 40-95 (margin +55.5 home, total 135.0) · market: no line · PASS: no market line (nothing to anchor against)
 - **Florida State Seminoles @ Notre Dame Fighting Irish** — model 68-82 (margin +13.9 home, total 150.4) · market: no line · PASS: no market line (nothing to anchor against)
 - **South Alabama Jaguars @ Vanderbilt Commodores** — model 52-90 (margin +37.9 home, total 141.2) · market: no line · PASS: no market line (nothing to anchor against)
@@ -91,11 +79,17 @@
 - **Central Arkansas Sugar Bears @ Missouri State Lady Bears** — model 54-65 (margin +10.9 home, total 119.7) · market: no line · PASS: no market line (nothing to anchor against)
 - **Tennessee State Lady Tigers @ Alabama Crimson Tide** — model 59-94 (margin +34.8 home, total 152.7) · market: no line · PASS: no market line (nothing to anchor against)
 - **Loyola Chicago Ramblers @ Iowa State Cyclones** — model 54-80 (margin +26.0 home, total 134.5) · market: no line · PASS: no market line (nothing to anchor against)
-- **UCLA Bruins @ Oregon Ducks** — model 72-64 (margin -7.7 home, total 136.4) · market: home +10.5 (consensus) · total 133.5 (consensus)
+- **Penn State Lady Lions @ Michigan State Spartans** — model 59-85 (margin +26.5 home, total 143.7) · market: no line · PASS: no market line (nothing to anchor against)
+- **Denver Pioneers @ Utah Utes** — model 50-80 (margin +30.3 home, total 129.8) · market: no line · PASS: no market line (nothing to anchor against)
+- **UC Santa Cruz Banana Slugs @ Santa Clara Broncos** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
+- **Gonzaga Bulldogs @ Arizona State Sun Devils** — model 60-74 (margin +13.6 home, total 134.3) · market: no line · PASS: no market line (nothing to anchor against)
+- **Temple Owls @ Pennsylvania Quakers** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
+- **Chico State Wildcats @ UC Davis Aggies** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
+- **Boise State Broncos @ Pepperdine Waves** — model 64-67 (margin +3.4 home, total 130.4) · market: no line · PASS: no market line (nothing to anchor against)
 - **Sam Houston Bearkats @ Mississippi State Bulldogs** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
-- **Davidson Wildcats @ NC State Wolfpack** — model 56-73 (margin +16.5 home, total 128.8) · market: home -16.5 (consensus) · total 126.5 (consensus) · PASS: no edge cleared the gates
+- **Davidson Wildcats @ NC State Wolfpack** — model 56-73 (margin +16.5 home, total 128.8) · market: no line · PASS: no market line (nothing to anchor against)
 - **Gardner-Webb Runnin' Bulldogs @ Clemson Tigers** — model 36-75 (margin +39.0 home, total 111.8) · market: no line · PASS: no market line (nothing to anchor against)
-- **Wake Forest Demon Deacons @ Auburn Tigers** — model 59-70 (margin +10.4 home, total 128.6) · market: total 127.5 (consensus) · PASS: no market spread quoted by target/sharp books
+- **Wake Forest Demon Deacons @ Auburn Tigers** — model 59-70 (margin +10.4 home, total 128.6) · market: no line · PASS: no market line (nothing to anchor against)
 - **Northern Iowa Panthers @ North Dakota State Bison** — model 56-66 (margin +9.8 home, total 122.9) · market: no line · PASS: no market line (nothing to anchor against)
 
-_Generated 2026-12-06T22:43:42Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
+_Generated 2026-12-07T04:07:35Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
