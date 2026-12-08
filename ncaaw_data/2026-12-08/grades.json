@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T05:26:08.823918Z",
+  "generated_at": "2026-12-08T10:49:36.159932Z",
   "market_bias": {
     "n_spread_lines": 0,
     "n_total_lines": 0,
@@ -215,7 +215,7 @@
       "cards": [],
       "shadow": [],
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no market spread quoted by target/sharp books"
       ],
       "model": {
         "away_score": 61.4,
@@ -232,6 +232,17 @@
         "p3_away": 30.233333333333334,
         "p2_home": 42.800000000000004,
         "p2_away": 43.906666666666666
+      },
+      "market": {
+        "spread_home": null,
+        "total": null,
+        "spread_src": null,
+        "total_src": null,
+        "pinnacle_fair_home_ml": null
+      },
+      "sigma": {
+        "spread": 11.1,
+        "total": 15.77
       }
     },
     {

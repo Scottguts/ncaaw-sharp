@@ -17,7 +17,7 @@ Nothing cleared the gates today. A quiet day is a correct day.
 - **Scranton Royals @ Vermont Catamounts** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **Merrimack Warriors @ Bryant Bulldogs** — model 52-67 (margin +15.2 home, total 118.5) · market: no line · PASS: no market line (nothing to anchor against)
 - **Loyola Maryland Greyhounds @ George Washington Revolutionaries** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
-- **Seton Hall Pirates @ Rutgers Scarlet Knights** — model 61-70 (margin +8.3 home, total 131.2) · market: no line · PASS: no market line (nothing to anchor against)
+- **Seton Hall Pirates @ Rutgers Scarlet Knights** — model 61-70 (margin +8.3 home, total 131.2) · market: no line · PASS: no market spread quoted by target/sharp books
 - **Furman Paladins @ UNC Asheville Bulldogs** — model 73-60 (margin -13.1 home, total 133.0) · market: no line · PASS: no market line (nothing to anchor against)
 - **Binghamton Bearcats @ Temple Owls** — model 65-77 (margin +11.8 home, total 141.6) · market: no line · PASS: no market line (nothing to anchor against)
 - **UT Rio Grande Valley Vaqueros @ Arizona State Sun Devils** — model 48-81 (margin +33.0 home, total 128.4) · market: no line · PASS: no market line (nothing to anchor against)
@@ -34,4 +34,4 @@ Nothing cleared the gates today. A quiet day is a correct day.
 - **San Francisco Dons @ Sacramento State Hornets** — model 68-66 (margin -2.0 home, total 134.9) · market: no line · PASS: no market line (nothing to anchor against)
 - **Grambling Lady Tigers @ USC Trojans** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 
-_Generated 2026-12-08T05:26:08Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
+_Generated 2026-12-08T10:49:36Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_

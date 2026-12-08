@@ -197,6 +197,13 @@
       "cards": [],
       "espn_event_id": "401913012",
       "home_short": "Rutgers",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": null,
+        "spread_src": null,
+        "total": null,
+        "total_src": null
+      },
       "matchup": "Seton Hall Pirates @ Rutgers Scarlet Knights",
       "model": {
         "away_score": 61.4,
@@ -216,9 +223,13 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no market spread quoted by target/sharp books"
       ],
       "shadow": [],
+      "sigma": {
+        "spread": 11.1,
+        "total": 15.77
+      },
       "start": "2026-12-08T23:00Z",
       "status": "graded"
     },
@@ -593,7 +604,7 @@
       "status": "skipped"
     }
   ],
-  "generated_at": "2026-12-08T05:26:08.823918Z",
+  "generated_at": "2026-12-08T10:49:36.159932Z",
   "market_bias": {
     "mean_spread_delta": null,
     "mean_total_delta": null,
