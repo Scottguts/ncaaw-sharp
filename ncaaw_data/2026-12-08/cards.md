@@ -1,0 +1,37 @@
+# NCAAW Betting Card — 2026-12-08
+
+## NO PLAYS
+
+Nothing cleared the gates today. A quiet day is a correct day.
+
+---
+
+### Full slate
+
+- **Stony Brook Seawolves @ Florida Atlantic Owls** — model 56-60 (margin +4.0 home, total 115.7) · market: no line · PASS: no market line (nothing to anchor against)
+- **Chowan Hawks @ Norfolk State Spartans** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
+- **Susquehanna River Hawks @ Bucknell Bison** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
+- **St. Bonaventure Bonnies @ Cornell Big Red** — model 58-55 (margin -3.0 home, total 113.5) · market: no line · PASS: no market line (nothing to anchor against)
+- **Omaha Mavericks @ Cal State Bakersfield Roadrunners** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
+- **Fordham Rams @ Delaware State Hornets** — model 70-61 (margin -9.6 home, total 131.4) · market: no line · PASS: no market line (nothing to anchor against)
+- **Scranton Royals @ Vermont Catamounts** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
+- **Merrimack Warriors @ Bryant Bulldogs** — model 52-67 (margin +15.2 home, total 118.5) · market: no line · PASS: no market line (nothing to anchor against)
+- **Loyola Maryland Greyhounds @ George Washington Revolutionaries** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
+- **Seton Hall Pirates @ Rutgers Scarlet Knights** — model 61-70 (margin +8.3 home, total 131.2) · market: no line · PASS: no market line (nothing to anchor against)
+- **Furman Paladins @ UNC Asheville Bulldogs** — model 73-60 (margin -13.1 home, total 133.0) · market: no line · PASS: no market line (nothing to anchor against)
+- **Binghamton Bearcats @ Temple Owls** — model 65-77 (margin +11.8 home, total 141.6) · market: no line · PASS: no market line (nothing to anchor against)
+- **UT Rio Grande Valley Vaqueros @ Arizona State Sun Devils** — model 48-81 (margin +33.0 home, total 128.4) · market: no line · PASS: no market line (nothing to anchor against)
+- **Colgate Raiders @ UAlbany Great Danes** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
+- **Western Illinois Leathernecks @ Kansas State Wildcats** — model 53-72 (margin +18.9 home, total 125.7) · market: no line · PASS: no market line (nothing to anchor against)
+- **Roosevelt Lakers @ Toledo Rockets** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
+- **Point Skyhawks @ Jacksonville State Gamecocks** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
+- **Webber International Warriors @ Bethune-Cookman Wildcats** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
+- **North Carolina Central Eagles @ Tennessee Lady Volunteers** — model 54-104 (margin +50.3 home, total 158.2) · market: no line · PASS: no market line (nothing to anchor against)
+- **James Madison Dukes @ Liberty Flames** — model 58-55 (margin -3.0 home, total 113.2) · market: no line · PASS: no market line (nothing to anchor against)
+- **North Dakota Fighting Hawks @ Nebraska Cornhuskers** — model 49-90 (margin +40.9 home, total 138.2) · market: no line · PASS: no market line (nothing to anchor against)
+- **Bradley Braves @ South Dakota Coyotes** — model 57-63 (margin +5.9 home, total 120.2) · market: no line · PASS: no market line (nothing to anchor against)
+- **Eastern Washington Eagles @ Washington State Cougars** — model 63-71 (margin +7.6 home, total 134.3) · market: no line · PASS: no market line (nothing to anchor against)
+- **San Francisco Dons @ Sacramento State Hornets** — model 68-66 (margin -2.0 home, total 134.9) · market: no line · PASS: no market line (nothing to anchor against)
+- **Grambling Lady Tigers @ USC Trojans** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
+
+_Generated 2026-12-08T05:26:08Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
