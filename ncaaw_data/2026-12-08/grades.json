@@ -1,11 +1,11 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T16:20:39.995529Z",
+  "generated_at": "2026-12-08T17:09:11.534879Z",
   "market_bias": {
-    "n_spread_lines": 3,
+    "n_spread_lines": 4,
     "n_total_lines": 4,
-    "mean_spread_delta": -7.37,
-    "mean_total_delta": 0.82
+    "mean_spread_delta": -4.85,
+    "mean_total_delta": -0.43
   },
   "odds_available": true,
   "n_games": 25,
@@ -105,7 +105,7 @@
       "cards": [],
       "shadow": [],
       "pass_reasons": [
-        "no market spread quoted by target/sharp books"
+        "no edge cleared the gates"
       ],
       "model": {
         "away_score": 55.8,
@@ -124,9 +124,9 @@
         "p2_away": 44.233333333333334
       },
       "market": {
-        "spread_home": null,
-        "total": 107.5,
-        "spread_src": null,
+        "spread_home": -1.5,
+        "total": 112.5,
+        "spread_src": "consensus",
         "total_src": "consensus",
         "pinnacle_fair_home_ml": null
       },
@@ -135,9 +135,11 @@
         "total": 14.85
       },
       "anchored": {
-        "total": 109.0,
+        "margin_home": 3.0,
+        "spread_shift": 1.5,
+        "total": 114.0,
         "total_shift": 1.5,
-        "season_bias_applied": -0.88
+        "season_bias_applied": -0.87
       }
     },
     {
@@ -372,7 +374,7 @@
         "spread_shift": 1.5,
         "total": 130.0,
         "total_shift": 1.5,
-        "season_bias_applied": -0.88
+        "season_bias_applied": -0.87
       }
     },
     {
@@ -596,7 +598,7 @@
         "spread_shift": -1.5,
         "total": 160.0,
         "total_shift": -1.5,
-        "season_bias_applied": -0.88
+        "season_bias_applied": -0.87
       }
     },
     {
@@ -726,7 +728,7 @@
         "spread_shift": -1.5,
         "total": 141.0,
         "total_shift": -1.5,
-        "season_bias_applied": -0.88
+        "season_bias_applied": -0.87
       }
     },
     {

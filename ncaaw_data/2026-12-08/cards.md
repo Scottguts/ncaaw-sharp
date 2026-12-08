@@ -14,7 +14,7 @@
 
 ### Full slate
 
-- **Stony Brook Seawolves @ Florida Atlantic Owls** — model 56-60 (margin +4.2 home, total 115.8) · market: total 107.5 (consensus) · PASS: no market spread quoted by target/sharp books
+- **Stony Brook Seawolves @ Florida Atlantic Owls** — model 56-60 (margin +4.2 home, total 115.8) · market: home -1.5 (consensus) · total 112.5 (consensus) · PASS: no edge cleared the gates
 - **Chowan Hawks @ Norfolk State Spartans** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **Susquehanna River Hawks @ Bucknell Bison** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **St. Bonaventure Bonnies @ Cornell Big Red** — model 58-55 (margin -3.0 home, total 113.5) · market: no line · PASS: no market line (nothing to anchor against)
@@ -40,4 +40,4 @@
 - **San Francisco Dons @ Sacramento State Hornets** — model 68-66 (margin -2.0 home, total 134.8) · market: no line · PASS: no market line (nothing to anchor against)
 - **Grambling Lady Tigers @ USC Trojans** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 
-_Generated 2026-12-08T16:20:39Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
+_Generated 2026-12-08T17:09:11Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
