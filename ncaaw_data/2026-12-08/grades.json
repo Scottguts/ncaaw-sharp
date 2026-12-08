@@ -1,58 +1,30 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T17:09:11.534879Z",
+  "generated_at": "2026-12-08T22:18:01.743234Z",
   "market_bias": {
-    "n_spread_lines": 4,
-    "n_total_lines": 4,
-    "mean_spread_delta": -4.85,
-    "mean_total_delta": -0.43
+    "n_spread_lines": 3,
+    "n_total_lines": 3,
+    "mean_spread_delta": -7.37,
+    "mean_total_delta": -1.67
   },
   "odds_available": true,
   "n_games": 25,
   "n_cards": 1,
-  "total_units": 1.0,
+  "total_units": 0.5,
   "cards": [
-    {
-      "bet_label": "North Dakota Fighting Hawks +52.5",
-      "market": "spread",
-      "side": "away",
-      "book": "draftkings",
-      "price_american": -110,
-      "line": 52.5,
-      "fair_prob": 0.5465,
-      "fair_american": -121,
-      "edge": 0.0433,
-      "confidence": 9,
-      "unit_size": 1.0,
-      "risk": "Standard",
-      "reasoning": [
-        "Model margin +40.9 vs market +52.5 (home)",
-        "Anchored fair margin +51.0 vs line +52.5 (away)"
-      ],
-      "pass_triggers": [
-        "Key player ruled out after card is posted",
-        "Line moves through our fair value before tip",
-        "Confirmed lineup/coaching news that invalidates the Torvik profile"
-      ],
-      "espn_event_id": "401918811",
-      "matchup": "North Dakota Fighting Hawks @ Nebraska Cornhuskers",
-      "start": "2026-12-09T01:00Z"
-    }
-  ],
-  "shadow_cards": [
     {
       "bet_label": "Over 128.5",
       "market": "total",
       "side": "over",
-      "book": "draftkings",
-      "price_american": -110,
+      "book": "betmgm",
+      "price_american": -105,
       "line": 128.5,
       "fair_prob": 0.5379,
       "fair_american": -116,
-      "edge": 0.0269,
+      "edge": 0.0501,
       "confidence": 6,
       "unit_size": 0.5,
-      "risk": "Shadow",
+      "risk": "Lean",
       "reasoning": [
         "Model total 131.1 vs market 128.5",
         "Anchored fair total 130.0 vs line 128.5"
@@ -65,7 +37,9 @@
       "espn_event_id": "401913012",
       "matchup": "Seton Hall Pirates @ Rutgers Scarlet Knights",
       "start": "2026-12-08T23:00Z"
-    },
+    }
+  ],
+  "shadow_cards": [
     {
       "bet_label": "Under 142.5",
       "market": "total",
@@ -95,6 +69,36 @@
   ],
   "games": [
     {
+      "espn_event_id": "401911750",
+      "matchup": "Fordham Rams @ Delaware State Hornets",
+      "home_short": "Delaware State",
+      "away_short": "Fordham",
+      "start": "2026-12-08T22:00Z",
+      "neutral_site": false,
+      "status": "graded",
+      "cards": [],
+      "shadow": [],
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
+      ],
+      "model": {
+        "away_score": 70.5,
+        "home_score": 60.9,
+        "spread": 9.6,
+        "total": 131.4,
+        "proj_poss": 71.4,
+        "margin_home": -9.6,
+        "games_home": 10,
+        "games_away": 11,
+        "rank_home": 345,
+        "rank_away": 226,
+        "p3_home": 30.58571428571429,
+        "p3_away": 26.54,
+        "p2_home": 37.02857142857143,
+        "p2_away": 46.053333333333335
+      }
+    },
+    {
       "espn_event_id": "401926037",
       "matchup": "Stony Brook Seawolves @ Florida Atlantic Owls",
       "home_short": "Florida Atlantic",
@@ -105,7 +109,7 @@
       "cards": [],
       "shadow": [],
       "pass_reasons": [
-        "no edge cleared the gates"
+        "no market line (nothing to anchor against)"
       ],
       "model": {
         "away_score": 55.8,
@@ -122,24 +126,6 @@
         "p3_away": 30.866666666666667,
         "p2_home": 40.330769230769235,
         "p2_away": 44.233333333333334
-      },
-      "market": {
-        "spread_home": -1.5,
-        "total": 112.5,
-        "spread_src": "consensus",
-        "total_src": "consensus",
-        "pinnacle_fair_home_ml": null
-      },
-      "sigma": {
-        "spread": 11.2,
-        "total": 14.85
-      },
-      "anchored": {
-        "margin_home": 3.0,
-        "spread_shift": 1.5,
-        "total": 114.0,
-        "total_shift": 1.5,
-        "season_bias_applied": -0.87
       }
     },
     {
@@ -215,36 +201,6 @@
       ]
     },
     {
-      "espn_event_id": "401911750",
-      "matchup": "Fordham Rams @ Delaware State Hornets",
-      "home_short": "Delaware State",
-      "away_short": "Fordham",
-      "start": "2026-12-08T22:00Z",
-      "neutral_site": false,
-      "status": "graded",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
-      "model": {
-        "away_score": 70.5,
-        "home_score": 60.9,
-        "spread": 9.6,
-        "total": 131.4,
-        "proj_poss": 71.4,
-        "margin_home": -9.6,
-        "games_home": 10,
-        "games_away": 11,
-        "rank_home": 345,
-        "rank_away": 226,
-        "p3_home": 30.58571428571429,
-        "p3_away": 26.54,
-        "p2_home": 37.02857142857143,
-        "p2_away": 46.053333333333335
-      }
-    },
-    {
       "espn_event_id": "401926003",
       "matchup": "Scranton Royals @ Vermont Catamounts",
       "home_short": "Vermont",
@@ -310,21 +266,20 @@
       "start": "2026-12-08T23:00Z",
       "neutral_site": false,
       "status": "graded",
-      "cards": [],
-      "shadow": [
+      "cards": [
         {
           "bet_label": "Over 128.5",
           "market": "total",
           "side": "over",
-          "book": "draftkings",
-          "price_american": -110,
+          "book": "betmgm",
+          "price_american": -105,
           "line": 128.5,
           "fair_prob": 0.5379,
           "fair_american": -116,
-          "edge": 0.0269,
+          "edge": 0.0501,
           "confidence": 6,
           "unit_size": 0.5,
-          "risk": "Shadow",
+          "risk": "Lean",
           "reasoning": [
             "Model total 131.1 vs market 128.5",
             "Anchored fair total 130.0 vs line 128.5"
@@ -339,9 +294,8 @@
           "start": "2026-12-08T23:00Z"
         }
       ],
-      "pass_reasons": [
-        "no edge cleared the gates"
-      ],
+      "shadow": [],
+      "pass_reasons": [],
       "model": {
         "away_score": 61.4,
         "home_score": 69.7,
@@ -374,7 +328,7 @@
         "spread_shift": 1.5,
         "total": 130.0,
         "total_shift": 1.5,
-        "season_bias_applied": -0.87
+        "season_bias_applied": -0.78
       }
     },
     {
@@ -598,7 +552,7 @@
         "spread_shift": -1.5,
         "total": 160.0,
         "total_shift": -1.5,
-        "season_bias_applied": -0.87
+        "season_bias_applied": -0.78
       }
     },
     {
@@ -639,34 +593,7 @@
       "start": "2026-12-09T01:00Z",
       "neutral_site": false,
       "status": "graded",
-      "cards": [
-        {
-          "bet_label": "North Dakota Fighting Hawks +52.5",
-          "market": "spread",
-          "side": "away",
-          "book": "draftkings",
-          "price_american": -110,
-          "line": 52.5,
-          "fair_prob": 0.5465,
-          "fair_american": -121,
-          "edge": 0.0433,
-          "confidence": 9,
-          "unit_size": 1.0,
-          "risk": "Standard",
-          "reasoning": [
-            "Model margin +40.9 vs market +52.5 (home)",
-            "Anchored fair margin +51.0 vs line +52.5 (away)"
-          ],
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "espn_event_id": "401918811",
-          "matchup": "North Dakota Fighting Hawks @ Nebraska Cornhuskers",
-          "start": "2026-12-09T01:00Z"
-        }
-      ],
+      "cards": [],
       "shadow": [
         {
           "bet_label": "Under 142.5",
@@ -695,7 +622,9 @@
           "start": "2026-12-09T01:00Z"
         }
       ],
-      "pass_reasons": [],
+      "pass_reasons": [
+        "no edge cleared the gates"
+      ],
       "model": {
         "away_score": 48.7,
         "home_score": 89.6,
@@ -728,7 +657,7 @@
         "spread_shift": -1.5,
         "total": 141.0,
         "total_shift": -1.5,
-        "season_bias_applied": -0.87
+        "season_bias_applied": -0.78
       }
     },
     {
