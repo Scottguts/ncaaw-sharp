@@ -1,39 +1,31 @@
 # NCAAW Betting Card — 2026-12-09
 
-**2 play(s) · 3u total**
+**1 play(s) · 1.5u total**
 
-## Davidson Wildcats +17.5 (-110 draftkings)
+## App State Mountaineers +23.5 (-109 ballybet)
 
-- **Game:** Vanderbilt Commodores @ Davidson Wildcats
-- **Market:** spread · **Fair:** 55.3% (-124) · **Edge:** 5.6%
+- **Game:** App State Mountaineers @ Virginia Tech Hokies
+- **Market:** spread · **Fair:** 55.1% (-123) · **Edge:** 5.7%
 - **Confidence:** 8/10 · **Size:** 1.5u (Strong)
-- **Why:** Model margin -14.2 vs market -17.5 (home); Anchored fair margin -16.0 vs line +17.5 (home)
-- **Pass if:** Key player ruled out after card is posted; Line moves through our fair value before tip; Confirmed lineup/coaching news that invalidates the Torvik profile
-
-## Texas Southern Tigers +58.5 (-108 ballybet)
-
-- **Game:** Texas Southern Tigers @ Baylor Bears
-- **Market:** spread · **Fair:** 54.6% (-121) · **Edge:** 5.2%
-- **Confidence:** 10/10 · **Size:** 1.5u (Strong)
-- **Why:** Model margin +49.4 vs market +58.5 (home); Anchored fair margin +57.0 vs line +58.5 (away)
+- **Why:** Model margin +20.1 vs market +23.5 (home); Anchored fair margin +22.0 vs line +23.5 (away)
 - **Pass if:** Key player ruled out after card is posted; Line moves through our fair value before tip; Confirmed lineup/coaching news that invalidates the Torvik profile
 
 ---
 
 ### Full slate
 
+- **Southeast Missouri State Redhawks @ Arizona Wildcats** — model 58-79 (margin +21.5 home, total 136.6) · market: no line · PASS: no market line (nothing to anchor against)
+- **Little Rock Trojans @ Southern Illinois Salukis** — model 56-68 (margin +12.7 home, total 123.7) · market: no line · PASS: no market line (nothing to anchor against)
+- **Texas Southern Tigers @ Baylor Bears** — model 48-98 (margin +49.4 home, total 146.3) · market: no line · PASS: no market line (nothing to anchor against)
 - **Hiram Terriers @ Kent State Golden Flashes** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **IU Indianapolis Jaguars @ Ball State Cardinals** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **Columbia Lions @ Saint Joseph's Hawks** — model 65-61 (margin -4.2 home, total 126.6) · market: no line · PASS: no market line (nothing to anchor against)
-- **Winthrop Eagles @ North Carolina Tar Heels** — model 46-79 (margin +32.6 home, total 125.3) · market: home -41 (consensus) · total 125.5 (consensus) · PASS: no edge cleared the gates
-- **Texas Southern Tigers @ Baylor Bears** — model 48-98 (margin +49.4 home, total 146.3) · market: home -58.5 (consensus) · total 149.5 (consensus)
-- **Southeast Missouri State Redhawks @ Arizona Wildcats** — model 58-79 (margin +21.5 home, total 136.6) · market: no line · PASS: no market line (nothing to anchor against)
-- **Little Rock Trojans @ Southern Illinois Salukis** — model 56-68 (margin +12.7 home, total 123.7) · market: no line · PASS: no market line (nothing to anchor against)
+- **Winthrop Eagles @ North Carolina Tar Heels** — model 46-79 (margin +32.6 home, total 125.3) · market: no line · PASS: no market line (nothing to anchor against)
 - **Southern Utah Thunderbirds @ BYU Cougars** — model 60-78 (margin +18.1 home, total 138.9) · market: no line · PASS: no market line (nothing to anchor against)
 - **Saint Peter's Peacocks @ Yale Bulldogs** — model 51-64 (margin +12.8 home, total 114.5) · market: no line · PASS: no market line (nothing to anchor against)
-- **Vanderbilt Commodores @ Davidson Wildcats** — model 72-58 (margin -14.2 home, total 129.8) · market: home +17.5 (consensus) · total 128.5 (consensus)
+- **Vanderbilt Commodores @ Davidson Wildcats** — model 72-58 (margin -14.2 home, total 129.8) · market: home +17.5 (consensus) · total 128.5 (consensus) · PASS: no edge cleared the gates
 - **San Diego State Aztecs @ Saint Mary's Gaels** — model 66-56 (margin -10.3 home, total 122.8) · market: no line · PASS: no market line (nothing to anchor against)
-- **App State Mountaineers @ Virginia Tech Hokies** — model 56-76 (margin +20.1 home, total 132.4) · market: home -21.5 (consensus) · total 133.5 (consensus) · PASS: no edge cleared the gates
+- **App State Mountaineers @ Virginia Tech Hokies** — model 56-76 (margin +20.1 home, total 132.4) · market: home -23.5 (consensus) · total 131.5 (consensus)
 - **Wilmington (DE) Wildcats @ Hofstra Pride** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **Southern Wesleyan Warriors @ Presbyterian Blue Hose** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **New Haven Chargers @ Boston University Terriers** — model 54-58 (margin +3.8 home, total 111.2) · market: no line · PASS: no market line (nothing to anchor against)
@@ -68,4 +60,4 @@
 - **Idaho Vandals @ Long Beach State Beach** — model 75-58 (margin -17.2 home, total 132.8) · market: no line · PASS: no market line (nothing to anchor against)
 - **Pepperdine Waves @ California Baptist Lancers** — model 64-70 (margin +6.6 home, total 134.2) · market: no line · PASS: no market line (nothing to anchor against)
 
-_Generated 2026-12-09T16:23:31Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
+_Generated 2026-12-09T19:24:56Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_

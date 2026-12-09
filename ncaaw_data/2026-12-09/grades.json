@@ -1,97 +1,45 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T16:23:31.884210Z",
+  "generated_at": "2026-12-09T19:24:56.800317Z",
   "market_bias": {
-    "n_spread_lines": 9,
-    "n_total_lines": 9,
-    "mean_spread_delta": -3.73,
-    "mean_total_delta": 0.64
+    "n_spread_lines": 7,
+    "n_total_lines": 7,
+    "mean_spread_delta": -2.59,
+    "mean_total_delta": 1.6
   },
   "odds_available": true,
   "n_games": 45,
-  "n_cards": 2,
-  "total_units": 3.0,
+  "n_cards": 1,
+  "total_units": 1.5,
   "cards": [
     {
-      "bet_label": "Davidson Wildcats +17.5",
+      "bet_label": "App State Mountaineers +23.5",
       "market": "spread",
-      "side": "home",
-      "book": "draftkings",
-      "price_american": -110,
-      "line": 17.5,
-      "fair_prob": 0.5533,
-      "fair_american": -124,
-      "edge": 0.0563,
+      "side": "away",
+      "book": "ballybet",
+      "price_american": -109,
+      "line": 23.5,
+      "fair_prob": 0.5511,
+      "fair_american": -123,
+      "edge": 0.0566,
       "confidence": 8,
       "unit_size": 1.5,
       "risk": "Strong",
       "reasoning": [
-        "Model margin -14.2 vs market -17.5 (home)",
-        "Anchored fair margin -16.0 vs line +17.5 (home)"
+        "Model margin +20.1 vs market +23.5 (home)",
+        "Anchored fair margin +22.0 vs line +23.5 (away)"
       ],
       "pass_triggers": [
         "Key player ruled out after card is posted",
         "Line moves through our fair value before tip",
         "Confirmed lineup/coaching news that invalidates the Torvik profile"
       ],
-      "espn_event_id": "401918836",
-      "matchup": "Vanderbilt Commodores @ Davidson Wildcats",
-      "start": "2026-12-09T22:00Z"
-    },
-    {
-      "bet_label": "Texas Southern Tigers +58.5",
-      "market": "spread",
-      "side": "away",
-      "book": "ballybet",
-      "price_american": -108,
-      "line": 58.5,
-      "fair_prob": 0.5465,
-      "fair_american": -121,
-      "edge": 0.0525,
-      "confidence": 10,
-      "unit_size": 1.5,
-      "risk": "Strong",
-      "reasoning": [
-        "Model margin +49.4 vs market +58.5 (home)",
-        "Anchored fair margin +57.0 vs line +58.5 (away)"
-      ],
-      "pass_triggers": [
-        "Key player ruled out after card is posted",
-        "Line moves through our fair value before tip",
-        "Confirmed lineup/coaching news that invalidates the Torvik profile"
-      ],
-      "espn_event_id": "401918471",
-      "matchup": "Texas Southern Tigers @ Baylor Bears",
-      "start": "2026-12-09T17:00Z"
+      "espn_event_id": "401916021",
+      "matchup": "App State Mountaineers @ Virginia Tech Hokies",
+      "start": "2026-12-09T23:00Z"
     }
   ],
   "shadow_cards": [
-    {
-      "bet_label": "Under 149.5",
-      "market": "total",
-      "side": "under",
-      "book": "draftkings",
-      "price_american": -110,
-      "line": 149.5,
-      "fair_prob": 0.536,
-      "fair_american": -116,
-      "edge": 0.0234,
-      "confidence": 6,
-      "unit_size": 0.5,
-      "risk": "Shadow",
-      "reasoning": [
-        "Model total 146.3 vs market 149.5",
-        "Anchored fair total 148.0 vs line 149.5"
-      ],
-      "pass_triggers": [
-        "Key player ruled out after card is posted",
-        "Line moves through our fair value before tip",
-        "Confirmed lineup/coaching news that invalidates the Torvik profile"
-      ],
-      "espn_event_id": "401918471",
-      "matchup": "Texas Southern Tigers @ Baylor Bears",
-      "start": "2026-12-09T17:00Z"
-    },
     {
       "bet_label": "Over 147.5",
       "market": "total",
@@ -199,6 +147,96 @@
   ],
   "games": [
     {
+      "espn_event_id": "401913063",
+      "matchup": "Southeast Missouri State Redhawks @ Arizona Wildcats",
+      "home_short": "Arizona",
+      "away_short": "Southeast Missouri State",
+      "start": "2026-12-09T18:00Z",
+      "neutral_site": false,
+      "status": "graded",
+      "cards": [],
+      "shadow": [],
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
+      ],
+      "model": {
+        "away_score": 57.6,
+        "home_score": 79.1,
+        "spread": -21.5,
+        "total": 136.6,
+        "proj_poss": 72.6,
+        "margin_home": 21.5,
+        "games_home": 9,
+        "games_away": 13,
+        "rank_home": 73,
+        "rank_away": 295,
+        "p3_home": 31.761538461538464,
+        "p3_away": 30.035294117647055,
+        "p2_home": 46.300000000000004,
+        "p2_away": 43.129411764705885
+      }
+    },
+    {
+      "espn_event_id": "401920011",
+      "matchup": "Little Rock Trojans @ Southern Illinois Salukis",
+      "home_short": "Southern Illinois",
+      "away_short": "Little Rock",
+      "start": "2026-12-09T19:00Z",
+      "neutral_site": false,
+      "status": "graded",
+      "cards": [],
+      "shadow": [],
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
+      ],
+      "model": {
+        "away_score": 55.5,
+        "home_score": 68.2,
+        "spread": -12.7,
+        "total": 123.7,
+        "proj_poss": 70.0,
+        "margin_home": 12.7,
+        "games_home": 10,
+        "games_away": 10,
+        "rank_home": 177,
+        "rank_away": 299,
+        "p3_home": 34.042857142857144,
+        "p3_away": 22.271428571428572,
+        "p2_home": 44.22857142857143,
+        "p2_away": 40.65714285714286
+      }
+    },
+    {
+      "espn_event_id": "401918471",
+      "matchup": "Texas Southern Tigers @ Baylor Bears",
+      "home_short": "Baylor",
+      "away_short": "Texas Southern",
+      "start": "2026-12-09T17:00Z",
+      "neutral_site": false,
+      "status": "graded",
+      "cards": [],
+      "shadow": [],
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
+      ],
+      "model": {
+        "away_score": 48.5,
+        "home_score": 97.8,
+        "spread": -49.4,
+        "total": 146.3,
+        "proj_poss": 75.0,
+        "margin_home": 49.4,
+        "games_home": 11,
+        "games_away": 10,
+        "rank_home": 21,
+        "rank_away": 354,
+        "p3_home": 36.53333333333333,
+        "p3_away": 20.614285714285714,
+        "p2_home": 53.806666666666665,
+        "p2_away": 34.81428571428572
+      }
+    },
+    {
       "espn_event_id": "401929174",
       "matchup": "Hiram Terriers @ Kent State Golden Flashes",
       "home_short": "Kent State",
@@ -267,7 +305,7 @@
       "cards": [],
       "shadow": [],
       "pass_reasons": [
-        "no edge cleared the gates"
+        "no market line (nothing to anchor against)"
       ],
       "model": {
         "away_score": 46.3,
@@ -284,184 +322,6 @@
         "p3_away": 26.066666666666666,
         "p2_home": 48.973333333333336,
         "p2_away": 43.2
-      },
-      "market": {
-        "spread_home": -41.0,
-        "total": 125.5,
-        "spread_src": "consensus",
-        "total_src": "consensus",
-        "pinnacle_fair_home_ml": null
-      },
-      "sigma": {
-        "spread": 12.84,
-        "total": 15.44
-      },
-      "anchored": {
-        "margin_home": 39.5,
-        "spread_shift": -1.5,
-        "total": 124.78,
-        "total_shift": -0.72,
-        "season_bias_applied": -0.52
-      }
-    },
-    {
-      "espn_event_id": "401918471",
-      "matchup": "Texas Southern Tigers @ Baylor Bears",
-      "home_short": "Baylor",
-      "away_short": "Texas Southern",
-      "start": "2026-12-09T17:00Z",
-      "neutral_site": false,
-      "status": "graded",
-      "cards": [
-        {
-          "bet_label": "Texas Southern Tigers +58.5",
-          "market": "spread",
-          "side": "away",
-          "book": "ballybet",
-          "price_american": -108,
-          "line": 58.5,
-          "fair_prob": 0.5465,
-          "fair_american": -121,
-          "edge": 0.0525,
-          "confidence": 10,
-          "unit_size": 1.5,
-          "risk": "Strong",
-          "reasoning": [
-            "Model margin +49.4 vs market +58.5 (home)",
-            "Anchored fair margin +57.0 vs line +58.5 (away)"
-          ],
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "espn_event_id": "401918471",
-          "matchup": "Texas Southern Tigers @ Baylor Bears",
-          "start": "2026-12-09T17:00Z"
-        }
-      ],
-      "shadow": [
-        {
-          "bet_label": "Under 149.5",
-          "market": "total",
-          "side": "under",
-          "book": "draftkings",
-          "price_american": -110,
-          "line": 149.5,
-          "fair_prob": 0.536,
-          "fair_american": -116,
-          "edge": 0.0234,
-          "confidence": 6,
-          "unit_size": 0.5,
-          "risk": "Shadow",
-          "reasoning": [
-            "Model total 146.3 vs market 149.5",
-            "Anchored fair total 148.0 vs line 149.5"
-          ],
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "espn_event_id": "401918471",
-          "matchup": "Texas Southern Tigers @ Baylor Bears",
-          "start": "2026-12-09T17:00Z"
-        }
-      ],
-      "pass_reasons": [],
-      "model": {
-        "away_score": 48.5,
-        "home_score": 97.8,
-        "spread": -49.4,
-        "total": 146.3,
-        "proj_poss": 75.0,
-        "margin_home": 49.4,
-        "games_home": 11,
-        "games_away": 10,
-        "rank_home": 21,
-        "rank_away": 354,
-        "p3_home": 36.53333333333333,
-        "p3_away": 20.614285714285714,
-        "p2_home": 53.806666666666665,
-        "p2_away": 34.81428571428572
-      },
-      "market": {
-        "spread_home": -58.5,
-        "total": 149.5,
-        "spread_src": "consensus",
-        "total_src": "consensus",
-        "pinnacle_fair_home_ml": null
-      },
-      "sigma": {
-        "spread": 12.84,
-        "total": 16.58
-      },
-      "anchored": {
-        "margin_home": 57.0,
-        "spread_shift": -1.5,
-        "total": 148.0,
-        "total_shift": -1.5,
-        "season_bias_applied": -0.52
-      }
-    },
-    {
-      "espn_event_id": "401913063",
-      "matchup": "Southeast Missouri State Redhawks @ Arizona Wildcats",
-      "home_short": "Arizona",
-      "away_short": "Southeast Missouri State",
-      "start": "2026-12-09T18:00Z",
-      "neutral_site": false,
-      "status": "graded",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
-      "model": {
-        "away_score": 57.6,
-        "home_score": 79.1,
-        "spread": -21.5,
-        "total": 136.6,
-        "proj_poss": 72.6,
-        "margin_home": 21.5,
-        "games_home": 9,
-        "games_away": 13,
-        "rank_home": 73,
-        "rank_away": 295,
-        "p3_home": 31.761538461538464,
-        "p3_away": 30.035294117647055,
-        "p2_home": 46.300000000000004,
-        "p2_away": 43.129411764705885
-      }
-    },
-    {
-      "espn_event_id": "401920011",
-      "matchup": "Little Rock Trojans @ Southern Illinois Salukis",
-      "home_short": "Southern Illinois",
-      "away_short": "Little Rock",
-      "start": "2026-12-09T19:00Z",
-      "neutral_site": false,
-      "status": "graded",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
-      "model": {
-        "away_score": 55.5,
-        "home_score": 68.2,
-        "spread": -12.7,
-        "total": 123.7,
-        "proj_poss": 70.0,
-        "margin_home": 12.7,
-        "games_home": 10,
-        "games_away": 10,
-        "rank_home": 177,
-        "rank_away": 299,
-        "p3_home": 34.042857142857144,
-        "p3_away": 22.271428571428572,
-        "p2_home": 44.22857142857143,
-        "p2_away": 40.65714285714286
       }
     },
     {
@@ -532,36 +392,11 @@
       "start": "2026-12-09T22:00Z",
       "neutral_site": false,
       "status": "graded",
-      "cards": [
-        {
-          "bet_label": "Davidson Wildcats +17.5",
-          "market": "spread",
-          "side": "home",
-          "book": "draftkings",
-          "price_american": -110,
-          "line": 17.5,
-          "fair_prob": 0.5533,
-          "fair_american": -124,
-          "edge": 0.0563,
-          "confidence": 8,
-          "unit_size": 1.5,
-          "risk": "Strong",
-          "reasoning": [
-            "Model margin -14.2 vs market -17.5 (home)",
-            "Anchored fair margin -16.0 vs line +17.5 (home)"
-          ],
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "espn_event_id": "401918836",
-          "matchup": "Vanderbilt Commodores @ Davidson Wildcats",
-          "start": "2026-12-09T22:00Z"
-        }
-      ],
+      "cards": [],
       "shadow": [],
-      "pass_reasons": [],
+      "pass_reasons": [
+        "no edge cleared the gates"
+      ],
       "model": {
         "away_score": 72.0,
         "home_score": 57.8,
@@ -592,9 +427,9 @@
       "anchored": {
         "margin_home": -16.0,
         "spread_shift": 1.5,
-        "total": 129.28,
-        "total_shift": 0.78,
-        "season_bias_applied": -0.52
+        "total": 129.27,
+        "total_shift": 0.77,
+        "season_bias_applied": -0.53
       }
     },
     {
@@ -635,11 +470,36 @@
       "start": "2026-12-09T23:00Z",
       "neutral_site": false,
       "status": "graded",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "no edge cleared the gates"
+      "cards": [
+        {
+          "bet_label": "App State Mountaineers +23.5",
+          "market": "spread",
+          "side": "away",
+          "book": "ballybet",
+          "price_american": -109,
+          "line": 23.5,
+          "fair_prob": 0.5511,
+          "fair_american": -123,
+          "edge": 0.0566,
+          "confidence": 8,
+          "unit_size": 1.5,
+          "risk": "Strong",
+          "reasoning": [
+            "Model margin +20.1 vs market +23.5 (home)",
+            "Anchored fair margin +22.0 vs line +23.5 (away)"
+          ],
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "espn_event_id": "401916021",
+          "matchup": "App State Mountaineers @ Virginia Tech Hokies",
+          "start": "2026-12-09T23:00Z"
+        }
       ],
+      "shadow": [],
+      "pass_reasons": [],
       "model": {
         "away_score": 56.2,
         "home_score": 76.2,
@@ -657,8 +517,8 @@
         "p2_away": 50.05384615384615
       },
       "market": {
-        "spread_home": -21.5,
-        "total": 133.5,
+        "spread_home": -23.5,
+        "total": 131.5,
         "spread_src": "consensus",
         "total_src": "consensus",
         "pinnacle_fair_home_ml": null
@@ -668,11 +528,11 @@
         "total": 15.87
       },
       "anchored": {
-        "margin_home": 20.1,
-        "spread_shift": -1.4,
-        "total": 132.0,
-        "total_shift": -1.5,
-        "season_bias_applied": -0.52
+        "margin_home": 22.0,
+        "spread_shift": -1.5,
+        "total": 131.87,
+        "total_shift": 0.37,
+        "season_bias_applied": -0.53
       }
     },
     {
@@ -1013,7 +873,7 @@
         "spread_shift": -1.5,
         "total": 149.0,
         "total_shift": 1.5,
-        "season_bias_applied": -0.52
+        "season_bias_applied": -0.53
       }
     },
     {
@@ -1088,7 +948,7 @@
         "spread_shift": -1.5,
         "total": 150.0,
         "total_shift": -1.5,
-        "season_bias_applied": -0.52
+        "season_bias_applied": -0.53
       }
     },
     {
@@ -1385,7 +1245,7 @@
         "spread_shift": -0.5,
         "total": 139.0,
         "total_shift": 1.5,
-        "season_bias_applied": -0.52
+        "season_bias_applied": -0.53
       }
     },
     {
@@ -1431,9 +1291,9 @@
       "anchored": {
         "margin_home": 26.3,
         "spread_shift": -0.2,
-        "total": 133.08,
-        "total_shift": 0.58,
-        "season_bias_applied": -0.52
+        "total": 133.07,
+        "total_shift": 0.57,
+        "season_bias_applied": -0.53
       }
     },
     {
@@ -1640,7 +1500,7 @@
         "spread_shift": -1.5,
         "total": 140.0,
         "total_shift": 1.5,
-        "season_bias_applied": -0.52
+        "season_bias_applied": -0.53
       }
     },
     {
