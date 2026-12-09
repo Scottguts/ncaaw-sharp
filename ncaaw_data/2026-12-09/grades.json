@@ -1,45 +1,97 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T13:01:17.089537Z",
+  "generated_at": "2026-12-09T16:23:31.884210Z",
   "market_bias": {
-    "n_spread_lines": 8,
-    "n_total_lines": 8,
-    "mean_spread_delta": -2.96,
-    "mean_total_delta": 0.61
+    "n_spread_lines": 9,
+    "n_total_lines": 9,
+    "mean_spread_delta": -3.73,
+    "mean_total_delta": 0.64
   },
   "odds_available": true,
   "n_games": 45,
-  "n_cards": 1,
-  "total_units": 0.5,
+  "n_cards": 2,
+  "total_units": 3.0,
   "cards": [
     {
-      "bet_label": "UConn Huskies -4.5",
+      "bet_label": "Davidson Wildcats +17.5",
       "market": "spread",
-      "side": "away",
+      "side": "home",
       "book": "draftkings",
       "price_american": -110,
-      "line": -4.5,
-      "fair_prob": 0.5535,
+      "line": 17.5,
+      "fair_prob": 0.5533,
       "fair_american": -124,
-      "edge": 0.0566,
-      "confidence": 6,
-      "unit_size": 0.5,
-      "risk": "Lean",
+      "edge": 0.0563,
+      "confidence": 8,
+      "unit_size": 1.5,
+      "risk": "Strong",
       "reasoning": [
-        "Model margin -6.1 vs market -4.5 (home)",
-        "Anchored fair margin -6.0 vs line -4.5 (away)"
+        "Model margin -14.2 vs market -17.5 (home)",
+        "Anchored fair margin -16.0 vs line +17.5 (home)"
       ],
       "pass_triggers": [
         "Key player ruled out after card is posted",
         "Line moves through our fair value before tip",
         "Confirmed lineup/coaching news that invalidates the Torvik profile"
       ],
-      "espn_event_id": "401911744",
-      "matchup": "UConn Huskies @ Notre Dame Fighting Irish",
-      "start": "2026-12-10T00:00Z"
+      "espn_event_id": "401918836",
+      "matchup": "Vanderbilt Commodores @ Davidson Wildcats",
+      "start": "2026-12-09T22:00Z"
+    },
+    {
+      "bet_label": "Texas Southern Tigers +58.5",
+      "market": "spread",
+      "side": "away",
+      "book": "ballybet",
+      "price_american": -108,
+      "line": 58.5,
+      "fair_prob": 0.5465,
+      "fair_american": -121,
+      "edge": 0.0525,
+      "confidence": 10,
+      "unit_size": 1.5,
+      "risk": "Strong",
+      "reasoning": [
+        "Model margin +49.4 vs market +58.5 (home)",
+        "Anchored fair margin +57.0 vs line +58.5 (away)"
+      ],
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "espn_event_id": "401918471",
+      "matchup": "Texas Southern Tigers @ Baylor Bears",
+      "start": "2026-12-09T17:00Z"
     }
   ],
   "shadow_cards": [
+    {
+      "bet_label": "Under 149.5",
+      "market": "total",
+      "side": "under",
+      "book": "draftkings",
+      "price_american": -110,
+      "line": 149.5,
+      "fair_prob": 0.536,
+      "fair_american": -116,
+      "edge": 0.0234,
+      "confidence": 6,
+      "unit_size": 0.5,
+      "risk": "Shadow",
+      "reasoning": [
+        "Model total 146.3 vs market 149.5",
+        "Anchored fair total 148.0 vs line 149.5"
+      ],
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "espn_event_id": "401918471",
+      "matchup": "Texas Southern Tigers @ Baylor Bears",
+      "start": "2026-12-09T17:00Z"
+    },
     {
       "bet_label": "Over 147.5",
       "market": "total",
@@ -67,10 +119,62 @@
       "start": "2026-12-10T00:00Z"
     },
     {
+      "bet_label": "Under 151.5",
+      "market": "total",
+      "side": "under",
+      "book": "ballybet",
+      "price_american": -108,
+      "line": 151.5,
+      "fair_prob": 0.5358,
+      "fair_american": -115,
+      "edge": 0.0318,
+      "confidence": 7,
+      "unit_size": 0.5,
+      "risk": "Shadow",
+      "reasoning": [
+        "Model total 148.8 vs market 151.5",
+        "Anchored fair total 150.0 vs line 151.5"
+      ],
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "espn_event_id": "401928017",
+      "matchup": "SIU Edwardsville Cougars @ Oklahoma Sooners",
+      "start": "2026-12-10T00:00Z"
+    },
+    {
+      "bet_label": "Over 137.5",
+      "market": "total",
+      "side": "over",
+      "book": "draftkings",
+      "price_american": -110,
+      "line": 137.5,
+      "fair_prob": 0.5368,
+      "fair_american": -116,
+      "edge": 0.0247,
+      "confidence": 5,
+      "unit_size": 0.5,
+      "risk": "Shadow",
+      "reasoning": [
+        "Model total 139.9 vs market 137.5",
+        "Anchored fair total 139.0 vs line 137.5"
+      ],
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "espn_event_id": "401917936",
+      "matchup": "Iowa State Cyclones @ Iowa Hawkeyes",
+      "start": "2026-12-10T01:00Z"
+    },
+    {
       "bet_label": "Over 138.5",
       "market": "total",
       "side": "over",
-      "book": "ballybet",
+      "book": "betmgm",
       "price_american": -110,
       "line": 138.5,
       "fair_prob": 0.5364,
@@ -182,7 +286,7 @@
         "p2_away": 43.2
       },
       "market": {
-        "spread_home": -35.5,
+        "spread_home": -41.0,
         "total": 125.5,
         "spread_src": "consensus",
         "total_src": "consensus",
@@ -190,14 +294,14 @@
       },
       "sigma": {
         "spread": 12.84,
-        "total": 15.43
+        "total": 15.44
       },
       "anchored": {
-        "margin_home": 34.0,
+        "margin_home": 39.5,
         "spread_shift": -1.5,
-        "total": 124.61,
-        "total_shift": -0.89,
-        "season_bias_applied": -0.69
+        "total": 124.78,
+        "total_shift": -0.72,
+        "season_bias_applied": -0.52
       }
     },
     {
@@ -208,11 +312,63 @@
       "start": "2026-12-09T17:00Z",
       "neutral_site": false,
       "status": "graded",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "no edge cleared the gates"
+      "cards": [
+        {
+          "bet_label": "Texas Southern Tigers +58.5",
+          "market": "spread",
+          "side": "away",
+          "book": "ballybet",
+          "price_american": -108,
+          "line": 58.5,
+          "fair_prob": 0.5465,
+          "fair_american": -121,
+          "edge": 0.0525,
+          "confidence": 10,
+          "unit_size": 1.5,
+          "risk": "Strong",
+          "reasoning": [
+            "Model margin +49.4 vs market +58.5 (home)",
+            "Anchored fair margin +57.0 vs line +58.5 (away)"
+          ],
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "espn_event_id": "401918471",
+          "matchup": "Texas Southern Tigers @ Baylor Bears",
+          "start": "2026-12-09T17:00Z"
+        }
       ],
+      "shadow": [
+        {
+          "bet_label": "Under 149.5",
+          "market": "total",
+          "side": "under",
+          "book": "draftkings",
+          "price_american": -110,
+          "line": 149.5,
+          "fair_prob": 0.536,
+          "fair_american": -116,
+          "edge": 0.0234,
+          "confidence": 6,
+          "unit_size": 0.5,
+          "risk": "Shadow",
+          "reasoning": [
+            "Model total 146.3 vs market 149.5",
+            "Anchored fair total 148.0 vs line 149.5"
+          ],
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "espn_event_id": "401918471",
+          "matchup": "Texas Southern Tigers @ Baylor Bears",
+          "start": "2026-12-09T17:00Z"
+        }
+      ],
+      "pass_reasons": [],
       "model": {
         "away_score": 48.5,
         "home_score": 97.8,
@@ -230,7 +386,7 @@
         "p2_away": 34.81428571428572
       },
       "market": {
-        "spread_home": -55.5,
+        "spread_home": -58.5,
         "total": 149.5,
         "spread_src": "consensus",
         "total_src": "consensus",
@@ -238,14 +394,14 @@
       },
       "sigma": {
         "spread": 12.84,
-        "total": 16.57
+        "total": 16.58
       },
       "anchored": {
-        "margin_home": 54.0,
+        "margin_home": 57.0,
         "spread_shift": -1.5,
         "total": 148.0,
         "total_shift": -1.5,
-        "season_bias_applied": -0.69
+        "season_bias_applied": -0.52
       }
     },
     {
@@ -376,11 +532,36 @@
       "start": "2026-12-09T22:00Z",
       "neutral_site": false,
       "status": "graded",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "no edge cleared the gates"
+      "cards": [
+        {
+          "bet_label": "Davidson Wildcats +17.5",
+          "market": "spread",
+          "side": "home",
+          "book": "draftkings",
+          "price_american": -110,
+          "line": 17.5,
+          "fair_prob": 0.5533,
+          "fair_american": -124,
+          "edge": 0.0563,
+          "confidence": 8,
+          "unit_size": 1.5,
+          "risk": "Strong",
+          "reasoning": [
+            "Model margin -14.2 vs market -17.5 (home)",
+            "Anchored fair margin -16.0 vs line +17.5 (home)"
+          ],
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "espn_event_id": "401918836",
+          "matchup": "Vanderbilt Commodores @ Davidson Wildcats",
+          "start": "2026-12-09T22:00Z"
+        }
       ],
+      "shadow": [],
+      "pass_reasons": [],
       "model": {
         "away_score": 72.0,
         "home_score": 57.8,
@@ -398,7 +579,7 @@
         "p2_away": 55.89333333333333
       },
       "market": {
-        "spread_home": 12.5,
+        "spread_home": 17.5,
         "total": 128.5,
         "spread_src": "consensus",
         "total_src": "consensus",
@@ -406,14 +587,14 @@
       },
       "sigma": {
         "spread": 11.19,
-        "total": 15.7
+        "total": 15.71
       },
       "anchored": {
-        "margin_home": -14.0,
-        "spread_shift": -1.5,
-        "total": 129.11,
-        "total_shift": 0.61,
-        "season_bias_applied": -0.69
+        "margin_home": -16.0,
+        "spread_shift": 1.5,
+        "total": 129.28,
+        "total_shift": 0.78,
+        "season_bias_applied": -0.52
       }
     },
     {
@@ -457,7 +638,7 @@
       "cards": [],
       "shadow": [],
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "model": {
         "away_score": 56.2,
@@ -474,6 +655,24 @@
         "p3_away": 31.484615384615385,
         "p2_home": 49.77142857142857,
         "p2_away": 50.05384615384615
+      },
+      "market": {
+        "spread_home": -21.5,
+        "total": 133.5,
+        "spread_src": "consensus",
+        "total_src": "consensus",
+        "pinnacle_fair_home_ml": null
+      },
+      "sigma": {
+        "spread": 11.69,
+        "total": 15.87
+      },
+      "anchored": {
+        "margin_home": 20.1,
+        "spread_shift": -1.4,
+        "total": 132.0,
+        "total_shift": -1.5,
+        "season_bias_applied": -0.52
       }
     },
     {
@@ -750,34 +949,7 @@
       "start": "2026-12-10T00:00Z",
       "neutral_site": false,
       "status": "graded",
-      "cards": [
-        {
-          "bet_label": "UConn Huskies -4.5",
-          "market": "spread",
-          "side": "away",
-          "book": "draftkings",
-          "price_american": -110,
-          "line": -4.5,
-          "fair_prob": 0.5535,
-          "fair_american": -124,
-          "edge": 0.0566,
-          "confidence": 6,
-          "unit_size": 0.5,
-          "risk": "Lean",
-          "reasoning": [
-            "Model margin -6.1 vs market -4.5 (home)",
-            "Anchored fair margin -6.0 vs line -4.5 (away)"
-          ],
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "espn_event_id": "401911744",
-          "matchup": "UConn Huskies @ Notre Dame Fighting Irish",
-          "start": "2026-12-10T00:00Z"
-        }
-      ],
+      "cards": [],
       "shadow": [
         {
           "bet_label": "Over 147.5",
@@ -806,7 +978,9 @@
           "start": "2026-12-10T00:00Z"
         }
       ],
-      "pass_reasons": [],
+      "pass_reasons": [
+        "no edge cleared the gates"
+      ],
       "model": {
         "away_score": 78.7,
         "home_score": 72.6,
@@ -839,7 +1013,7 @@
         "spread_shift": -1.5,
         "total": 149.0,
         "total_shift": 1.5,
-        "season_bias_applied": -0.69
+        "season_bias_applied": -0.52
       }
     },
     {
@@ -851,7 +1025,34 @@
       "neutral_site": false,
       "status": "graded",
       "cards": [],
-      "shadow": [],
+      "shadow": [
+        {
+          "bet_label": "Under 151.5",
+          "market": "total",
+          "side": "under",
+          "book": "ballybet",
+          "price_american": -108,
+          "line": 151.5,
+          "fair_prob": 0.5358,
+          "fair_american": -115,
+          "edge": 0.0318,
+          "confidence": 7,
+          "unit_size": 0.5,
+          "risk": "Shadow",
+          "reasoning": [
+            "Model total 148.8 vs market 151.5",
+            "Anchored fair total 150.0 vs line 151.5"
+          ],
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "espn_event_id": "401928017",
+          "matchup": "SIU Edwardsville Cougars @ Oklahoma Sooners",
+          "start": "2026-12-10T00:00Z"
+        }
+      ],
       "pass_reasons": [
         "no edge cleared the gates"
       ],
@@ -872,7 +1073,7 @@
         "p2_away": 43.86666666666667
       },
       "market": {
-        "spread_home": -41.5,
+        "spread_home": -45.5,
         "total": 151.5,
         "spread_src": "consensus",
         "total_src": "consensus",
@@ -880,14 +1081,14 @@
       },
       "sigma": {
         "spread": 12.84,
-        "total": 16.7
+        "total": 16.71
       },
       "anchored": {
-        "margin_home": 40.0,
+        "margin_home": 44.0,
         "spread_shift": -1.5,
         "total": 150.0,
         "total_shift": -1.5,
-        "season_bias_applied": -0.69
+        "season_bias_applied": -0.52
       }
     },
     {
@@ -1121,7 +1322,34 @@
       "neutral_site": false,
       "status": "graded",
       "cards": [],
-      "shadow": [],
+      "shadow": [
+        {
+          "bet_label": "Over 137.5",
+          "market": "total",
+          "side": "over",
+          "book": "draftkings",
+          "price_american": -110,
+          "line": 137.5,
+          "fair_prob": 0.5368,
+          "fair_american": -116,
+          "edge": 0.0247,
+          "confidence": 5,
+          "unit_size": 0.5,
+          "risk": "Shadow",
+          "reasoning": [
+            "Model total 139.9 vs market 137.5",
+            "Anchored fair total 139.0 vs line 137.5"
+          ],
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "espn_event_id": "401917936",
+          "matchup": "Iowa State Cyclones @ Iowa Hawkeyes",
+          "start": "2026-12-10T01:00Z"
+        }
+      ],
       "pass_reasons": [
         "no edge cleared the gates"
       ],
@@ -1142,7 +1370,7 @@
         "p2_away": 55.77333333333333
       },
       "market": {
-        "spread_home": -16.5,
+        "spread_home": -17.5,
         "total": 137.5,
         "spread_src": "consensus",
         "total_src": "consensus",
@@ -1150,14 +1378,14 @@
       },
       "sigma": {
         "spread": 11.43,
-        "total": 16.24
+        "total": 16.25
       },
       "anchored": {
         "margin_home": 17.0,
-        "spread_shift": 0.5,
+        "spread_shift": -0.5,
         "total": 139.0,
         "total_shift": 1.5,
-        "season_bias_applied": -0.69
+        "season_bias_applied": -0.52
       }
     },
     {
@@ -1191,21 +1419,21 @@
       },
       "market": {
         "spread_home": -26.5,
-        "total": 134.5,
+        "total": 132.5,
         "spread_src": "consensus",
         "total_src": "consensus",
         "pinnacle_fair_home_ml": null
       },
       "sigma": {
         "spread": 12.4,
-        "total": 15.92
+        "total": 15.93
       },
       "anchored": {
         "margin_home": 26.3,
         "spread_shift": -0.2,
-        "total": 133.0,
-        "total_shift": -1.5,
-        "season_bias_applied": -0.69
+        "total": 133.08,
+        "total_shift": 0.58,
+        "season_bias_applied": -0.52
       }
     },
     {
@@ -1354,7 +1582,7 @@
           "bet_label": "Over 138.5",
           "market": "total",
           "side": "over",
-          "book": "ballybet",
+          "book": "betmgm",
           "price_american": -110,
           "line": 138.5,
           "fair_prob": 0.5364,
@@ -1405,14 +1633,14 @@
       },
       "sigma": {
         "spread": 11.21,
-        "total": 16.4
+        "total": 16.41
       },
       "anchored": {
         "margin_home": 4.0,
         "spread_shift": -1.5,
         "total": 140.0,
         "total_shift": 1.5,
-        "season_bias_applied": -0.69
+        "season_bias_applied": -0.52
       }
     },
     {
