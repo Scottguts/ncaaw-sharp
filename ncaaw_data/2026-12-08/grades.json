@@ -1,101 +1,277 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T22:44:02.580568Z",
+  "generated_at": "2026-12-09T01:45:18.976635Z",
   "market_bias": {
-    "n_spread_lines": 3,
-    "n_total_lines": 3,
-    "mean_spread_delta": -7.37,
-    "mean_total_delta": -1.93
+    "n_spread_lines": 4,
+    "n_total_lines": 6,
+    "mean_spread_delta": -13.62,
+    "mean_total_delta": -2.37
   },
   "odds_available": true,
   "n_games": 25,
-  "n_cards": 1,
-  "total_units": 0.5,
-  "cards": [
-    {
-      "bet_label": "Over 128.5",
-      "market": "total",
-      "side": "over",
-      "book": "betmgm",
-      "price_american": -105,
-      "line": 128.5,
-      "fair_prob": 0.5379,
-      "fair_american": -116,
-      "edge": 0.0502,
-      "confidence": 6,
-      "unit_size": 0.5,
-      "risk": "Lean",
-      "reasoning": [
-        "Model total 130.8 vs market 128.5",
-        "Anchored fair total 130.0 vs line 128.5"
-      ],
-      "pass_triggers": [
-        "Key player ruled out after card is posted",
-        "Line moves through our fair value before tip",
-        "Confirmed lineup/coaching news that invalidates the Torvik profile"
-      ],
-      "espn_event_id": "401913012",
-      "matchup": "Seton Hall Pirates @ Rutgers Scarlet Knights",
-      "start": "2026-12-08T23:00Z"
-    }
-  ],
+  "n_cards": 0,
+  "total_units": 0,
+  "cards": [],
   "shadow_cards": [
     {
-      "bet_label": "Under 142.5",
+      "bet_label": "Under 127.5",
       "market": "total",
       "side": "under",
-      "book": "draftkings",
+      "book": "betmgm",
       "price_american": -110,
-      "line": 142.5,
-      "fair_prob": 0.537,
-      "fair_american": -116,
-      "edge": 0.0252,
-      "confidence": 8,
+      "line": 127.5,
+      "fair_prob": 0.5395,
+      "fair_american": -117,
+      "edge": 0.03,
+      "confidence": 9,
       "unit_size": 0.5,
       "risk": "Shadow",
       "reasoning": [
-        "Model total 138.0 vs market 142.5",
-        "Anchored fair total 141.0 vs line 142.5"
+        "Model total 120.0 vs market 127.5",
+        "Anchored fair total 126.0 vs line 127.5"
       ],
       "pass_triggers": [
         "Key player ruled out after card is posted",
         "Line moves through our fair value before tip",
         "Confirmed lineup/coaching news that invalidates the Torvik profile"
       ],
-      "espn_event_id": "401918811",
-      "matchup": "North Dakota Fighting Hawks @ Nebraska Cornhuskers",
+      "espn_event_id": "401918746",
+      "matchup": "Bradley Braves @ South Dakota Coyotes",
       "start": "2026-12-09T01:00Z"
     }
   ],
   "games": [
     {
-      "espn_event_id": "401911750",
-      "matchup": "Fordham Rams @ Delaware State Hornets",
-      "home_short": "Delaware State",
-      "away_short": "Fordham",
-      "start": "2026-12-08T22:00Z",
+      "espn_event_id": "401918811",
+      "matchup": "North Dakota Fighting Hawks @ Nebraska Cornhuskers",
+      "home_short": "Nebraska",
+      "away_short": "North Dakota",
+      "start": "2026-12-09T01:00Z",
       "neutral_site": false,
       "status": "graded",
       "cards": [],
       "shadow": [],
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "model": {
-        "away_score": 70.3,
-        "home_score": 60.8,
-        "spread": 9.6,
-        "total": 131.1,
-        "proj_poss": 71.4,
-        "margin_home": -9.6,
-        "games_home": 10,
+        "away_score": 48.6,
+        "home_score": 89.5,
+        "spread": -40.9,
+        "total": 138.0,
+        "proj_poss": 72.1,
+        "margin_home": 40.9,
+        "games_home": 9,
+        "games_away": 8,
+        "rank_home": 20,
+        "rank_away": 336,
+        "p3_home": 35.42307692307692,
+        "p3_away": 24.6,
+        "p2_home": 56.45384615384616,
+        "p2_away": 47.16666666666667
+      },
+      "market": {
+        "spread_home": -54.5,
+        "total": 109.5,
+        "spread_src": "consensus",
+        "total_src": "consensus",
+        "pinnacle_fair_home_ml": null
+      },
+      "sigma": {
+        "spread": 12.84,
+        "total": 16.15
+      },
+      "anchored": {
+        "margin_home": 53.0,
+        "spread_shift": -1.5,
+        "total": 111.0,
+        "total_shift": 1.5,
+        "season_bias_applied": -0.71
+      }
+    },
+    {
+      "espn_event_id": "401918588",
+      "matchup": "Webber International Warriors @ Bethune-Cookman Wildcats",
+      "home_short": "Bethune-Cookman",
+      "away_short": "Webber International",
+      "start": "2026-12-09T00:00Z",
+      "neutral_site": false,
+      "status": "skipped",
+      "cards": [],
+      "shadow": [],
+      "pass_reasons": [
+        "missing Torvik data (non-D-I opponent?)"
+      ]
+    },
+    {
+      "espn_event_id": "401912960",
+      "matchup": "North Carolina Central Eagles @ Tennessee Lady Volunteers",
+      "home_short": "Tennessee",
+      "away_short": "North Carolina Central",
+      "start": "2026-12-09T00:00Z",
+      "neutral_site": false,
+      "status": "graded",
+      "cards": [],
+      "shadow": [],
+      "pass_reasons": [
+        "no edge cleared the gates"
+      ],
+      "model": {
+        "away_score": 53.8,
+        "home_score": 104.1,
+        "spread": -50.2,
+        "total": 157.9,
+        "proj_poss": 77.7,
+        "margin_home": 50.2,
+        "games_home": 11,
+        "games_away": 13,
+        "rank_home": 19,
+        "rank_away": 352,
+        "p3_home": 31.6,
+        "p3_away": 21.011764705882353,
+        "p2_home": 49.480000000000004,
+        "p2_away": 38.15882352941176
+      },
+      "market": {
+        "spread_home": -89.5,
+        "total": 172.5,
+        "spread_src": "consensus",
+        "total_src": "consensus",
+        "pinnacle_fair_home_ml": null
+      },
+      "sigma": {
+        "spread": 12.84,
+        "total": 16.8
+      },
+      "anchored": {
+        "margin_home": 88.0,
+        "spread_shift": -1.5,
+        "total": 171.0,
+        "total_shift": -1.5,
+        "season_bias_applied": -0.71
+      }
+    },
+    {
+      "espn_event_id": "401912512",
+      "matchup": "James Madison Dukes @ Liberty Flames",
+      "home_short": "Liberty",
+      "away_short": "James Madison",
+      "start": "2026-12-09T00:00Z",
+      "neutral_site": false,
+      "status": "graded",
+      "cards": [],
+      "shadow": [],
+      "pass_reasons": [
+        "no edge cleared the gates"
+      ],
+      "model": {
+        "away_score": 58.2,
+        "home_score": 55.1,
+        "spread": 3.1,
+        "total": 113.3,
+        "proj_poss": 67.2,
+        "margin_home": -3.1,
+        "games_home": 9,
         "games_away": 11,
-        "rank_home": 345,
-        "rank_away": 226,
-        "p3_home": 30.58571428571429,
-        "p3_away": 26.54,
-        "p2_home": 37.02857142857143,
-        "p2_away": 46.053333333333335
+        "rank_home": 126,
+        "rank_away": 74,
+        "p3_home": 31.276923076923076,
+        "p3_away": 26.873333333333335,
+        "p2_home": 47.56153846153846,
+        "p2_away": 48.28666666666666
+      },
+      "market": {
+        "spread_home": 3.5,
+        "total": 111.0,
+        "spread_src": "consensus",
+        "total_src": "consensus",
+        "pinnacle_fair_home_ml": null
+      },
+      "sigma": {
+        "spread": 11.21,
+        "total": 14.85
+      },
+      "anchored": {
+        "margin_home": -3.1,
+        "spread_shift": 0.4,
+        "total": 112.5,
+        "total_shift": 1.5,
+        "season_bias_applied": -0.71
+      }
+    },
+    {
+      "espn_event_id": "401918746",
+      "matchup": "Bradley Braves @ South Dakota Coyotes",
+      "home_short": "South Dakota",
+      "away_short": "Bradley",
+      "start": "2026-12-09T01:00Z",
+      "neutral_site": false,
+      "status": "graded",
+      "cards": [],
+      "shadow": [
+        {
+          "bet_label": "Under 127.5",
+          "market": "total",
+          "side": "under",
+          "book": "betmgm",
+          "price_american": -110,
+          "line": 127.5,
+          "fair_prob": 0.5395,
+          "fair_american": -117,
+          "edge": 0.03,
+          "confidence": 9,
+          "unit_size": 0.5,
+          "risk": "Shadow",
+          "reasoning": [
+            "Model total 120.0 vs market 127.5",
+            "Anchored fair total 126.0 vs line 127.5"
+          ],
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "espn_event_id": "401918746",
+          "matchup": "Bradley Braves @ South Dakota Coyotes",
+          "start": "2026-12-09T01:00Z"
+        }
+      ],
+      "pass_reasons": [
+        "no edge cleared the gates"
+      ],
+      "model": {
+        "away_score": 57.0,
+        "home_score": 63.0,
+        "spread": -6.0,
+        "total": 120.0,
+        "proj_poss": 68.4,
+        "margin_home": 6.0,
+        "games_home": 11,
+        "games_away": 10,
+        "rank_home": 152,
+        "rank_away": 186,
+        "p3_home": 31.37333333333333,
+        "p3_away": 29.471428571428568,
+        "p2_home": 44.78666666666667,
+        "p2_away": 49.04285714285714
+      },
+      "market": {
+        "spread_home": -8.0,
+        "total": 127.5,
+        "spread_src": "consensus",
+        "total_src": "consensus",
+        "pinnacle_fair_home_ml": null
+      },
+      "sigma": {
+        "spread": 11.16,
+        "total": 15.11
+      },
+      "anchored": {
+        "margin_home": 6.5,
+        "spread_shift": -1.5,
+        "total": 126.0,
+        "total_shift": -1.5,
+        "season_bias_applied": -0.71
       }
     },
     {
@@ -201,6 +377,36 @@
       ]
     },
     {
+      "espn_event_id": "401911750",
+      "matchup": "Fordham Rams @ Delaware State Hornets",
+      "home_short": "Delaware State",
+      "away_short": "Fordham",
+      "start": "2026-12-08T22:00Z",
+      "neutral_site": false,
+      "status": "graded",
+      "cards": [],
+      "shadow": [],
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
+      ],
+      "model": {
+        "away_score": 70.3,
+        "home_score": 60.8,
+        "spread": 9.6,
+        "total": 131.1,
+        "proj_poss": 71.4,
+        "margin_home": -9.6,
+        "games_home": 10,
+        "games_away": 11,
+        "rank_home": 345,
+        "rank_away": 226,
+        "p3_home": 30.58571428571429,
+        "p3_away": 26.54,
+        "p2_home": 37.02857142857143,
+        "p2_away": 46.053333333333335
+      }
+    },
+    {
       "espn_event_id": "401926003",
       "matchup": "Scranton Royals @ Vermont Catamounts",
       "home_short": "Vermont",
@@ -266,36 +472,11 @@
       "start": "2026-12-08T23:00Z",
       "neutral_site": false,
       "status": "graded",
-      "cards": [
-        {
-          "bet_label": "Over 128.5",
-          "market": "total",
-          "side": "over",
-          "book": "betmgm",
-          "price_american": -105,
-          "line": 128.5,
-          "fair_prob": 0.5379,
-          "fair_american": -116,
-          "edge": 0.0502,
-          "confidence": 6,
-          "unit_size": 0.5,
-          "risk": "Lean",
-          "reasoning": [
-            "Model total 130.8 vs market 128.5",
-            "Anchored fair total 130.0 vs line 128.5"
-          ],
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "espn_event_id": "401913012",
-          "matchup": "Seton Hall Pirates @ Rutgers Scarlet Knights",
-          "start": "2026-12-08T23:00Z"
-        }
-      ],
+      "cards": [],
       "shadow": [],
-      "pass_reasons": [],
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
+      ],
       "model": {
         "away_score": 61.3,
         "home_score": 69.5,
@@ -311,24 +492,6 @@
         "p3_away": 30.233333333333334,
         "p2_home": 42.800000000000004,
         "p2_away": 43.906666666666666
-      },
-      "market": {
-        "spread_home": -5.5,
-        "total": 128.5,
-        "spread_src": "consensus",
-        "total_src": "consensus",
-        "pinnacle_fair_home_ml": null
-      },
-      "sigma": {
-        "spread": 11.1,
-        "total": 15.76
-      },
-      "anchored": {
-        "margin_home": 7.0,
-        "spread_shift": 1.5,
-        "total": 130.0,
-        "total_shift": 1.5,
-        "season_bias_applied": -0.73
       }
     },
     {
@@ -342,7 +505,7 @@
       "cards": [],
       "shadow": [],
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no market spread quoted by target/sharp books"
       ],
       "model": {
         "away_score": 72.9,
@@ -359,6 +522,22 @@
         "p3_away": 31.22,
         "p2_home": 39.27142857142857,
         "p2_away": 44.52666666666667
+      },
+      "market": {
+        "spread_home": null,
+        "total": 148.5,
+        "spread_src": null,
+        "total_src": "consensus",
+        "pinnacle_fair_home_ml": null
+      },
+      "sigma": {
+        "spread": 11.1,
+        "total": 15.87
+      },
+      "anchored": {
+        "total": 147.0,
+        "total_shift": -1.5,
+        "season_bias_applied": -0.71
       }
     },
     {
@@ -372,7 +551,7 @@
       "cards": [],
       "shadow": [],
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no market spread quoted by target/sharp books"
       ],
       "model": {
         "away_score": 64.8,
@@ -389,6 +568,22 @@
         "p3_away": 27.699999999999996,
         "p2_home": 43.1,
         "p2_away": 48.05
+      },
+      "market": {
+        "spread_home": null,
+        "total": 148.5,
+        "spread_src": null,
+        "total_src": "consensus",
+        "pinnacle_fair_home_ml": null
+      },
+      "sigma": {
+        "spread": 11.01,
+        "total": 16.33
+      },
+      "anchored": {
+        "total": 147.0,
+        "total_shift": -1.5,
+        "season_bias_applied": -0.71
       }
     },
     {
@@ -492,203 +687,6 @@
       "pass_reasons": [
         "missing Torvik data (non-D-I opponent?)"
       ]
-    },
-    {
-      "espn_event_id": "401918588",
-      "matchup": "Webber International Warriors @ Bethune-Cookman Wildcats",
-      "home_short": "Bethune-Cookman",
-      "away_short": "Webber International",
-      "start": "2026-12-09T00:00Z",
-      "neutral_site": false,
-      "status": "skipped",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "missing Torvik data (non-D-I opponent?)"
-      ]
-    },
-    {
-      "espn_event_id": "401912960",
-      "matchup": "North Carolina Central Eagles @ Tennessee Lady Volunteers",
-      "home_short": "Tennessee",
-      "away_short": "North Carolina Central",
-      "start": "2026-12-09T00:00Z",
-      "neutral_site": false,
-      "status": "graded",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "no edge cleared the gates"
-      ],
-      "model": {
-        "away_score": 53.8,
-        "home_score": 104.1,
-        "spread": -50.2,
-        "total": 157.9,
-        "proj_poss": 77.7,
-        "margin_home": 50.2,
-        "games_home": 11,
-        "games_away": 13,
-        "rank_home": 19,
-        "rank_away": 352,
-        "p3_home": 31.6,
-        "p3_away": 21.011764705882353,
-        "p2_home": 49.480000000000004,
-        "p2_away": 38.15882352941176
-      },
-      "market": {
-        "spread_home": -63.5,
-        "total": 161.5,
-        "spread_src": "consensus",
-        "total_src": "consensus",
-        "pinnacle_fair_home_ml": null
-      },
-      "sigma": {
-        "spread": 12.84,
-        "total": 16.8
-      },
-      "anchored": {
-        "margin_home": 62.0,
-        "spread_shift": -1.5,
-        "total": 160.0,
-        "total_shift": -1.5,
-        "season_bias_applied": -0.73
-      }
-    },
-    {
-      "espn_event_id": "401912512",
-      "matchup": "James Madison Dukes @ Liberty Flames",
-      "home_short": "Liberty",
-      "away_short": "James Madison",
-      "start": "2026-12-09T00:00Z",
-      "neutral_site": false,
-      "status": "graded",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
-      "model": {
-        "away_score": 58.2,
-        "home_score": 55.1,
-        "spread": 3.1,
-        "total": 113.3,
-        "proj_poss": 67.2,
-        "margin_home": -3.1,
-        "games_home": 9,
-        "games_away": 11,
-        "rank_home": 126,
-        "rank_away": 74,
-        "p3_home": 31.276923076923076,
-        "p3_away": 26.873333333333335,
-        "p2_home": 47.56153846153846,
-        "p2_away": 48.28666666666666
-      }
-    },
-    {
-      "espn_event_id": "401918811",
-      "matchup": "North Dakota Fighting Hawks @ Nebraska Cornhuskers",
-      "home_short": "Nebraska",
-      "away_short": "North Dakota",
-      "start": "2026-12-09T01:00Z",
-      "neutral_site": false,
-      "status": "graded",
-      "cards": [],
-      "shadow": [
-        {
-          "bet_label": "Under 142.5",
-          "market": "total",
-          "side": "under",
-          "book": "draftkings",
-          "price_american": -110,
-          "line": 142.5,
-          "fair_prob": 0.537,
-          "fair_american": -116,
-          "edge": 0.0252,
-          "confidence": 8,
-          "unit_size": 0.5,
-          "risk": "Shadow",
-          "reasoning": [
-            "Model total 138.0 vs market 142.5",
-            "Anchored fair total 141.0 vs line 142.5"
-          ],
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "espn_event_id": "401918811",
-          "matchup": "North Dakota Fighting Hawks @ Nebraska Cornhuskers",
-          "start": "2026-12-09T01:00Z"
-        }
-      ],
-      "pass_reasons": [
-        "no edge cleared the gates"
-      ],
-      "model": {
-        "away_score": 48.6,
-        "home_score": 89.5,
-        "spread": -40.9,
-        "total": 138.0,
-        "proj_poss": 72.1,
-        "margin_home": 40.9,
-        "games_home": 9,
-        "games_away": 8,
-        "rank_home": 20,
-        "rank_away": 336,
-        "p3_home": 35.42307692307692,
-        "p3_away": 24.6,
-        "p2_home": 56.45384615384616,
-        "p2_away": 47.16666666666667
-      },
-      "market": {
-        "spread_home": -52.5,
-        "total": 142.5,
-        "spread_src": "consensus",
-        "total_src": "consensus",
-        "pinnacle_fair_home_ml": null
-      },
-      "sigma": {
-        "spread": 12.84,
-        "total": 16.15
-      },
-      "anchored": {
-        "margin_home": 51.0,
-        "spread_shift": -1.5,
-        "total": 141.0,
-        "total_shift": -1.5,
-        "season_bias_applied": -0.73
-      }
-    },
-    {
-      "espn_event_id": "401918746",
-      "matchup": "Bradley Braves @ South Dakota Coyotes",
-      "home_short": "South Dakota",
-      "away_short": "Bradley",
-      "start": "2026-12-09T01:00Z",
-      "neutral_site": false,
-      "status": "graded",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
-      "model": {
-        "away_score": 57.0,
-        "home_score": 63.0,
-        "spread": -6.0,
-        "total": 120.0,
-        "proj_poss": 68.4,
-        "margin_home": 6.0,
-        "games_home": 11,
-        "games_away": 10,
-        "rank_home": 152,
-        "rank_away": 186,
-        "p3_home": 31.37333333333333,
-        "p3_away": 29.471428571428568,
-        "p2_home": 44.78666666666667,
-        "p2_away": 49.04285714285714
-      }
     },
     {
       "espn_event_id": "401903562",
