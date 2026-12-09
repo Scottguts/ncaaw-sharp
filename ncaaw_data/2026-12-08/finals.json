@@ -1,22 +1,34 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-09T01:45:18.504533Z",
+  "generated_at": "2026-12-09T11:05:47.932897Z",
   "calibration": [
     {
-      "p": 0.554,
+      "p": 0.454,
+      "hit": false
+    },
+    {
+      "p": 0.454,
       "hit": true
+    },
+    {
+      "p": 0.514,
+      "hit": false
+    },
+    {
+      "p": 0.447,
+      "hit": false
     }
   ],
   "summary": {
-    "n": 9,
-    "spread_mae": 11.69,
-    "total_mae": 12.59,
-    "su_pct": 88.9,
+    "n": 15,
+    "spread_mae": 13.05,
+    "total_mae": 12.39,
+    "su_pct": 80.0,
     "fired": {
-      "w": 1,
+      "w": 2,
       "l": 0,
       "p": 0,
-      "units": 0.48
+      "units": 1.39
     }
   },
   "games": [
@@ -69,7 +81,24 @@
       "spread_err": -1.7,
       "total_err": -11.2,
       "side_right": true,
-      "had_card": true
+      "had_card": false
+    },
+    {
+      "matchup": "North Dakota Fighting Hawks @ Nebraska Cornhuskers",
+      "away_short": "North Dakota",
+      "home_short": "Nebraska",
+      "model_away": 48.6,
+      "model_home": 89.5,
+      "act_away": 37,
+      "act_home": 81,
+      "model_margin_home": 40.9,
+      "act_margin_home": 44,
+      "model_total": 138.0,
+      "act_total": 118,
+      "spread_err": -3.1,
+      "total_err": 20.0,
+      "side_right": true,
+      "had_card": false
     },
     {
       "matchup": "Merrimack Warriors @ Bryant Bulldogs",
@@ -85,6 +114,23 @@
       "act_total": 128,
       "spread_err": 5.2,
       "total_err": -9.9,
+      "side_right": true,
+      "had_card": false
+    },
+    {
+      "matchup": "James Madison Dukes @ Liberty Flames",
+      "away_short": "James Madison",
+      "home_short": "Liberty",
+      "model_away": 58.2,
+      "model_home": 55.1,
+      "act_away": 62,
+      "act_home": 53,
+      "model_margin_home": -3.1,
+      "act_margin_home": -9,
+      "model_total": 113.3,
+      "act_total": 115,
+      "spread_err": 5.9,
+      "total_err": -1.7,
       "side_right": true,
       "had_card": false
     },
@@ -123,6 +169,23 @@
       "had_card": false
     },
     {
+      "matchup": "San Francisco Dons @ Sacramento State Hornets",
+      "away_short": "San Francisco",
+      "home_short": "Sacramento State",
+      "model_away": 68.4,
+      "model_home": 66.4,
+      "act_away": 64,
+      "act_home": 53,
+      "model_margin_home": -2.0,
+      "act_margin_home": -11,
+      "model_total": 134.7,
+      "act_total": 117,
+      "spread_err": 9.0,
+      "total_err": 17.7,
+      "side_right": true,
+      "had_card": false
+    },
+    {
       "matchup": "UT Rio Grande Valley Vaqueros @ Arizona State Sun Devils",
       "away_short": "UT Rio Grande Valley",
       "home_short": "Arizona State",
@@ -140,6 +203,40 @@
       "had_card": false
     },
     {
+      "matchup": "Bradley Braves @ South Dakota Coyotes",
+      "away_short": "Bradley",
+      "home_short": "South Dakota",
+      "model_away": 57.0,
+      "model_home": 63.0,
+      "act_away": 65,
+      "act_home": 58,
+      "model_margin_home": 6.0,
+      "act_margin_home": -7,
+      "model_total": 120.0,
+      "act_total": 123,
+      "spread_err": 13.0,
+      "total_err": -3.0,
+      "side_right": false,
+      "had_card": false
+    },
+    {
+      "matchup": "Eastern Washington Eagles @ Washington State Cougars",
+      "away_short": "Eastern Washington",
+      "home_short": "Washington State",
+      "model_away": 63.2,
+      "model_home": 70.8,
+      "act_away": 81,
+      "act_home": 69,
+      "model_margin_home": 7.7,
+      "act_margin_home": -12,
+      "model_total": 134.0,
+      "act_total": 150,
+      "spread_err": 19.7,
+      "total_err": -16.0,
+      "side_right": false,
+      "had_card": false
+    },
+    {
       "matchup": "Furman Paladins @ UNC Asheville Bulldogs",
       "away_short": "Furman",
       "home_short": "UNC Asheville",
@@ -153,6 +250,23 @@
       "act_total": 148,
       "spread_err": 32.9,
       "total_err": -15.4,
+      "side_right": true,
+      "had_card": false
+    },
+    {
+      "matchup": "North Carolina Central Eagles @ Tennessee Lady Volunteers",
+      "away_short": "North Carolina Central",
+      "home_short": "Tennessee",
+      "model_away": 53.8,
+      "model_home": 104.1,
+      "act_away": 41,
+      "act_home": 131,
+      "model_margin_home": 50.2,
+      "act_margin_home": 90,
+      "model_total": 157.9,
+      "act_total": 172,
+      "spread_err": -39.8,
+      "total_err": -14.1,
       "side_right": true,
       "had_card": false
     },
