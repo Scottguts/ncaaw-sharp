@@ -1,6 +1,32 @@
 {
   "cards": [
     {
+      "bet_label": "Villanova Wildcats -5.5",
+      "book": "draftkings",
+      "confidence": 6,
+      "edge": 0.0569,
+      "espn_event_id": "401923118",
+      "fair_american": -124,
+      "fair_prob": 0.5536,
+      "line": -5.5,
+      "market": "spread",
+      "matchup": "Villanova Wildcats @ Marquette Golden Eagles",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -110,
+      "reasoning": [
+        "Model margin -7.2 vs market -5.5 (home)",
+        "Anchored fair margin -7.0 vs line -5.5 (away)"
+      ],
+      "risk": "Lean",
+      "side": "away",
+      "start": "2026-12-11T02:00Z",
+      "unit_size": 0.5
+    },
+    {
       "bet_label": "Southern Jaguars +39.5",
       "book": "draftkings",
       "confidence": 7,
@@ -25,21 +51,54 @@
       "side": "away",
       "start": "2026-12-11T03:00Z",
       "unit_size": 1.0
+    },
+    {
+      "bet_label": "Bryant Bulldogs +17.5",
+      "book": "espnbet",
+      "confidence": 9,
+      "edge": 0.0351,
+      "espn_event_id": "401906061",
+      "fair_american": -124,
+      "fair_prob": 0.5537,
+      "line": 17.5,
+      "market": "spread",
+      "matchup": "Bryant Bulldogs @ Boston College Eagles",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -115,
+      "reasoning": [
+        "Model margin +7.6 vs market +17.5 (home)",
+        "Anchored fair margin +16.0 vs line +17.5 (away)"
+      ],
+      "risk": "Standard",
+      "side": "away",
+      "start": "2026-12-10T16:00Z",
+      "unit_size": 1.0
     }
   ],
   "date": "2026-12-10",
   "games": [
     {
+      "anchored": {
+        "margin_home": -18.0,
+        "season_bias_applied": -0.9,
+        "spread_shift": 1.5,
+        "total": 131.5,
+        "total_shift": -1.5
+      },
       "away_short": "Seton Hall",
       "cards": [],
       "espn_event_id": "401923120",
       "home_short": "Providence",
       "market": {
         "pinnacle_fair_home_ml": null,
-        "spread_home": null,
-        "spread_src": null,
-        "total": null,
-        "total_src": null
+        "spread_home": 19.5,
+        "spread_src": "consensus",
+        "total": 133.0,
+        "total_src": "consensus"
       },
       "matchup": "Seton Hall Pirates @ Providence Friars",
       "model": {
@@ -60,7 +119,7 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market spread quoted by target/sharp books"
+        "no edge cleared the gates"
       ],
       "shadow": [],
       "sigma": {
@@ -75,13 +134,6 @@
       "cards": [],
       "espn_event_id": "401921456",
       "home_short": "Purdue",
-      "market": {
-        "pinnacle_fair_home_ml": null,
-        "spread_home": null,
-        "spread_src": null,
-        "total": null,
-        "total_src": null
-      },
       "matchup": "Central Michigan Chippewas @ Purdue Boilermakers",
       "model": {
         "away_score": 56.8,
@@ -101,13 +153,9 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market spread quoted by target/sharp books"
+        "no market line (nothing to anchor against)"
       ],
       "shadow": [],
-      "sigma": {
-        "spread": 11.68,
-        "total": 15.91
-      },
       "start": "2026-12-10T16:00Z",
       "status": "graded"
     },
@@ -116,13 +164,6 @@
       "cards": [],
       "espn_event_id": "401915329",
       "home_short": "Princeton",
-      "market": {
-        "pinnacle_fair_home_ml": null,
-        "spread_home": null,
-        "spread_src": null,
-        "total": null,
-        "total_src": null
-      },
       "matchup": "Rhode Island Rams @ Princeton Tigers",
       "model": {
         "away_score": 56.4,
@@ -142,33 +183,56 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market spread quoted by target/sharp books"
+        "no market line (nothing to anchor against)"
       ],
       "shadow": [],
-      "sigma": {
-        "spread": 11.21,
-        "total": 14.9
-      },
       "start": "2026-12-10T16:00Z",
       "status": "graded"
     },
     {
       "anchored": {
-        "margin_home": 7.6,
+        "margin_home": 16.0,
         "season_bias_applied": -0.9,
-        "spread_shift": 0.1,
-        "total": 124.3,
-        "total_shift": -1.2
+        "spread_shift": -1.5,
+        "total": 139.0,
+        "total_shift": -1.5
       },
       "away_short": "Bryant",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "Bryant Bulldogs +17.5",
+          "book": "espnbet",
+          "confidence": 9,
+          "edge": 0.0351,
+          "espn_event_id": "401906061",
+          "fair_american": -124,
+          "fair_prob": 0.5537,
+          "line": 17.5,
+          "market": "spread",
+          "matchup": "Bryant Bulldogs @ Boston College Eagles",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -115,
+          "reasoning": [
+            "Model margin +7.6 vs market +17.5 (home)",
+            "Anchored fair margin +16.0 vs line +17.5 (away)"
+          ],
+          "risk": "Standard",
+          "side": "away",
+          "start": "2026-12-10T16:00Z",
+          "unit_size": 1.0
+        }
+      ],
       "espn_event_id": "401906061",
       "home_short": "Boston College",
       "market": {
         "pinnacle_fair_home_ml": null,
-        "spread_home": -7.5,
+        "spread_home": -17.5,
         "spread_src": "consensus",
-        "total": 125.5,
+        "total": 140.5,
         "total_src": "consensus"
       },
       "matchup": "Bryant Bulldogs @ Boston College Eagles",
@@ -189,9 +253,7 @@
         "total": 125.2
       },
       "neutral_site": false,
-      "pass_reasons": [
-        "no edge cleared the gates"
-      ],
+      "pass_reasons": [],
       "shadow": [],
       "sigma": {
         "spread": 11.12,
@@ -468,10 +530,24 @@
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": -6.5,
+        "season_bias_applied": -0.9,
+        "spread_shift": 1.5,
+        "total": 157.0,
+        "total_shift": -1.5
+      },
       "away_short": "Butler",
       "cards": [],
       "espn_event_id": "401923016",
       "home_short": "DePaul",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": 8.0,
+        "spread_src": "consensus",
+        "total": 158.5,
+        "total_src": "consensus"
+      },
       "matchup": "Butler Bulldogs @ DePaul Blue Demons",
       "model": {
         "away_score": 80.0,
@@ -491,9 +567,40 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
-      "shadow": [],
+      "shadow": [
+        {
+          "bet_label": "Under 158.5",
+          "book": "draftkings",
+          "confidence": 7,
+          "edge": 0.0225,
+          "espn_event_id": "401923016",
+          "fair_american": -115,
+          "fair_prob": 0.5356,
+          "line": 158.5,
+          "market": "total",
+          "matchup": "Butler Bulldogs @ DePaul Blue Demons",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -110,
+          "reasoning": [
+            "Model total 153.7 vs market 158.5",
+            "Anchored fair total 157.0 vs line 158.5"
+          ],
+          "risk": "Shadow",
+          "side": "under",
+          "start": "2026-12-11T00:00Z",
+          "unit_size": 0.5
+        }
+      ],
+      "sigma": {
+        "spread": 11.15,
+        "total": 16.8
+      },
       "start": "2026-12-11T00:00Z",
       "status": "graded"
     },
@@ -567,7 +674,34 @@
       "pass_reasons": [
         "no edge cleared the gates"
       ],
-      "shadow": [],
+      "shadow": [
+        {
+          "bet_label": "UTSA Roadrunners +28.5",
+          "book": "espnbet",
+          "confidence": 5,
+          "edge": 0.0195,
+          "espn_event_id": "401918008",
+          "fair_american": -109,
+          "fair_prob": 0.5222,
+          "line": 28.5,
+          "market": "spread",
+          "matchup": "UTSA Roadrunners @ TCU Horned Frogs",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -105,
+          "reasoning": [
+            "Model margin +27.8 vs market +28.5 (home)",
+            "Anchored fair margin +27.8 vs line +28.5 (away)"
+          ],
+          "risk": "Shadow",
+          "side": "away",
+          "start": "2026-12-11T00:30Z",
+          "unit_size": 0.5
+        }
+      ],
       "sigma": {
         "spread": 12.58,
         "total": 15.28
@@ -828,7 +962,34 @@
         "total_shift": 0.9
       },
       "away_short": "Villanova",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "Villanova Wildcats -5.5",
+          "book": "draftkings",
+          "confidence": 6,
+          "edge": 0.0569,
+          "espn_event_id": "401923118",
+          "fair_american": -124,
+          "fair_prob": 0.5536,
+          "line": -5.5,
+          "market": "spread",
+          "matchup": "Villanova Wildcats @ Marquette Golden Eagles",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -110,
+          "reasoning": [
+            "Model margin -7.2 vs market -5.5 (home)",
+            "Anchored fair margin -7.0 vs line -5.5 (away)"
+          ],
+          "risk": "Lean",
+          "side": "away",
+          "start": "2026-12-11T02:00Z",
+          "unit_size": 0.5
+        }
+      ],
       "espn_event_id": "401923118",
       "home_short": "Marquette",
       "market": {
@@ -856,9 +1017,7 @@
         "total": 137.3
       },
       "neutral_site": false,
-      "pass_reasons": [
-        "no edge cleared the gates"
-      ],
+      "pass_reasons": [],
       "shadow": [],
       "sigma": {
         "spread": 11.13,
@@ -882,10 +1041,24 @@
       "status": "skipped"
     },
     {
+      "anchored": {
+        "margin_home": 5.9,
+        "season_bias_applied": -0.9,
+        "spread_shift": -0.6,
+        "total": 142.0,
+        "total_shift": -1.5
+      },
       "away_short": "Loyola Marymount",
       "cards": [],
       "espn_event_id": "401917747",
       "home_short": "Gonzaga",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -6.5,
+        "spread_src": "consensus",
+        "total": 143.5,
+        "total_src": "consensus"
+      },
       "matchup": "Loyola Marymount Lions @ Gonzaga Bulldogs",
       "model": {
         "away_score": 67.0,
@@ -905,9 +1078,40 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
-      "shadow": [],
+      "shadow": [
+        {
+          "bet_label": "Under 143.5",
+          "book": "draftkings",
+          "confidence": 7,
+          "edge": 0.0248,
+          "espn_event_id": "401917747",
+          "fair_american": -116,
+          "fair_prob": 0.5368,
+          "line": 143.5,
+          "market": "total",
+          "matchup": "Loyola Marymount Lions @ Gonzaga Bulldogs",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -110,
+          "reasoning": [
+            "Model total 139.9 vs market 143.5",
+            "Anchored fair total 142.0 vs line 143.5"
+          ],
+          "risk": "Shadow",
+          "side": "under",
+          "start": "2026-12-11T02:00Z",
+          "unit_size": 0.5
+        }
+      ],
+      "sigma": {
+        "spread": 11.16,
+        "total": 16.23
+      },
       "start": "2026-12-11T02:00Z",
       "status": "graded"
     },
@@ -985,14 +1189,14 @@
       "status": "graded"
     }
   ],
-  "generated_at": "2026-12-10T14:18:35.268285Z",
+  "generated_at": "2026-12-10T16:41:10.708282Z",
   "market_bias": {
-    "mean_spread_delta": -2.7,
-    "mean_total_delta": 0.47,
-    "n_spread_lines": 7,
-    "n_total_lines": 7
+    "mean_spread_delta": -1.46,
+    "mean_total_delta": -3.56,
+    "n_spread_lines": 10,
+    "n_total_lines": 10
   },
-  "n_cards": 1,
+  "n_cards": 3,
   "n_games": 28,
   "odds_available": true,
   "shadow_cards": [
@@ -1021,7 +1225,85 @@
       "side": "under",
       "start": "2026-12-11T00:00Z",
       "unit_size": 0.5
+    },
+    {
+      "bet_label": "Under 158.5",
+      "book": "draftkings",
+      "confidence": 7,
+      "edge": 0.0225,
+      "espn_event_id": "401923016",
+      "fair_american": -115,
+      "fair_prob": 0.5356,
+      "line": 158.5,
+      "market": "total",
+      "matchup": "Butler Bulldogs @ DePaul Blue Demons",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -110,
+      "reasoning": [
+        "Model total 153.7 vs market 158.5",
+        "Anchored fair total 157.0 vs line 158.5"
+      ],
+      "risk": "Shadow",
+      "side": "under",
+      "start": "2026-12-11T00:00Z",
+      "unit_size": 0.5
+    },
+    {
+      "bet_label": "UTSA Roadrunners +28.5",
+      "book": "espnbet",
+      "confidence": 5,
+      "edge": 0.0195,
+      "espn_event_id": "401918008",
+      "fair_american": -109,
+      "fair_prob": 0.5222,
+      "line": 28.5,
+      "market": "spread",
+      "matchup": "UTSA Roadrunners @ TCU Horned Frogs",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -105,
+      "reasoning": [
+        "Model margin +27.8 vs market +28.5 (home)",
+        "Anchored fair margin +27.8 vs line +28.5 (away)"
+      ],
+      "risk": "Shadow",
+      "side": "away",
+      "start": "2026-12-11T00:30Z",
+      "unit_size": 0.5
+    },
+    {
+      "bet_label": "Under 143.5",
+      "book": "draftkings",
+      "confidence": 7,
+      "edge": 0.0248,
+      "espn_event_id": "401917747",
+      "fair_american": -116,
+      "fair_prob": 0.5368,
+      "line": 143.5,
+      "market": "total",
+      "matchup": "Loyola Marymount Lions @ Gonzaga Bulldogs",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -110,
+      "reasoning": [
+        "Model total 139.9 vs market 143.5",
+        "Anchored fair total 142.0 vs line 143.5"
+      ],
+      "risk": "Shadow",
+      "side": "under",
+      "start": "2026-12-11T02:00Z",
+      "unit_size": 0.5
     }
   ],
-  "total_units": 1.0
+  "total_units": 2.5
 }
