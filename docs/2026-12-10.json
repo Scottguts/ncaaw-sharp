@@ -1,5 +1,32 @@
 {
-  "cards": [],
+  "cards": [
+    {
+      "bet_label": "Southern Jaguars +39.5",
+      "book": "draftkings",
+      "confidence": 7,
+      "edge": 0.0433,
+      "espn_event_id": "401927839",
+      "fair_american": -121,
+      "fair_prob": 0.5465,
+      "line": 39.5,
+      "market": "spread",
+      "matchup": "Southern Jaguars @ Washington Huskies",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -110,
+      "reasoning": [
+        "Model margin +35.7 vs market +39.5 (home)",
+        "Anchored fair margin +38.0 vs line +39.5 (away)"
+      ],
+      "risk": "Standard",
+      "side": "away",
+      "start": "2026-12-11T03:00Z",
+      "unit_size": 1.0
+    }
+  ],
   "date": "2026-12-10",
   "games": [
     {
@@ -7,6 +34,13 @@
       "cards": [],
       "espn_event_id": "401923120",
       "home_short": "Providence",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": null,
+        "spread_src": null,
+        "total": null,
+        "total_src": null
+      },
       "matchup": "Seton Hall Pirates @ Providence Friars",
       "model": {
         "away_score": 61.8,
@@ -26,9 +60,13 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no market spread quoted by target/sharp books"
       ],
       "shadow": [],
+      "sigma": {
+        "spread": 11.15,
+        "total": 14.95
+      },
       "start": "2026-12-10T16:00Z",
       "status": "graded"
     },
@@ -37,6 +75,13 @@
       "cards": [],
       "espn_event_id": "401921456",
       "home_short": "Purdue",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": null,
+        "spread_src": null,
+        "total": null,
+        "total_src": null
+      },
       "matchup": "Central Michigan Chippewas @ Purdue Boilermakers",
       "model": {
         "away_score": 56.8,
@@ -56,9 +101,13 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no market spread quoted by target/sharp books"
       ],
       "shadow": [],
+      "sigma": {
+        "spread": 11.68,
+        "total": 15.91
+      },
       "start": "2026-12-10T16:00Z",
       "status": "graded"
     },
@@ -67,6 +116,13 @@
       "cards": [],
       "espn_event_id": "401915329",
       "home_short": "Princeton",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": null,
+        "spread_src": null,
+        "total": null,
+        "total_src": null
+      },
       "matchup": "Rhode Island Rams @ Princeton Tigers",
       "model": {
         "away_score": 56.4,
@@ -86,19 +142,23 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no market spread quoted by target/sharp books"
       ],
       "shadow": [],
+      "sigma": {
+        "spread": 11.21,
+        "total": 14.9
+      },
       "start": "2026-12-10T16:00Z",
       "status": "graded"
     },
     {
       "anchored": {
         "margin_home": 7.6,
-        "season_bias_applied": -0.95,
+        "season_bias_applied": -0.9,
         "spread_shift": 0.1,
-        "total": 124.25,
-        "total_shift": -1.25
+        "total": 124.3,
+        "total_shift": -1.2
       },
       "away_short": "Bryant",
       "cards": [],
@@ -335,8 +395,8 @@
     {
       "anchored": {
         "margin_home": 9.9,
-        "season_bias_applied": -0.95,
-        "spread_shift": 0.4,
+        "season_bias_applied": -0.9,
+        "spread_shift": -0.6,
         "total": 127.0,
         "total_shift": -1.5
       },
@@ -346,7 +406,7 @@
       "home_short": "St. John's",
       "market": {
         "pinnacle_fair_home_ml": null,
-        "spread_home": -9.5,
+        "spread_home": -10.5,
         "spread_src": "consensus",
         "total": 128.5,
         "total_src": "consensus"
@@ -372,10 +432,37 @@
       "pass_reasons": [
         "no edge cleared the gates"
       ],
-      "shadow": [],
+      "shadow": [
+        {
+          "bet_label": "Under 128.5",
+          "book": "draftkings",
+          "confidence": 6,
+          "edge": 0.0278,
+          "espn_event_id": "401923117",
+          "fair_american": -117,
+          "fair_prob": 0.5384,
+          "line": 128.5,
+          "market": "total",
+          "matchup": "Georgetown Hoyas @ St. John's Red Storm",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -110,
+          "reasoning": [
+            "Model total 127.8 vs market 128.5",
+            "Anchored fair total 127.0 vs line 128.5"
+          ],
+          "risk": "Shadow",
+          "side": "under",
+          "start": "2026-12-11T00:00Z",
+          "unit_size": 0.5
+        }
+      ],
       "sigma": {
         "spread": 11.06,
-        "total": 15.56
+        "total": 15.57
       },
       "start": "2026-12-11T00:00Z",
       "status": "graded"
@@ -442,11 +529,11 @@
     },
     {
       "anchored": {
-        "margin_home": 27.0,
-        "season_bias_applied": -0.95,
-        "spread_shift": 1.5,
-        "total": 122.05,
-        "total_shift": 0.55
+        "margin_home": 27.8,
+        "season_bias_applied": -0.9,
+        "spread_shift": -0.7,
+        "total": 122.1,
+        "total_shift": 0.6
       },
       "away_short": "UTSA",
       "cards": [],
@@ -454,7 +541,7 @@
       "home_short": "TCU",
       "market": {
         "pinnacle_fair_home_ml": null,
-        "spread_home": -25.5,
+        "spread_home": -28.5,
         "spread_src": "consensus",
         "total": 121.5,
         "total_src": "consensus"
@@ -580,11 +667,11 @@
     },
     {
       "anchored": {
-        "margin_home": 45.0,
-        "season_bias_applied": -0.95,
+        "margin_home": 47.0,
+        "season_bias_applied": -0.9,
         "spread_shift": -1.5,
-        "total": 145.55,
-        "total_shift": -0.95
+        "total": 145.6,
+        "total_shift": -1.4
       },
       "away_short": "Arkansas State",
       "cards": [],
@@ -592,9 +679,9 @@
       "home_short": "Texas",
       "market": {
         "pinnacle_fair_home_ml": null,
-        "spread_home": -46.5,
+        "spread_home": -48.5,
         "spread_src": "consensus",
-        "total": 146.5,
+        "total": 147.0,
         "total_src": "consensus"
       },
       "matchup": "Arkansas State Red Wolves @ Texas Longhorns",
@@ -629,10 +716,10 @@
     {
       "anchored": {
         "margin_home": 19.0,
-        "season_bias_applied": -0.95,
+        "season_bias_applied": -0.9,
         "spread_shift": -1.5,
-        "total": 147.65,
-        "total_shift": 0.15
+        "total": 147.7,
+        "total_shift": 0.2
       },
       "away_short": "Missouri",
       "cards": [],
@@ -735,10 +822,10 @@
     {
       "anchored": {
         "margin_home": -7.0,
-        "season_bias_applied": -0.95,
+        "season_bias_applied": -0.9,
         "spread_shift": -1.5,
-        "total": 136.35,
-        "total_shift": 0.85
+        "total": 136.4,
+        "total_shift": 0.9
       },
       "away_short": "Villanova",
       "cards": [],
@@ -826,19 +913,46 @@
     },
     {
       "anchored": {
-        "margin_home": 35.0,
-        "season_bias_applied": -0.95,
-        "spread_shift": 1.5,
-        "total": 120.95,
-        "total_shift": -0.55
+        "margin_home": 38.0,
+        "season_bias_applied": -0.9,
+        "spread_shift": -1.5,
+        "total": 121.0,
+        "total_shift": -0.5
       },
       "away_short": "Southern",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "Southern Jaguars +39.5",
+          "book": "draftkings",
+          "confidence": 7,
+          "edge": 0.0433,
+          "espn_event_id": "401927839",
+          "fair_american": -121,
+          "fair_prob": 0.5465,
+          "line": 39.5,
+          "market": "spread",
+          "matchup": "Southern Jaguars @ Washington Huskies",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -110,
+          "reasoning": [
+            "Model margin +35.7 vs market +39.5 (home)",
+            "Anchored fair margin +38.0 vs line +39.5 (away)"
+          ],
+          "risk": "Standard",
+          "side": "away",
+          "start": "2026-12-11T03:00Z",
+          "unit_size": 1.0
+        }
+      ],
       "espn_event_id": "401927839",
       "home_short": "Washington",
       "market": {
         "pinnacle_fair_home_ml": null,
-        "spread_home": -33.5,
+        "spread_home": -39.5,
         "spread_src": "consensus",
         "total": 121.5,
         "total_src": "consensus"
@@ -861,9 +975,7 @@
         "total": 121.9
       },
       "neutral_site": false,
-      "pass_reasons": [
-        "no edge cleared the gates"
-      ],
+      "pass_reasons": [],
       "shadow": [],
       "sigma": {
         "spread": 12.84,
@@ -873,16 +985,43 @@
       "status": "graded"
     }
   ],
-  "generated_at": "2026-12-10T12:55:51.883523Z",
+  "generated_at": "2026-12-10T14:18:35.268285Z",
   "market_bias": {
-    "mean_spread_delta": -0.99,
-    "mean_total_delta": 0.54,
+    "mean_spread_delta": -2.7,
+    "mean_total_delta": 0.47,
     "n_spread_lines": 7,
     "n_total_lines": 7
   },
-  "n_cards": 0,
+  "n_cards": 1,
   "n_games": 28,
   "odds_available": true,
-  "shadow_cards": [],
-  "total_units": 0
+  "shadow_cards": [
+    {
+      "bet_label": "Under 128.5",
+      "book": "draftkings",
+      "confidence": 6,
+      "edge": 0.0278,
+      "espn_event_id": "401923117",
+      "fair_american": -117,
+      "fair_prob": 0.5384,
+      "line": 128.5,
+      "market": "total",
+      "matchup": "Georgetown Hoyas @ St. John's Red Storm",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -110,
+      "reasoning": [
+        "Model total 127.8 vs market 128.5",
+        "Anchored fair total 127.0 vs line 128.5"
+      ],
+      "risk": "Shadow",
+      "side": "under",
+      "start": "2026-12-11T00:00Z",
+      "unit_size": 0.5
+    }
+  ],
+  "total_units": 1.0
 }

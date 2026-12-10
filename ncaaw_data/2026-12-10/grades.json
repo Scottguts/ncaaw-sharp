@@ -1,18 +1,72 @@
 {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T12:55:51.883523Z",
+  "generated_at": "2026-12-10T14:18:35.268285Z",
   "market_bias": {
     "n_spread_lines": 7,
     "n_total_lines": 7,
-    "mean_spread_delta": -0.99,
-    "mean_total_delta": 0.54
+    "mean_spread_delta": -2.7,
+    "mean_total_delta": 0.47
   },
   "odds_available": true,
   "n_games": 28,
-  "n_cards": 0,
-  "total_units": 0,
-  "cards": [],
-  "shadow_cards": [],
+  "n_cards": 1,
+  "total_units": 1.0,
+  "cards": [
+    {
+      "bet_label": "Southern Jaguars +39.5",
+      "market": "spread",
+      "side": "away",
+      "book": "draftkings",
+      "price_american": -110,
+      "line": 39.5,
+      "fair_prob": 0.5465,
+      "fair_american": -121,
+      "edge": 0.0433,
+      "confidence": 7,
+      "unit_size": 1.0,
+      "risk": "Standard",
+      "reasoning": [
+        "Model margin +35.7 vs market +39.5 (home)",
+        "Anchored fair margin +38.0 vs line +39.5 (away)"
+      ],
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "espn_event_id": "401927839",
+      "matchup": "Southern Jaguars @ Washington Huskies",
+      "start": "2026-12-11T03:00Z"
+    }
+  ],
+  "shadow_cards": [
+    {
+      "bet_label": "Under 128.5",
+      "market": "total",
+      "side": "under",
+      "book": "draftkings",
+      "price_american": -110,
+      "line": 128.5,
+      "fair_prob": 0.5384,
+      "fair_american": -117,
+      "edge": 0.0278,
+      "confidence": 6,
+      "unit_size": 0.5,
+      "risk": "Shadow",
+      "reasoning": [
+        "Model total 127.8 vs market 128.5",
+        "Anchored fair total 127.0 vs line 128.5"
+      ],
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "espn_event_id": "401923117",
+      "matchup": "Georgetown Hoyas @ St. John's Red Storm",
+      "start": "2026-12-11T00:00Z"
+    }
+  ],
   "games": [
     {
       "espn_event_id": "401923120",
@@ -25,7 +79,7 @@
       "cards": [],
       "shadow": [],
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no market spread quoted by target/sharp books"
       ],
       "model": {
         "away_score": 61.8,
@@ -42,6 +96,17 @@
         "p3_away": 30.500000000000004,
         "p2_home": 44.766666666666666,
         "p2_away": 43.72500000000001
+      },
+      "market": {
+        "spread_home": null,
+        "total": null,
+        "spread_src": null,
+        "total_src": null,
+        "pinnacle_fair_home_ml": null
+      },
+      "sigma": {
+        "spread": 11.15,
+        "total": 14.95
       }
     },
     {
@@ -55,7 +120,7 @@
       "cards": [],
       "shadow": [],
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no market spread quoted by target/sharp books"
       ],
       "model": {
         "away_score": 56.8,
@@ -72,6 +137,17 @@
         "p3_away": 26.276923076923076,
         "p2_home": 47.42307692307693,
         "p2_away": 38.323076923076925
+      },
+      "market": {
+        "spread_home": null,
+        "total": null,
+        "spread_src": null,
+        "total_src": null,
+        "pinnacle_fair_home_ml": null
+      },
+      "sigma": {
+        "spread": 11.68,
+        "total": 15.91
       }
     },
     {
@@ -85,7 +161,7 @@
       "cards": [],
       "shadow": [],
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no market spread quoted by target/sharp books"
       ],
       "model": {
         "away_score": 56.4,
@@ -102,6 +178,17 @@
         "p3_away": 30.54285714285714,
         "p2_home": 47.95,
         "p2_away": 52.47142857142857
+      },
+      "market": {
+        "spread_home": null,
+        "total": null,
+        "spread_src": null,
+        "total_src": null,
+        "pinnacle_fair_home_ml": null
+      },
+      "sigma": {
+        "spread": 11.21,
+        "total": 14.9
       }
     },
     {
@@ -147,9 +234,9 @@
       "anchored": {
         "margin_home": 7.6,
         "spread_shift": 0.1,
-        "total": 124.25,
-        "total_shift": -1.25,
-        "season_bias_applied": -0.95
+        "total": 124.3,
+        "total_shift": -1.2,
+        "season_bias_applied": -0.9
       }
     },
     {
@@ -353,7 +440,34 @@
       "neutral_site": false,
       "status": "graded",
       "cards": [],
-      "shadow": [],
+      "shadow": [
+        {
+          "bet_label": "Under 128.5",
+          "market": "total",
+          "side": "under",
+          "book": "draftkings",
+          "price_american": -110,
+          "line": 128.5,
+          "fair_prob": 0.5384,
+          "fair_american": -117,
+          "edge": 0.0278,
+          "confidence": 6,
+          "unit_size": 0.5,
+          "risk": "Shadow",
+          "reasoning": [
+            "Model total 127.8 vs market 128.5",
+            "Anchored fair total 127.0 vs line 128.5"
+          ],
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "espn_event_id": "401923117",
+          "matchup": "Georgetown Hoyas @ St. John's Red Storm",
+          "start": "2026-12-11T00:00Z"
+        }
+      ],
       "pass_reasons": [
         "no edge cleared the gates"
       ],
@@ -374,7 +488,7 @@
         "p2_away": 50.260000000000005
       },
       "market": {
-        "spread_home": -9.5,
+        "spread_home": -10.5,
         "total": 128.5,
         "spread_src": "consensus",
         "total_src": "consensus",
@@ -382,14 +496,14 @@
       },
       "sigma": {
         "spread": 11.06,
-        "total": 15.56
+        "total": 15.57
       },
       "anchored": {
         "margin_home": 9.9,
-        "spread_shift": 0.4,
+        "spread_shift": -0.6,
         "total": 127.0,
         "total_shift": -1.5,
-        "season_bias_applied": -0.95
+        "season_bias_applied": -0.9
       }
     },
     {
@@ -482,7 +596,7 @@
         "p2_away": 44.733333333333334
       },
       "market": {
-        "spread_home": -25.5,
+        "spread_home": -28.5,
         "total": 121.5,
         "spread_src": "consensus",
         "total_src": "consensus",
@@ -493,11 +607,11 @@
         "total": 15.28
       },
       "anchored": {
-        "margin_home": 27.0,
-        "spread_shift": 1.5,
-        "total": 122.05,
-        "total_shift": 0.55,
-        "season_bias_applied": -0.95
+        "margin_home": 27.8,
+        "spread_shift": -0.7,
+        "total": 122.1,
+        "total_shift": 0.6,
+        "season_bias_applied": -0.9
       }
     },
     {
@@ -620,8 +734,8 @@
         "p2_away": 45.28461538461538
       },
       "market": {
-        "spread_home": -46.5,
-        "total": 146.5,
+        "spread_home": -48.5,
+        "total": 147.0,
         "spread_src": "consensus",
         "total_src": "consensus",
         "pinnacle_fair_home_ml": null
@@ -631,11 +745,11 @@
         "total": 16.57
       },
       "anchored": {
-        "margin_home": 45.0,
+        "margin_home": 47.0,
         "spread_shift": -1.5,
-        "total": 145.55,
-        "total_shift": -0.95,
-        "season_bias_applied": -0.95
+        "total": 145.6,
+        "total_shift": -1.4,
+        "season_bias_applied": -0.9
       }
     },
     {
@@ -681,9 +795,9 @@
       "anchored": {
         "margin_home": 19.0,
         "spread_shift": -1.5,
-        "total": 147.65,
-        "total_shift": 0.15,
-        "season_bias_applied": -0.95
+        "total": 147.7,
+        "total_shift": 0.2,
+        "season_bias_applied": -0.9
       }
     },
     {
@@ -787,9 +901,9 @@
       "anchored": {
         "margin_home": -7.0,
         "spread_shift": -1.5,
-        "total": 136.35,
-        "total_shift": 0.85,
-        "season_bias_applied": -0.95
+        "total": 136.4,
+        "total_shift": 0.9,
+        "season_bias_applied": -0.9
       }
     },
     {
@@ -844,11 +958,36 @@
       "start": "2026-12-11T03:00Z",
       "neutral_site": false,
       "status": "graded",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "no edge cleared the gates"
+      "cards": [
+        {
+          "bet_label": "Southern Jaguars +39.5",
+          "market": "spread",
+          "side": "away",
+          "book": "draftkings",
+          "price_american": -110,
+          "line": 39.5,
+          "fair_prob": 0.5465,
+          "fair_american": -121,
+          "edge": 0.0433,
+          "confidence": 7,
+          "unit_size": 1.0,
+          "risk": "Standard",
+          "reasoning": [
+            "Model margin +35.7 vs market +39.5 (home)",
+            "Anchored fair margin +38.0 vs line +39.5 (away)"
+          ],
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "espn_event_id": "401927839",
+          "matchup": "Southern Jaguars @ Washington Huskies",
+          "start": "2026-12-11T03:00Z"
+        }
       ],
+      "shadow": [],
+      "pass_reasons": [],
       "model": {
         "away_score": 43.1,
         "home_score": 78.8,
@@ -866,7 +1005,7 @@
         "p2_away": 36.77142857142857
       },
       "market": {
-        "spread_home": -33.5,
+        "spread_home": -39.5,
         "total": 121.5,
         "spread_src": "consensus",
         "total_src": "consensus",
@@ -877,11 +1016,11 @@
         "total": 15.21
       },
       "anchored": {
-        "margin_home": 35.0,
-        "spread_shift": 1.5,
-        "total": 120.95,
-        "total_shift": -0.55,
-        "season_bias_applied": -0.95
+        "margin_home": 38.0,
+        "spread_shift": -1.5,
+        "total": 121.0,
+        "total_shift": -0.5,
+        "season_bias_applied": -0.9
       }
     }
   ]
