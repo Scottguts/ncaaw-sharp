@@ -1,41 +1,58 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-10T01:24:47.687349Z",
+  "generated_at": "2026-12-10T06:10:58.328726Z",
   "calibration": [
     {
-      "p": 0.553,
+      "p": 0.447,
+      "hit": false
+    },
+    {
+      "p": 0.552,
       "hit": true
     },
     {
-      "p": 0.452,
-      "hit": false
-    },
-    {
-      "p": 0.446,
-      "hit": false
-    },
-    {
-      "p": 0.554,
-      "hit": false
-    },
-    {
-      "p": 0.449,
+      "p": 0.548,
       "hit": true
+    },
+    {
+      "p": 0.454,
+      "hit": true
+    },
+    {
+      "p": 0.447,
+      "hit": false
     }
   ],
   "summary": {
-    "n": 16,
-    "spread_mae": 9.16,
-    "total_mae": 13.02,
-    "su_pct": 93.8,
+    "n": 33,
+    "spread_mae": 10.71,
+    "total_mae": 11.68,
+    "su_pct": 78.8,
     "fired": {
-      "w": 1,
-      "l": 2,
+      "w": 2,
+      "l": 3,
       "p": 0,
-      "units": -1.64
+      "units": -1.68
     }
   },
   "games": [
+    {
+      "matchup": "Louisville Cardinals @ Kentucky Wildcats",
+      "away_short": "Louisville",
+      "home_short": "Kentucky",
+      "model_away": 70.4,
+      "model_home": 72.8,
+      "act_away": 65,
+      "act_home": 66,
+      "model_margin_home": 2.4,
+      "act_margin_home": 1,
+      "model_total": 143.2,
+      "act_total": 131,
+      "spread_err": 1.4,
+      "total_err": 12.2,
+      "side_right": true,
+      "had_card": true
+    },
     {
       "matchup": "Vanderbilt Commodores @ Davidson Wildcats",
       "away_short": "Vanderbilt",
@@ -101,6 +118,57 @@
       "act_total": 141,
       "spread_err": -2.1,
       "total_err": -14.1,
+      "side_right": true,
+      "had_card": false
+    },
+    {
+      "matchup": "Utah State Aggies @ Utah Valley Wolverines",
+      "away_short": "Utah State",
+      "home_short": "Utah Valley",
+      "model_away": 57.5,
+      "model_home": 65.3,
+      "act_away": 53,
+      "act_home": 63,
+      "model_margin_home": 7.8,
+      "act_margin_home": 10,
+      "model_total": 122.8,
+      "act_total": 116,
+      "spread_err": -2.2,
+      "total_err": 6.8,
+      "side_right": true,
+      "had_card": false
+    },
+    {
+      "matchup": "Pepperdine Waves @ California Baptist Lancers",
+      "away_short": "Pepperdine",
+      "home_short": "California Baptist",
+      "model_away": 63.8,
+      "model_home": 70.5,
+      "act_away": 66,
+      "act_home": 75,
+      "model_margin_home": 6.7,
+      "act_margin_home": 9,
+      "model_total": 134.3,
+      "act_total": 141,
+      "spread_err": -2.3,
+      "total_err": -6.7,
+      "side_right": true,
+      "had_card": false
+    },
+    {
+      "matchup": "Iowa State Cyclones @ Iowa Hawkeyes",
+      "away_short": "Iowa State",
+      "home_short": "Iowa",
+      "model_away": 61.5,
+      "model_home": 78.5,
+      "act_away": 51,
+      "act_home": 65,
+      "model_margin_home": 17.0,
+      "act_margin_home": 14,
+      "model_total": 140.1,
+      "act_total": 116,
+      "spread_err": 3.0,
+      "total_err": 24.1,
       "side_right": true,
       "had_card": false
     },
@@ -190,6 +258,23 @@
       "had_card": false
     },
     {
+      "matchup": "NJIT Highlanders @ Fairleigh Dickinson Knights",
+      "away_short": "NJIT",
+      "home_short": "Fairleigh Dickinson",
+      "model_away": 53.8,
+      "model_home": 58.6,
+      "act_away": 48,
+      "act_home": 46,
+      "model_margin_home": 4.7,
+      "act_margin_home": -2,
+      "model_total": 112.4,
+      "act_total": 94,
+      "spread_err": 6.7,
+      "total_err": 18.4,
+      "side_right": false,
+      "had_card": false
+    },
+    {
       "matchup": "Brown Bears @ New Hampshire Wildcats",
       "away_short": "Brown",
       "home_short": "New Hampshire",
@@ -203,6 +288,23 @@
       "act_total": 132,
       "spread_err": -6.9,
       "total_err": -6.5,
+      "side_right": true,
+      "had_card": false
+    },
+    {
+      "matchup": "Jacksonville Dolphins @ NC State Wolfpack",
+      "away_short": "Jacksonville",
+      "home_short": "NC State",
+      "model_away": 59.9,
+      "model_home": 86.9,
+      "act_away": 50,
+      "act_home": 86,
+      "model_margin_home": 27.0,
+      "act_margin_home": 36,
+      "model_total": 146.7,
+      "act_total": 136,
+      "spread_err": -9.0,
+      "total_err": 10.7,
       "side_right": true,
       "had_card": false
     },
@@ -221,6 +323,91 @@
       "spread_err": -9.9,
       "total_err": 5.1,
       "side_right": true,
+      "had_card": false
+    },
+    {
+      "matchup": "UConn Huskies @ Notre Dame Fighting Irish",
+      "away_short": "UConn",
+      "home_short": "Notre Dame",
+      "model_away": 78.7,
+      "model_home": 72.7,
+      "act_away": 70,
+      "act_home": 74,
+      "model_margin_home": -6.0,
+      "act_margin_home": 4,
+      "model_total": 151.4,
+      "act_total": 144,
+      "spread_err": -10.0,
+      "total_err": 7.4,
+      "side_right": false,
+      "had_card": true
+    },
+    {
+      "matchup": "Northern Kentucky Norse @ Indiana Hoosiers",
+      "away_short": "Northern Kentucky",
+      "home_short": "Indiana",
+      "model_away": 47.2,
+      "model_home": 81.9,
+      "act_away": 29,
+      "act_home": 74,
+      "model_margin_home": 34.7,
+      "act_margin_home": 45,
+      "model_total": 129.1,
+      "act_total": 103,
+      "spread_err": -10.3,
+      "total_err": 26.1,
+      "side_right": true,
+      "had_card": false
+    },
+    {
+      "matchup": "Coppin State Eagles @ Long Island University Sharks",
+      "away_short": "Coppin State",
+      "home_short": "Long Island University",
+      "model_away": 59.0,
+      "model_home": 68.1,
+      "act_away": 63,
+      "act_home": 61,
+      "model_margin_home": 9.1,
+      "act_margin_home": -2,
+      "model_total": 127.1,
+      "act_total": 124,
+      "spread_err": 11.1,
+      "total_err": 3.1,
+      "side_right": false,
+      "had_card": false
+    },
+    {
+      "matchup": "Northern Iowa Panthers @ Minnesota Golden Gophers",
+      "away_short": "Northern Iowa",
+      "home_short": "Minnesota",
+      "model_away": 53.8,
+      "model_home": 80.1,
+      "act_away": 46,
+      "act_home": 84,
+      "model_margin_home": 26.3,
+      "act_margin_home": 38,
+      "model_total": 133.8,
+      "act_total": 130,
+      "spread_err": -11.7,
+      "total_err": 3.8,
+      "side_right": true,
+      "had_card": false
+    },
+    {
+      "matchup": "Nevada Wolf Pack @ Denver Pioneers",
+      "away_short": "Nevada",
+      "home_short": "Denver",
+      "model_away": 62.4,
+      "model_home": 60.4,
+      "act_away": 52,
+      "act_home": 64,
+      "model_margin_home": -2.0,
+      "act_margin_home": 12,
+      "model_total": 122.9,
+      "act_total": 116,
+      "spread_err": -14.0,
+      "total_err": 6.9,
+      "side_right": false,
       "had_card": false
     },
     {
@@ -258,6 +445,40 @@
       "had_card": false
     },
     {
+      "matchup": "South Carolina State Lady Bulldogs @ Colorado State Rams",
+      "away_short": "South Carolina State",
+      "home_short": "Colorado State",
+      "model_away": 47.9,
+      "model_home": 77.5,
+      "act_away": 60,
+      "act_home": 74,
+      "model_margin_home": 29.6,
+      "act_margin_home": 14,
+      "model_total": 125.5,
+      "act_total": 134,
+      "spread_err": 15.6,
+      "total_err": -8.5,
+      "side_right": true,
+      "had_card": false
+    },
+    {
+      "matchup": "Idaho Vandals @ Long Beach State Beach",
+      "away_short": "Idaho",
+      "home_short": "Long Beach State",
+      "model_away": 75.1,
+      "model_home": 57.9,
+      "act_away": 80,
+      "act_home": 46,
+      "model_margin_home": -17.2,
+      "act_margin_home": -34,
+      "model_total": 133.0,
+      "act_total": 126,
+      "spread_err": 16.8,
+      "total_err": 7.0,
+      "side_right": true,
+      "had_card": false
+    },
+    {
       "matchup": "San Diego State Aztecs @ Saint Mary's Gaels",
       "away_short": "San Diego State",
       "home_short": "Saint Mary's",
@@ -271,6 +492,57 @@
       "act_total": 146,
       "spread_err": 17.7,
       "total_err": -23.1,
+      "side_right": true,
+      "had_card": false
+    },
+    {
+      "matchup": "Austin Peay Governors @ Bellarmine Knights",
+      "away_short": "Austin Peay",
+      "home_short": "Bellarmine",
+      "model_away": 65.1,
+      "model_home": 50.3,
+      "act_away": 68,
+      "act_home": 34,
+      "model_margin_home": -14.7,
+      "act_margin_home": -34,
+      "model_total": 115.4,
+      "act_total": 102,
+      "spread_err": 19.3,
+      "total_err": 13.4,
+      "side_right": true,
+      "had_card": false
+    },
+    {
+      "matchup": "SMU Mustangs @ Tulsa Golden Hurricane",
+      "away_short": "SMU",
+      "home_short": "Tulsa",
+      "model_away": 65.4,
+      "model_home": 64.5,
+      "act_away": 55,
+      "act_home": 74,
+      "model_margin_home": -0.9,
+      "act_margin_home": 19,
+      "model_total": 129.8,
+      "act_total": 129,
+      "spread_err": -19.9,
+      "total_err": 0.8,
+      "side_right": false,
+      "had_card": false
+    },
+    {
+      "matchup": "SIU Edwardsville Cougars @ Oklahoma Sooners",
+      "away_short": "SIU Edwardsville",
+      "home_short": "Oklahoma",
+      "model_away": 58.1,
+      "model_home": 91.0,
+      "act_away": 43,
+      "act_home": 99,
+      "model_margin_home": 32.9,
+      "act_margin_home": 56,
+      "model_total": 149.1,
+      "act_total": 142,
+      "spread_err": -23.1,
+      "total_err": 7.1,
       "side_right": true,
       "had_card": false
     },
@@ -289,7 +561,7 @@
       "spread_err": -25.9,
       "total_err": -13.4,
       "side_right": true,
-      "had_card": true
+      "had_card": false
     },
     {
       "matchup": "Milwaukee Panthers @ Michigan State Spartans",
@@ -306,6 +578,23 @@
       "spread_err": -28.5,
       "total_err": 21.5,
       "side_right": true,
+      "had_card": false
+    },
+    {
+      "matchup": "Indiana State Sycamores @ Eastern Illinois Panthers",
+      "away_short": "Indiana State",
+      "home_short": "Eastern Illinois",
+      "model_away": 72.3,
+      "model_home": 67.9,
+      "act_away": 50,
+      "act_home": 76,
+      "model_margin_home": -4.5,
+      "act_margin_home": 26,
+      "model_total": 140.2,
+      "act_total": 126,
+      "spread_err": -30.5,
+      "total_err": 14.2,
+      "side_right": false,
       "had_card": false
     }
   ]
