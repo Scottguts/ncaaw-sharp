@@ -1,8 +1,8 @@
 # NCAAW Sharp — Record
 
-_Updated 2026-12-11T07:59:15Z_
+_Updated 2026-12-11T14:54:24Z_
 
-**62-52-0** · **+2.36u** on 107u risked (+2.2% ROI) · 0 pending
+**62-52-0** · **+2.36u** on 107u risked (+2.2% ROI) · 1 pending
 
 CLV: avg +0.23pp · beat close 6/26 (23%)
 
