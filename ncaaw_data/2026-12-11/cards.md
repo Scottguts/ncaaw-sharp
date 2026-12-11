@@ -1,6 +1,14 @@
 # NCAAW Betting Card — 2026-12-11
 
-**1 play(s) · 1u total**
+**2 play(s) · 1.5u total**
+
+## Over 135.5 (-106 ballybet)
+
+- **Game:** Houston Cougars @ Rice Owls
+- **Market:** total · **Fair:** 53.7% (-116) · **Edge:** 4.4%
+- **Confidence:** 6/10 · **Size:** 0.5u (Lean)
+- **Why:** Model total 139.6 vs market 135.5; Anchored fair total 137.0 vs line 135.5
+- **Pass if:** Key player ruled out after card is posted; Line moves through our fair value before tip; Confirmed lineup/coaching news that invalidates the Torvik profile
 
 ## Maryland Terrapins +9.5 (-113 ballybet)
 
@@ -14,7 +22,7 @@
 
 ### Full slate
 
-- **Houston Cougars @ Rice Owls** — model 71-69 (margin -2.0 home, total 139.6) · market: no line · PASS: no market line (nothing to anchor against)
+- **Houston Cougars @ Rice Owls** — model 71-69 (margin -2.0 home, total 139.6) · market: home -2.5 (consensus) · total 135.5 (consensus)
 - **South Carolina State Lady Bulldogs @ Mississippi Valley State Devilettes** — model 76-70 (margin -5.9 home, total 145.3) · market: no line · PASS: no market line (nothing to anchor against)
 - **Jackson State Lady Tigers @ Northwestern State Lady Demons** — model 58-60 (margin +2.3 home, total 117.9) · market: no line · PASS: no market line (nothing to anchor against)
 - **Framingham State Rams @ Stonehill Skyhawks** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
@@ -29,4 +37,4 @@
 - **Southern Miss Lady Eagles @ Fresno State Bulldogs** — model 64-71 (margin +6.7 home, total 134.4) · market: no line · PASS: no market line (nothing to anchor against)
 - **Cal State Bakersfield Roadrunners @ UCLA Bruins** — model 38-81 (margin +42.6 home, total 119.4) · market: no line · PASS: no market line (nothing to anchor against)
 
-_Generated 2026-12-11T14:54:23Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
+_Generated 2026-12-11T16:22:21Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_

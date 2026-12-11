@@ -1,6 +1,32 @@
 {
   "cards": [
     {
+      "bet_label": "Over 135.5",
+      "book": "ballybet",
+      "confidence": 6,
+      "edge": 0.0436,
+      "espn_event_id": "401913839",
+      "fair_american": -116,
+      "fair_prob": 0.537,
+      "line": 135.5,
+      "market": "total",
+      "matchup": "Houston Cougars @ Rice Owls",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -106,
+      "reasoning": [
+        "Model total 139.6 vs market 135.5",
+        "Anchored fair total 137.0 vs line 135.5"
+      ],
+      "risk": "Lean",
+      "side": "over",
+      "start": "2026-12-11T17:15Z",
+      "unit_size": 0.5
+    },
+    {
       "bet_label": "Maryland Terrapins +9.5",
       "book": "ballybet",
       "confidence": 7,
@@ -30,10 +56,51 @@
   "date": "2026-12-11",
   "games": [
     {
+      "anchored": {
+        "margin_home": 1.0,
+        "season_bias_applied": -2.15,
+        "spread_shift": -1.5,
+        "total": 137.0,
+        "total_shift": 1.5
+      },
       "away_short": "Houston",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "Over 135.5",
+          "book": "ballybet",
+          "confidence": 6,
+          "edge": 0.0436,
+          "espn_event_id": "401913839",
+          "fair_american": -116,
+          "fair_prob": 0.537,
+          "line": 135.5,
+          "market": "total",
+          "matchup": "Houston Cougars @ Rice Owls",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -106,
+          "reasoning": [
+            "Model total 139.6 vs market 135.5",
+            "Anchored fair total 137.0 vs line 135.5"
+          ],
+          "risk": "Lean",
+          "side": "over",
+          "start": "2026-12-11T17:15Z",
+          "unit_size": 0.5
+        }
+      ],
       "espn_event_id": "401913839",
       "home_short": "Rice",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -2.5,
+        "spread_src": "consensus",
+        "total": 135.5,
+        "total_src": "consensus"
+      },
       "matchup": "Houston Cougars @ Rice Owls",
       "model": {
         "away_score": 70.8,
@@ -52,10 +119,12 @@
         "total": 139.6
       },
       "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
+      "pass_reasons": [],
       "shadow": [],
+      "sigma": {
+        "spread": 11.21,
+        "total": 16.15
+      },
       "start": "2026-12-11T17:15Z",
       "status": "graded"
     },
@@ -461,16 +530,16 @@
       "status": "graded"
     }
   ],
-  "generated_at": "2026-12-11T14:54:23.153645Z",
+  "generated_at": "2026-12-11T16:22:21.798154Z",
   "market_bias": {
-    "mean_spread_delta": 2.3,
-    "mean_total_delta": 2.2,
-    "n_spread_lines": 1,
-    "n_total_lines": 1
+    "mean_spread_delta": -1.1,
+    "mean_total_delta": 3.15,
+    "n_spread_lines": 2,
+    "n_total_lines": 2
   },
-  "n_cards": 1,
+  "n_cards": 2,
   "n_games": 14,
   "odds_available": true,
   "shadow_cards": [],
-  "total_units": 1.0
+  "total_units": 1.5
 }
