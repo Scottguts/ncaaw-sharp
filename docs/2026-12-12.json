@@ -1,39 +1,132 @@
 {
   "cards": [
     {
-      "bet_label": "Oklahoma State Cowgirls +2.5",
-      "book": "ballybet",
-      "confidence": 6,
-      "edge": 0.0472,
-      "espn_event_id": "401907096",
+      "bet_label": "Tennessee Lady Volunteers +22.5",
+      "book": "draftkings",
+      "confidence": 10,
+      "edge": 0.0568,
+      "espn_event_id": "401911745",
       "fair_american": -124,
-      "fair_prob": 0.5532,
-      "line": 2.5,
+      "fair_prob": 0.5536,
+      "line": 22.5,
       "market": "spread",
-      "matchup": "Oklahoma State Cowgirls @ Oklahoma Sooners",
+      "matchup": "Tennessee Lady Volunteers @ UConn Huskies",
       "pass_triggers": [
         "Key player ruled out after card is posted",
         "Line moves through our fair value before tip",
         "Confirmed lineup/coaching news that invalidates the Torvik profile"
       ],
-      "price_american": -112,
+      "price_american": -110,
       "reasoning": [
-        "Model margin +0.7 vs market +2.5 (home)",
-        "Anchored fair margin +1.0 vs line +2.5 (away)"
+        "Model margin +13.6 vs market +22.5 (home)",
+        "Anchored fair margin +21.0 vs line +22.5 (away)"
       ],
-      "risk": "Lean",
+      "risk": "Strong",
+      "side": "away",
+      "start": "2026-12-12T19:30Z",
+      "unit_size": 1.5
+    },
+    {
+      "bet_label": "Villanova Wildcats +6.5",
+      "book": "draftkings",
+      "confidence": 9,
+      "edge": 0.0562,
+      "espn_event_id": "401907171",
+      "fair_american": -124,
+      "fair_prob": 0.5532,
+      "line": 6.5,
+      "market": "spread",
+      "matchup": "West Virginia Mountaineers @ Villanova Wildcats",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -110,
+      "reasoning": [
+        "Model margin -2.1 vs market -6.5 (home)",
+        "Anchored fair margin -5.0 vs line +6.5 (home)"
+      ],
+      "risk": "Strong",
+      "side": "home",
+      "start": "2026-12-12T23:05Z",
+      "unit_size": 1.5
+    },
+    {
+      "bet_label": "Wofford Terriers +59.5",
+      "book": "ballybet",
+      "confidence": 9,
+      "edge": 0.0479,
+      "espn_event_id": "401918853",
+      "fair_american": -121,
+      "fair_prob": 0.5465,
+      "line": 59.5,
+      "market": "spread",
+      "matchup": "Wofford Terriers @ South Carolina Gamecocks",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -109,
+      "reasoning": [
+        "Model margin +53.9 vs market +59.5 (home)",
+        "Anchored fair margin +58.0 vs line +59.5 (away)"
+      ],
+      "risk": "Standard",
       "side": "away",
       "start": "2026-12-12T17:00Z",
-      "unit_size": 0.5
+      "unit_size": 1.0
     }
   ],
   "date": "2026-12-12",
   "games": [
     {
+      "anchored": {
+        "margin_home": 58.0,
+        "season_bias_applied": -1.85,
+        "spread_shift": -1.5,
+        "total": 145.0,
+        "total_shift": -1.5
+      },
       "away_short": "Wofford",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "Wofford Terriers +59.5",
+          "book": "ballybet",
+          "confidence": 9,
+          "edge": 0.0479,
+          "espn_event_id": "401918853",
+          "fair_american": -121,
+          "fair_prob": 0.5465,
+          "line": 59.5,
+          "market": "spread",
+          "matchup": "Wofford Terriers @ South Carolina Gamecocks",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -109,
+          "reasoning": [
+            "Model margin +53.9 vs market +59.5 (home)",
+            "Anchored fair margin +58.0 vs line +59.5 (away)"
+          ],
+          "risk": "Standard",
+          "side": "away",
+          "start": "2026-12-12T17:00Z",
+          "unit_size": 1.0
+        }
+      ],
       "espn_event_id": "401918853",
       "home_short": "South Carolina",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -59.5,
+        "spread_src": "consensus",
+        "total": 146.5,
+        "total_src": "consensus"
+      },
       "matchup": "Wofford Terriers @ South Carolina Gamecocks",
       "model": {
         "away_score": 45.6,
@@ -52,10 +145,39 @@
         "total": 145.2
       },
       "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
+      "pass_reasons": [],
+      "shadow": [
+        {
+          "bet_label": "Under 146.5",
+          "book": "draftkings",
+          "confidence": 6,
+          "edge": 0.0239,
+          "espn_event_id": "401918853",
+          "fair_american": -116,
+          "fair_prob": 0.5363,
+          "line": 146.5,
+          "market": "total",
+          "matchup": "Wofford Terriers @ South Carolina Gamecocks",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -110,
+          "reasoning": [
+            "Model total 145.2 vs market 146.5",
+            "Anchored fair total 145.0 vs line 146.5"
+          ],
+          "risk": "Shadow",
+          "side": "under",
+          "start": "2026-12-12T17:00Z",
+          "unit_size": 0.5
+        }
       ],
-      "shadow": [],
+      "sigma": {
+        "spread": 12.84,
+        "total": 16.46
+      },
       "start": "2026-12-12T17:00Z",
       "status": "graded"
     },
@@ -68,60 +190,7 @@
         "total_shift": -1.5
       },
       "away_short": "Oklahoma State",
-      "cards": [
-        {
-          "bet_label": "Oklahoma State Cowgirls ML",
-          "book": "espnbet",
-          "confidence": 6,
-          "edge": 0.045,
-          "espn_event_id": "401907096",
-          "fair_american": 115,
-          "fair_prob": 0.4645,
-          "line": null,
-          "market": "moneyline",
-          "matchup": "Oklahoma State Cowgirls @ Oklahoma Sooners",
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "price_american": 125,
-          "reasoning": [
-            "Model margin +0.7 vs market +2.5 (home)",
-            "Anchored fair margin +1.0, sigma 11.2"
-          ],
-          "risk": "Shadow(cap-cut)",
-          "side": "away",
-          "start": "2026-12-12T17:00Z",
-          "unit_size": 0.5
-        },
-        {
-          "bet_label": "Oklahoma State Cowgirls +2.5",
-          "book": "ballybet",
-          "confidence": 6,
-          "edge": 0.0472,
-          "espn_event_id": "401907096",
-          "fair_american": -124,
-          "fair_prob": 0.5532,
-          "line": 2.5,
-          "market": "spread",
-          "matchup": "Oklahoma State Cowgirls @ Oklahoma Sooners",
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "price_american": -112,
-          "reasoning": [
-            "Model margin +0.7 vs market +2.5 (home)",
-            "Anchored fair margin +1.0 vs line +2.5 (away)"
-          ],
-          "risk": "Lean",
-          "side": "away",
-          "start": "2026-12-12T17:00Z",
-          "unit_size": 0.5
-        }
-      ],
+      "cards": [],
       "espn_event_id": "401907096",
       "home_short": "Oklahoma",
       "market": {
@@ -149,7 +218,9 @@
         "total": 158.3
       },
       "neutral_site": true,
-      "pass_reasons": [],
+      "pass_reasons": [
+        "no edge cleared the gates"
+      ],
       "shadow": [],
       "sigma": {
         "spread": 11.21,
@@ -159,10 +230,24 @@
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": 19.0,
+        "season_bias_applied": -1.85,
+        "spread_shift": -1.5,
+        "total": 129.25,
+        "total_shift": -0.25
+      },
       "away_short": "Texas A&M",
       "cards": [],
       "espn_event_id": "401921438",
       "home_short": "Nebraska",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -20.5,
+        "spread_src": "consensus",
+        "total": 129.5,
+        "total_src": "consensus"
+      },
       "matchup": "Texas A&M Aggies @ Nebraska Cornhuskers",
       "model": {
         "away_score": 57.7,
@@ -182,9 +267,13 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "shadow": [],
+      "sigma": {
+        "spread": 11.32,
+        "total": 15.71
+      },
       "start": "2026-12-12T17:00Z",
       "status": "graded"
     },
@@ -219,10 +308,24 @@
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": 54.0,
+        "season_bias_applied": -1.85,
+        "spread_shift": -1.5,
+        "total": 138.0,
+        "total_shift": -1.5
+      },
       "away_short": "South Carolina State",
       "cards": [],
       "espn_event_id": "401924636",
       "home_short": "Ole Miss",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -55.5,
+        "spread_src": "consensus",
+        "total": 139.5,
+        "total_src": "consensus"
+      },
       "matchup": "South Carolina State Lady Bulldogs @ Ole Miss Rebels",
       "model": {
         "away_score": 46.8,
@@ -242,9 +345,13 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "shadow": [],
+      "sigma": {
+        "spread": 12.84,
+        "total": 15.82
+      },
       "start": "2026-12-12T18:00Z",
       "status": "graded"
     },
@@ -800,21 +907,48 @@
     },
     {
       "anchored": {
-        "margin_home": 20.0,
+        "margin_home": 21.0,
         "season_bias_applied": -1.85,
         "spread_shift": -1.5,
         "total": 161.15,
-        "total_shift": 0.65
+        "total_shift": 1.15
       },
       "away_short": "Tennessee",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "Tennessee Lady Volunteers +22.5",
+          "book": "draftkings",
+          "confidence": 10,
+          "edge": 0.0568,
+          "espn_event_id": "401911745",
+          "fair_american": -124,
+          "fair_prob": 0.5536,
+          "line": 22.5,
+          "market": "spread",
+          "matchup": "Tennessee Lady Volunteers @ UConn Huskies",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -110,
+          "reasoning": [
+            "Model margin +13.6 vs market +22.5 (home)",
+            "Anchored fair margin +21.0 vs line +22.5 (away)"
+          ],
+          "risk": "Strong",
+          "side": "away",
+          "start": "2026-12-12T19:30Z",
+          "unit_size": 1.5
+        }
+      ],
       "espn_event_id": "401911745",
       "home_short": "UConn",
       "market": {
         "pinnacle_fair_home_ml": null,
-        "spread_home": -21.5,
+        "spread_home": -22.5,
         "spread_src": "consensus",
-        "total": 160.5,
+        "total": 160.0,
         "total_src": "consensus"
       },
       "matchup": "Tennessee Lady Volunteers @ UConn Huskies",
@@ -835,9 +969,7 @@
         "total": 163.0
       },
       "neutral_site": false,
-      "pass_reasons": [
-        "no edge cleared the gates"
-      ],
+      "pass_reasons": [],
       "shadow": [],
       "sigma": {
         "spread": 11.14,
@@ -1367,10 +1499,51 @@
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": -5.0,
+        "season_bias_applied": -1.85,
+        "spread_shift": 1.5,
+        "total": 138.0,
+        "total_shift": 1.5
+      },
       "away_short": "West Virginia",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "Villanova Wildcats +6.5",
+          "book": "draftkings",
+          "confidence": 9,
+          "edge": 0.0562,
+          "espn_event_id": "401907171",
+          "fair_american": -124,
+          "fair_prob": 0.5532,
+          "line": 6.5,
+          "market": "spread",
+          "matchup": "West Virginia Mountaineers @ Villanova Wildcats",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -110,
+          "reasoning": [
+            "Model margin -2.1 vs market -6.5 (home)",
+            "Anchored fair margin -5.0 vs line +6.5 (home)"
+          ],
+          "risk": "Strong",
+          "side": "home",
+          "start": "2026-12-12T23:05Z",
+          "unit_size": 1.5
+        }
+      ],
       "espn_event_id": "401907171",
       "home_short": "Villanova",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": 6.5,
+        "spread_src": "consensus",
+        "total": 136.5,
+        "total_src": "consensus"
+      },
       "matchup": "West Virginia Mountaineers @ Villanova Wildcats",
       "model": {
         "away_score": 71.9,
@@ -1389,10 +1562,39 @@
         "total": 141.7
       },
       "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
+      "pass_reasons": [],
+      "shadow": [
+        {
+          "bet_label": "Over 136.5",
+          "book": "draftkings",
+          "confidence": 6,
+          "edge": 0.0246,
+          "espn_event_id": "401907171",
+          "fair_american": -116,
+          "fair_prob": 0.5367,
+          "line": 136.5,
+          "market": "total",
+          "matchup": "West Virginia Mountaineers @ Villanova Wildcats",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -110,
+          "reasoning": [
+            "Model total 141.7 vs market 136.5",
+            "Anchored fair total 138.0 vs line 136.5"
+          ],
+          "risk": "Shadow",
+          "side": "over",
+          "start": "2026-12-12T23:05Z",
+          "unit_size": 0.5
+        }
       ],
-      "shadow": [],
+      "sigma": {
+        "spread": 11.21,
+        "total": 16.28
+      },
       "start": "2026-12-12T23:05Z",
       "status": "graded"
     },
@@ -1457,43 +1659,69 @@
       "status": "graded"
     }
   ],
-  "generated_at": "2026-12-12T12:48:59.484640Z",
+  "generated_at": "2026-12-12T14:41:48.155480Z",
   "market_bias": {
-    "mean_spread_delta": -4.85,
-    "mean_total_delta": 0.65,
-    "n_spread_lines": 2,
-    "n_total_lines": 2
+    "mean_spread_delta": -5.5,
+    "mean_total_delta": 0.12,
+    "n_spread_lines": 6,
+    "n_total_lines": 6
   },
-  "n_cards": 1,
+  "n_cards": 3,
   "n_games": 50,
   "odds_available": true,
   "shadow_cards": [
     {
-      "bet_label": "Oklahoma State Cowgirls ML",
-      "book": "espnbet",
+      "bet_label": "Under 146.5",
+      "book": "draftkings",
       "confidence": 6,
-      "edge": 0.045,
-      "espn_event_id": "401907096",
-      "fair_american": 115,
-      "fair_prob": 0.4645,
-      "line": null,
-      "market": "moneyline",
-      "matchup": "Oklahoma State Cowgirls @ Oklahoma Sooners",
+      "edge": 0.0239,
+      "espn_event_id": "401918853",
+      "fair_american": -116,
+      "fair_prob": 0.5363,
+      "line": 146.5,
+      "market": "total",
+      "matchup": "Wofford Terriers @ South Carolina Gamecocks",
       "pass_triggers": [
         "Key player ruled out after card is posted",
         "Line moves through our fair value before tip",
         "Confirmed lineup/coaching news that invalidates the Torvik profile"
       ],
-      "price_american": 125,
+      "price_american": -110,
       "reasoning": [
-        "Model margin +0.7 vs market +2.5 (home)",
-        "Anchored fair margin +1.0, sigma 11.2"
+        "Model total 145.2 vs market 146.5",
+        "Anchored fair total 145.0 vs line 146.5"
       ],
-      "risk": "Shadow(cap-cut)",
-      "side": "away",
+      "risk": "Shadow",
+      "side": "under",
       "start": "2026-12-12T17:00Z",
+      "unit_size": 0.5
+    },
+    {
+      "bet_label": "Over 136.5",
+      "book": "draftkings",
+      "confidence": 6,
+      "edge": 0.0246,
+      "espn_event_id": "401907171",
+      "fair_american": -116,
+      "fair_prob": 0.5367,
+      "line": 136.5,
+      "market": "total",
+      "matchup": "West Virginia Mountaineers @ Villanova Wildcats",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -110,
+      "reasoning": [
+        "Model total 141.7 vs market 136.5",
+        "Anchored fair total 138.0 vs line 136.5"
+      ],
+      "risk": "Shadow",
+      "side": "over",
+      "start": "2026-12-12T23:05Z",
       "unit_size": 0.5
     }
   ],
-  "total_units": 0.5
+  "total_units": 4.0
 }
