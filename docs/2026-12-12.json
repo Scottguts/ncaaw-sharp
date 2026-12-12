@@ -84,7 +84,7 @@
     {
       "anchored": {
         "margin_home": 58.0,
-        "season_bias_applied": -1.85,
+        "season_bias_applied": -1.69,
         "spread_shift": -1.5,
         "total": 145.0,
         "total_shift": -1.5
@@ -151,7 +151,7 @@
           "bet_label": "Under 146.5",
           "book": "draftkings",
           "confidence": 6,
-          "edge": 0.0239,
+          "edge": 0.0238,
           "espn_event_id": "401918853",
           "fair_american": -116,
           "fair_prob": 0.5363,
@@ -184,7 +184,7 @@
     {
       "anchored": {
         "margin_home": 1.0,
-        "season_bias_applied": -1.85,
+        "season_bias_applied": -1.69,
         "spread_shift": -1.5,
         "total": 158.0,
         "total_shift": -1.5
@@ -231,11 +231,11 @@
     },
     {
       "anchored": {
-        "margin_home": 19.0,
-        "season_bias_applied": -1.85,
+        "margin_home": 18.0,
+        "season_bias_applied": -1.69,
         "spread_shift": -1.5,
-        "total": 129.25,
-        "total_shift": -0.25
+        "total": 129.41,
+        "total_shift": -0.09
       },
       "away_short": "Texas A&M",
       "cards": [],
@@ -243,7 +243,7 @@
       "home_short": "Nebraska",
       "market": {
         "pinnacle_fair_home_ml": null,
-        "spread_home": -20.5,
+        "spread_home": -19.5,
         "spread_src": "consensus",
         "total": 129.5,
         "total_src": "consensus"
@@ -272,7 +272,7 @@
       "shadow": [],
       "sigma": {
         "spread": 11.32,
-        "total": 15.71
+        "total": 15.72
       },
       "start": "2026-12-12T17:00Z",
       "status": "graded"
@@ -309,10 +309,10 @@
     },
     {
       "anchored": {
-        "margin_home": 54.0,
-        "season_bias_applied": -1.85,
+        "margin_home": 54.5,
+        "season_bias_applied": -1.69,
         "spread_shift": -1.5,
-        "total": 138.0,
+        "total": 137.0,
         "total_shift": -1.5
       },
       "away_short": "South Carolina State",
@@ -321,9 +321,9 @@
       "home_short": "Ole Miss",
       "market": {
         "pinnacle_fair_home_ml": null,
-        "spread_home": -55.5,
+        "spread_home": -56.0,
         "spread_src": "consensus",
-        "total": 139.5,
+        "total": 138.5,
         "total_src": "consensus"
       },
       "matchup": "South Carolina State Lady Bulldogs @ Ole Miss Rebels",
@@ -347,10 +347,37 @@
       "pass_reasons": [
         "no edge cleared the gates"
       ],
-      "shadow": [],
+      "shadow": [
+        {
+          "bet_label": "Under 138.5",
+          "book": "draftkings",
+          "confidence": 9,
+          "edge": 0.0266,
+          "espn_event_id": "401924636",
+          "fair_american": -116,
+          "fair_prob": 0.5378,
+          "line": 138.5,
+          "market": "total",
+          "matchup": "South Carolina State Lady Bulldogs @ Ole Miss Rebels",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -110,
+          "reasoning": [
+            "Model total 132.9 vs market 138.5",
+            "Anchored fair total 137.0 vs line 138.5"
+          ],
+          "risk": "Shadow",
+          "side": "under",
+          "start": "2026-12-12T18:00Z",
+          "unit_size": 0.5
+        }
+      ],
       "sigma": {
         "spread": 12.84,
-        "total": 15.82
+        "total": 15.83
       },
       "start": "2026-12-12T18:00Z",
       "status": "graded"
@@ -908,10 +935,10 @@
     {
       "anchored": {
         "margin_home": 21.0,
-        "season_bias_applied": -1.85,
+        "season_bias_applied": -1.69,
         "spread_shift": -1.5,
-        "total": 161.15,
-        "total_shift": 1.15
+        "total": 161.0,
+        "total_shift": 1.5
       },
       "away_short": "Tennessee",
       "cards": [
@@ -948,7 +975,7 @@
         "pinnacle_fair_home_ml": null,
         "spread_home": -22.5,
         "spread_src": "consensus",
-        "total": 160.0,
+        "total": 159.5,
         "total_src": "consensus"
       },
       "matchup": "Tennessee Lady Volunteers @ UConn Huskies",
@@ -1469,10 +1496,24 @@
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": 5.5,
+        "season_bias_applied": -1.69,
+        "spread_shift": 0.0,
+        "total": 124.0,
+        "total_shift": -1.5
+      },
       "away_short": "Creighton",
       "cards": [],
       "espn_event_id": "401906992",
       "home_short": "Kansas State",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -5.5,
+        "spread_src": "consensus",
+        "total": 125.5,
+        "total_src": "consensus"
+      },
       "matchup": "Creighton Bluejays @ Kansas State Wildcats",
       "model": {
         "away_score": 58.6,
@@ -1492,16 +1533,20 @@
       },
       "neutral_site": true,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "shadow": [],
+      "sigma": {
+        "spread": 11.17,
+        "total": 15.21
+      },
       "start": "2026-12-12T23:00Z",
       "status": "graded"
     },
     {
       "anchored": {
         "margin_home": -5.0,
-        "season_bias_applied": -1.85,
+        "season_bias_applied": -1.69,
         "spread_shift": 1.5,
         "total": 138.0,
         "total_shift": 1.5
@@ -1593,16 +1638,30 @@
       ],
       "sigma": {
         "spread": 11.21,
-        "total": 16.28
+        "total": 16.29
       },
       "start": "2026-12-12T23:05Z",
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": -16.5,
+        "season_bias_applied": -1.69,
+        "spread_shift": 0.0,
+        "total": 123.0,
+        "total_shift": -1.5
+      },
       "away_short": "Arizona State",
       "cards": [],
       "espn_event_id": "401903563",
       "home_short": "Washington State",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": 16.5,
+        "spread_src": "consensus",
+        "total": 124.5,
+        "total_src": "consensus"
+      },
       "matchup": "Arizona State Sun Devils @ Washington State Cougars",
       "model": {
         "away_score": 69.5,
@@ -1622,9 +1681,13 @@
       },
       "neutral_site": true,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "shadow": [],
+      "sigma": {
+        "spread": 11.38,
+        "total": 15.21
+      },
       "start": "2026-12-12T23:30Z",
       "status": "graded"
     },
@@ -1659,12 +1722,12 @@
       "status": "graded"
     }
   ],
-  "generated_at": "2026-12-12T14:41:48.155480Z",
+  "generated_at": "2026-12-12T16:44:57.022939Z",
   "market_bias": {
-    "mean_spread_delta": -5.5,
-    "mean_total_delta": 0.12,
-    "n_spread_lines": 6,
-    "n_total_lines": 6
+    "mean_spread_delta": -4.06,
+    "mean_total_delta": -0.33,
+    "n_spread_lines": 8,
+    "n_total_lines": 8
   },
   "n_cards": 3,
   "n_games": 50,
@@ -1674,7 +1737,7 @@
       "bet_label": "Under 146.5",
       "book": "draftkings",
       "confidence": 6,
-      "edge": 0.0239,
+      "edge": 0.0238,
       "espn_event_id": "401918853",
       "fair_american": -116,
       "fair_prob": 0.5363,
@@ -1694,6 +1757,32 @@
       "risk": "Shadow",
       "side": "under",
       "start": "2026-12-12T17:00Z",
+      "unit_size": 0.5
+    },
+    {
+      "bet_label": "Under 138.5",
+      "book": "draftkings",
+      "confidence": 9,
+      "edge": 0.0266,
+      "espn_event_id": "401924636",
+      "fair_american": -116,
+      "fair_prob": 0.5378,
+      "line": 138.5,
+      "market": "total",
+      "matchup": "South Carolina State Lady Bulldogs @ Ole Miss Rebels",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -110,
+      "reasoning": [
+        "Model total 132.9 vs market 138.5",
+        "Anchored fair total 137.0 vs line 138.5"
+      ],
+      "risk": "Shadow",
+      "side": "under",
+      "start": "2026-12-12T18:00Z",
       "unit_size": 0.5
     },
     {

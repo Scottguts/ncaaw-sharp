@@ -1,11 +1,11 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T14:41:48.155480Z",
+  "generated_at": "2026-12-12T16:44:57.022939Z",
   "market_bias": {
-    "n_spread_lines": 6,
-    "n_total_lines": 6,
-    "mean_spread_delta": -5.5,
-    "mean_total_delta": 0.12
+    "n_spread_lines": 8,
+    "n_total_lines": 8,
+    "mean_spread_delta": -4.06,
+    "mean_total_delta": -0.33
   },
   "odds_available": true,
   "n_games": 50,
@@ -101,7 +101,7 @@
       "line": 146.5,
       "fair_prob": 0.5363,
       "fair_american": -116,
-      "edge": 0.0239,
+      "edge": 0.0238,
       "confidence": 6,
       "unit_size": 0.5,
       "risk": "Shadow",
@@ -117,6 +117,32 @@
       "espn_event_id": "401918853",
       "matchup": "Wofford Terriers @ South Carolina Gamecocks",
       "start": "2026-12-12T17:00Z"
+    },
+    {
+      "bet_label": "Under 138.5",
+      "market": "total",
+      "side": "under",
+      "book": "draftkings",
+      "price_american": -110,
+      "line": 138.5,
+      "fair_prob": 0.5378,
+      "fair_american": -116,
+      "edge": 0.0266,
+      "confidence": 9,
+      "unit_size": 0.5,
+      "risk": "Shadow",
+      "reasoning": [
+        "Model total 132.9 vs market 138.5",
+        "Anchored fair total 137.0 vs line 138.5"
+      ],
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "espn_event_id": "401924636",
+      "matchup": "South Carolina State Lady Bulldogs @ Ole Miss Rebels",
+      "start": "2026-12-12T18:00Z"
     },
     {
       "bet_label": "Over 136.5",
@@ -192,7 +218,7 @@
           "line": 146.5,
           "fair_prob": 0.5363,
           "fair_american": -116,
-          "edge": 0.0239,
+          "edge": 0.0238,
           "confidence": 6,
           "unit_size": 0.5,
           "risk": "Shadow",
@@ -243,7 +269,7 @@
         "spread_shift": -1.5,
         "total": 145.0,
         "total_shift": -1.5,
-        "season_bias_applied": -1.85
+        "season_bias_applied": -1.69
       }
     },
     {
@@ -291,7 +317,7 @@
         "spread_shift": -1.5,
         "total": 158.0,
         "total_shift": -1.5,
-        "season_bias_applied": -1.85
+        "season_bias_applied": -1.69
       }
     },
     {
@@ -324,7 +350,7 @@
         "p2_away": 46.0
       },
       "market": {
-        "spread_home": -20.5,
+        "spread_home": -19.5,
         "total": 129.5,
         "spread_src": "consensus",
         "total_src": "consensus",
@@ -332,14 +358,14 @@
       },
       "sigma": {
         "spread": 11.32,
-        "total": 15.71
+        "total": 15.72
       },
       "anchored": {
-        "margin_home": 19.0,
+        "margin_home": 18.0,
         "spread_shift": -1.5,
-        "total": 129.25,
-        "total_shift": -0.25,
-        "season_bias_applied": -1.85
+        "total": 129.41,
+        "total_shift": -0.09,
+        "season_bias_applied": -1.69
       }
     },
     {
@@ -381,7 +407,34 @@
       "neutral_site": false,
       "status": "graded",
       "cards": [],
-      "shadow": [],
+      "shadow": [
+        {
+          "bet_label": "Under 138.5",
+          "market": "total",
+          "side": "under",
+          "book": "draftkings",
+          "price_american": -110,
+          "line": 138.5,
+          "fair_prob": 0.5378,
+          "fair_american": -116,
+          "edge": 0.0266,
+          "confidence": 9,
+          "unit_size": 0.5,
+          "risk": "Shadow",
+          "reasoning": [
+            "Model total 132.9 vs market 138.5",
+            "Anchored fair total 137.0 vs line 138.5"
+          ],
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "espn_event_id": "401924636",
+          "matchup": "South Carolina State Lady Bulldogs @ Ole Miss Rebels",
+          "start": "2026-12-12T18:00Z"
+        }
+      ],
       "pass_reasons": [
         "no edge cleared the gates"
       ],
@@ -402,22 +455,22 @@
         "p2_away": 39.65
       },
       "market": {
-        "spread_home": -55.5,
-        "total": 139.5,
+        "spread_home": -56.0,
+        "total": 138.5,
         "spread_src": "consensus",
         "total_src": "consensus",
         "pinnacle_fair_home_ml": null
       },
       "sigma": {
         "spread": 12.84,
-        "total": 15.82
+        "total": 15.83
       },
       "anchored": {
-        "margin_home": 54.0,
+        "margin_home": 54.5,
         "spread_shift": -1.5,
-        "total": 138.0,
+        "total": 137.0,
         "total_shift": -1.5,
-        "season_bias_applied": -1.85
+        "season_bias_applied": -1.69
       }
     },
     {
@@ -1026,7 +1079,7 @@
       },
       "market": {
         "spread_home": -22.5,
-        "total": 160.0,
+        "total": 159.5,
         "spread_src": "consensus",
         "total_src": "consensus",
         "pinnacle_fair_home_ml": null
@@ -1038,9 +1091,9 @@
       "anchored": {
         "margin_home": 21.0,
         "spread_shift": -1.5,
-        "total": 161.15,
-        "total_shift": 1.15,
-        "season_bias_applied": -1.85
+        "total": 161.0,
+        "total_shift": 1.5,
+        "season_bias_applied": -1.69
       }
     },
     {
@@ -1544,7 +1597,7 @@
       "cards": [],
       "shadow": [],
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "model": {
         "away_score": 58.6,
@@ -1561,6 +1614,24 @@
         "p3_away": 30.05384615384616,
         "p2_home": 49.21764705882353,
         "p2_away": 45.13076923076923
+      },
+      "market": {
+        "spread_home": -5.5,
+        "total": 125.5,
+        "spread_src": "consensus",
+        "total_src": "consensus",
+        "pinnacle_fair_home_ml": null
+      },
+      "sigma": {
+        "spread": 11.17,
+        "total": 15.21
+      },
+      "anchored": {
+        "margin_home": 5.5,
+        "spread_shift": 0.0,
+        "total": 124.0,
+        "total_shift": -1.5,
+        "season_bias_applied": -1.69
       }
     },
     {
@@ -1653,14 +1724,14 @@
       },
       "sigma": {
         "spread": 11.21,
-        "total": 16.28
+        "total": 16.29
       },
       "anchored": {
         "margin_home": -5.0,
         "spread_shift": 1.5,
         "total": 138.0,
         "total_shift": 1.5,
-        "season_bias_applied": -1.85
+        "season_bias_applied": -1.69
       }
     },
     {
@@ -1674,7 +1745,7 @@
       "cards": [],
       "shadow": [],
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "model": {
         "away_score": 69.5,
@@ -1691,6 +1762,24 @@
         "p3_away": 30.48,
         "p2_home": 47.97142857142857,
         "p2_away": 52.08
+      },
+      "market": {
+        "spread_home": 16.5,
+        "total": 124.5,
+        "spread_src": "consensus",
+        "total_src": "consensus",
+        "pinnacle_fair_home_ml": null
+      },
+      "sigma": {
+        "spread": 11.38,
+        "total": 15.21
+      },
+      "anchored": {
+        "margin_home": -16.5,
+        "spread_shift": 0.0,
+        "total": 123.0,
+        "total_shift": -1.5,
+        "season_bias_applied": -1.69
       }
     },
     {
