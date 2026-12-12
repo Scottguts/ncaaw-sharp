@@ -1,46 +1,109 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T22:54:07.451615Z",
+  "generated_at": "2026-12-12T04:04:28.323992Z",
   "market_bias": {
-    "n_spread_lines": 1,
-    "n_total_lines": 1,
-    "mean_spread_delta": 1.8,
-    "mean_total_delta": 3.1
+    "n_spread_lines": 0,
+    "n_total_lines": 0,
+    "mean_spread_delta": null,
+    "mean_total_delta": null
   },
   "odds_available": true,
   "n_games": 14,
-  "n_cards": 1,
-  "total_units": 0.5,
-  "cards": [
-    {
-      "bet_label": "Over 153.5",
-      "market": "total",
-      "side": "over",
-      "book": "draftkings",
-      "price_american": -110,
-      "line": 153.5,
-      "fair_prob": 0.5456,
-      "fair_american": -120,
-      "edge": 0.0417,
-      "confidence": 6,
-      "unit_size": 0.5,
-      "risk": "Lean",
-      "reasoning": [
-        "Model total 157.6 vs market 154.5",
-        "Anchored fair total 155.4 vs line 153.5"
-      ],
-      "pass_triggers": [
-        "Key player ruled out after card is posted",
-        "Line moves through our fair value before tip",
-        "Confirmed lineup/coaching news that invalidates the Torvik profile"
-      ],
-      "espn_event_id": "401921855",
-      "matchup": "Michigan Wolverines @ Maryland Terrapins",
-      "start": "2026-12-12T00:00Z"
-    }
-  ],
+  "n_cards": 0,
+  "total_units": 0,
+  "cards": [],
   "shadow_cards": [],
   "games": [
+    {
+      "espn_event_id": "401918900",
+      "matchup": "Cal State Bakersfield Roadrunners @ UCLA Bruins",
+      "home_short": "UCLA",
+      "away_short": "Cal State Bakersfield",
+      "start": "2026-12-12T03:00Z",
+      "neutral_site": false,
+      "status": "graded",
+      "cards": [],
+      "shadow": [],
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
+      ],
+      "model": {
+        "away_score": 38.3,
+        "home_score": 80.9,
+        "spread": -42.6,
+        "total": 119.2,
+        "proj_poss": 68.5,
+        "margin_home": 42.6,
+        "games_home": 9,
+        "games_away": 9,
+        "rank_home": 9,
+        "rank_away": 311,
+        "p3_home": 33.753846153846155,
+        "p3_away": 26.8,
+        "p2_home": 54.19230769230769,
+        "p2_away": 38.80769230769231
+      }
+    },
+    {
+      "espn_event_id": "401927519",
+      "matchup": "Southern Miss Lady Eagles @ Fresno State Bulldogs",
+      "home_short": "Fresno State",
+      "away_short": "Southern Miss",
+      "start": "2026-12-12T02:30Z",
+      "neutral_site": false,
+      "status": "graded",
+      "cards": [],
+      "shadow": [],
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
+      ],
+      "model": {
+        "away_score": 63.7,
+        "home_score": 70.5,
+        "spread": -6.8,
+        "total": 134.3,
+        "proj_poss": 72.2,
+        "margin_home": 6.8,
+        "games_home": 9,
+        "games_away": 11,
+        "rank_home": 109,
+        "rank_away": 134,
+        "p3_home": 30.36923076923077,
+        "p3_away": 28.86,
+        "p2_home": 46.107692307692304,
+        "p2_away": 46.39333333333333
+      }
+    },
+    {
+      "espn_event_id": "401921855",
+      "matchup": "Michigan Wolverines @ Maryland Terrapins",
+      "home_short": "Maryland",
+      "away_short": "Michigan",
+      "start": "2026-12-12T00:00Z",
+      "neutral_site": false,
+      "status": "graded",
+      "cards": [],
+      "shadow": [],
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
+      ],
+      "model": {
+        "away_score": 82.4,
+        "home_score": 75.2,
+        "spread": 7.2,
+        "total": 157.6,
+        "proj_poss": 74.9,
+        "margin_home": -7.2,
+        "games_home": 10,
+        "games_away": 10,
+        "rank_home": 15,
+        "rank_away": 3,
+        "p3_home": 34.22857142857143,
+        "p3_away": 41.91428571428572,
+        "p2_home": 51.0,
+        "p2_away": 56.15714285714285
+      }
+    },
     {
       "espn_event_id": "401913839",
       "matchup": "Houston Cougars @ Rice Owls",
@@ -206,79 +269,6 @@
       }
     },
     {
-      "espn_event_id": "401921855",
-      "matchup": "Michigan Wolverines @ Maryland Terrapins",
-      "home_short": "Maryland",
-      "away_short": "Michigan",
-      "start": "2026-12-12T00:00Z",
-      "neutral_site": false,
-      "status": "graded",
-      "cards": [
-        {
-          "bet_label": "Over 153.5",
-          "market": "total",
-          "side": "over",
-          "book": "draftkings",
-          "price_american": -110,
-          "line": 153.5,
-          "fair_prob": 0.5456,
-          "fair_american": -120,
-          "edge": 0.0417,
-          "confidence": 6,
-          "unit_size": 0.5,
-          "risk": "Lean",
-          "reasoning": [
-            "Model total 157.6 vs market 154.5",
-            "Anchored fair total 155.4 vs line 153.5"
-          ],
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "espn_event_id": "401921855",
-          "matchup": "Michigan Wolverines @ Maryland Terrapins",
-          "start": "2026-12-12T00:00Z"
-        }
-      ],
-      "shadow": [],
-      "pass_reasons": [],
-      "model": {
-        "away_score": 82.4,
-        "home_score": 75.2,
-        "spread": 7.2,
-        "total": 157.6,
-        "proj_poss": 74.9,
-        "margin_home": -7.2,
-        "games_home": 10,
-        "games_away": 10,
-        "rank_home": 15,
-        "rank_away": 3,
-        "p3_home": 34.22857142857143,
-        "p3_away": 41.91428571428572,
-        "p2_home": 51.0,
-        "p2_away": 56.15714285714285
-      },
-      "market": {
-        "spread_home": 9.0,
-        "total": 154.5,
-        "spread_src": "consensus",
-        "total_src": "consensus",
-        "pinnacle_fair_home_ml": null
-      },
-      "sigma": {
-        "spread": 11.13,
-        "total": 16.8
-      },
-      "anchored": {
-        "margin_home": -7.5,
-        "spread_shift": 1.5,
-        "total": 155.43,
-        "total_shift": 0.93,
-        "season_bias_applied": -2.17
-      }
-    },
-    {
       "espn_event_id": "401929112",
       "matchup": "Shippensburg Raiders @ Robert Morris Colonials",
       "home_short": "Robert Morris",
@@ -410,66 +400,6 @@
         "p3_away": 34.879999999999995,
         "p2_home": 41.23076923076923,
         "p2_away": 45.72666666666667
-      }
-    },
-    {
-      "espn_event_id": "401927519",
-      "matchup": "Southern Miss Lady Eagles @ Fresno State Bulldogs",
-      "home_short": "Fresno State",
-      "away_short": "Southern Miss",
-      "start": "2026-12-12T02:30Z",
-      "neutral_site": false,
-      "status": "graded",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
-      "model": {
-        "away_score": 63.7,
-        "home_score": 70.5,
-        "spread": -6.8,
-        "total": 134.3,
-        "proj_poss": 72.2,
-        "margin_home": 6.8,
-        "games_home": 9,
-        "games_away": 11,
-        "rank_home": 109,
-        "rank_away": 134,
-        "p3_home": 30.36923076923077,
-        "p3_away": 28.86,
-        "p2_home": 46.107692307692304,
-        "p2_away": 46.39333333333333
-      }
-    },
-    {
-      "espn_event_id": "401918900",
-      "matchup": "Cal State Bakersfield Roadrunners @ UCLA Bruins",
-      "home_short": "UCLA",
-      "away_short": "Cal State Bakersfield",
-      "start": "2026-12-12T03:00Z",
-      "neutral_site": false,
-      "status": "graded",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
-      "model": {
-        "away_score": 38.3,
-        "home_score": 80.9,
-        "spread": -42.6,
-        "total": 119.2,
-        "proj_poss": 68.5,
-        "margin_home": 42.6,
-        "games_home": 9,
-        "games_away": 9,
-        "rank_home": 9,
-        "rank_away": 311,
-        "p3_home": 33.753846153846155,
-        "p3_away": 26.8,
-        "p2_home": 54.19230769230769,
-        "p2_away": 38.80769230769231
       }
     }
   ]
