@@ -8,13 +8,13 @@ Nothing cleared the gates today. A quiet day is a correct day.
 
 ### Full slate
 
-- **Bowling Green Falcons @ Notre Dame Fighting Irish** — model 55-92 (margin +36.1 home, total 146.9) · market: no line · PASS: no market line (nothing to anchor against)
-- **Kentucky Wildcats @ Le Moyne Dolphins** — model 86-45 (margin -41.6 home, total 130.9) · market: no line · PASS: no market line (nothing to anchor against)
+- **Bowling Green Falcons @ Notre Dame Fighting Irish** — model 55-92 (margin +36.1 home, total 146.9) · market: home -46.5 (consensus) · total 150.5 (consensus) · PASS: no edge cleared the gates
+- **Kentucky Wildcats @ Le Moyne Dolphins** — model 86-45 (margin -41.6 home, total 130.9) · market: home +48.5 (consensus) · total 132.5 (consensus) · PASS: no edge cleared the gates
 - **Mount St. Mary's Mountaineers @ Maryland Terrapins** — model 52-94 (margin +42.3 home, total 145.5) · market: no line · PASS: no market line (nothing to anchor against)
 - **Drexel Dragons @ Vermont Catamounts** — model 59-56 (margin -2.7 home, total 115.2) · market: no line · PASS: no market line (nothing to anchor against)
 - **Eastern Illinois Panthers @ Purdue Boilermakers** — model 56-76 (margin +20.2 home, total 131.5) · market: no line · PASS: no market line (nothing to anchor against)
-- **LSU Tigers @ Houston Cougars** — model 93-67 (margin -25.9 home, total 159.3) · market: no line · PASS: no market line (nothing to anchor against)
-- **Southern Jaguars @ Iowa Hawkeyes** — model 43-81 (margin +38.2 home, total 123.5) · market: no line · PASS: no market line (nothing to anchor against)
+- **LSU Tigers @ Houston Cougars** — model 93-67 (margin -25.9 home, total 159.3) · market: home +35.5 (consensus) · total 161.5 (consensus) · PASS: no edge cleared the gates
+- **Southern Jaguars @ Iowa Hawkeyes** — model 43-81 (margin +38.2 home, total 123.5) · market: home -41.5 (consensus) · total 121.5 (consensus) · PASS: no edge cleared the gates
 - **Canisius Golden Griffins @ Ohio State Buckeyes** — model 46-84 (margin +38.2 home, total 130.0) · market: no line · PASS: no market line (nothing to anchor against)
 - **Northern Kentucky Norse @ Morehead State Eagles** — model 61-67 (margin +5.3 home, total 128.0) · market: no line · PASS: no market line (nothing to anchor against)
 - **Mercer Bears @ Bellarmine Knights** — model 65-56 (margin -8.2 home, total 121.2) · market: no line · PASS: no market line (nothing to anchor against)
@@ -91,4 +91,4 @@ Nothing cleared the gates today. A quiet day is a correct day.
 - **Colorado State Rams @ Arizona State Sun Devils** — model 52-66 (margin +13.1 home, total 117.9) · market: no line · PASS: no market line (nothing to anchor against)
 - **Chaminade Silverswords @ Hawai'i Rainbow Wahine** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 
-_Generated 2026-12-13T06:19:34Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
+_Generated 2026-12-13T13:13:19Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
