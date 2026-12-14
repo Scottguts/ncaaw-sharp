@@ -123,10 +123,24 @@
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": 26.0,
+        "season_bias_applied": -0.57,
+        "spread_shift": -0.5,
+        "total": 124.33,
+        "total_shift": -0.17
+      },
       "away_short": "Bethune-Cookman",
       "cards": [],
       "espn_event_id": "401906898",
       "home_short": "Florida",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -26.5,
+        "spread_src": "consensus",
+        "total": 124.5,
+        "total_src": "consensus"
+      },
       "matchup": "Bethune-Cookman Wildcats @ Florida Gators",
       "model": {
         "away_score": 49.4,
@@ -146,9 +160,13 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "shadow": [],
+      "sigma": {
+        "spread": 12.37,
+        "total": 15.41
+      },
       "start": "2026-12-14T23:00Z",
       "status": "graded"
     },
@@ -297,10 +315,24 @@
       "status": "skipped"
     },
     {
+      "anchored": {
+        "margin_home": 26.7,
+        "season_bias_applied": -0.57,
+        "spread_shift": 0.2,
+        "total": 145.83,
+        "total_shift": -0.67
+      },
       "away_short": "North Texas",
       "cards": [],
       "espn_event_id": "401907097",
       "home_short": "Oklahoma State",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -26.5,
+        "spread_src": "consensus",
+        "total": 146.5,
+        "total_src": "consensus"
+      },
       "matchup": "North Texas Mean Green @ Oklahoma State Cowgirls",
       "model": {
         "away_score": 59.8,
@@ -320,9 +352,13 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "shadow": [],
+      "sigma": {
+        "spread": 12.45,
+        "total": 16.58
+      },
       "start": "2026-12-15T00:30Z",
       "status": "graded"
     },
@@ -447,12 +483,12 @@
       "status": "graded"
     }
   ],
-  "generated_at": "2026-12-14T06:16:15.903078Z",
+  "generated_at": "2026-12-14T13:53:33.870898Z",
   "market_bias": {
-    "mean_spread_delta": null,
-    "mean_total_delta": null,
-    "n_spread_lines": 0,
-    "n_total_lines": 0
+    "mean_spread_delta": -0.15,
+    "mean_total_delta": 0.15,
+    "n_spread_lines": 2,
+    "n_total_lines": 2
   },
   "n_cards": 0,
   "n_games": 18,
