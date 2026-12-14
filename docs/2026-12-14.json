@@ -1,7 +1,112 @@
 {
-  "cards": [],
+  "cards": [
+    {
+      "bet_label": "Under 147.5",
+      "book": "draftkings",
+      "confidence": 6,
+      "edge": 0.0324,
+      "espn_event_id": "401907097",
+      "fair_american": -116,
+      "fair_prob": 0.536,
+      "line": 147.5,
+      "market": "total",
+      "matchup": "North Texas Mean Green @ Oklahoma State Cowgirls",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -108,
+      "reasoning": [
+        "Model total 146.4 vs market 147.5",
+        "Anchored fair total 146.0 vs line 147.5"
+      ],
+      "risk": "Lean",
+      "side": "under",
+      "start": "2026-12-15T00:30Z",
+      "unit_size": 0.5
+    }
+  ],
   "date": "2026-12-14",
   "games": [
+    {
+      "away_short": "Cleveland State",
+      "cards": [],
+      "espn_event_id": "401929021",
+      "home_short": "Akron",
+      "matchup": "Cleveland State Vikings @ Akron Zips",
+      "model": {
+        "away_score": 60.2,
+        "games_away": 10,
+        "games_home": 10,
+        "home_score": 72.4,
+        "margin_home": 12.2,
+        "p2_away": 48.785714285714285,
+        "p2_home": 43.55714285714286,
+        "p3_away": 26.957142857142856,
+        "p3_home": 26.84285714285714,
+        "proj_poss": 70.1,
+        "rank_away": 291,
+        "rank_home": 181,
+        "spread": -12.2,
+        "total": 132.6
+      },
+      "neutral_site": false,
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
+      ],
+      "shadow": [],
+      "start": "2026-12-14T23:00Z",
+      "status": "graded"
+    },
+    {
+      "anchored": {
+        "margin_home": 35.0,
+        "season_bias_applied": -0.54,
+        "spread_shift": -1.5,
+        "total": 128.5,
+        "total_shift": -1.5
+      },
+      "away_short": "Bethune-Cookman",
+      "cards": [],
+      "espn_event_id": "401906898",
+      "home_short": "Florida",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -36.5,
+        "spread_src": "consensus",
+        "total": 130.0,
+        "total_src": "consensus"
+      },
+      "matchup": "Bethune-Cookman Wildcats @ Florida Gators",
+      "model": {
+        "away_score": 49.4,
+        "games_away": 10,
+        "games_home": 10,
+        "home_score": 75.5,
+        "margin_home": 26.0,
+        "p2_away": 38.92857142857143,
+        "p2_home": 49.52857142857143,
+        "p3_away": 27.814285714285713,
+        "p3_home": 29.42857142857143,
+        "proj_poss": 69.7,
+        "rank_away": 262,
+        "rank_home": 54,
+        "spread": -26.0,
+        "total": 124.9
+      },
+      "neutral_site": false,
+      "pass_reasons": [
+        "no edge cleared the gates"
+      ],
+      "shadow": [],
+      "sigma": {
+        "spread": 12.37,
+        "total": 15.41
+      },
+      "start": "2026-12-14T23:00Z",
+      "status": "graded"
+    },
     {
       "away_short": "South Carolina State",
       "cards": [],
@@ -90,84 +195,6 @@
       ],
       "shadow": [],
       "start": "2026-12-14T17:00Z",
-      "status": "graded"
-    },
-    {
-      "away_short": "Cleveland State",
-      "cards": [],
-      "espn_event_id": "401929021",
-      "home_short": "Akron",
-      "matchup": "Cleveland State Vikings @ Akron Zips",
-      "model": {
-        "away_score": 60.2,
-        "games_away": 10,
-        "games_home": 10,
-        "home_score": 72.4,
-        "margin_home": 12.2,
-        "p2_away": 48.785714285714285,
-        "p2_home": 43.55714285714286,
-        "p3_away": 26.957142857142856,
-        "p3_home": 26.84285714285714,
-        "proj_poss": 70.1,
-        "rank_away": 291,
-        "rank_home": 181,
-        "spread": -12.2,
-        "total": 132.6
-      },
-      "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
-      "shadow": [],
-      "start": "2026-12-14T23:00Z",
-      "status": "graded"
-    },
-    {
-      "anchored": {
-        "margin_home": 26.0,
-        "season_bias_applied": -0.57,
-        "spread_shift": -0.5,
-        "total": 124.33,
-        "total_shift": -0.17
-      },
-      "away_short": "Bethune-Cookman",
-      "cards": [],
-      "espn_event_id": "401906898",
-      "home_short": "Florida",
-      "market": {
-        "pinnacle_fair_home_ml": null,
-        "spread_home": -26.5,
-        "spread_src": "consensus",
-        "total": 124.5,
-        "total_src": "consensus"
-      },
-      "matchup": "Bethune-Cookman Wildcats @ Florida Gators",
-      "model": {
-        "away_score": 49.4,
-        "games_away": 10,
-        "games_home": 10,
-        "home_score": 75.5,
-        "margin_home": 26.0,
-        "p2_away": 38.92857142857143,
-        "p2_home": 49.52857142857143,
-        "p3_away": 27.814285714285713,
-        "p3_home": 29.42857142857143,
-        "proj_poss": 69.7,
-        "rank_away": 262,
-        "rank_home": 54,
-        "spread": -26.0,
-        "total": 124.9
-      },
-      "neutral_site": false,
-      "pass_reasons": [
-        "no edge cleared the gates"
-      ],
-      "shadow": [],
-      "sigma": {
-        "spread": 12.37,
-        "total": 15.41
-      },
-      "start": "2026-12-14T23:00Z",
       "status": "graded"
     },
     {
@@ -317,20 +344,47 @@
     {
       "anchored": {
         "margin_home": 26.7,
-        "season_bias_applied": -0.57,
-        "spread_shift": 0.2,
-        "total": 145.83,
-        "total_shift": -0.67
+        "season_bias_applied": -0.54,
+        "spread_shift": -0.8,
+        "total": 146.0,
+        "total_shift": -1.5
       },
       "away_short": "North Texas",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "Under 147.5",
+          "book": "draftkings",
+          "confidence": 6,
+          "edge": 0.0324,
+          "espn_event_id": "401907097",
+          "fair_american": -116,
+          "fair_prob": 0.536,
+          "line": 147.5,
+          "market": "total",
+          "matchup": "North Texas Mean Green @ Oklahoma State Cowgirls",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -108,
+          "reasoning": [
+            "Model total 146.4 vs market 147.5",
+            "Anchored fair total 146.0 vs line 147.5"
+          ],
+          "risk": "Lean",
+          "side": "under",
+          "start": "2026-12-15T00:30Z",
+          "unit_size": 0.5
+        }
+      ],
       "espn_event_id": "401907097",
       "home_short": "Oklahoma State",
       "market": {
         "pinnacle_fair_home_ml": null,
-        "spread_home": -26.5,
+        "spread_home": -27.5,
         "spread_src": "consensus",
-        "total": 146.5,
+        "total": 147.5,
         "total_src": "consensus"
       },
       "matchup": "North Texas Mean Green @ Oklahoma State Cowgirls",
@@ -351,9 +405,7 @@
         "total": 146.4
       },
       "neutral_site": false,
-      "pass_reasons": [
-        "no edge cleared the gates"
-      ],
+      "pass_reasons": [],
       "shadow": [],
       "sigma": {
         "spread": 12.45,
@@ -483,16 +535,16 @@
       "status": "graded"
     }
   ],
-  "generated_at": "2026-12-14T13:53:33.870898Z",
+  "generated_at": "2026-12-14T23:22:28.770417Z",
   "market_bias": {
-    "mean_spread_delta": -0.15,
-    "mean_total_delta": 0.15,
+    "mean_spread_delta": -5.65,
+    "mean_total_delta": -3.1,
     "n_spread_lines": 2,
     "n_total_lines": 2
   },
-  "n_cards": 0,
+  "n_cards": 1,
   "n_games": 18,
   "odds_available": true,
   "shadow_cards": [],
-  "total_units": 0
+  "total_units": 0.5
 }
