@@ -27,16 +27,16 @@
       "unit_size": 1.5
     },
     {
-      "bet_label": "Weber State Wildcats +34.5",
-      "book": "draftkings",
+      "bet_label": "Norfolk State Spartans +35.5",
+      "book": "ballybet",
       "confidence": 10,
-      "edge": 0.0549,
-      "espn_event_id": "401916160",
+      "edge": 0.055,
+      "espn_event_id": "401919652",
       "fair_american": -121,
-      "fair_prob": 0.5477,
-      "line": 34.5,
+      "fair_prob": 0.5478,
+      "line": 35.5,
       "market": "spread",
-      "matchup": "Weber State Wildcats @ BYU Cougars",
+      "matchup": "Ole Miss Rebels @ Norfolk State Spartans",
       "pass_triggers": [
         "Key player ruled out after card is posted",
         "Line moves through our fair value before tip",
@@ -44,12 +44,12 @@
       ],
       "price_american": -108,
       "reasoning": [
-        "Model margin +27.2 vs market +34.5 (home)",
-        "Anchored fair margin +33.0 vs line +34.5 (away)"
+        "Model margin -27.0 vs market -35.5 (home)",
+        "Anchored fair margin -34.0 vs line +35.5 (home)"
       ],
       "risk": "Strong",
-      "side": "away",
-      "start": "2026-12-15T21:00Z",
+      "side": "home",
+      "start": "2026-12-16T00:00Z",
       "unit_size": 1.5
     },
     {
@@ -79,32 +79,6 @@
       "unit_size": 1.5
     },
     {
-      "bet_label": "Stonehill Skyhawks +73.5",
-      "book": "draftkings",
-      "confidence": 9,
-      "edge": 0.0433,
-      "espn_event_id": "401912975",
-      "fair_american": -121,
-      "fair_prob": 0.5465,
-      "line": 73.5,
-      "market": "spread",
-      "matchup": "Stonehill Skyhawks @ LSU Tigers",
-      "pass_triggers": [
-        "Key player ruled out after card is posted",
-        "Line moves through our fair value before tip",
-        "Confirmed lineup/coaching news that invalidates the Torvik profile"
-      ],
-      "price_american": -110,
-      "reasoning": [
-        "Model margin +58.2 vs market +73.5 (home)",
-        "Anchored fair margin +72.0 vs line +73.5 (away)"
-      ],
-      "risk": "Standard",
-      "side": "away",
-      "start": "2026-12-15T17:00Z",
-      "unit_size": 1.0
-    },
-    {
       "bet_label": "Alabama A&M Bulldogs +55.5",
       "book": "draftkings",
       "confidence": 9,
@@ -129,29 +103,71 @@
       "side": "away",
       "start": "2026-12-16T00:00Z",
       "unit_size": 0.5
+    },
+    {
+      "bet_label": "Over 136.5",
+      "book": "draftkings",
+      "confidence": 6,
+      "edge": 0.0324,
+      "espn_event_id": "401923477",
+      "fair_american": -116,
+      "fair_prob": 0.5361,
+      "line": 136.5,
+      "market": "total",
+      "matchup": "Utah Tech Trailblazers @ Colorado Buffaloes",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -108,
+      "reasoning": [
+        "Model total 138.4 vs market 136.5",
+        "Anchored fair total 138.0 vs line 136.5"
+      ],
+      "risk": "Lean",
+      "side": "over",
+      "start": "2026-12-15T23:00Z",
+      "unit_size": 0.5
     }
   ],
   "date": "2026-12-15",
   "games": [
     {
-      "anchored": {
-        "margin_home": 20.0,
-        "season_bias_applied": -0.3,
-        "spread_shift": 1.5,
-        "total": 123.5,
-        "total_shift": -1.5
+      "away_short": "Stonehill",
+      "cards": [],
+      "espn_event_id": "401912975",
+      "home_short": "LSU",
+      "matchup": "Stonehill Skyhawks @ LSU Tigers",
+      "model": {
+        "away_score": 45.8,
+        "games_away": 10,
+        "games_home": 12,
+        "home_score": 104.1,
+        "margin_home": 58.2,
+        "p2_away": 43.457142857142856,
+        "p2_home": 56.925,
+        "p3_away": 25.942857142857143,
+        "p3_home": 40.875,
+        "proj_poss": 74.0,
+        "rank_away": 333,
+        "rank_home": 4,
+        "spread": -58.2,
+        "total": 149.9
       },
+      "neutral_site": false,
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
+      ],
+      "shadow": [],
+      "start": "2026-12-15T17:00Z",
+      "status": "graded"
+    },
+    {
       "away_short": "Western Carolina",
       "cards": [],
       "espn_event_id": "401915892",
       "home_short": "Clemson",
-      "market": {
-        "pinnacle_fair_home_ml": null,
-        "spread_home": -18.5,
-        "spread_src": "consensus",
-        "total": 125.0,
-        "total_src": "consensus"
-      },
       "matchup": "Western Carolina Catamounts @ Clemson Tigers",
       "model": {
         "away_score": 48.1,
@@ -171,35 +187,17 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no edge cleared the gates"
+        "no market line (nothing to anchor against)"
       ],
       "shadow": [],
-      "sigma": {
-        "spread": 12.31,
-        "total": 15.24
-      },
       "start": "2026-12-15T16:00Z",
       "status": "graded"
     },
     {
-      "anchored": {
-        "margin_home": 0.0,
-        "season_bias_applied": -0.3,
-        "spread_shift": -1.5,
-        "total": 122.0,
-        "total_shift": 1.5
-      },
       "away_short": "Canisius",
       "cards": [],
       "espn_event_id": "401915601",
       "home_short": "Wright State",
-      "market": {
-        "pinnacle_fair_home_ml": null,
-        "spread_home": -1.5,
-        "spread_src": "consensus",
-        "total": 120.5,
-        "total_src": "consensus"
-      },
       "matchup": "Canisius Golden Griffins @ Wright State Raiders",
       "model": {
         "away_score": 65.9,
@@ -219,40 +217,9 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no edge cleared the gates"
+        "no market line (nothing to anchor against)"
       ],
-      "shadow": [
-        {
-          "bet_label": "Over 120.5",
-          "book": "betmgm",
-          "confidence": 9,
-          "edge": 0.0272,
-          "espn_event_id": "401915601",
-          "fair_american": -116,
-          "fair_prob": 0.5381,
-          "line": 120.5,
-          "market": "total",
-          "matchup": "Canisius Golden Griffins @ Wright State Raiders",
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "price_american": -110,
-          "reasoning": [
-            "Model total 129.3 vs market 120.5",
-            "Anchored fair total 122.0 vs line 120.5"
-          ],
-          "risk": "Shadow",
-          "side": "over",
-          "start": "2026-12-15T16:00Z",
-          "unit_size": 0.5
-        }
-      ],
-      "sigma": {
-        "spread": 11.21,
-        "total": 15.69
-      },
+      "shadow": [],
       "start": "2026-12-15T16:00Z",
       "status": "graded"
     },
@@ -272,146 +239,19 @@
     },
     {
       "anchored": {
-        "margin_home": 72.0,
-        "season_bias_applied": -0.3,
-        "spread_shift": -1.5,
-        "total": 156.0,
-        "total_shift": -1.5
-      },
-      "away_short": "Stonehill",
-      "cards": [
-        {
-          "bet_label": "Stonehill Skyhawks +73.5",
-          "book": "draftkings",
-          "confidence": 9,
-          "edge": 0.0433,
-          "espn_event_id": "401912975",
-          "fair_american": -121,
-          "fair_prob": 0.5465,
-          "line": 73.5,
-          "market": "spread",
-          "matchup": "Stonehill Skyhawks @ LSU Tigers",
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "price_american": -110,
-          "reasoning": [
-            "Model margin +58.2 vs market +73.5 (home)",
-            "Anchored fair margin +72.0 vs line +73.5 (away)"
-          ],
-          "risk": "Standard",
-          "side": "away",
-          "start": "2026-12-15T17:00Z",
-          "unit_size": 1.0
-        }
-      ],
-      "espn_event_id": "401912975",
-      "home_short": "LSU",
-      "market": {
-        "pinnacle_fair_home_ml": null,
-        "spread_home": -73.5,
-        "spread_src": "consensus",
-        "total": 157.5,
-        "total_src": "consensus"
-      },
-      "matchup": "Stonehill Skyhawks @ LSU Tigers",
-      "model": {
-        "away_score": 45.8,
-        "games_away": 10,
-        "games_home": 12,
-        "home_score": 104.1,
-        "margin_home": 58.2,
-        "p2_away": 43.457142857142856,
-        "p2_home": 56.925,
-        "p3_away": 25.942857142857143,
-        "p3_home": 40.875,
-        "proj_poss": 74.0,
-        "rank_away": 333,
-        "rank_home": 4,
-        "spread": -58.2,
-        "total": 149.9
-      },
-      "neutral_site": false,
-      "pass_reasons": [],
-      "shadow": [
-        {
-          "bet_label": "Under 157.5",
-          "book": "draftkings",
-          "confidence": 8,
-          "edge": 0.0226,
-          "espn_event_id": "401912975",
-          "fair_american": -115,
-          "fair_prob": 0.5356,
-          "line": 157.5,
-          "market": "total",
-          "matchup": "Stonehill Skyhawks @ LSU Tigers",
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "price_american": -110,
-          "reasoning": [
-            "Model total 149.9 vs market 157.5",
-            "Anchored fair total 156.0 vs line 157.5"
-          ],
-          "risk": "Shadow",
-          "side": "under",
-          "start": "2026-12-15T17:00Z",
-          "unit_size": 0.5
-        }
-      ],
-      "sigma": {
-        "spread": 12.84,
-        "total": 16.78
-      },
-      "start": "2026-12-15T17:00Z",
-      "status": "graded"
-    },
-    {
-      "anchored": {
-        "margin_home": 33.0,
-        "season_bias_applied": -0.3,
+        "margin_home": 31.5,
+        "season_bias_applied": -0.44,
         "spread_shift": -1.5,
         "total": 138.0,
         "total_shift": 1.5
       },
       "away_short": "Weber State",
-      "cards": [
-        {
-          "bet_label": "Weber State Wildcats +34.5",
-          "book": "draftkings",
-          "confidence": 10,
-          "edge": 0.0549,
-          "espn_event_id": "401916160",
-          "fair_american": -121,
-          "fair_prob": 0.5477,
-          "line": 34.5,
-          "market": "spread",
-          "matchup": "Weber State Wildcats @ BYU Cougars",
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "price_american": -108,
-          "reasoning": [
-            "Model margin +27.2 vs market +34.5 (home)",
-            "Anchored fair margin +33.0 vs line +34.5 (away)"
-          ],
-          "risk": "Strong",
-          "side": "away",
-          "start": "2026-12-15T21:00Z",
-          "unit_size": 1.5
-        }
-      ],
+      "cards": [],
       "espn_event_id": "401916160",
       "home_short": "BYU",
       "market": {
         "pinnacle_fair_home_ml": null,
-        "spread_home": -34.5,
+        "spread_home": -33.0,
         "spread_src": "consensus",
         "total": 136.5,
         "total_src": "consensus"
@@ -434,7 +274,9 @@
         "total": 139.0
       },
       "neutral_site": false,
-      "pass_reasons": [],
+      "pass_reasons": [
+        "no edge cleared the gates"
+      ],
       "shadow": [
         {
           "bet_label": "Over 136.5",
@@ -443,7 +285,7 @@
           "edge": 0.0249,
           "espn_event_id": "401916160",
           "fair_american": -116,
-          "fair_prob": 0.5368,
+          "fair_prob": 0.5369,
           "line": 136.5,
           "market": "total",
           "matchup": "Weber State Wildcats @ BYU Cougars",
@@ -465,7 +307,7 @@
       ],
       "sigma": {
         "spread": 12.51,
-        "total": 16.22
+        "total": 16.21
       },
       "start": "2026-12-15T21:00Z",
       "status": "graded"
@@ -473,10 +315,10 @@
     {
       "anchored": {
         "margin_home": 40.0,
-        "season_bias_applied": -0.3,
+        "season_bias_applied": -0.44,
         "spread_shift": -1.5,
-        "total": 138.0,
-        "total_shift": 1.5
+        "total": 137.97,
+        "total_shift": 1.47
       },
       "away_short": "Utah Tech",
       "cards": [
@@ -484,10 +326,10 @@
           "bet_label": "Over 136.5",
           "book": "draftkings",
           "confidence": 6,
-          "edge": 0.0341,
+          "edge": 0.0324,
           "espn_event_id": "401923477",
           "fair_american": -116,
-          "fair_prob": 0.5369,
+          "fair_prob": 0.5361,
           "line": 136.5,
           "market": "total",
           "matchup": "Utah Tech Trailblazers @ Colorado Buffaloes",
@@ -501,7 +343,7 @@
             "Model total 138.4 vs market 136.5",
             "Anchored fair total 138.0 vs line 136.5"
           ],
-          "risk": "Shadow(cap-cut)",
+          "risk": "Lean",
           "side": "over",
           "start": "2026-12-15T23:00Z",
           "unit_size": 0.5
@@ -538,7 +380,7 @@
       "shadow": [],
       "sigma": {
         "spread": 12.84,
-        "total": 16.19
+        "total": 16.18
       },
       "start": "2026-12-15T23:00Z",
       "status": "graded"
@@ -694,7 +536,7 @@
     {
       "anchored": {
         "margin_home": 1.0,
-        "season_bias_applied": -0.3,
+        "season_bias_applied": -0.44,
         "spread_shift": -1.5,
         "total": 133.0,
         "total_shift": 1.5
@@ -760,7 +602,7 @@
         {
           "bet_label": "Over 131.5",
           "book": "draftkings",
-          "confidence": 7,
+          "confidence": 6,
           "edge": 0.0261,
           "espn_event_id": "401913023",
           "fair_american": -116,
@@ -786,15 +628,15 @@
       ],
       "sigma": {
         "spread": 11.21,
-        "total": 15.95
+        "total": 15.94
       },
       "start": "2026-12-15T23:30Z",
       "status": "graded"
     },
     {
       "anchored": {
-        "margin_home": -34.5,
-        "season_bias_applied": -0.3,
+        "margin_home": -34.0,
+        "season_bias_applied": -0.44,
         "spread_shift": 1.5,
         "total": 128.0,
         "total_shift": 1.5
@@ -802,9 +644,35 @@
       "away_short": "Ole Miss",
       "cards": [
         {
+          "bet_label": "Norfolk State Spartans +35.5",
+          "book": "ballybet",
+          "confidence": 10,
+          "edge": 0.055,
+          "espn_event_id": "401919652",
+          "fair_american": -121,
+          "fair_prob": 0.5478,
+          "line": 35.5,
+          "market": "spread",
+          "matchup": "Ole Miss Rebels @ Norfolk State Spartans",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -108,
+          "reasoning": [
+            "Model margin -27.0 vs market -35.5 (home)",
+            "Anchored fair margin -34.0 vs line +35.5 (home)"
+          ],
+          "risk": "Strong",
+          "side": "home",
+          "start": "2026-12-16T00:00Z",
+          "unit_size": 1.5
+        },
+        {
           "bet_label": "Over 126.5",
           "book": "draftkings",
-          "confidence": 7,
+          "confidence": 6,
           "edge": 0.0364,
           "espn_event_id": "401919652",
           "fair_american": -117,
@@ -832,7 +700,7 @@
       "home_short": "Norfolk State",
       "market": {
         "pinnacle_fair_home_ml": null,
-        "spread_home": 36.0,
+        "spread_home": 35.5,
         "spread_src": "consensus",
         "total": 126.5,
         "total_src": "consensus"
@@ -856,37 +724,10 @@
       },
       "neutral_site": false,
       "pass_reasons": [],
-      "shadow": [
-        {
-          "bet_label": "Norfolk State Spartans +35.5",
-          "book": "ballybet",
-          "confidence": 8,
-          "edge": 0.0244,
-          "espn_event_id": "401919652",
-          "fair_american": -114,
-          "fair_prob": 0.5319,
-          "line": 35.5,
-          "market": "spread",
-          "matchup": "Ole Miss Rebels @ Norfolk State Spartans",
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "price_american": -108,
-          "reasoning": [
-            "Model margin -27.0 vs market -36.0 (home)",
-            "Anchored fair margin -34.5 vs line +35.5 (home)"
-          ],
-          "risk": "Shadow",
-          "side": "home",
-          "start": "2026-12-16T00:00Z",
-          "unit_size": 0.5
-        }
-      ],
+      "shadow": [],
       "sigma": {
         "spread": 12.49,
-        "total": 15.67
+        "total": 15.66
       },
       "start": "2026-12-16T00:00Z",
       "status": "graded"
@@ -894,10 +735,10 @@
     {
       "anchored": {
         "margin_home": 30.5,
-        "season_bias_applied": -0.3,
+        "season_bias_applied": -0.44,
         "spread_shift": -1.5,
-        "total": 134.8,
-        "total_shift": 1.3
+        "total": 134.66,
+        "total_shift": 1.16
       },
       "away_short": "Robert Morris",
       "cards": [],
@@ -935,11 +776,11 @@
         {
           "bet_label": "Over 133.5",
           "book": "draftkings",
-          "confidence": 6,
-          "edge": 0.0254,
+          "confidence": 5,
+          "edge": 0.0188,
           "espn_event_id": "401907172",
-          "fair_american": -114,
-          "fair_prob": 0.5324,
+          "fair_american": -112,
+          "fair_prob": 0.529,
           "line": 133.5,
           "market": "total",
           "matchup": "Robert Morris Colonials @ West Virginia Mountaineers",
@@ -951,7 +792,7 @@
           "price_american": -108,
           "reasoning": [
             "Model total 135.1 vs market 133.5",
-            "Anchored fair total 134.8 vs line 133.5"
+            "Anchored fair total 134.7 vs line 133.5"
           ],
           "risk": "Shadow",
           "side": "over",
@@ -961,7 +802,7 @@
       ],
       "sigma": {
         "spread": 11.73,
-        "total": 16.02
+        "total": 16.01
       },
       "start": "2026-12-16T00:00Z",
       "status": "graded"
@@ -1147,7 +988,7 @@
     {
       "anchored": {
         "margin_home": 54.0,
-        "season_bias_applied": -0.3,
+        "season_bias_applied": -0.44,
         "spread_shift": -1.5,
         "total": 151.0,
         "total_shift": -1.5
@@ -1239,7 +1080,7 @@
       ],
       "sigma": {
         "spread": 12.84,
-        "total": 16.66
+        "total": 16.65
       },
       "start": "2026-12-16T00:00Z",
       "status": "graded"
@@ -1277,10 +1118,10 @@
     {
       "anchored": {
         "margin_home": 41.0,
-        "season_bias_applied": -0.3,
+        "season_bias_applied": -0.44,
         "spread_shift": -1.5,
-        "total": 131.1,
-        "total_shift": -1.4
+        "total": 131.0,
+        "total_shift": -1.5
       },
       "away_short": "Mercyhurst",
       "cards": [
@@ -1314,10 +1155,10 @@
           "bet_label": "Under 132.5",
           "book": "draftkings",
           "confidence": 6,
-          "edge": 0.0449,
+          "edge": 0.05,
           "espn_event_id": "401918913",
-          "fair_american": -115,
-          "fair_prob": 0.5352,
+          "fair_american": -116,
+          "fair_prob": 0.5378,
           "line": 132.5,
           "market": "total",
           "matchup": "Mercyhurst Lakers @ Minnesota Golden Gophers",
@@ -1329,7 +1170,7 @@
           "price_american": -105,
           "reasoning": [
             "Model total 131.4 vs market 132.5",
-            "Anchored fair total 131.1 vs line 132.5"
+            "Anchored fair total 131.0 vs line 132.5"
           ],
           "risk": "Shadow(cap-cut)",
           "side": "under",
@@ -1368,7 +1209,7 @@
       "shadow": [],
       "sigma": {
         "spread": 12.84,
-        "total": 15.82
+        "total": 15.81
       },
       "start": "2026-12-16T01:00Z",
       "status": "graded"
@@ -1536,69 +1377,17 @@
       "status": "skipped"
     }
   ],
-  "generated_at": "2026-12-15T16:31:26.995415Z",
+  "generated_at": "2026-12-15T19:27:02.750613Z",
   "market_bias": {
-    "mean_spread_delta": -5.77,
-    "mean_total_delta": 0.26,
-    "n_spread_lines": 10,
-    "n_total_lines": 10
+    "mean_spread_delta": -6.36,
+    "mean_total_delta": 0.67,
+    "n_spread_lines": 7,
+    "n_total_lines": 7
   },
   "n_cards": 5,
   "n_games": 32,
   "odds_available": true,
   "shadow_cards": [
-    {
-      "bet_label": "Over 120.5",
-      "book": "betmgm",
-      "confidence": 9,
-      "edge": 0.0272,
-      "espn_event_id": "401915601",
-      "fair_american": -116,
-      "fair_prob": 0.5381,
-      "line": 120.5,
-      "market": "total",
-      "matchup": "Canisius Golden Griffins @ Wright State Raiders",
-      "pass_triggers": [
-        "Key player ruled out after card is posted",
-        "Line moves through our fair value before tip",
-        "Confirmed lineup/coaching news that invalidates the Torvik profile"
-      ],
-      "price_american": -110,
-      "reasoning": [
-        "Model total 129.3 vs market 120.5",
-        "Anchored fair total 122.0 vs line 120.5"
-      ],
-      "risk": "Shadow",
-      "side": "over",
-      "start": "2026-12-15T16:00Z",
-      "unit_size": 0.5
-    },
-    {
-      "bet_label": "Under 157.5",
-      "book": "draftkings",
-      "confidence": 8,
-      "edge": 0.0226,
-      "espn_event_id": "401912975",
-      "fair_american": -115,
-      "fair_prob": 0.5356,
-      "line": 157.5,
-      "market": "total",
-      "matchup": "Stonehill Skyhawks @ LSU Tigers",
-      "pass_triggers": [
-        "Key player ruled out after card is posted",
-        "Line moves through our fair value before tip",
-        "Confirmed lineup/coaching news that invalidates the Torvik profile"
-      ],
-      "price_american": -110,
-      "reasoning": [
-        "Model total 149.9 vs market 157.5",
-        "Anchored fair total 156.0 vs line 157.5"
-      ],
-      "risk": "Shadow",
-      "side": "under",
-      "start": "2026-12-15T17:00Z",
-      "unit_size": 0.5
-    },
     {
       "bet_label": "Over 136.5",
       "book": "draftkings",
@@ -1606,7 +1395,7 @@
       "edge": 0.0249,
       "espn_event_id": "401916160",
       "fair_american": -116,
-      "fair_prob": 0.5368,
+      "fair_prob": 0.5369,
       "line": 136.5,
       "market": "total",
       "matchup": "Weber State Wildcats @ BYU Cougars",
@@ -1628,7 +1417,7 @@
     {
       "bet_label": "Over 131.5",
       "book": "draftkings",
-      "confidence": 7,
+      "confidence": 6,
       "edge": 0.0261,
       "espn_event_id": "401913023",
       "fair_american": -116,
@@ -1652,39 +1441,13 @@
       "unit_size": 0.5
     },
     {
-      "bet_label": "Norfolk State Spartans +35.5",
-      "book": "ballybet",
-      "confidence": 8,
-      "edge": 0.0244,
-      "espn_event_id": "401919652",
-      "fair_american": -114,
-      "fair_prob": 0.5319,
-      "line": 35.5,
-      "market": "spread",
-      "matchup": "Ole Miss Rebels @ Norfolk State Spartans",
-      "pass_triggers": [
-        "Key player ruled out after card is posted",
-        "Line moves through our fair value before tip",
-        "Confirmed lineup/coaching news that invalidates the Torvik profile"
-      ],
-      "price_american": -108,
-      "reasoning": [
-        "Model margin -27.0 vs market -36.0 (home)",
-        "Anchored fair margin -34.5 vs line +35.5 (home)"
-      ],
-      "risk": "Shadow",
-      "side": "home",
-      "start": "2026-12-16T00:00Z",
-      "unit_size": 0.5
-    },
-    {
       "bet_label": "Over 133.5",
       "book": "draftkings",
-      "confidence": 6,
-      "edge": 0.0254,
+      "confidence": 5,
+      "edge": 0.0188,
       "espn_event_id": "401907172",
-      "fair_american": -114,
-      "fair_prob": 0.5324,
+      "fair_american": -112,
+      "fair_prob": 0.529,
       "line": 133.5,
       "market": "total",
       "matchup": "Robert Morris Colonials @ West Virginia Mountaineers",
@@ -1696,7 +1459,7 @@
       "price_american": -108,
       "reasoning": [
         "Model total 135.1 vs market 133.5",
-        "Anchored fair total 134.8 vs line 133.5"
+        "Anchored fair total 134.7 vs line 133.5"
       ],
       "risk": "Shadow",
       "side": "over",
@@ -1730,35 +1493,9 @@
       "unit_size": 0.5
     },
     {
-      "bet_label": "Over 136.5",
-      "book": "draftkings",
-      "confidence": 6,
-      "edge": 0.0341,
-      "espn_event_id": "401923477",
-      "fair_american": -116,
-      "fair_prob": 0.5369,
-      "line": 136.5,
-      "market": "total",
-      "matchup": "Utah Tech Trailblazers @ Colorado Buffaloes",
-      "pass_triggers": [
-        "Key player ruled out after card is posted",
-        "Line moves through our fair value before tip",
-        "Confirmed lineup/coaching news that invalidates the Torvik profile"
-      ],
-      "price_american": -108,
-      "reasoning": [
-        "Model total 138.4 vs market 136.5",
-        "Anchored fair total 138.0 vs line 136.5"
-      ],
-      "risk": "Shadow(cap-cut)",
-      "side": "over",
-      "start": "2026-12-15T23:00Z",
-      "unit_size": 0.5
-    },
-    {
       "bet_label": "Over 126.5",
       "book": "draftkings",
-      "confidence": 7,
+      "confidence": 6,
       "edge": 0.0364,
       "espn_event_id": "401919652",
       "fair_american": -117,
@@ -1785,10 +1522,10 @@
       "bet_label": "Under 132.5",
       "book": "draftkings",
       "confidence": 6,
-      "edge": 0.0449,
+      "edge": 0.05,
       "espn_event_id": "401918913",
-      "fair_american": -115,
-      "fair_prob": 0.5352,
+      "fair_american": -116,
+      "fair_prob": 0.5378,
       "line": 132.5,
       "market": "total",
       "matchup": "Mercyhurst Lakers @ Minnesota Golden Gophers",
@@ -1800,7 +1537,7 @@
       "price_american": -105,
       "reasoning": [
         "Model total 131.4 vs market 132.5",
-        "Anchored fair total 131.1 vs line 132.5"
+        "Anchored fair total 131.0 vs line 132.5"
       ],
       "risk": "Shadow(cap-cut)",
       "side": "under",
@@ -1808,5 +1545,5 @@
       "unit_size": 0.5
     }
   ],
-  "total_units": 6.0
+  "total_units": 5.5
 }
