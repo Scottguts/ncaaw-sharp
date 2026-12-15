@@ -41,4 +41,4 @@ Nothing cleared the gates today. A quiet day is a correct day.
 - **Willamette Bearcats @ Portland State Vikings** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **San Francisco State Gators @ Saint Mary's Gaels** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 
-_Generated 2026-12-15T08:29:51Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
+_Generated 2026-12-15T12:33:03Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
