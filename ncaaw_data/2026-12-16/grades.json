@@ -1,69 +1,17 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T22:49:54.400986Z",
+  "generated_at": "2026-12-16T22:58:35.503442Z",
   "market_bias": {
     "n_spread_lines": 10,
     "n_total_lines": 10,
-    "mean_spread_delta": -0.98,
-    "mean_total_delta": 3.61
+    "mean_spread_delta": -1.13,
+    "mean_total_delta": 3.76
   },
   "odds_available": true,
   "n_games": 48,
   "n_cards": 5,
-  "total_units": 4.5,
+  "total_units": 4.0,
   "cards": [
-    {
-      "bet_label": "Over 146.5",
-      "market": "total",
-      "side": "over",
-      "book": "ballybet",
-      "price_american": -104,
-      "line": 146.5,
-      "fair_prob": 0.5356,
-      "fair_american": -115,
-      "edge": 0.0506,
-      "confidence": 8,
-      "unit_size": 1.5,
-      "risk": "Strong",
-      "reasoning": [
-        "Model total 151.3 vs market 146.5",
-        "Anchored fair total 148.0 vs line 146.5"
-      ],
-      "pass_triggers": [
-        "Key player ruled out after card is posted",
-        "Line moves through our fair value before tip",
-        "Confirmed lineup/coaching news that invalidates the Torvik profile"
-      ],
-      "espn_event_id": "401917756",
-      "matchup": "Portland Pilots @ Oregon Ducks",
-      "start": "2026-12-16T23:00Z"
-    },
-    {
-      "bet_label": "Over 134.5",
-      "market": "total",
-      "side": "over",
-      "book": "draftkings",
-      "price_american": -110,
-      "line": 134.5,
-      "fair_prob": 0.5486,
-      "fair_american": -122,
-      "edge": 0.0473,
-      "confidence": 6,
-      "unit_size": 0.5,
-      "risk": "Lean",
-      "reasoning": [
-        "Model total 137.3 vs market 135",
-        "Anchored fair total 136.5 vs line 134.5"
-      ],
-      "pass_triggers": [
-        "Key player ruled out after card is posted",
-        "Line moves through our fair value before tip",
-        "Confirmed lineup/coaching news that invalidates the Torvik profile"
-      ],
-      "espn_event_id": "401923017",
-      "matchup": "Creighton Bluejays @ UConn Huskies",
-      "start": "2026-12-17T00:00Z"
-    },
     {
       "bet_label": "UNC Asheville Bulldogs +30.5",
       "market": "spread",
@@ -117,15 +65,41 @@
       "start": "2026-12-16T23:00Z"
     },
     {
+      "bet_label": "Creighton Bluejays +35.5",
+      "market": "spread",
+      "side": "away",
+      "book": "ballybet",
+      "price_american": -110,
+      "line": 35.5,
+      "fair_prob": 0.5465,
+      "fair_american": -121,
+      "edge": 0.0433,
+      "confidence": 8,
+      "unit_size": 1.0,
+      "risk": "Standard",
+      "reasoning": [
+        "Model margin +30.7 vs market +35.5 (home)",
+        "Anchored fair margin +34.0 vs line +35.5 (away)"
+      ],
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "espn_event_id": "401923017",
+      "matchup": "Creighton Bluejays @ UConn Huskies",
+      "start": "2026-12-17T00:00Z"
+    },
+    {
       "bet_label": "Over 125.5",
       "market": "total",
       "side": "over",
       "book": "draftkings",
       "price_american": -108,
       "line": 125.5,
-      "fair_prob": 0.5383,
+      "fair_prob": 0.5384,
       "fair_american": -117,
-      "edge": 0.0367,
+      "edge": 0.0368,
       "confidence": 6,
       "unit_size": 0.5,
       "risk": "Lean",
@@ -141,51 +115,103 @@
       "espn_event_id": "401915912",
       "matchup": "Duke Blue Devils @ UCLA Bruins",
       "start": "2026-12-17T00:00Z"
-    }
-  ],
-  "shadow_cards": [
+    },
     {
-      "bet_label": "Over 133.5",
-      "market": "total",
-      "side": "over",
-      "book": "draftkings",
-      "price_american": -110,
-      "line": 133.5,
-      "fair_prob": 0.534,
-      "fair_american": -115,
-      "edge": 0.0194,
-      "confidence": 5,
+      "bet_label": "Chattanooga Mocs -2.5",
+      "market": "spread",
+      "side": "home",
+      "book": "espnbet",
+      "price_american": -115,
+      "line": -2.5,
+      "fair_prob": 0.5533,
+      "fair_american": -124,
+      "edge": 0.0344,
+      "confidence": 6,
       "unit_size": 0.5,
-      "risk": "Shadow",
+      "risk": "Lean",
       "reasoning": [
-        "Model total 135.7 vs market 133.5",
-        "Anchored fair total 134.9 vs line 133.5"
+        "Model margin +4.4 vs market +2.5 (home)",
+        "Anchored fair margin +4.0 vs line -2.5 (home)"
       ],
       "pass_triggers": [
         "Key player ruled out after card is posted",
         "Line moves through our fair value before tip",
         "Confirmed lineup/coaching news that invalidates the Torvik profile"
       ],
-      "espn_event_id": "401927085",
-      "matchup": "Miami (OH) RedHawks @ Ohio State Buckeyes",
-      "start": "2026-12-16T23:30Z"
+      "espn_event_id": "401911514",
+      "matchup": "Radford Highlanders @ Chattanooga Mocs",
+      "start": "2026-12-16T22:00Z"
+    }
+  ],
+  "shadow_cards": [
+    {
+      "bet_label": "Over 111.5",
+      "market": "total",
+      "side": "over",
+      "book": "betmgm",
+      "price_american": -110,
+      "line": 111.5,
+      "fair_prob": 0.5386,
+      "fair_american": -117,
+      "edge": 0.0283,
+      "confidence": 9,
+      "unit_size": 0.5,
+      "risk": "Shadow",
+      "reasoning": [
+        "Model total 126.4 vs market 111.5",
+        "Anchored fair total 113.0 vs line 111.5"
+      ],
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "espn_event_id": "401911514",
+      "matchup": "Radford Highlanders @ Chattanooga Mocs",
+      "start": "2026-12-16T22:00Z"
     },
     {
-      "bet_label": "Creighton Bluejays +35.5",
-      "market": "spread",
-      "side": "away",
+      "bet_label": "Under 118.5",
+      "market": "total",
+      "side": "under",
       "book": "ballybet",
+      "price_american": -109,
+      "line": 118.5,
+      "fair_prob": 0.5331,
+      "fair_american": -114,
+      "edge": 0.0221,
+      "confidence": 5,
+      "unit_size": 0.5,
+      "risk": "Shadow",
+      "reasoning": [
+        "Model total 118.4 vs market 118.5",
+        "Anchored fair total 117.3 vs line 118.5"
+      ],
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "espn_event_id": "401921308",
+      "matchup": "Dartmouth Big Green @ St. John's Red Storm",
+      "start": "2026-12-16T23:00Z"
+    },
+    {
+      "bet_label": "Over 134.5",
+      "market": "total",
+      "side": "over",
+      "book": "draftkings",
       "price_american": -110,
-      "line": 35.5,
-      "fair_prob": 0.5465,
-      "fair_american": -121,
-      "edge": 0.0433,
-      "confidence": 8,
+      "line": 134.5,
+      "fair_prob": 0.541,
+      "fair_american": -118,
+      "edge": 0.0328,
+      "confidence": 6,
       "unit_size": 0.5,
       "risk": "Shadow(cap-cut)",
       "reasoning": [
-        "Model margin +30.7 vs market +35.5 (home)",
-        "Anchored fair margin +34.0 vs line +35.5 (away)"
+        "Model total 137.3 vs market 135",
+        "Anchored fair total 136.2 vs line 134.5"
       ],
       "pass_triggers": [
         "Key player ruled out after card is posted",
@@ -206,11 +232,63 @@
       "start": "2026-12-16T22:00Z",
       "neutral_site": false,
       "status": "graded",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "no edge cleared the gates"
+      "cards": [
+        {
+          "bet_label": "Chattanooga Mocs -2.5",
+          "market": "spread",
+          "side": "home",
+          "book": "espnbet",
+          "price_american": -115,
+          "line": -2.5,
+          "fair_prob": 0.5533,
+          "fair_american": -124,
+          "edge": 0.0344,
+          "confidence": 6,
+          "unit_size": 0.5,
+          "risk": "Lean",
+          "reasoning": [
+            "Model margin +4.4 vs market +2.5 (home)",
+            "Anchored fair margin +4.0 vs line -2.5 (home)"
+          ],
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "espn_event_id": "401911514",
+          "matchup": "Radford Highlanders @ Chattanooga Mocs",
+          "start": "2026-12-16T22:00Z"
+        }
       ],
+      "shadow": [
+        {
+          "bet_label": "Over 111.5",
+          "market": "total",
+          "side": "over",
+          "book": "betmgm",
+          "price_american": -110,
+          "line": 111.5,
+          "fair_prob": 0.5386,
+          "fair_american": -117,
+          "edge": 0.0283,
+          "confidence": 9,
+          "unit_size": 0.5,
+          "risk": "Shadow",
+          "reasoning": [
+            "Model total 126.4 vs market 111.5",
+            "Anchored fair total 113.0 vs line 111.5"
+          ],
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "espn_event_id": "401911514",
+          "matchup": "Radford Highlanders @ Chattanooga Mocs",
+          "start": "2026-12-16T22:00Z"
+        }
+      ],
+      "pass_reasons": [],
       "model": {
         "away_score": 61.0,
         "home_score": 65.4,
@@ -236,14 +314,14 @@
       },
       "sigma": {
         "spread": 11.2,
-        "total": 15.49
+        "total": 15.47
       },
       "anchored": {
         "margin_home": 4.0,
         "spread_shift": 1.5,
         "total": 113.0,
         "total_shift": 1.5,
-        "season_bias_applied": -0.83
+        "season_bias_applied": -1.14
       }
     },
     {
@@ -624,7 +702,34 @@
           "start": "2026-12-16T23:00Z"
         }
       ],
-      "shadow": [],
+      "shadow": [
+        {
+          "bet_label": "Under 118.5",
+          "market": "total",
+          "side": "under",
+          "book": "ballybet",
+          "price_american": -109,
+          "line": 118.5,
+          "fair_prob": 0.5331,
+          "fair_american": -114,
+          "edge": 0.0221,
+          "confidence": 5,
+          "unit_size": 0.5,
+          "risk": "Shadow",
+          "reasoning": [
+            "Model total 118.4 vs market 118.5",
+            "Anchored fair total 117.3 vs line 118.5"
+          ],
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "espn_event_id": "401921308",
+          "matchup": "Dartmouth Big Green @ St. John's Red Storm",
+          "start": "2026-12-16T23:00Z"
+        }
+      ],
       "pass_reasons": [],
       "model": {
         "away_score": 45.7,
@@ -651,14 +756,14 @@
       },
       "sigma": {
         "spread": 12.49,
-        "total": 15.01
+        "total": 14.99
       },
       "anchored": {
         "margin_home": 29.0,
         "spread_shift": -1.5,
-        "total": 117.57,
-        "total_shift": -0.93,
-        "season_bias_applied": -0.83
+        "total": 117.26,
+        "total_shift": -1.24,
+        "season_bias_applied": -1.14
       }
     },
     {
@@ -729,14 +834,14 @@
       },
       "sigma": {
         "spread": 12.54,
-        "total": 16.11
+        "total": 16.09
       },
       "anchored": {
         "margin_home": -34.0,
         "spread_shift": 1.5,
-        "total": 136.57,
-        "total_shift": 1.07,
-        "season_bias_applied": -0.83
+        "total": 136.26,
+        "total_shift": 0.76,
+        "season_bias_applied": -1.14
       }
     },
     {
@@ -747,36 +852,11 @@
       "start": "2026-12-16T23:00Z",
       "neutral_site": false,
       "status": "graded",
-      "cards": [
-        {
-          "bet_label": "Over 146.5",
-          "market": "total",
-          "side": "over",
-          "book": "ballybet",
-          "price_american": -104,
-          "line": 146.5,
-          "fair_prob": 0.5356,
-          "fair_american": -115,
-          "edge": 0.0506,
-          "confidence": 8,
-          "unit_size": 1.5,
-          "risk": "Strong",
-          "reasoning": [
-            "Model total 151.3 vs market 146.5",
-            "Anchored fair total 148.0 vs line 146.5"
-          ],
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "espn_event_id": "401917756",
-          "matchup": "Portland Pilots @ Oregon Ducks",
-          "start": "2026-12-16T23:00Z"
-        }
-      ],
+      "cards": [],
       "shadow": [],
-      "pass_reasons": [],
+      "pass_reasons": [
+        "no edge cleared the gates"
+      ],
       "model": {
         "away_score": 69.2,
         "home_score": 82.1,
@@ -794,8 +874,8 @@
         "p2_away": 50.94
       },
       "market": {
-        "spread_home": -13.0,
-        "total": 146.5,
+        "spread_home": -14.5,
+        "total": 145.0,
         "spread_src": "consensus",
         "total_src": "consensus",
         "pinnacle_fair_home_ml": null
@@ -805,11 +885,11 @@
         "total": 16.8
       },
       "anchored": {
-        "margin_home": 12.9,
-        "spread_shift": -0.1,
-        "total": 148.0,
+        "margin_home": 13.0,
+        "spread_shift": -1.5,
+        "total": 146.5,
         "total_shift": 1.5,
-        "season_bias_applied": -0.83
+        "season_bias_applied": -1.14
       }
     },
     {
@@ -935,14 +1015,14 @@
       },
       "sigma": {
         "spread": 12.36,
-        "total": 15.89
+        "total": 15.88
       },
       "anchored": {
         "margin_home": 29.0,
         "spread_shift": -1.5,
-        "total": 132.37,
-        "total_shift": 0.87,
-        "season_bias_applied": -0.83
+        "total": 132.06,
+        "total_shift": 0.56,
+        "season_bias_applied": -1.14
       }
     },
     {
@@ -984,34 +1064,7 @@
       "neutral_site": false,
       "status": "graded",
       "cards": [],
-      "shadow": [
-        {
-          "bet_label": "Over 133.5",
-          "market": "total",
-          "side": "over",
-          "book": "draftkings",
-          "price_american": -110,
-          "line": 133.5,
-          "fair_prob": 0.534,
-          "fair_american": -115,
-          "edge": 0.0194,
-          "confidence": 5,
-          "unit_size": 0.5,
-          "risk": "Shadow",
-          "reasoning": [
-            "Model total 135.7 vs market 133.5",
-            "Anchored fair total 134.9 vs line 133.5"
-          ],
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "espn_event_id": "401927085",
-          "matchup": "Miami (OH) RedHawks @ Ohio State Buckeyes",
-          "start": "2026-12-16T23:30Z"
-        }
-      ],
+      "shadow": [],
       "pass_reasons": [
         "no edge cleared the gates"
       ],
@@ -1040,14 +1093,14 @@
       },
       "sigma": {
         "spread": 11.6,
-        "total": 16.02
+        "total": 16.01
       },
       "anchored": {
         "margin_home": 20.0,
         "spread_shift": -1.5,
-        "total": 134.87,
-        "total_shift": 1.37,
-        "season_bias_applied": -0.83
+        "total": 134.56,
+        "total_shift": 1.06,
+        "season_bias_applied": -1.14
       }
     },
     {
@@ -1080,9 +1133,9 @@
           "book": "draftkings",
           "price_american": -108,
           "line": 125.5,
-          "fair_prob": 0.5383,
+          "fair_prob": 0.5384,
           "fair_american": -117,
-          "edge": 0.0367,
+          "edge": 0.0368,
           "confidence": 6,
           "unit_size": 0.5,
           "risk": "Lean",
@@ -1127,14 +1180,14 @@
       },
       "sigma": {
         "spread": 11.21,
-        "total": 15.6
+        "total": 15.58
       },
       "anchored": {
         "margin_home": 2.6,
         "spread_shift": 1.1,
         "total": 127.0,
         "total_shift": 1.5,
-        "season_bias_applied": -0.83
+        "season_bias_applied": -1.14
       }
     },
     {
@@ -1157,8 +1210,8 @@
           "fair_american": -121,
           "edge": 0.0433,
           "confidence": 8,
-          "unit_size": 0.5,
-          "risk": "Shadow(cap-cut)",
+          "unit_size": 1.0,
+          "risk": "Standard",
           "reasoning": [
             "Model margin +30.7 vs market +35.5 (home)",
             "Anchored fair margin +34.0 vs line +35.5 (away)"
@@ -1179,15 +1232,15 @@
           "book": "draftkings",
           "price_american": -110,
           "line": 134.5,
-          "fair_prob": 0.5486,
-          "fair_american": -122,
-          "edge": 0.0473,
+          "fair_prob": 0.541,
+          "fair_american": -118,
+          "edge": 0.0328,
           "confidence": 6,
           "unit_size": 0.5,
-          "risk": "Lean",
+          "risk": "Shadow(cap-cut)",
           "reasoning": [
             "Model total 137.3 vs market 135",
-            "Anchored fair total 136.5 vs line 134.5"
+            "Anchored fair total 136.2 vs line 134.5"
           ],
           "pass_triggers": [
             "Key player ruled out after card is posted",
@@ -1226,14 +1279,14 @@
       },
       "sigma": {
         "spread": 12.84,
-        "total": 16.1
+        "total": 16.09
       },
       "anchored": {
         "margin_home": 34.0,
         "spread_shift": -1.5,
-        "total": 136.47,
-        "total_shift": 1.47,
-        "season_bias_applied": -0.83
+        "total": 136.16,
+        "total_shift": 1.16,
+        "season_bias_applied": -1.14
       }
     },
     {
@@ -1794,14 +1847,14 @@
       },
       "sigma": {
         "spread": 11.19,
-        "total": 16.05
+        "total": 16.03
       },
       "anchored": {
         "margin_home": -5.0,
         "spread_shift": 1.5,
         "total": 134.0,
         "total_shift": 1.5,
-        "season_bias_applied": -0.83
+        "season_bias_applied": -1.14
       }
     },
     {
@@ -1842,14 +1895,14 @@
       },
       "sigma": {
         "spread": 11.02,
-        "total": 16.11
+        "total": 16.1
       },
       "anchored": {
         "margin_home": 18.0,
         "spread_shift": -1.5,
-        "total": 136.67,
-        "total_shift": 1.17,
-        "season_bias_applied": -0.83
+        "total": 136.36,
+        "total_shift": 0.86,
+        "season_bias_applied": -1.14
       }
     }
   ]
