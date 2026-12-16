@@ -1,33 +1,33 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T16:18:00.445460Z",
+  "generated_at": "2026-12-16T16:21:55.709586Z",
   "market_bias": {
     "n_spread_lines": 13,
     "n_total_lines": 13,
-    "mean_spread_delta": -0.89,
-    "mean_total_delta": 1.72
+    "mean_spread_delta": -1.05,
+    "mean_total_delta": 2.33
   },
   "odds_available": true,
   "n_games": 48,
-  "n_cards": 2,
-  "total_units": 1.5,
+  "n_cards": 3,
+  "total_units": 4.0,
   "cards": [
     {
-      "bet_label": "Under 126.5",
-      "market": "total",
-      "side": "under",
-      "book": "betmgm",
+      "bet_label": "Gardner-Webb Runnin' Bulldogs +21.5",
+      "market": "spread",
+      "side": "home",
+      "book": "espnbet",
       "price_american": -110,
-      "line": 126.5,
-      "fair_prob": 0.5551,
-      "fair_american": -125,
-      "edge": 0.0598,
-      "confidence": 6,
-      "unit_size": 0.5,
-      "risk": "Lean",
+      "line": 21.5,
+      "fair_prob": 0.5539,
+      "fair_american": -124,
+      "edge": 0.0575,
+      "confidence": 10,
+      "unit_size": 1.5,
+      "risk": "Strong",
       "reasoning": [
-        "Model total 124.8 vs market 125.5",
-        "Anchored fair total 124.4 vs line 126.5"
+        "Model margin -9.8 vs market -21.5 (home)",
+        "Anchored fair margin -20.0 vs line +21.5 (home)"
       ],
       "pass_triggers": [
         "Key player ruled out after card is posted",
@@ -39,15 +39,41 @@
       "start": "2026-12-16T16:00Z"
     },
     {
+      "bet_label": "North Florida Ospreys +21.5",
+      "market": "spread",
+      "side": "away",
+      "book": "draftkings",
+      "price_american": -110,
+      "line": 21.5,
+      "fair_prob": 0.5525,
+      "fair_american": -123,
+      "edge": 0.0547,
+      "confidence": 9,
+      "unit_size": 1.5,
+      "risk": "Strong",
+      "reasoning": [
+        "Model margin +16.4 vs market +21.5 (home)",
+        "Anchored fair margin +20.0 vs line +21.5 (away)"
+      ],
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "espn_event_id": "401918946",
+      "matchup": "North Florida Ospreys @ Texas Tech Lady Raiders",
+      "start": "2026-12-16T17:30Z"
+    },
+    {
       "bet_label": "Over 124.5",
       "market": "total",
       "side": "over",
       "book": "ballybet",
       "price_american": -107,
       "line": 124.5,
-      "fair_prob": 0.5382,
+      "fair_prob": 0.5383,
       "fair_american": -117,
-      "edge": 0.0412,
+      "edge": 0.0413,
       "confidence": 7,
       "unit_size": 1.0,
       "risk": "Standard",
@@ -67,13 +93,39 @@
   ],
   "shadow_cards": [
     {
+      "bet_label": "Over 126.5",
+      "market": "total",
+      "side": "over",
+      "book": "draftkings",
+      "price_american": -112,
+      "line": 126.5,
+      "fair_prob": 0.538,
+      "fair_american": -116,
+      "edge": 0.0184,
+      "confidence": 6,
+      "unit_size": 0.5,
+      "risk": "Shadow",
+      "reasoning": [
+        "Model total 130.2 vs market 126.5",
+        "Anchored fair total 128.0 vs line 126.5"
+      ],
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "espn_event_id": "401918946",
+      "matchup": "North Florida Ospreys @ Texas Tech Lady Raiders",
+      "start": "2026-12-16T17:30Z"
+    },
+    {
       "bet_label": "Over 134.5",
       "market": "total",
       "side": "over",
       "book": "draftkings",
       "price_american": -110,
       "line": 134.5,
-      "fair_prob": 0.537,
+      "fair_prob": 0.5371,
       "fair_american": -116,
       "edge": 0.0253,
       "confidence": 7,
@@ -99,10 +151,10 @@
       "book": "draftkings",
       "price_american": -110,
       "line": 135.5,
-      "fair_prob": 0.537,
+      "fair_prob": 0.5362,
       "fair_american": -116,
-      "edge": 0.0252,
-      "confidence": 6,
+      "edge": 0.0237,
+      "confidence": 5,
       "unit_size": 0.5,
       "risk": "Shadow",
       "reasoning": [
@@ -120,109 +172,6 @@
     }
   ],
   "games": [
-    {
-      "espn_event_id": "401911499",
-      "matchup": "Tennessee Tech Golden Eagles @ Gardner-Webb Runnin' Bulldogs",
-      "home_short": "Gardner-Webb",
-      "away_short": "Tennessee Tech",
-      "start": "2026-12-16T16:00Z",
-      "neutral_site": false,
-      "status": "graded",
-      "cards": [
-        {
-          "bet_label": "Under 126.5",
-          "market": "total",
-          "side": "under",
-          "book": "betmgm",
-          "price_american": -110,
-          "line": 126.5,
-          "fair_prob": 0.5551,
-          "fair_american": -125,
-          "edge": 0.0598,
-          "confidence": 6,
-          "unit_size": 0.5,
-          "risk": "Lean",
-          "reasoning": [
-            "Model total 124.8 vs market 125.5",
-            "Anchored fair total 124.4 vs line 126.5"
-          ],
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "espn_event_id": "401911499",
-          "matchup": "Tennessee Tech Golden Eagles @ Gardner-Webb Runnin' Bulldogs",
-          "start": "2026-12-16T16:00Z"
-        }
-      ],
-      "shadow": [],
-      "pass_reasons": [],
-      "model": {
-        "away_score": 67.3,
-        "home_score": 57.5,
-        "spread": 9.8,
-        "total": 124.8,
-        "proj_poss": 69.4,
-        "margin_home": -9.8,
-        "games_home": 10,
-        "games_away": 11,
-        "rank_home": 356,
-        "rank_away": 253,
-        "p3_home": 23.857142857142858,
-        "p3_away": 28.04,
-        "p2_home": 39.37142857142857,
-        "p2_away": 43.019999999999996
-      },
-      "market": {
-        "spread_home": 19.5,
-        "total": 125.5,
-        "spread_src": "consensus",
-        "total_src": "consensus",
-        "pinnacle_fair_home_ml": null
-      },
-      "sigma": {
-        "spread": 11.06,
-        "total": 15.41
-      },
-      "anchored": {
-        "margin_home": -18.0,
-        "spread_shift": 1.5,
-        "total": 124.36,
-        "total_shift": -1.14,
-        "season_bias_applied": -0.44
-      }
-    },
-    {
-      "espn_event_id": "401909678",
-      "matchup": "Winthrop Eagles @ Charlotte 49ers",
-      "home_short": "Charlotte",
-      "away_short": "Winthrop",
-      "start": "2026-12-16T16:00Z",
-      "neutral_site": false,
-      "status": "graded",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
-      "model": {
-        "away_score": 56.4,
-        "home_score": 63.9,
-        "spread": -7.5,
-        "total": 120.2,
-        "proj_poss": 69.9,
-        "margin_home": 7.5,
-        "games_home": 9,
-        "games_away": 12,
-        "rank_home": 220,
-        "rank_away": 269,
-        "p3_home": 28.230769230769234,
-        "p3_away": 27.474999999999998,
-        "p2_home": 43.71538461538462,
-        "p2_away": 42.1
-      }
-    },
     {
       "espn_event_id": "401927101",
       "matchup": "Kennesaw State Owls @ South Carolina Upstate Spartans",
@@ -253,22 +202,22 @@
         "p2_away": 43.35333333333333
       },
       "market": {
-        "spread_home": -11.5,
-        "total": 126.5,
+        "spread_home": -12.5,
+        "total": 121.0,
         "spread_src": "consensus",
         "total_src": "consensus",
         "pinnacle_fair_home_ml": null
       },
       "sigma": {
         "spread": 11.14,
-        "total": 15.6
+        "total": 15.58
       },
       "anchored": {
-        "margin_home": 10.0,
+        "margin_home": 11.0,
         "spread_shift": -1.5,
-        "total": 127.36,
-        "total_shift": 0.86,
-        "season_bias_applied": -0.44
+        "total": 122.5,
+        "total_shift": 1.5,
+        "season_bias_applied": -0.73
       }
     },
     {
@@ -301,22 +250,125 @@
         "p2_away": 48.61333333333334
       },
       "market": {
-        "spread_home": -1.5,
-        "total": 128.5,
+        "spread_home": -4.5,
+        "total": 127.5,
         "spread_src": "consensus",
         "total_src": "consensus",
         "pinnacle_fair_home_ml": null
       },
       "sigma": {
         "spread": 11.18,
-        "total": 15.84
+        "total": 15.82
       },
       "anchored": {
-        "margin_home": 3.0,
-        "spread_shift": 1.5,
-        "total": 130.0,
+        "margin_home": 5.3,
+        "spread_shift": 0.8,
+        "total": 129.0,
         "total_shift": 1.5,
-        "season_bias_applied": -0.44
+        "season_bias_applied": -0.73
+      }
+    },
+    {
+      "espn_event_id": "401911499",
+      "matchup": "Tennessee Tech Golden Eagles @ Gardner-Webb Runnin' Bulldogs",
+      "home_short": "Gardner-Webb",
+      "away_short": "Tennessee Tech",
+      "start": "2026-12-16T16:00Z",
+      "neutral_site": false,
+      "status": "graded",
+      "cards": [
+        {
+          "bet_label": "Gardner-Webb Runnin' Bulldogs +21.5",
+          "market": "spread",
+          "side": "home",
+          "book": "espnbet",
+          "price_american": -110,
+          "line": 21.5,
+          "fair_prob": 0.5539,
+          "fair_american": -124,
+          "edge": 0.0575,
+          "confidence": 10,
+          "unit_size": 1.5,
+          "risk": "Strong",
+          "reasoning": [
+            "Model margin -9.8 vs market -21.5 (home)",
+            "Anchored fair margin -20.0 vs line +21.5 (home)"
+          ],
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "espn_event_id": "401911499",
+          "matchup": "Tennessee Tech Golden Eagles @ Gardner-Webb Runnin' Bulldogs",
+          "start": "2026-12-16T16:00Z"
+        }
+      ],
+      "shadow": [],
+      "pass_reasons": [],
+      "model": {
+        "away_score": 67.3,
+        "home_score": 57.5,
+        "spread": 9.8,
+        "total": 124.8,
+        "proj_poss": 69.4,
+        "margin_home": -9.8,
+        "games_home": 10,
+        "games_away": 11,
+        "rank_home": 356,
+        "rank_away": 253,
+        "p3_home": 23.857142857142858,
+        "p3_away": 28.04,
+        "p2_home": 39.37142857142857,
+        "p2_away": 43.019999999999996
+      },
+      "market": {
+        "spread_home": 21.5,
+        "total": 127.0,
+        "spread_src": "consensus",
+        "total_src": "consensus",
+        "pinnacle_fair_home_ml": null
+      },
+      "sigma": {
+        "spread": 11.06,
+        "total": 15.4
+      },
+      "anchored": {
+        "margin_home": -20.0,
+        "spread_shift": 1.5,
+        "total": 125.5,
+        "total_shift": -1.5,
+        "season_bias_applied": -0.73
+      }
+    },
+    {
+      "espn_event_id": "401909678",
+      "matchup": "Winthrop Eagles @ Charlotte 49ers",
+      "home_short": "Charlotte",
+      "away_short": "Winthrop",
+      "start": "2026-12-16T16:00Z",
+      "neutral_site": false,
+      "status": "graded",
+      "cards": [],
+      "shadow": [],
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
+      ],
+      "model": {
+        "away_score": 56.4,
+        "home_score": 63.9,
+        "spread": -7.5,
+        "total": 120.2,
+        "proj_poss": 69.9,
+        "margin_home": 7.5,
+        "games_home": 9,
+        "games_away": 12,
+        "rank_home": 220,
+        "rank_away": 269,
+        "p3_home": 28.230769230769234,
+        "p3_away": 27.474999999999998,
+        "p2_home": 43.71538461538462,
+        "p2_away": 42.1
       }
     },
     {
@@ -401,11 +453,63 @@
       "start": "2026-12-16T17:30Z",
       "neutral_site": false,
       "status": "graded",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "no edge cleared the gates"
+      "cards": [
+        {
+          "bet_label": "North Florida Ospreys +21.5",
+          "market": "spread",
+          "side": "away",
+          "book": "draftkings",
+          "price_american": -110,
+          "line": 21.5,
+          "fair_prob": 0.5525,
+          "fair_american": -123,
+          "edge": 0.0547,
+          "confidence": 9,
+          "unit_size": 1.5,
+          "risk": "Strong",
+          "reasoning": [
+            "Model margin +16.4 vs market +21.5 (home)",
+            "Anchored fair margin +20.0 vs line +21.5 (away)"
+          ],
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "espn_event_id": "401918946",
+          "matchup": "North Florida Ospreys @ Texas Tech Lady Raiders",
+          "start": "2026-12-16T17:30Z"
+        }
       ],
+      "shadow": [
+        {
+          "bet_label": "Over 126.5",
+          "market": "total",
+          "side": "over",
+          "book": "draftkings",
+          "price_american": -112,
+          "line": 126.5,
+          "fair_prob": 0.538,
+          "fair_american": -116,
+          "edge": 0.0184,
+          "confidence": 6,
+          "unit_size": 0.5,
+          "risk": "Shadow",
+          "reasoning": [
+            "Model total 130.2 vs market 126.5",
+            "Anchored fair total 128.0 vs line 126.5"
+          ],
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "espn_event_id": "401918946",
+          "matchup": "North Florida Ospreys @ Texas Tech Lady Raiders",
+          "start": "2026-12-16T17:30Z"
+        }
+      ],
+      "pass_reasons": [],
       "model": {
         "away_score": 56.9,
         "home_score": 73.3,
@@ -431,14 +535,14 @@
       },
       "sigma": {
         "spread": 11.37,
-        "total": 15.74
+        "total": 15.72
       },
       "anchored": {
         "margin_home": 20.0,
         "spread_shift": -1.5,
         "total": 128.0,
         "total_shift": 1.5,
-        "season_bias_applied": -0.44
+        "season_bias_applied": -0.73
       }
     },
     {
@@ -627,14 +731,14 @@
       },
       "sigma": {
         "spread": 12.47,
-        "total": 15.04
+        "total": 15.02
       },
       "anchored": {
         "margin_home": 29.0,
         "spread_shift": -1.5,
-        "total": 118.16,
-        "total_shift": -0.34,
-        "season_bias_applied": -0.44
+        "total": 117.87,
+        "total_shift": -0.63,
+        "season_bias_applied": -0.73
       }
     },
     {
@@ -705,14 +809,14 @@
       },
       "sigma": {
         "spread": 12.54,
-        "total": 16.14
+        "total": 16.12
       },
       "anchored": {
         "margin_home": -28.0,
         "spread_shift": 1.5,
-        "total": 137.16,
-        "total_shift": -1.34,
-        "season_bias_applied": -0.44
+        "total": 137.0,
+        "total_shift": -1.5,
+        "season_bias_applied": -0.73
       }
     },
     {
@@ -746,7 +850,7 @@
       },
       "market": {
         "spread_home": -12.5,
-        "total": 149.5,
+        "total": 146.5,
         "spread_src": "consensus",
         "total_src": "consensus",
         "pinnacle_fair_home_ml": null
@@ -758,9 +862,9 @@
       "anchored": {
         "margin_home": 12.9,
         "spread_shift": 0.4,
-        "total": 151.0,
+        "total": 148.0,
         "total_shift": 1.5,
-        "season_bias_applied": -0.44
+        "season_bias_applied": -0.73
       }
     },
     {
@@ -861,14 +965,14 @@
       },
       "sigma": {
         "spread": 12.34,
-        "total": 15.93
+        "total": 15.91
       },
       "anchored": {
         "margin_home": 29.0,
         "spread_shift": -1.5,
-        "total": 133.06,
-        "total_shift": -0.44,
-        "season_bias_applied": -0.44
+        "total": 132.77,
+        "total_shift": -0.73,
+        "season_bias_applied": -0.73
       }
     },
     {
@@ -939,14 +1043,14 @@
       },
       "sigma": {
         "spread": 11.6,
-        "total": 16.06
+        "total": 16.04
       },
       "anchored": {
         "margin_home": 20.0,
         "spread_shift": -1.5,
         "total": 134.0,
         "total_shift": 1.5,
-        "season_bias_applied": -0.44
+        "season_bias_applied": -0.73
       }
     },
     {
@@ -979,9 +1083,9 @@
           "book": "ballybet",
           "price_american": -107,
           "line": 124.5,
-          "fair_prob": 0.5382,
+          "fair_prob": 0.5383,
           "fair_american": -117,
-          "edge": 0.0412,
+          "edge": 0.0413,
           "confidence": 7,
           "unit_size": 1.0,
           "risk": "Standard",
@@ -1026,14 +1130,14 @@
       },
       "sigma": {
         "spread": 11.21,
-        "total": 15.63
+        "total": 15.61
       },
       "anchored": {
         "margin_home": 2.6,
         "spread_shift": 0.1,
         "total": 126.0,
         "total_shift": 1.5,
-        "season_bias_applied": -0.44
+        "season_bias_applied": -0.73
       }
     },
     {
@@ -1053,7 +1157,7 @@
           "book": "draftkings",
           "price_american": -110,
           "line": 134.5,
-          "fair_prob": 0.537,
+          "fair_prob": 0.5371,
           "fair_american": -116,
           "edge": 0.0253,
           "confidence": 7,
@@ -1101,14 +1205,14 @@
       },
       "sigma": {
         "spread": 12.84,
-        "total": 16.13
+        "total": 16.12
       },
       "anchored": {
         "margin_home": 30.7,
         "spread_shift": -0.8,
         "total": 136.0,
         "total_shift": 1.5,
-        "season_bias_applied": -0.44
+        "season_bias_applied": -0.73
       }
     },
     {
@@ -1669,14 +1773,14 @@
       },
       "sigma": {
         "spread": 11.19,
-        "total": 16.08
+        "total": 16.06
       },
       "anchored": {
         "margin_home": -4.6,
         "spread_shift": 0.9,
-        "total": 135.96,
-        "total_shift": 0.46,
-        "season_bias_applied": -0.44
+        "total": 135.67,
+        "total_shift": 0.17,
+        "season_bias_applied": -0.73
       }
     },
     {
@@ -1696,10 +1800,10 @@
           "book": "draftkings",
           "price_american": -110,
           "line": 135.5,
-          "fair_prob": 0.537,
+          "fair_prob": 0.5362,
           "fair_american": -116,
-          "edge": 0.0252,
-          "confidence": 6,
+          "edge": 0.0237,
+          "confidence": 5,
           "unit_size": 0.5,
           "risk": "Shadow",
           "reasoning": [
@@ -1744,14 +1848,14 @@
       },
       "sigma": {
         "spread": 11.02,
-        "total": 16.14
+        "total": 16.13
       },
       "anchored": {
         "margin_home": 18.0,
         "spread_shift": -1.5,
-        "total": 137.0,
-        "total_shift": 1.5,
-        "season_bias_applied": -0.44
+        "total": 136.97,
+        "total_shift": 1.47,
+        "season_bias_applied": -0.73
       }
     }
   ]

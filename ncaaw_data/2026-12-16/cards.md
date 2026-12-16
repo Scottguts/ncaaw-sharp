@@ -1,13 +1,21 @@
 # NCAAW Betting Card — 2026-12-16
 
-**2 play(s) · 1.5u total**
+**3 play(s) · 4u total**
 
-## Under 126.5 (-110 betmgm)
+## Gardner-Webb Runnin' Bulldogs +21.5 (-110 espnbet)
 
 - **Game:** Tennessee Tech Golden Eagles @ Gardner-Webb Runnin' Bulldogs
-- **Market:** total · **Fair:** 55.5% (-125) · **Edge:** 6.0%
-- **Confidence:** 6/10 · **Size:** 0.5u (Lean)
-- **Why:** Model total 124.8 vs market 125.5; Anchored fair total 124.4 vs line 126.5
+- **Market:** spread · **Fair:** 55.4% (-124) · **Edge:** 5.8%
+- **Confidence:** 10/10 · **Size:** 1.5u (Strong)
+- **Why:** Model margin -9.8 vs market -21.5 (home); Anchored fair margin -20.0 vs line +21.5 (home)
+- **Pass if:** Key player ruled out after card is posted; Line moves through our fair value before tip; Confirmed lineup/coaching news that invalidates the Torvik profile
+
+## North Florida Ospreys +21.5 (-110 draftkings)
+
+- **Game:** North Florida Ospreys @ Texas Tech Lady Raiders
+- **Market:** spread · **Fair:** 55.2% (-123) · **Edge:** 5.5%
+- **Confidence:** 9/10 · **Size:** 1.5u (Strong)
+- **Why:** Model margin +16.4 vs market +21.5 (home); Anchored fair margin +20.0 vs line +21.5 (away)
 - **Pass if:** Key player ruled out after card is posted; Line moves through our fair value before tip; Confirmed lineup/coaching news that invalidates the Torvik profile
 
 ## Over 124.5 (-107 ballybet)
@@ -22,14 +30,14 @@
 
 ### Full slate
 
-- **Tennessee Tech Golden Eagles @ Gardner-Webb Runnin' Bulldogs** — model 67-58 (margin -9.8 home, total 124.8) · market: home +19.5 (consensus) · total 125.5 (consensus)
+- **Kennesaw State Owls @ South Carolina Upstate Spartans** — model 60-67 (margin +6.9 home, total 127.8) · market: home -12.5 (consensus) · total 121 (consensus) · PASS: no edge cleared the gates
+- **App State Mountaineers @ Marshall Thundering Herd** — model 63-68 (margin +5.3 home, total 131.8) · market: home -4.5 (consensus) · total 127.5 (consensus) · PASS: no edge cleared the gates
+- **Tennessee Tech Golden Eagles @ Gardner-Webb Runnin' Bulldogs** — model 67-58 (margin -9.8 home, total 124.8) · market: home +21.5 (consensus) · total 127 (consensus)
 - **Winthrop Eagles @ Charlotte 49ers** — model 56-64 (margin +7.5 home, total 120.2) · market: no line · PASS: no market line (nothing to anchor against)
-- **Kennesaw State Owls @ South Carolina Upstate Spartans** — model 60-67 (margin +6.9 home, total 127.8) · market: home -11.5 (consensus) · total 126.5 (consensus) · PASS: no edge cleared the gates
-- **App State Mountaineers @ Marshall Thundering Herd** — model 63-68 (margin +5.3 home, total 131.8) · market: home -1.5 (consensus) · total 128.5 (consensus) · PASS: no edge cleared the gates
 - **Little Rock Trojans @ Texas Longhorns** — model 38-92 (margin +53.5 home, total 130.4) · market: no line · PASS: no market line (nothing to anchor against)
 - **Arkansas Baptist Buffaloes @ Grambling Lady Tigers** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **Northwestern Wildcats @ Loyola Chicago Ramblers** — model 74-62 (margin -11.7 home, total 136.3) · market: no line · PASS: no market line (nothing to anchor against)
-- **North Florida Ospreys @ Texas Tech Lady Raiders** — model 57-73 (margin +16.4 home, total 130.2) · market: home -21.5 (consensus) · total 126.5 (consensus) · PASS: no edge cleared the gates
+- **North Florida Ospreys @ Texas Tech Lady Raiders** — model 57-73 (margin +16.4 home, total 130.2) · market: home -21.5 (consensus) · total 126.5 (consensus)
 - **LaGrange Panthers @ West Georgia Wolves** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **Radford Highlanders @ Chattanooga Mocs** — model 61-66 (margin +4.5 home, total 126.6) · market: no line · PASS: no market line (nothing to anchor against)
 - **Delaware Valley Aggies @ Drexel Dragons** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
@@ -39,7 +47,7 @@
 - **Dartmouth Big Green @ St. John's Red Storm** — model 46-73 (margin +26.9 home, total 118.6) · market: home -30.5 (consensus) · total 118.5 (consensus) · PASS: no edge cleared the gates
 - **Western Kentucky Lady Toppers @ Holy Cross Crusaders** — model 63-61 (margin -2.3 home, total 124.5) · market: no line · PASS: no market line (nothing to anchor against)
 - **Syracuse Orange @ Le Moyne Dolphins** — model 83-55 (margin -27.5 home, total 137.6) · market: home +29.5 (consensus) · total 138.5 (consensus) · PASS: no edge cleared the gates
-- **Portland Pilots @ Oregon Ducks** — model 69-82 (margin +12.9 home, total 151.5) · market: home -12.5 (consensus) · total 149.5 (consensus) · PASS: no edge cleared the gates
+- **Portland Pilots @ Oregon Ducks** — model 69-82 (margin +12.9 home, total 151.5) · market: home -12.5 (consensus) · total 146.5 (consensus) · PASS: no edge cleared the gates
 - **UMass Lowell River Hawks @ Massachusetts Minutewomen** — model 57-74 (margin +17.3 home, total 130.7) · market: no line · PASS: no market line (nothing to anchor against)
 - **Georgia State Panthers @ Coastal Carolina Chanticleers** — model 61-79 (margin +17.3 home, total 140.1) · market: no line · PASS: no market line (nothing to anchor against)
 - **UNC Asheville Bulldogs @ Wake Forest Demon Deacons** — model 54-80 (margin +25.8 home, total 133.5) · market: home -30.5 (consensus) · total 133.5 (consensus) · PASS: no edge cleared the gates
@@ -71,4 +79,4 @@
 - **UNLV Lady Rebels @ Washington State Cougars** — model 70-66 (margin -4.6 home, total 136.4) · market: home +5.5 (consensus) · total 135.5 (consensus) · PASS: no edge cleared the gates
 - **Miami Hurricanes @ USC Trojans** — model 63-75 (margin +12.2 home, total 137.7) · market: home -19.5 (consensus) · total 135.5 (consensus) · PASS: no edge cleared the gates
 
-_Generated 2026-12-16T16:18:00Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
+_Generated 2026-12-16T16:21:55Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
