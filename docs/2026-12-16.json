@@ -1,5 +1,32 @@
 {
-  "cards": [],
+  "cards": [
+    {
+      "bet_label": "Over 123.5",
+      "book": "draftkings",
+      "confidence": 8,
+      "edge": 0.0367,
+      "espn_event_id": "401915912",
+      "fair_american": -117,
+      "fair_prob": 0.5383,
+      "line": 123.5,
+      "market": "total",
+      "matchup": "Duke Blue Devils @ UCLA Bruins",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -108,
+      "reasoning": [
+        "Model total 128.1 vs market 123.5",
+        "Anchored fair total 125.0 vs line 123.5"
+      ],
+      "risk": "Standard",
+      "side": "over",
+      "start": "2026-12-17T00:00Z",
+      "unit_size": 1.0
+    }
+  ],
   "date": "2026-12-16",
   "games": [
     {
@@ -661,13 +688,40 @@
     {
       "anchored": {
         "margin_home": 2.6,
-        "season_bias_applied": -0.29,
+        "season_bias_applied": -0.44,
         "spread_shift": -0.9,
         "total": 125.0,
         "total_shift": 1.5
       },
       "away_short": "Duke",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "Over 123.5",
+          "book": "draftkings",
+          "confidence": 8,
+          "edge": 0.0367,
+          "espn_event_id": "401915912",
+          "fair_american": -117,
+          "fair_prob": 0.5383,
+          "line": 123.5,
+          "market": "total",
+          "matchup": "Duke Blue Devils @ UCLA Bruins",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -108,
+          "reasoning": [
+            "Model total 128.1 vs market 123.5",
+            "Anchored fair total 125.0 vs line 123.5"
+          ],
+          "risk": "Standard",
+          "side": "over",
+          "start": "2026-12-17T00:00Z",
+          "unit_size": 1.0
+        }
+      ],
       "espn_event_id": "401915912",
       "home_short": "UCLA",
       "market": {
@@ -695,13 +749,11 @@
         "total": 128.1
       },
       "neutral_site": true,
-      "pass_reasons": [
-        "no edge cleared the gates"
-      ],
+      "pass_reasons": [],
       "shadow": [],
       "sigma": {
         "spread": 11.21,
-        "total": 15.62
+        "total": 15.61
       },
       "start": "2026-12-17T00:00Z",
       "status": "graded"
@@ -1317,16 +1369,16 @@
       "status": "graded"
     }
   ],
-  "generated_at": "2026-12-16T07:39:50.398031Z",
+  "generated_at": "2026-12-16T11:40:59.939029Z",
   "market_bias": {
     "mean_spread_delta": -0.9,
     "mean_total_delta": 4.6,
     "n_spread_lines": 1,
     "n_total_lines": 1
   },
-  "n_cards": 0,
+  "n_cards": 1,
   "n_games": 48,
   "odds_available": true,
   "shadow_cards": [],
-  "total_units": 0
+  "total_units": 1.0
 }

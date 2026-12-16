@@ -1,8 +1,14 @@
 # NCAAW Betting Card — 2026-12-16
 
-## NO PLAYS
+**1 play(s) · 1u total**
 
-Nothing cleared the gates today. A quiet day is a correct day.
+## Over 123.5 (-108 draftkings)
+
+- **Game:** Duke Blue Devils @ UCLA Bruins
+- **Market:** total · **Fair:** 53.8% (-117) · **Edge:** 3.7%
+- **Confidence:** 8/10 · **Size:** 1.0u (Standard)
+- **Why:** Model total 128.1 vs market 123.5; Anchored fair total 125.0 vs line 123.5
+- **Pass if:** Key player ruled out after card is posted; Line moves through our fair value before tip; Confirmed lineup/coaching news that invalidates the Torvik profile
 
 ---
 
@@ -32,7 +38,7 @@ Nothing cleared the gates today. A quiet day is a correct day.
 - **UL Monroe Warhawks @ Troy Trojans** — model 67-76 (margin +9.0 home, total 143.3) · market: no line · PASS: no market line (nothing to anchor against)
 - **Miami (OH) RedHawks @ Ohio State Buckeyes** — model 58-77 (margin +19.1 home, total 135.7) · market: no line · PASS: no market line (nothing to anchor against)
 - **UAlbany Great Danes @ South Carolina Gamecocks** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
-- **Duke Blue Devils @ UCLA Bruins** — model 63-65 (margin +2.6 home, total 128.1) · market: home -3.5 (consensus) · total 123.5 (consensus) · PASS: no edge cleared the gates
+- **Duke Blue Devils @ UCLA Bruins** — model 63-65 (margin +2.6 home, total 128.1) · market: home -3.5 (consensus) · total 123.5 (consensus)
 - **Creighton Bluejays @ UConn Huskies** — model 53-84 (margin +30.6 home, total 137.1) · market: no line · PASS: no market line (nothing to anchor against)
 - **Carolina University Bruins @ UNC Greensboro Spartans** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **Charleston Southern Buccaneers @ East Tennessee State Buccaneers** — model 42-68 (margin +26.0 home, total 110.2) · market: no line · PASS: no market line (nothing to anchor against)
@@ -57,4 +63,4 @@ Nothing cleared the gates today. A quiet day is a correct day.
 - **UNLV Lady Rebels @ Washington State Cougars** — model 70-66 (margin -4.6 home, total 136.1) · market: no line · PASS: no market line (nothing to anchor against)
 - **Miami Hurricanes @ USC Trojans** — model 62-75 (margin +12.2 home, total 137.3) · market: no line · PASS: no market line (nothing to anchor against)
 
-_Generated 2026-12-16T07:39:50Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
+_Generated 2026-12-16T11:40:59Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
