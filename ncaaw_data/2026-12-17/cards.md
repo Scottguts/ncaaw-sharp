@@ -44,4 +44,4 @@ Nothing cleared the gates today. A quiet day is a correct day.
 - **Santa Clara Broncos @ Washington Huskies** — model 66-83 (margin +17.0 home, total 149.7) · market: no line · PASS: no market line (nothing to anchor against)
 - **Arizona State Sun Devils @ Stanford Cardinal** — model 69-59 (margin -9.8 home, total 127.4) · market: no line · PASS: no market line (nothing to anchor against)
 
-_Generated 2026-12-17T05:39:48Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
+_Generated 2026-12-17T11:53:55Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
