@@ -2,9 +2,9 @@
   "cards": [
     {
       "bet_label": "Santa Clara Broncos +21.5",
-      "book": "ballybet",
+      "book": "draftkings",
       "confidence": 9,
-      "edge": 0.0453,
+      "edge": 0.0543,
       "espn_event_id": "401917757",
       "fair_american": -123,
       "fair_prob": 0.5522,
@@ -16,50 +16,50 @@
         "Line moves through our fair value before tip",
         "Confirmed lineup/coaching news that invalidates the Torvik profile"
       ],
-      "price_american": -112,
+      "price_american": -110,
       "reasoning": [
         "Model margin +17.0 vs market +21.5 (home)",
         "Anchored fair margin +20.0 vs line +21.5 (away)"
       ],
-      "risk": "Standard",
+      "risk": "Strong",
       "side": "away",
       "start": "2026-12-18T03:00Z",
-      "unit_size": 1.0
+      "unit_size": 1.5
     },
     {
-      "bet_label": "Northern Kentucky Norse +54.5",
-      "book": "draftkings",
-      "confidence": 7,
-      "edge": 0.0433,
-      "espn_event_id": "401906087",
+      "bet_label": "Southern Jaguars +40.5",
+      "book": "ballybet",
+      "confidence": 10,
+      "edge": 0.0479,
+      "espn_event_id": "401929063",
       "fair_american": -121,
       "fair_prob": 0.5465,
-      "line": 54.5,
+      "line": 40.5,
       "market": "spread",
-      "matchup": "Northern Kentucky Norse @ Louisville Cardinals",
+      "matchup": "Southern Jaguars @ Oklahoma Sooners",
       "pass_triggers": [
         "Key player ruled out after card is posted",
         "Line moves through our fair value before tip",
         "Confirmed lineup/coaching news that invalidates the Torvik profile"
       ],
-      "price_american": -110,
+      "price_american": -109,
       "reasoning": [
-        "Model margin +50.6 vs market +54.5 (home)",
-        "Anchored fair margin +53.0 vs line +54.5 (away)"
+        "Model margin +33.3 vs market +40.5 (home)",
+        "Anchored fair margin +39.0 vs line +40.5 (away)"
       ],
       "risk": "Standard",
       "side": "away",
-      "start": "2026-12-18T00:00Z",
+      "start": "2026-12-17T23:00Z",
       "unit_size": 1.0
     },
     {
       "bet_label": "Over 126.5",
       "book": "draftkings",
       "confidence": 7,
-      "edge": 0.0362,
+      "edge": 0.0364,
       "espn_event_id": "401906899",
-      "fair_american": -116,
-      "fair_prob": 0.538,
+      "fair_american": -117,
+      "fair_prob": 0.5381,
       "line": 126.5,
       "market": "total",
       "matchup": "Norfolk State Spartans @ Florida Gators",
@@ -79,39 +79,13 @@
       "unit_size": 1.0
     },
     {
-      "bet_label": "Over 135.5",
-      "book": "ballybet",
-      "confidence": 7,
-      "edge": 0.0339,
-      "espn_event_id": "401929063",
-      "fair_american": -116,
-      "fair_prob": 0.5369,
-      "line": 135.5,
-      "market": "total",
-      "matchup": "Southern Jaguars @ Oklahoma Sooners",
-      "pass_triggers": [
-        "Key player ruled out after card is posted",
-        "Line moves through our fair value before tip",
-        "Confirmed lineup/coaching news that invalidates the Torvik profile"
-      ],
-      "price_american": -108,
-      "reasoning": [
-        "Model total 138.6 vs market 135.5",
-        "Anchored fair total 137.0 vs line 135.5"
-      ],
-      "risk": "Lean",
-      "side": "over",
-      "start": "2026-12-17T23:00Z",
-      "unit_size": 0.5
-    },
-    {
       "bet_label": "Over 137.5",
       "book": "draftkings",
       "confidence": 7,
-      "edge": 0.0335,
+      "edge": 0.0337,
       "espn_event_id": "401918265",
       "fair_american": -116,
-      "fair_prob": 0.5366,
+      "fair_prob": 0.5367,
       "line": 137.5,
       "market": "total",
       "matchup": "NC State Wolfpack @ Florida State Seminoles",
@@ -129,29 +103,55 @@
       "side": "over",
       "start": "2026-12-17T23:00Z",
       "unit_size": 0.5
+    },
+    {
+      "bet_label": "Over 123.5",
+      "book": "ballybet",
+      "confidence": 7,
+      "edge": 0.0324,
+      "espn_event_id": "401915988",
+      "fair_american": -117,
+      "fair_prob": 0.5384,
+      "line": 123.5,
+      "market": "total",
+      "matchup": "Arizona State Sun Devils @ Stanford Cardinal",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -109,
+      "reasoning": [
+        "Model total 127.4 vs market 123.5",
+        "Anchored fair total 125.0 vs line 123.5"
+      ],
+      "risk": "Lean",
+      "side": "over",
+      "start": "2026-12-18T03:00Z",
+      "unit_size": 0.5
     }
   ],
   "date": "2026-12-17",
   "games": [
     {
-      "anchored": {
-        "margin_home": 20.0,
-        "season_bias_applied": 0.06,
-        "spread_shift": -1.5,
-        "total": 124.0,
-        "total_shift": -1.5
-      },
+      "away_short": "Sam Houston",
+      "cards": [],
+      "espn_event_id": "401923488",
+      "home_short": "Texas A&M",
+      "matchup": "Sam Houston Bearkats @ Texas A&M Aggies",
+      "neutral_site": false,
+      "pass_reasons": [
+        "missing Torvik data (non-D-I opponent?)"
+      ],
+      "shadow": [],
+      "start": "2026-12-17T20:00Z",
+      "status": "skipped"
+    },
+    {
       "away_short": "Delaware",
       "cards": [],
       "espn_event_id": "401927974",
       "home_short": "Stony Brook",
-      "market": {
-        "pinnacle_fair_home_ml": null,
-        "spread_home": -21.5,
-        "spread_src": "consensus",
-        "total": 125.5,
-        "total_src": "consensus"
-      },
       "matchup": "Delaware Blue Hens @ Stony Brook Seawolves",
       "model": {
         "away_score": 57.7,
@@ -171,13 +171,9 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no edge cleared the gates"
+        "no market line (nothing to anchor against)"
       ],
       "shadow": [],
-      "sigma": {
-        "spread": 11.13,
-        "total": 15.31
-      },
       "start": "2026-12-17T16:00Z",
       "status": "graded"
     },
@@ -196,24 +192,10 @@
       "status": "skipped"
     },
     {
-      "anchored": {
-        "margin_home": 9.0,
-        "season_bias_applied": 0.06,
-        "spread_shift": -1.5,
-        "total": 120.0,
-        "total_shift": 1.5
-      },
       "away_short": "Campbell",
       "cards": [],
       "espn_event_id": "401913829",
       "home_short": "East Carolina",
-      "market": {
-        "pinnacle_fair_home_ml": null,
-        "spread_home": -10.5,
-        "spread_src": "consensus",
-        "total": 118.5,
-        "total_src": "consensus"
-      },
       "matchup": "Campbell Fighting Camels @ East Carolina Pirates",
       "model": {
         "away_score": 62.8,
@@ -233,35 +215,17 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no edge cleared the gates"
+        "no market line (nothing to anchor against)"
       ],
       "shadow": [],
-      "sigma": {
-        "spread": 11.17,
-        "total": 15.83
-      },
       "start": "2026-12-17T16:00Z",
       "status": "graded"
     },
     {
-      "anchored": {
-        "margin_home": 44.0,
-        "season_bias_applied": 0.06,
-        "spread_shift": -1.5,
-        "total": 137.06,
-        "total_shift": -0.44
-      },
       "away_short": "Delaware State",
       "cards": [],
       "espn_event_id": "401918895",
       "home_short": "Wisconsin",
-      "market": {
-        "pinnacle_fair_home_ml": null,
-        "spread_home": -45.5,
-        "spread_src": "consensus",
-        "total": 137.5,
-        "total_src": "consensus"
-      },
       "matchup": "Delaware State Hornets @ Wisconsin Badgers",
       "model": {
         "away_score": 51.9,
@@ -281,35 +245,17 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no edge cleared the gates"
+        "no market line (nothing to anchor against)"
       ],
       "shadow": [],
-      "sigma": {
-        "spread": 12.84,
-        "total": 16.13
-      },
       "start": "2026-12-17T17:00Z",
       "status": "graded"
     },
     {
-      "anchored": {
-        "margin_home": 23.0,
-        "season_bias_applied": 0.06,
-        "spread_shift": -1.5,
-        "total": 148.36,
-        "total_shift": -0.14
-      },
       "away_short": "Eastern Illinois",
       "cards": [],
       "espn_event_id": "401913053",
       "home_short": "DePaul",
-      "market": {
-        "pinnacle_fair_home_ml": null,
-        "spread_home": -24.5,
-        "spread_src": "consensus",
-        "total": 148.5,
-        "total_src": "consensus"
-      },
       "matchup": "Eastern Illinois Panthers @ DePaul Blue Demons",
       "model": {
         "away_score": 65.0,
@@ -329,34 +275,16 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no edge cleared the gates"
+        "no market line (nothing to anchor against)"
       ],
       "shadow": [],
-      "sigma": {
-        "spread": 11.53,
-        "total": 16.71
-      },
       "start": "2026-12-17T17:00Z",
       "status": "graded"
     },
     {
-      "away_short": "Sam Houston",
-      "cards": [],
-      "espn_event_id": "401923488",
-      "home_short": "Texas A&M",
-      "matchup": "Sam Houston Bearkats @ Texas A&M Aggies",
-      "neutral_site": false,
-      "pass_reasons": [
-        "missing Torvik data (non-D-I opponent?)"
-      ],
-      "shadow": [],
-      "start": "2026-12-17T20:00Z",
-      "status": "skipped"
-    },
-    {
       "anchored": {
-        "margin_home": 24.0,
-        "season_bias_applied": 0.06,
+        "margin_home": 22.0,
+        "season_bias_applied": -0.72,
         "spread_shift": -1.5,
         "total": 132.0,
         "total_shift": 1.5
@@ -367,7 +295,7 @@
       "home_short": "Georgia",
       "market": {
         "pinnacle_fair_home_ml": null,
-        "spread_home": -25.5,
+        "spread_home": -23.5,
         "spread_src": "consensus",
         "total": 130.5,
         "total_src": "consensus"
@@ -396,7 +324,7 @@
       "shadow": [],
       "sigma": {
         "spread": 11.53,
-        "total": 16.04
+        "total": 16.0
       },
       "start": "2026-12-17T21:00Z",
       "status": "graded"
@@ -404,10 +332,10 @@
     {
       "anchored": {
         "margin_home": 30.8,
-        "season_bias_applied": 0.06,
+        "season_bias_applied": -0.72,
         "spread_shift": -0.7,
-        "total": 118.26,
-        "total_shift": -0.24
+        "total": 117.48,
+        "total_shift": -1.02
       },
       "away_short": "Jackson State",
       "cards": [],
@@ -444,15 +372,15 @@
       "shadow": [],
       "sigma": {
         "spread": 12.84,
-        "total": 15.05
+        "total": 15.0
       },
       "start": "2026-12-17T22:00Z",
       "status": "graded"
     },
     {
       "anchored": {
-        "margin_home": 39.5,
-        "season_bias_applied": 0.06,
+        "margin_home": 39.0,
+        "season_bias_applied": -0.72,
         "spread_shift": -1.5,
         "total": 137.0,
         "total_shift": 1.5
@@ -460,10 +388,36 @@
       "away_short": "Southern",
       "cards": [
         {
+          "bet_label": "Southern Jaguars +40.5",
+          "book": "ballybet",
+          "confidence": 10,
+          "edge": 0.0479,
+          "espn_event_id": "401929063",
+          "fair_american": -121,
+          "fair_prob": 0.5465,
+          "line": 40.5,
+          "market": "spread",
+          "matchup": "Southern Jaguars @ Oklahoma Sooners",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -109,
+          "reasoning": [
+            "Model margin +33.3 vs market +40.5 (home)",
+            "Anchored fair margin +39.0 vs line +40.5 (away)"
+          ],
+          "risk": "Standard",
+          "side": "away",
+          "start": "2026-12-17T23:00Z",
+          "unit_size": 1.0
+        },
+        {
           "bet_label": "Over 135.5",
           "book": "ballybet",
           "confidence": 7,
-          "edge": 0.0339,
+          "edge": 0.0341,
           "espn_event_id": "401929063",
           "fair_american": -116,
           "fair_prob": 0.5369,
@@ -480,7 +434,7 @@
             "Model total 138.6 vs market 135.5",
             "Anchored fair total 137.0 vs line 135.5"
           ],
-          "risk": "Lean",
+          "risk": "Shadow(cap-cut)",
           "side": "over",
           "start": "2026-12-17T23:00Z",
           "unit_size": 0.5
@@ -490,7 +444,7 @@
       "home_short": "Oklahoma",
       "market": {
         "pinnacle_fair_home_ml": null,
-        "spread_home": -41.0,
+        "spread_home": -40.5,
         "spread_src": "consensus",
         "total": 135.5,
         "total_src": "consensus"
@@ -514,37 +468,10 @@
       },
       "neutral_site": false,
       "pass_reasons": [],
-      "shadow": [
-        {
-          "bet_label": "Southern Jaguars +40.5",
-          "book": "ballybet",
-          "confidence": 8,
-          "edge": 0.0182,
-          "espn_event_id": "401929063",
-          "fair_american": -113,
-          "fair_prob": 0.531,
-          "line": 40.5,
-          "market": "spread",
-          "matchup": "Southern Jaguars @ Oklahoma Sooners",
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "price_american": -109,
-          "reasoning": [
-            "Model margin +33.3 vs market +41.0 (home)",
-            "Anchored fair margin +39.5 vs line +40.5 (away)"
-          ],
-          "risk": "Shadow",
-          "side": "away",
-          "start": "2026-12-17T23:00Z",
-          "unit_size": 0.5
-        }
-      ],
+      "shadow": [],
       "sigma": {
         "spread": 12.84,
-        "total": 16.22
+        "total": 16.18
       },
       "start": "2026-12-17T23:00Z",
       "status": "graded"
@@ -623,8 +550,8 @@
     },
     {
       "anchored": {
-        "margin_home": -4.0,
-        "season_bias_applied": 0.06,
+        "margin_home": -3.0,
+        "season_bias_applied": -0.72,
         "spread_shift": 1.5,
         "total": 139.0,
         "total_shift": 1.5
@@ -635,10 +562,10 @@
           "bet_label": "Over 137.5",
           "book": "draftkings",
           "confidence": 7,
-          "edge": 0.0335,
+          "edge": 0.0337,
           "espn_event_id": "401918265",
           "fair_american": -116,
-          "fair_prob": 0.5366,
+          "fair_prob": 0.5367,
           "line": 137.5,
           "market": "total",
           "matchup": "NC State Wolfpack @ Florida State Seminoles",
@@ -662,7 +589,7 @@
       "home_short": "Florida State",
       "market": {
         "pinnacle_fair_home_ml": null,
-        "spread_home": 5.5,
+        "spread_home": 4.5,
         "spread_src": "consensus",
         "total": 137.5,
         "total_src": "consensus"
@@ -686,37 +613,10 @@
       },
       "neutral_site": false,
       "pass_reasons": [],
-      "shadow": [
-        {
-          "bet_label": "Florida State Seminoles +4.5",
-          "book": "ballybet",
-          "confidence": 6,
-          "edge": 0.0205,
-          "espn_event_id": "401918265",
-          "fair_american": -107,
-          "fair_prob": 0.5178,
-          "line": 4.5,
-          "market": "spread",
-          "matchup": "NC State Wolfpack @ Florida State Seminoles",
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "price_american": -103,
-          "reasoning": [
-            "Model margin -2.2 vs market -5.5 (home)",
-            "Anchored fair margin -4.0 vs line +4.5 (home)"
-          ],
-          "risk": "Shadow",
-          "side": "home",
-          "start": "2026-12-17T23:00Z",
-          "unit_size": 0.5
-        }
-      ],
+      "shadow": [],
       "sigma": {
         "spread": 11.21,
-        "total": 16.31
+        "total": 16.27
       },
       "start": "2026-12-17T23:00Z",
       "status": "graded"
@@ -724,7 +624,7 @@
     {
       "anchored": {
         "margin_home": 16.1,
-        "season_bias_applied": 0.06,
+        "season_bias_applied": -0.72,
         "spread_shift": 0.6,
         "total": 136.0,
         "total_shift": 1.5
@@ -766,10 +666,10 @@
           "bet_label": "Over 134.5",
           "book": "draftkings",
           "confidence": 7,
-          "edge": 0.0251,
+          "edge": 0.0252,
           "espn_event_id": "401918264",
           "fair_american": -116,
-          "fair_prob": 0.5369,
+          "fair_prob": 0.537,
           "line": 134.5,
           "market": "total",
           "matchup": "Georgia Tech Yellow Jackets @ North Carolina Tar Heels",
@@ -791,7 +691,7 @@
       ],
       "sigma": {
         "spread": 11.35,
-        "total": 16.17
+        "total": 16.13
       },
       "start": "2026-12-17T23:00Z",
       "status": "graded"
@@ -829,7 +729,7 @@
     {
       "anchored": {
         "margin_home": 25.0,
-        "season_bias_applied": 0.06,
+        "season_bias_applied": -0.72,
         "spread_shift": 1.5,
         "total": 128.0,
         "total_shift": 1.5
@@ -866,10 +766,10 @@
           "bet_label": "Over 126.5",
           "book": "draftkings",
           "confidence": 7,
-          "edge": 0.0362,
+          "edge": 0.0364,
           "espn_event_id": "401906899",
-          "fair_american": -116,
-          "fair_prob": 0.538,
+          "fair_american": -117,
+          "fair_prob": 0.5381,
           "line": 126.5,
           "market": "total",
           "matchup": "Norfolk State Spartans @ Florida Gators",
@@ -920,7 +820,7 @@
       "shadow": [],
       "sigma": {
         "spread": 12.65,
-        "total": 15.72
+        "total": 15.67
       },
       "start": "2026-12-17T23:00Z",
       "status": "graded"
@@ -970,40 +870,13 @@
     {
       "anchored": {
         "margin_home": 53.0,
-        "season_bias_applied": 0.06,
+        "season_bias_applied": -0.72,
         "spread_shift": -1.5,
-        "total": 135.06,
-        "total_shift": -0.44
+        "total": 134.28,
+        "total_shift": -1.22
       },
       "away_short": "Northern Kentucky",
-      "cards": [
-        {
-          "bet_label": "Northern Kentucky Norse +54.5",
-          "book": "draftkings",
-          "confidence": 7,
-          "edge": 0.0433,
-          "espn_event_id": "401906087",
-          "fair_american": -121,
-          "fair_prob": 0.5465,
-          "line": 54.5,
-          "market": "spread",
-          "matchup": "Northern Kentucky Norse @ Louisville Cardinals",
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "price_american": -110,
-          "reasoning": [
-            "Model margin +50.6 vs market +54.5 (home)",
-            "Anchored fair margin +53.0 vs line +54.5 (away)"
-          ],
-          "risk": "Standard",
-          "side": "away",
-          "start": "2026-12-18T00:00Z",
-          "unit_size": 1.0
-        }
-      ],
+      "cards": [],
       "espn_event_id": "401906087",
       "home_short": "Louisville",
       "market": {
@@ -1031,38 +904,13 @@
         "total": 135.0
       },
       "neutral_site": false,
-      "pass_reasons": [],
-      "shadow": [
-        {
-          "bet_label": "Under 136.5",
-          "book": "betmgm",
-          "confidence": 5,
-          "edge": 0.023,
-          "espn_event_id": "401906087",
-          "fair_american": -115,
-          "fair_prob": 0.5358,
-          "line": 136.5,
-          "market": "total",
-          "matchup": "Northern Kentucky Norse @ Louisville Cardinals",
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "price_american": -110,
-          "reasoning": [
-            "Model total 135.0 vs market 135.5",
-            "Anchored fair total 135.1 vs line 136.5"
-          ],
-          "risk": "Shadow",
-          "side": "under",
-          "start": "2026-12-18T00:00Z",
-          "unit_size": 0.5
-        }
+      "pass_reasons": [
+        "no edge cleared the gates"
       ],
+      "shadow": [],
       "sigma": {
         "spread": 12.84,
-        "total": 16.03
+        "total": 15.99
       },
       "start": "2026-12-18T00:00Z",
       "status": "graded"
@@ -1114,10 +962,10 @@
     {
       "anchored": {
         "margin_home": 0.4,
-        "season_bias_applied": 0.06,
+        "season_bias_applied": -0.72,
         "spread_shift": -1.1,
-        "total": 125.0,
-        "total_shift": 1.5
+        "total": 124.78,
+        "total_shift": 1.28
       },
       "away_short": "Davidson",
       "cards": [],
@@ -1154,7 +1002,7 @@
       "shadow": [],
       "sigma": {
         "spread": 11.21,
-        "total": 15.49
+        "total": 15.44
       },
       "start": "2026-12-18T00:00Z",
       "status": "graded"
@@ -1222,10 +1070,10 @@
     {
       "anchored": {
         "margin_home": 29.0,
-        "season_bias_applied": 0.06,
+        "season_bias_applied": -0.72,
         "spread_shift": -1.5,
-        "total": 141.56,
-        "total_shift": 0.06
+        "total": 140.78,
+        "total_shift": -0.72
       },
       "away_short": "Jacksonville State",
       "cards": [],
@@ -1262,7 +1110,7 @@
       "shadow": [],
       "sigma": {
         "spread": 12.34,
-        "total": 16.36
+        "total": 16.32
       },
       "start": "2026-12-18T00:30Z",
       "status": "graded"
@@ -1418,7 +1266,7 @@
     {
       "anchored": {
         "margin_home": 20.0,
-        "season_bias_applied": 0.06,
+        "season_bias_applied": -0.72,
         "spread_shift": -1.5,
         "total": 147.0,
         "total_shift": 1.5
@@ -1427,9 +1275,9 @@
       "cards": [
         {
           "bet_label": "Santa Clara Broncos +21.5",
-          "book": "ballybet",
+          "book": "draftkings",
           "confidence": 9,
-          "edge": 0.0453,
+          "edge": 0.0543,
           "espn_event_id": "401917757",
           "fair_american": -123,
           "fair_prob": 0.5522,
@@ -1441,15 +1289,15 @@
             "Line moves through our fair value before tip",
             "Confirmed lineup/coaching news that invalidates the Torvik profile"
           ],
-          "price_american": -112,
+          "price_american": -110,
           "reasoning": [
             "Model margin +17.0 vs market +21.5 (home)",
             "Anchored fair margin +20.0 vs line +21.5 (away)"
           ],
-          "risk": "Standard",
+          "risk": "Strong",
           "side": "away",
           "start": "2026-12-18T03:00Z",
-          "unit_size": 1.0
+          "unit_size": 1.5
         }
       ],
       "espn_event_id": "401917757",
@@ -1484,11 +1332,11 @@
         {
           "bet_label": "Over 145.5",
           "book": "betmgm",
-          "confidence": 7,
-          "edge": 0.0225,
+          "confidence": 6,
+          "edge": 0.0227,
           "espn_event_id": "401917757",
           "fair_american": -115,
-          "fair_prob": 0.5356,
+          "fair_prob": 0.5357,
           "line": 145.5,
           "market": "total",
           "matchup": "Santa Clara Broncos @ Washington Huskies",
@@ -1510,7 +1358,7 @@
       ],
       "sigma": {
         "spread": 11.43,
-        "total": 16.78
+        "total": 16.74
       },
       "start": "2026-12-18T03:00Z",
       "status": "graded"
@@ -1518,7 +1366,7 @@
     {
       "anchored": {
         "margin_home": -9.8,
-        "season_bias_applied": 0.06,
+        "season_bias_applied": -0.72,
         "spread_shift": -0.3,
         "total": 125.0,
         "total_shift": 1.5
@@ -1529,10 +1377,10 @@
           "bet_label": "Over 123.5",
           "book": "ballybet",
           "confidence": 7,
-          "edge": 0.0321,
+          "edge": 0.0324,
           "espn_event_id": "401915988",
           "fair_american": -117,
-          "fair_prob": 0.5383,
+          "fair_prob": 0.5384,
           "line": 123.5,
           "market": "total",
           "matchup": "Arizona State Sun Devils @ Stanford Cardinal",
@@ -1546,7 +1394,7 @@
             "Model total 127.4 vs market 123.5",
             "Anchored fair total 125.0 vs line 123.5"
           ],
-          "risk": "Shadow(cap-cut)",
+          "risk": "Lean",
           "side": "over",
           "start": "2026-12-18T03:00Z",
           "unit_size": 0.5
@@ -1583,83 +1431,31 @@
       "shadow": [],
       "sigma": {
         "spread": 11.06,
-        "total": 15.6
+        "total": 15.55
       },
       "start": "2026-12-18T03:00Z",
       "status": "graded"
     }
   ],
-  "generated_at": "2026-12-17T17:10:05.705156Z",
+  "generated_at": "2026-12-17T20:26:39.273589Z",
   "market_bias": {
-    "mean_spread_delta": -3.95,
-    "mean_total_delta": 2.34,
-    "n_spread_lines": 15,
-    "n_total_lines": 15
+    "mean_spread_delta": -1.8,
+    "mean_total_delta": 2.37,
+    "n_spread_lines": 11,
+    "n_total_lines": 11
   },
   "n_cards": 5,
   "n_games": 35,
   "odds_available": true,
   "shadow_cards": [
     {
-      "bet_label": "Southern Jaguars +40.5",
-      "book": "ballybet",
-      "confidence": 8,
-      "edge": 0.0182,
-      "espn_event_id": "401929063",
-      "fair_american": -113,
-      "fair_prob": 0.531,
-      "line": 40.5,
-      "market": "spread",
-      "matchup": "Southern Jaguars @ Oklahoma Sooners",
-      "pass_triggers": [
-        "Key player ruled out after card is posted",
-        "Line moves through our fair value before tip",
-        "Confirmed lineup/coaching news that invalidates the Torvik profile"
-      ],
-      "price_american": -109,
-      "reasoning": [
-        "Model margin +33.3 vs market +41.0 (home)",
-        "Anchored fair margin +39.5 vs line +40.5 (away)"
-      ],
-      "risk": "Shadow",
-      "side": "away",
-      "start": "2026-12-17T23:00Z",
-      "unit_size": 0.5
-    },
-    {
-      "bet_label": "Florida State Seminoles +4.5",
-      "book": "ballybet",
-      "confidence": 6,
-      "edge": 0.0205,
-      "espn_event_id": "401918265",
-      "fair_american": -107,
-      "fair_prob": 0.5178,
-      "line": 4.5,
-      "market": "spread",
-      "matchup": "NC State Wolfpack @ Florida State Seminoles",
-      "pass_triggers": [
-        "Key player ruled out after card is posted",
-        "Line moves through our fair value before tip",
-        "Confirmed lineup/coaching news that invalidates the Torvik profile"
-      ],
-      "price_american": -103,
-      "reasoning": [
-        "Model margin -2.2 vs market -5.5 (home)",
-        "Anchored fair margin -4.0 vs line +4.5 (home)"
-      ],
-      "risk": "Shadow",
-      "side": "home",
-      "start": "2026-12-17T23:00Z",
-      "unit_size": 0.5
-    },
-    {
       "bet_label": "Over 134.5",
       "book": "draftkings",
       "confidence": 7,
-      "edge": 0.0251,
+      "edge": 0.0252,
       "espn_event_id": "401918264",
       "fair_american": -116,
-      "fair_prob": 0.5369,
+      "fair_prob": 0.537,
       "line": 134.5,
       "market": "total",
       "matchup": "Georgia Tech Yellow Jackets @ North Carolina Tar Heels",
@@ -1679,39 +1475,13 @@
       "unit_size": 0.5
     },
     {
-      "bet_label": "Under 136.5",
-      "book": "betmgm",
-      "confidence": 5,
-      "edge": 0.023,
-      "espn_event_id": "401906087",
-      "fair_american": -115,
-      "fair_prob": 0.5358,
-      "line": 136.5,
-      "market": "total",
-      "matchup": "Northern Kentucky Norse @ Louisville Cardinals",
-      "pass_triggers": [
-        "Key player ruled out after card is posted",
-        "Line moves through our fair value before tip",
-        "Confirmed lineup/coaching news that invalidates the Torvik profile"
-      ],
-      "price_american": -110,
-      "reasoning": [
-        "Model total 135.0 vs market 135.5",
-        "Anchored fair total 135.1 vs line 136.5"
-      ],
-      "risk": "Shadow",
-      "side": "under",
-      "start": "2026-12-18T00:00Z",
-      "unit_size": 0.5
-    },
-    {
       "bet_label": "Over 145.5",
       "book": "betmgm",
-      "confidence": 7,
-      "edge": 0.0225,
+      "confidence": 6,
+      "edge": 0.0227,
       "espn_event_id": "401917757",
       "fair_american": -115,
-      "fair_prob": 0.5356,
+      "fair_prob": 0.5357,
       "line": 145.5,
       "market": "total",
       "matchup": "Santa Clara Broncos @ Washington Huskies",
@@ -1728,6 +1498,32 @@
       "risk": "Shadow",
       "side": "over",
       "start": "2026-12-18T03:00Z",
+      "unit_size": 0.5
+    },
+    {
+      "bet_label": "Over 135.5",
+      "book": "ballybet",
+      "confidence": 7,
+      "edge": 0.0341,
+      "espn_event_id": "401929063",
+      "fair_american": -116,
+      "fair_prob": 0.5369,
+      "line": 135.5,
+      "market": "total",
+      "matchup": "Southern Jaguars @ Oklahoma Sooners",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -108,
+      "reasoning": [
+        "Model total 138.6 vs market 135.5",
+        "Anchored fair total 137.0 vs line 135.5"
+      ],
+      "risk": "Shadow(cap-cut)",
+      "side": "over",
+      "start": "2026-12-17T23:00Z",
       "unit_size": 0.5
     },
     {
@@ -1755,33 +1551,7 @@
       "side": "home",
       "start": "2026-12-17T23:00Z",
       "unit_size": 0.5
-    },
-    {
-      "bet_label": "Over 123.5",
-      "book": "ballybet",
-      "confidence": 7,
-      "edge": 0.0321,
-      "espn_event_id": "401915988",
-      "fair_american": -117,
-      "fair_prob": 0.5383,
-      "line": 123.5,
-      "market": "total",
-      "matchup": "Arizona State Sun Devils @ Stanford Cardinal",
-      "pass_triggers": [
-        "Key player ruled out after card is posted",
-        "Line moves through our fair value before tip",
-        "Confirmed lineup/coaching news that invalidates the Torvik profile"
-      ],
-      "price_american": -109,
-      "reasoning": [
-        "Model total 127.4 vs market 123.5",
-        "Anchored fair total 125.0 vs line 123.5"
-      ],
-      "risk": "Shadow(cap-cut)",
-      "side": "over",
-      "start": "2026-12-18T03:00Z",
-      "unit_size": 0.5
     }
   ],
-  "total_units": 4.0
+  "total_units": 4.5
 }
