@@ -38,4 +38,4 @@ Nothing cleared the gates today. A quiet day is a correct day.
 - **Oregon State Beavers @ Idaho State Bengals** — model 66-57 (margin -9.4 home, total 123.5) · market: no line · PASS: no market line (nothing to anchor against)
 - **San Francisco Dons @ Ball State Cardinals** — model 78-74 (margin -3.7 home, total 152.4) · market: no line · PASS: no market line (nothing to anchor against)
 
-_Generated 2026-12-18T05:06:17Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
+_Generated 2026-12-18T11:36:34Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
