@@ -1,11 +1,16 @@
 {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18T16:41:07.559889Z",
-  "calibration": [],
+  "generated_at": "2026-12-18T20:26:32.569700Z",
+  "calibration": [
+    {
+      "p": 0.453,
+      "hit": false
+    }
+  ],
   "summary": {
-    "n": 1,
-    "spread_mae": 1.9,
-    "total_mae": 21.5,
+    "n": 4,
+    "spread_mae": 4.85,
+    "total_mae": 9.25,
     "su_pct": 100.0,
     "fired": {
       "w": 0,
@@ -15,6 +20,23 @@
     }
   },
   "games": [
+    {
+      "matchup": "UMBC Retrievers @ Maryland Terrapins",
+      "away_short": "UMBC",
+      "home_short": "Maryland",
+      "model_away": 55.6,
+      "model_home": 83.4,
+      "act_away": 54,
+      "act_home": 83,
+      "model_margin_home": 27.8,
+      "act_margin_home": 29,
+      "model_total": 139.0,
+      "act_total": 137,
+      "spread_err": -1.2,
+      "total_err": 2.0,
+      "side_right": true,
+      "had_card": false
+    },
     {
       "matchup": "Eastern Washington Eagles @ Chicago State Cougars",
       "away_short": "Eastern Washington",
@@ -29,6 +51,40 @@
       "act_total": 125,
       "spread_err": 1.9,
       "total_err": 21.5,
+      "side_right": true,
+      "had_card": false
+    },
+    {
+      "matchup": "George Washington Revolutionaries @ Northwestern Wildcats",
+      "away_short": "George Washington",
+      "home_short": "Northwestern",
+      "model_away": 62.8,
+      "model_home": 67.1,
+      "act_away": 65,
+      "act_home": 76,
+      "model_margin_home": 4.3,
+      "act_margin_home": 11,
+      "model_total": 130.0,
+      "act_total": 141,
+      "spread_err": -6.7,
+      "total_err": -11.0,
+      "side_right": true,
+      "had_card": false
+    },
+    {
+      "matchup": "Bucknell Bison @ Syracuse Orange",
+      "away_short": "Bucknell",
+      "home_short": "Syracuse",
+      "model_away": 51.5,
+      "model_home": 77.1,
+      "act_away": 55,
+      "act_home": 71,
+      "model_margin_home": 25.6,
+      "act_margin_home": 16,
+      "model_total": 128.5,
+      "act_total": 126,
+      "spread_err": 9.6,
+      "total_err": 2.5,
       "side_right": true,
       "had_card": false
     }
