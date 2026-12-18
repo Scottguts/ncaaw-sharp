@@ -1,6 +1,6 @@
 # NCAAW Sharp — Record
 
-_Updated 2026-12-17T23:12:49Z_
+_Updated 2026-12-18T00:21:08Z_
 
 **75-60-0** · **+6.27u** on 129u risked (+4.9% ROI) · 5 pending
 
@@ -14,7 +14,7 @@ CLV: avg +0.39pp · beat close 7/27 (26%)
 
 ## Shadow (paper) tier — half-gate evidence, 0.5u flat
 
-**101-80-0** · +6.47u paper · 10 pending
+**101-80-0** · +6.47u paper · 11 pending
 
 | market | W-L-P | paper units |
 |---|---|---|
