@@ -1,6 +1,32 @@
 {
   "cards": [
     {
+      "bet_label": "Wake Forest Demon Deacons +22.5",
+      "book": "draftkings",
+      "confidence": 9,
+      "edge": 0.0541,
+      "espn_event_id": "401918266",
+      "fair_american": -123,
+      "fair_prob": 0.5522,
+      "line": 22.5,
+      "market": "spread",
+      "matchup": "Wake Forest Demon Deacons @ Virginia Tech Hokies",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -110,
+      "reasoning": [
+        "Model margin +17.2 vs market +22.5 (home)",
+        "Anchored fair margin +21.0 vs line +22.5 (away)"
+      ],
+      "risk": "Strong",
+      "side": "away",
+      "start": "2026-12-19T19:00Z",
+      "unit_size": 1.5
+    },
+    {
       "bet_label": "USC Trojans -4.5",
       "book": "ballybet",
       "confidence": 6,
@@ -25,15 +51,52 @@
       "side": "away",
       "start": "2026-12-20T04:00Z",
       "unit_size": 0.5
+    },
+    {
+      "bet_label": "Duke Blue Devils +8.5",
+      "book": "draftkings",
+      "confidence": 6,
+      "edge": 0.0344,
+      "espn_event_id": "401915935",
+      "fair_american": -121,
+      "fair_prob": 0.5465,
+      "line": 8.5,
+      "market": "spread",
+      "matchup": "Texas Longhorns @ Duke Blue Devils",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -112,
+      "reasoning": [
+        "Model margin -7.2 vs market -8.5 (home)",
+        "Anchored fair margin -7.2 vs line +8.5 (home)"
+      ],
+      "risk": "Lean",
+      "side": "home",
+      "start": "2026-12-19T23:00Z",
+      "unit_size": 0.5
     }
   ],
   "date": "2026-12-19",
   "games": [
     {
+      "anchored": {
+        "margin_home": -8.5,
+        "spread_shift": -1.5
+      },
       "away_short": "Cleveland State",
       "cards": [],
       "espn_event_id": "401919881",
       "home_short": "Chicago State",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": 7.0,
+        "spread_src": "consensus",
+        "total": null,
+        "total_src": null
+      },
       "matchup": "Cleveland State Vikings @ Chicago State Cougars",
       "model": {
         "away_score": 74.5,
@@ -53,9 +116,13 @@
       },
       "neutral_site": true,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "shadow": [],
+      "sigma": {
+        "spread": 11.01,
+        "total": 16.1
+      },
       "start": "2026-12-19T14:00Z",
       "status": "graded"
     },
@@ -74,11 +141,11 @@
       "status": "skipped"
     },
     {
-      "away_short": "South Dakota State",
+      "away_short": "IU Indianapolis",
       "cards": [],
       "espn_event_id": "401915894",
-      "home_short": "IU Indianapolis",
-      "matchup": "South Dakota State Jackrabbits @ IU Indianapolis Jaguars",
+      "home_short": "South Dakota State",
+      "matchup": "IU Indianapolis Jaguars @ South Dakota State Jackrabbits",
       "neutral_site": true,
       "pass_reasons": [
         "missing Torvik data (non-D-I opponent?)"
@@ -536,10 +603,51 @@
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": 21.0,
+        "season_bias_applied": -0.53,
+        "spread_shift": -1.5,
+        "total": 140.37,
+        "total_shift": 0.87
+      },
       "away_short": "Wake Forest",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "Wake Forest Demon Deacons +22.5",
+          "book": "draftkings",
+          "confidence": 9,
+          "edge": 0.0541,
+          "espn_event_id": "401918266",
+          "fair_american": -123,
+          "fair_prob": 0.5522,
+          "line": 22.5,
+          "market": "spread",
+          "matchup": "Wake Forest Demon Deacons @ Virginia Tech Hokies",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -110,
+          "reasoning": [
+            "Model margin +17.2 vs market +22.5 (home)",
+            "Anchored fair margin +21.0 vs line +22.5 (away)"
+          ],
+          "risk": "Strong",
+          "side": "away",
+          "start": "2026-12-19T19:00Z",
+          "unit_size": 1.5
+        }
+      ],
       "espn_event_id": "401918266",
       "home_short": "Virginia Tech",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -22.5,
+        "spread_src": "consensus",
+        "total": 139.5,
+        "total_src": "consensus"
+      },
       "matchup": "Wake Forest Demon Deacons @ Virginia Tech Hokies",
       "model": {
         "away_score": 61.9,
@@ -558,10 +666,12 @@
         "total": 140.9
       },
       "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
+      "pass_reasons": [],
       "shadow": [],
+      "sigma": {
+        "spread": 11.44,
+        "total": 16.3
+      },
       "start": "2026-12-19T19:00Z",
       "status": "graded"
     },
@@ -700,10 +810,24 @@
       "status": "skipped"
     },
     {
+      "anchored": {
+        "margin_home": 12.7,
+        "season_bias_applied": -0.53,
+        "spread_shift": -0.8,
+        "total": 142.0,
+        "total_shift": -1.5
+      },
       "away_short": "Gonzaga",
       "cards": [],
       "espn_event_id": "401927080",
       "home_short": "Michigan State",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -13.5,
+        "spread_src": "consensus",
+        "total": 143.5,
+        "total_src": "consensus"
+      },
       "matchup": "Gonzaga Bulldogs @ Michigan State Spartans",
       "model": {
         "away_score": 64.3,
@@ -723,9 +847,13 @@
       },
       "neutral_site": true,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "shadow": [],
+      "sigma": {
+        "spread": 11.06,
+        "total": 16.33
+      },
       "start": "2026-12-19T19:00Z",
       "status": "graded"
     },
@@ -1878,13 +2006,40 @@
     {
       "anchored": {
         "margin_home": -7.2,
-        "season_bias_applied": -0.27,
+        "season_bias_applied": -0.53,
         "spread_shift": 1.3,
         "total": 135.0,
         "total_shift": 1.5
       },
       "away_short": "Texas",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "Duke Blue Devils +8.5",
+          "book": "draftkings",
+          "confidence": 6,
+          "edge": 0.0344,
+          "espn_event_id": "401915935",
+          "fair_american": -121,
+          "fair_prob": 0.5465,
+          "line": 8.5,
+          "market": "spread",
+          "matchup": "Texas Longhorns @ Duke Blue Devils",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -112,
+          "reasoning": [
+            "Model margin -7.2 vs market -8.5 (home)",
+            "Anchored fair margin -7.2 vs line +8.5 (home)"
+          ],
+          "risk": "Lean",
+          "side": "home",
+          "start": "2026-12-19T23:00Z",
+          "unit_size": 0.5
+        }
+      ],
       "espn_event_id": "401915935",
       "home_short": "Duke",
       "market": {
@@ -1912,9 +2067,7 @@
         "total": 139.1
       },
       "neutral_site": true,
-      "pass_reasons": [
-        "no edge cleared the gates"
-      ],
+      "pass_reasons": [],
       "shadow": [
         {
           "bet_label": "Over 133.5",
@@ -1923,7 +2076,7 @@
           "edge": 0.0249,
           "espn_event_id": "401915935",
           "fair_american": -116,
-          "fair_prob": 0.5368,
+          "fair_prob": 0.5369,
           "line": 133.5,
           "market": "total",
           "matchup": "Texas Longhorns @ Duke Blue Devils",
@@ -1945,7 +2098,7 @@
       ],
       "sigma": {
         "spread": 11.13,
-        "total": 16.22
+        "total": 16.21
       },
       "start": "2026-12-19T23:00Z",
       "status": "graded"
@@ -2057,7 +2210,7 @@
     {
       "anchored": {
         "margin_home": -10.3,
-        "season_bias_applied": -0.27,
+        "season_bias_applied": -0.53,
         "spread_shift": 0.2,
         "total": 140.0,
         "total_shift": 1.5
@@ -2097,7 +2250,7 @@
       "shadow": [],
       "sigma": {
         "spread": 11.05,
-        "total": 16.38
+        "total": 16.37
       },
       "start": "2026-12-20T01:30Z",
       "status": "graded"
@@ -2135,10 +2288,10 @@
     {
       "anchored": {
         "margin_home": -5.6,
-        "season_bias_applied": -0.27,
+        "season_bias_applied": -0.53,
         "spread_shift": -1.1,
-        "total": 155.93,
-        "total_shift": 1.43
+        "total": 155.67,
+        "total_shift": 1.17
       },
       "away_short": "USC",
       "cards": [
@@ -2197,34 +2350,7 @@
       },
       "neutral_site": true,
       "pass_reasons": [],
-      "shadow": [
-        {
-          "bet_label": "Over 154.5",
-          "book": "draftkings",
-          "confidence": 5,
-          "edge": 0.0195,
-          "espn_event_id": "401915937",
-          "fair_american": -115,
-          "fair_prob": 0.534,
-          "line": 154.5,
-          "market": "total",
-          "matchup": "USC Trojans @ Notre Dame Fighting Irish",
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "price_american": -110,
-          "reasoning": [
-            "Model total 156.2 vs market 154.5",
-            "Anchored fair total 155.9 vs line 154.5"
-          ],
-          "risk": "Shadow",
-          "side": "over",
-          "start": "2026-12-20T04:00Z",
-          "unit_size": 0.5
-        }
-      ],
+      "shadow": [],
       "sigma": {
         "spread": 11.17,
         "total": 16.8
@@ -2233,14 +2359,14 @@
       "status": "graded"
     }
   ],
-  "generated_at": "2026-12-19T10:58:59.710778Z",
+  "generated_at": "2026-12-19T15:48:13.199514Z",
   "market_bias": {
-    "mean_spread_delta": 0.13,
-    "mean_total_delta": 3.67,
-    "n_spread_lines": 3,
-    "n_total_lines": 3
+    "mean_spread_delta": -1.78,
+    "mean_total_delta": 2.06,
+    "n_spread_lines": 6,
+    "n_total_lines": 5
   },
-  "n_cards": 1,
+  "n_cards": 3,
   "n_games": 77,
   "odds_available": true,
   "shadow_cards": [
@@ -2251,7 +2377,7 @@
       "edge": 0.0249,
       "espn_event_id": "401915935",
       "fair_american": -116,
-      "fair_prob": 0.5368,
+      "fair_prob": 0.5369,
       "line": 133.5,
       "market": "total",
       "matchup": "Texas Longhorns @ Duke Blue Devils",
@@ -2269,33 +2395,7 @@
       "side": "over",
       "start": "2026-12-19T23:00Z",
       "unit_size": 0.5
-    },
-    {
-      "bet_label": "Over 154.5",
-      "book": "draftkings",
-      "confidence": 5,
-      "edge": 0.0195,
-      "espn_event_id": "401915937",
-      "fair_american": -115,
-      "fair_prob": 0.534,
-      "line": 154.5,
-      "market": "total",
-      "matchup": "USC Trojans @ Notre Dame Fighting Irish",
-      "pass_triggers": [
-        "Key player ruled out after card is posted",
-        "Line moves through our fair value before tip",
-        "Confirmed lineup/coaching news that invalidates the Torvik profile"
-      ],
-      "price_american": -110,
-      "reasoning": [
-        "Model total 156.2 vs market 154.5",
-        "Anchored fair total 155.9 vs line 154.5"
-      ],
-      "risk": "Shadow",
-      "side": "over",
-      "start": "2026-12-20T04:00Z",
-      "unit_size": 0.5
     }
   ],
-  "total_units": 0.5
+  "total_units": 2.5
 }
