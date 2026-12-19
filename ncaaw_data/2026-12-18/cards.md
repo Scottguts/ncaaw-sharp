@@ -2,7 +2,7 @@
 
 **1 play(s) · 1.5u total**
 
-## Belmont Bruins +32.5 (-110 draftkings)
+## Belmont Bruins +32.5 (-110 ballybet)
 
 - **Game:** Belmont Bruins @ Vanderbilt Commodores
 - **Market:** spread · **Fair:** 55.0% (-122) · **Edge:** 5.1%
@@ -14,7 +14,16 @@
 
 ### Full slate
 
-- **Hampton Lady Pirates @ North Carolina Central Eagles** — model 68-56 (margin -11.6 home, total 124.1) · market: no line · PASS: no market line (nothing to anchor against)
+- **Western Illinois Leathernecks @ Illinois Fighting Illini** — model 51-86 (margin +35.1 home, total 137.1) · market: home -35.5 (consensus) · total 138.5 (consensus) · PASS: no edge cleared the gates
+- **Baylor Bears @ Tennessee Lady Volunteers** — model 85-86 (margin +1.7 home, total 171.1) · market: home +4.5 (consensus) · total 164.5 (consensus) · PASS: no edge cleared the gates
+- **Tennessee State Lady Tigers @ Chattanooga Mocs** — model 62-77 (margin +14.2 home, total 139.0) · market: total 102.5 (consensus) · PASS: no market spread quoted by target/sharp books
+- **Murray State Racers @ Indiana State Sycamores** — model 91-78 (margin -13.3 home, total 168.6) · market: home +13.5 (consensus) · total 188 (consensus) · PASS: no edge cleared the gates
+- **Dartmouth Big Green @ Rhode Island Rams** — model 50-68 (margin +18.5 home, total 118.0) · market: no line · PASS: no market line (nothing to anchor against)
+- **Southern Arkansas Muleriders @ UT Martin Skyhawks** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
+- **Eastern Michigan Eagles @ Purdue Fort Wayne Mastodons** — model 71-67 (margin -4.1 home, total 137.6) · market: home -7.5 (consensus) · total 128.5 (consensus) · PASS: no edge cleared the gates
+- **Evansville Purple Aces @ Drake Bulldogs** — model 56-70 (margin +14.6 home, total 125.7) · market: no line · PASS: no market line (nothing to anchor against)
+- **Omaha Mavericks @ Northern Illinois Huskies** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
+- **Marist Red Foxes @ Sacred Heart Pioneers** — model 58-58 (margin -0.1 home, total 116.8) · market: no line · PASS: no market line (nothing to anchor against)
 - **UMBC Retrievers @ Maryland Terrapins** — model 56-83 (margin +27.8 home, total 139.0) · market: no line · PASS: no market line (nothing to anchor against)
 - **Eastern Washington Eagles @ Chicago State Cougars** — model 86-61 (margin -25.1 home, total 146.5) · market: no line · PASS: no market line (nothing to anchor against)
 - **Bucknell Bison @ Syracuse Orange** — model 52-77 (margin +25.6 home, total 128.5) · market: no line · PASS: no market line (nothing to anchor against)
@@ -22,17 +31,8 @@
 - **William & Mary Tribe @ Pennsylvania Quakers** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **George Washington Revolutionaries @ Northwestern Wildcats** — model 63-67 (margin +4.3 home, total 130.0) · market: no line · PASS: no market line (nothing to anchor against)
 - **Tarleton State Texans @ Dallas Christian Crusaders** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
+- **Hampton Lady Pirates @ North Carolina Central Eagles** — model 68-56 (margin -11.6 home, total 124.1) · market: no line · PASS: no market line (nothing to anchor against)
 - **Howard Bison @ California Baptist Lancers** — model 67-73 (margin +6.6 home, total 140.0) · market: no line · PASS: no market line (nothing to anchor against)
-- **Baylor Bears @ Tennessee Lady Volunteers** — model 85-86 (margin +1.7 home, total 171.1) · market: home -1.5 (consensus) · total 171.5 (consensus) · PASS: no edge cleared the gates
-- **Tennessee State Lady Tigers @ Chattanooga Mocs** — model 62-77 (margin +14.2 home, total 139.0) · market: no line · PASS: no market line (nothing to anchor against)
-- **Murray State Racers @ Indiana State Sycamores** — model 91-78 (margin -13.3 home, total 168.6) · market: no line · PASS: no market line (nothing to anchor against)
-- **Dartmouth Big Green @ Rhode Island Rams** — model 50-68 (margin +18.5 home, total 118.0) · market: no line · PASS: no market line (nothing to anchor against)
-- **Western Illinois Leathernecks @ Illinois Fighting Illini** — model 51-86 (margin +35.1 home, total 137.1) · market: home -36.5 (consensus) · total 137 (consensus) · PASS: no edge cleared the gates
-- **Southern Arkansas Muleriders @ UT Martin Skyhawks** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
-- **Eastern Michigan Eagles @ Purdue Fort Wayne Mastodons** — model 71-67 (margin -4.1 home, total 137.6) · market: no line · PASS: no market line (nothing to anchor against)
-- **Evansville Purple Aces @ Drake Bulldogs** — model 56-70 (margin +14.6 home, total 125.7) · market: no line · PASS: no market line (nothing to anchor against)
-- **Omaha Mavericks @ Northern Illinois Huskies** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
-- **Marist Red Foxes @ Sacred Heart Pioneers** — model 58-58 (margin -0.1 home, total 116.8) · market: no line · PASS: no market line (nothing to anchor against)
 - **Alcorn State Lady Braves @ North Texas Mean Green** — model 52-78 (margin +26.2 home, total 129.7) · market: no line · PASS: no market line (nothing to anchor against)
 - **Coppin State Eagles @ SMU Mustangs** — model 53-79 (margin +26.3 home, total 132.4) · market: no line · PASS: no market line (nothing to anchor against)
 - **Nevada Wolf Pack @ Pacific Tigers** — model 58-66 (margin +8.1 home, total 124.6) · market: no line · PASS: no market line (nothing to anchor against)
@@ -44,4 +44,4 @@
 - **Oregon State Beavers @ Idaho State Bengals** — model 66-57 (margin -9.4 home, total 123.5) · market: no line · PASS: no market line (nothing to anchor against)
 - **San Francisco Dons @ Ball State Cardinals** — model 78-74 (margin -3.7 home, total 152.4) · market: home +2.5 (consensus) · total 153.5 (consensus) · PASS: no edge cleared the gates
 
-_Generated 2026-12-18T20:26:33Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
+_Generated 2026-12-19T00:13:17Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
