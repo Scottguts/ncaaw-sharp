@@ -1,22 +1,26 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-20T04:47:26.175925Z",
+  "generated_at": "2026-12-20T11:07:22.608335Z",
   "calibration": [
     {
-      "p": 0.554,
+      "p": 0.461,
+      "hit": false
+    },
+    {
+      "p": 0.553,
       "hit": false
     }
   ],
   "summary": {
-    "n": 60,
-    "spread_mae": 8.21,
-    "total_mae": 12.84,
-    "su_pct": 85.0,
+    "n": 62,
+    "spread_mae": 8.17,
+    "total_mae": 13.03,
+    "su_pct": 85.5,
     "fired": {
-      "w": 3,
+      "w": 4,
       "l": 1,
       "p": 0,
-      "units": 1.67
+      "units": 2.14
     }
   },
   "games": [
@@ -494,7 +498,7 @@
       "spread_err": 4.6,
       "total_err": -2.5,
       "side_right": true,
-      "had_card": true
+      "had_card": false
     },
     {
       "matchup": "Colgate Raiders @ Le Moyne Dolphins",
@@ -510,6 +514,23 @@
       "act_total": 109,
       "spread_err": -4.8,
       "total_err": 14.0,
+      "side_right": true,
+      "had_card": false
+    },
+    {
+      "matchup": "USC Trojans @ Notre Dame Fighting Irish",
+      "away_short": "USC",
+      "home_short": "Notre Dame",
+      "model_away": 81.1,
+      "model_home": 75.5,
+      "act_away": 86,
+      "act_home": 75,
+      "model_margin_home": -5.6,
+      "act_margin_home": -11,
+      "model_total": 156.6,
+      "act_total": 161,
+      "spread_err": 5.4,
+      "total_err": -4.4,
       "side_right": true,
       "had_card": false
     },
@@ -680,6 +701,23 @@
       "act_total": 155,
       "spread_err": -8.7,
       "total_err": -18.2,
+      "side_right": true,
+      "had_card": false
+    },
+    {
+      "matchup": "Oregon State Beavers @ Ball State Cardinals",
+      "away_short": "Oregon State",
+      "home_short": "Ball State",
+      "model_away": 72.0,
+      "model_home": 66.8,
+      "act_away": 60,
+      "act_home": 46,
+      "model_margin_home": -5.2,
+      "act_margin_home": -14,
+      "model_total": 138.9,
+      "act_total": 106,
+      "spread_err": 8.8,
+      "total_err": 32.9,
       "side_right": true,
       "had_card": false
     },
