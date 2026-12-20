@@ -1,78 +1,118 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-20T01:45:32.890352Z",
+  "generated_at": "2026-12-20T04:47:26.730554Z",
   "market_bias": {
     "n_spread_lines": 2,
-    "n_total_lines": 2,
-    "mean_spread_delta": 1.0,
-    "mean_total_delta": 2.55
+    "n_total_lines": 1,
+    "mean_spread_delta": 3.1,
+    "mean_total_delta": 5.1
   },
   "odds_available": true,
   "n_games": 77,
-  "n_cards": 2,
-  "total_units": 1.0,
-  "cards": [
-    {
-      "bet_label": "USC Trojans -4.5",
-      "market": "spread",
-      "side": "away",
-      "book": "ballybet",
-      "price_american": -108,
-      "line": -4.5,
-      "fair_prob": 0.5392,
-      "fair_american": -117,
-      "edge": 0.0385,
-      "confidence": 6,
-      "unit_size": 0.5,
-      "risk": "Lean",
-      "reasoning": [
-        "Model margin -5.6 vs market -4.5 (home)",
-        "Anchored fair margin -5.6 vs line -4.5 (away)"
-      ],
-      "pass_triggers": [
-        "Key player ruled out after card is posted",
-        "Line moves through our fair value before tip",
-        "Confirmed lineup/coaching news that invalidates the Torvik profile"
-      ],
-      "espn_event_id": "401915937",
-      "matchup": "USC Trojans @ Notre Dame Fighting Irish",
-      "start": "2026-12-20T04:00Z"
-    },
-    {
-      "bet_label": "Over 139.5",
-      "market": "total",
-      "side": "over",
-      "book": "ballybet",
-      "price_american": -108,
-      "line": 139.5,
-      "fair_prob": 0.5365,
-      "fair_american": -116,
-      "edge": 0.0333,
-      "confidence": 7,
-      "unit_size": 0.5,
-      "risk": "Lean",
-      "reasoning": [
-        "Model total 142.5 vs market 139.5",
-        "Anchored fair total 141.0 vs line 139.5"
-      ],
-      "pass_triggers": [
-        "Key player ruled out after card is posted",
-        "Line moves through our fair value before tip",
-        "Confirmed lineup/coaching news that invalidates the Torvik profile"
-      ],
-      "espn_event_id": "401915936",
-      "matchup": "South Carolina Gamecocks @ UCLA Bruins",
-      "start": "2026-12-20T01:30Z"
-    }
-  ],
+  "n_cards": 0,
+  "total_units": 0,
+  "cards": [],
   "shadow_cards": [],
   "games": [
     {
-      "espn_event_id": "401917763",
-      "matchup": "Idaho State Bengals @ San Francisco Dons",
-      "home_short": "San Francisco",
-      "away_short": "Idaho State",
-      "start": "2026-12-20T00:30Z",
+      "espn_event_id": "401915937",
+      "matchup": "USC Trojans @ Notre Dame Fighting Irish",
+      "home_short": "Notre Dame",
+      "away_short": "USC",
+      "start": "2026-12-20T04:12Z",
+      "neutral_site": true,
+      "status": "graded",
+      "cards": [],
+      "shadow": [],
+      "pass_reasons": [
+        "no edge cleared the gates"
+      ],
+      "model": {
+        "away_score": 81.1,
+        "home_score": 75.5,
+        "spread": 5.6,
+        "total": 156.6,
+        "proj_poss": 74.1,
+        "margin_home": -5.6,
+        "games_home": 11,
+        "games_away": 12,
+        "rank_home": 13,
+        "rank_away": 6,
+        "p3_home": 34.21333333333333,
+        "p3_away": 31.025000000000002,
+        "p2_home": 57.22666666666667,
+        "p2_away": 56.525000000000006
+      },
+      "market": {
+        "spread_home": 4.5,
+        "total": 151.5,
+        "spread_src": "consensus",
+        "total_src": "consensus",
+        "pinnacle_fair_home_ml": null
+      },
+      "sigma": {
+        "spread": 11.17,
+        "total": 16.8
+      },
+      "anchored": {
+        "margin_home": -5.6,
+        "spread_shift": -1.1,
+        "total": 153.0,
+        "total_shift": 1.5,
+        "season_bias_applied": -0.39
+      }
+    },
+    {
+      "espn_event_id": "401928315",
+      "matchup": "Oregon State Beavers @ Ball State Cardinals",
+      "home_short": "Ball State",
+      "away_short": "Oregon State",
+      "start": "2026-12-20T03:00Z",
+      "neutral_site": true,
+      "status": "graded",
+      "cards": [],
+      "shadow": [],
+      "pass_reasons": [
+        "no edge cleared the gates"
+      ],
+      "model": {
+        "away_score": 72.0,
+        "home_score": 66.8,
+        "spread": 5.2,
+        "total": 138.9,
+        "proj_poss": 70.6,
+        "margin_home": -5.2,
+        "games_home": 11,
+        "games_away": 12,
+        "rank_home": 119,
+        "rank_away": 80,
+        "p3_home": 30.126666666666665,
+        "p3_away": 32.175,
+        "p2_home": 47.63333333333333,
+        "p2_away": 50.925000000000004
+      },
+      "market": {
+        "spread_home": 12.5,
+        "total": null,
+        "spread_src": "consensus",
+        "total_src": null,
+        "pinnacle_fair_home_ml": null
+      },
+      "sigma": {
+        "spread": 11.18,
+        "total": 16.21
+      },
+      "anchored": {
+        "margin_home": -11.0,
+        "spread_shift": 1.5
+      }
+    },
+    {
+      "espn_event_id": "401915936",
+      "matchup": "South Carolina Gamecocks @ UCLA Bruins",
+      "home_short": "UCLA",
+      "away_short": "South Carolina",
+      "start": "2026-12-20T01:30Z",
       "neutral_site": true,
       "status": "graded",
       "cards": [],
@@ -81,35 +121,21 @@
         "no market line (nothing to anchor against)"
       ],
       "model": {
-        "away_score": 64.3,
-        "home_score": 72.7,
-        "spread": -8.4,
-        "total": 137.0,
-        "proj_poss": 73.3,
-        "margin_home": 8.4,
-        "games_home": 12,
-        "games_away": 12,
-        "rank_home": 110,
-        "rank_away": 187,
-        "p3_home": 30.225,
-        "p3_away": 29.450000000000003,
-        "p2_home": 49.4,
-        "p2_away": 45.599999999999994
+        "away_score": 76.4,
+        "home_score": 66.1,
+        "spread": 10.4,
+        "total": 142.5,
+        "proj_poss": 71.8,
+        "margin_home": -10.4,
+        "games_home": 11,
+        "games_away": 13,
+        "rank_home": 11,
+        "rank_away": 1,
+        "p3_home": 32.54666666666667,
+        "p3_away": 37.94117647058824,
+        "p2_home": 54.16666666666667,
+        "p2_away": 54.964705882352945
       }
-    },
-    {
-      "espn_event_id": "401927021",
-      "matchup": "La Sierra Golden Eagles @ Weber State Wildcats",
-      "home_short": "Weber State",
-      "away_short": "La Sierra",
-      "start": "2026-12-20T01:00Z",
-      "neutral_site": false,
-      "status": "skipped",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "missing Torvik data (non-D-I opponent?)"
-      ]
     },
     {
       "espn_event_id": "401915935",
@@ -2048,84 +2074,11 @@
       }
     },
     {
-      "espn_event_id": "401915936",
-      "matchup": "South Carolina Gamecocks @ UCLA Bruins",
-      "home_short": "UCLA",
-      "away_short": "South Carolina",
-      "start": "2026-12-20T01:30Z",
-      "neutral_site": true,
-      "status": "graded",
-      "cards": [
-        {
-          "bet_label": "Over 139.5",
-          "market": "total",
-          "side": "over",
-          "book": "ballybet",
-          "price_american": -108,
-          "line": 139.5,
-          "fair_prob": 0.5365,
-          "fair_american": -116,
-          "edge": 0.0333,
-          "confidence": 7,
-          "unit_size": 0.5,
-          "risk": "Lean",
-          "reasoning": [
-            "Model total 142.5 vs market 139.5",
-            "Anchored fair total 141.0 vs line 139.5"
-          ],
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "espn_event_id": "401915936",
-          "matchup": "South Carolina Gamecocks @ UCLA Bruins",
-          "start": "2026-12-20T01:30Z"
-        }
-      ],
-      "shadow": [],
-      "pass_reasons": [],
-      "model": {
-        "away_score": 76.4,
-        "home_score": 66.1,
-        "spread": 10.4,
-        "total": 142.5,
-        "proj_poss": 71.8,
-        "margin_home": -10.4,
-        "games_home": 11,
-        "games_away": 13,
-        "rank_home": 11,
-        "rank_away": 1,
-        "p3_home": 32.54666666666667,
-        "p3_away": 37.94117647058824,
-        "p2_home": 54.16666666666667,
-        "p2_away": 54.964705882352945
-      },
-      "market": {
-        "spread_home": 13.5,
-        "total": 139.5,
-        "spread_src": "consensus",
-        "total_src": "consensus",
-        "pinnacle_fair_home_ml": null
-      },
-      "sigma": {
-        "spread": 11.05,
-        "total": 16.37
-      },
-      "anchored": {
-        "margin_home": -12.0,
-        "spread_shift": 1.5,
-        "total": 141.0,
-        "total_shift": 1.5,
-        "season_bias_applied": -0.76
-      }
-    },
-    {
-      "espn_event_id": "401928315",
-      "matchup": "Oregon State Beavers @ Ball State Cardinals",
-      "home_short": "Ball State",
-      "away_short": "Oregon State",
-      "start": "2026-12-20T03:00Z",
+      "espn_event_id": "401917763",
+      "matchup": "Idaho State Bengals @ San Francisco Dons",
+      "home_short": "San Francisco",
+      "away_short": "Idaho State",
+      "start": "2026-12-20T00:30Z",
       "neutral_site": true,
       "status": "graded",
       "cards": [],
@@ -2134,94 +2087,35 @@
         "no market line (nothing to anchor against)"
       ],
       "model": {
-        "away_score": 72.0,
-        "home_score": 66.8,
-        "spread": 5.2,
-        "total": 138.9,
-        "proj_poss": 70.6,
-        "margin_home": -5.2,
-        "games_home": 11,
+        "away_score": 64.3,
+        "home_score": 72.7,
+        "spread": -8.4,
+        "total": 137.0,
+        "proj_poss": 73.3,
+        "margin_home": 8.4,
+        "games_home": 12,
         "games_away": 12,
-        "rank_home": 119,
-        "rank_away": 80,
-        "p3_home": 30.126666666666665,
-        "p3_away": 32.175,
-        "p2_home": 47.63333333333333,
-        "p2_away": 50.925000000000004
+        "rank_home": 110,
+        "rank_away": 187,
+        "p3_home": 30.225,
+        "p3_away": 29.450000000000003,
+        "p2_home": 49.4,
+        "p2_away": 45.599999999999994
       }
     },
     {
-      "espn_event_id": "401915937",
-      "matchup": "USC Trojans @ Notre Dame Fighting Irish",
-      "home_short": "Notre Dame",
-      "away_short": "USC",
-      "start": "2026-12-20T04:00Z",
-      "neutral_site": true,
-      "status": "graded",
-      "cards": [
-        {
-          "bet_label": "USC Trojans -4.5",
-          "market": "spread",
-          "side": "away",
-          "book": "ballybet",
-          "price_american": -108,
-          "line": -4.5,
-          "fair_prob": 0.5392,
-          "fair_american": -117,
-          "edge": 0.0385,
-          "confidence": 6,
-          "unit_size": 0.5,
-          "risk": "Lean",
-          "reasoning": [
-            "Model margin -5.6 vs market -4.5 (home)",
-            "Anchored fair margin -5.6 vs line -4.5 (away)"
-          ],
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "espn_event_id": "401915937",
-          "matchup": "USC Trojans @ Notre Dame Fighting Irish",
-          "start": "2026-12-20T04:00Z"
-        }
-      ],
+      "espn_event_id": "401927021",
+      "matchup": "La Sierra Golden Eagles @ Weber State Wildcats",
+      "home_short": "Weber State",
+      "away_short": "La Sierra",
+      "start": "2026-12-20T01:00Z",
+      "neutral_site": false,
+      "status": "skipped",
+      "cards": [],
       "shadow": [],
-      "pass_reasons": [],
-      "model": {
-        "away_score": 81.1,
-        "home_score": 75.5,
-        "spread": 5.6,
-        "total": 156.6,
-        "proj_poss": 74.1,
-        "margin_home": -5.6,
-        "games_home": 11,
-        "games_away": 12,
-        "rank_home": 13,
-        "rank_away": 6,
-        "p3_home": 34.21333333333333,
-        "p3_away": 31.025000000000002,
-        "p2_home": 57.22666666666667,
-        "p2_away": 56.525000000000006
-      },
-      "market": {
-        "spread_home": 4.5,
-        "total": 154.5,
-        "spread_src": "consensus",
-        "total_src": "consensus",
-        "pinnacle_fair_home_ml": null
-      },
-      "sigma": {
-        "spread": 11.17,
-        "total": 16.8
-      },
-      "anchored": {
-        "margin_home": -5.6,
-        "spread_shift": -1.1,
-        "total": 155.84,
-        "total_shift": 1.34,
-        "season_bias_applied": -0.76
-      }
+      "pass_reasons": [
+        "missing Torvik data (non-D-I opponent?)"
+      ]
     }
   ]
 }

@@ -1,29 +1,16 @@
 # NCAAW Betting Card — 2026-12-19
 
-**2 play(s) · 1u total**
+## NO PLAYS
 
-## USC Trojans -4.5 (-108 ballybet)
-
-- **Game:** USC Trojans @ Notre Dame Fighting Irish
-- **Market:** spread · **Fair:** 53.9% (-117) · **Edge:** 3.9%
-- **Confidence:** 6/10 · **Size:** 0.5u (Lean)
-- **Why:** Model margin -5.6 vs market -4.5 (home); Anchored fair margin -5.6 vs line -4.5 (away)
-- **Pass if:** Key player ruled out after card is posted; Line moves through our fair value before tip; Confirmed lineup/coaching news that invalidates the Torvik profile
-
-## Over 139.5 (-108 ballybet)
-
-- **Game:** South Carolina Gamecocks @ UCLA Bruins
-- **Market:** total · **Fair:** 53.6% (-116) · **Edge:** 3.3%
-- **Confidence:** 7/10 · **Size:** 0.5u (Lean)
-- **Why:** Model total 142.5 vs market 139.5; Anchored fair total 141.0 vs line 139.5
-- **Pass if:** Key player ruled out after card is posted; Line moves through our fair value before tip; Confirmed lineup/coaching news that invalidates the Torvik profile
+Nothing cleared the gates today. A quiet day is a correct day.
 
 ---
 
 ### Full slate
 
-- **Idaho State Bengals @ San Francisco Dons** — model 64-73 (margin +8.4 home, total 137.0) · market: no line · PASS: no market line (nothing to anchor against)
-- **La Sierra Golden Eagles @ Weber State Wildcats** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
+- **USC Trojans @ Notre Dame Fighting Irish** — model 81-76 (margin -5.6 home, total 156.6) · market: home +4.5 (consensus) · total 151.5 (consensus) · PASS: no edge cleared the gates
+- **Oregon State Beavers @ Ball State Cardinals** — model 72-67 (margin -5.2 home, total 138.9) · market: home +12.5 (consensus) · PASS: no edge cleared the gates
+- **South Carolina Gamecocks @ UCLA Bruins** — model 76-66 (margin -10.4 home, total 142.5) · market: no line · PASS: no market line (nothing to anchor against)
 - **Texas Longhorns @ Duke Blue Devils** — model 73-66 (margin -7.2 home, total 139.4) · market: no line · PASS: no market line (nothing to anchor against)
 - **Wake Forest Demon Deacons @ Virginia Tech Hokies** — model 62-80 (margin +17.1 home, total 142.0) · market: no line · PASS: no market line (nothing to anchor against)
 - **Cleveland State Vikings @ Chicago State Cougars** — model 73-62 (margin -10.9 home, total 134.5) · market: no line · PASS: no market line (nothing to anchor against)
@@ -96,8 +83,7 @@
 - **Wyoming Cowgirls @ Portland Pilots** — model 58-74 (margin +15.8 home, total 132.1) · market: no line · PASS: no market line (nothing to anchor against)
 - **Siena Saints @ Merrimack Warriors** — model 75-64 (margin -11.5 home, total 138.5) · market: no line · PASS: no market line (nothing to anchor against)
 - **Fairfield Stags @ Manhattan Jaspers** — model 77-52 (margin -25.1 home, total 128.8) · market: no line · PASS: no market line (nothing to anchor against)
-- **South Carolina Gamecocks @ UCLA Bruins** — model 76-66 (margin -10.4 home, total 142.5) · market: home +13.5 (consensus) · total 139.5 (consensus)
-- **Oregon State Beavers @ Ball State Cardinals** — model 72-67 (margin -5.2 home, total 138.9) · market: no line · PASS: no market line (nothing to anchor against)
-- **USC Trojans @ Notre Dame Fighting Irish** — model 81-76 (margin -5.6 home, total 156.6) · market: home +4.5 (consensus) · total 154.5 (consensus)
+- **Idaho State Bengals @ San Francisco Dons** — model 64-73 (margin +8.4 home, total 137.0) · market: no line · PASS: no market line (nothing to anchor against)
+- **La Sierra Golden Eagles @ Weber State Wildcats** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 
-_Generated 2026-12-20T01:45:32Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
+_Generated 2026-12-20T04:47:26Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
