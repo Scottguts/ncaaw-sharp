@@ -146,7 +146,13 @@ def scan(target_date: str) -> int:
         lv = live[eid]
         g = models[eid]
         m = g["model"]
+        mk = g.get("market") or {}
         sig = g.get("sigma") or {}
+        # ACCURACY (2026-12-20 rehaul): rest-of-game rate anchors on the
+        # game's own CLOSING line when one exists — the market's number beat
+        # the raw model all season; the model only fills gaps.
+        rate_m = (-mk["spread_home"]) if mk.get("spread_home") is not None else m["margin_home"]
+        rate_t = (mk["total"] + 0.0) if mk.get("total") is not None else (m["total"] + tbias)
         f = max(0.0, min(1.0, lv["min_left"] / 40.0))
         if not (MIN_FRACTION <= f <= MAX_FRACTION):
             continue
@@ -159,8 +165,10 @@ def scan(target_date: str) -> int:
         w = played / (played + 60)
         sust_m = (margin - (luck_h - luck_a)) / played * 40
         sust_t = (total - luck_h - luck_a) / played * 40
-        em = margin + f * (m["margin_home"] * (1 - w) + sust_m * w)
-        et = total + f * ((m["total"] + tbias) * (1 - w) + sust_t * w)
+        if played <= 6:
+            sust_m, sust_t = rate_m, rate_t
+        em = margin + f * (rate_m * (1 - w) + sust_m * w)
+        et = total + f * (rate_t * (1 - w) + sust_t * w)
         ss = (sig.get("spread") or 12.0) * math.sqrt(max(f, 0.05))
         st_ = (sig.get("total") or 16.0) * math.sqrt(max(f, 0.05))
 

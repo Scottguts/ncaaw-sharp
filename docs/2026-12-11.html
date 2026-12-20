@@ -253,9 +253,9 @@ number. Key stays on this device.</p>
 <button class='btn sec' onclick='clearKey()' style='margin-left:8px'>remove key</button>
 </div>
 <div class='lrow'>
-<button class='btn sec' onclick='quick("Scan the whole board: which games have the biggest model-vs-book gaps right now, and is anything worth a bet under the gates?")'>🔍 scan board</button>
-<button class='btn sec' onclick='quick("What is live right now and how do the live scores compare to what the model projected?")'>📡 what&#39;s live</button>
-<button class='btn sec' onclick='quick("Review my pending bets: current state of each game, how they are tracking, and any hedge worth considering.")'>🎫 my bets</button>
+<button class='btn sec' onclick='quick("Which live games have someone shooting way above or below their season numbers right now? Walk me through the reversion spots.")'>🔥 who&#39;s hot</button>
+<button class='btn sec' onclick='quick("For each live game: how does the current pace compare to where the game closed? Any live line worth hitting?")'>📉 vs the close</button>
+<button class='btn sec' onclick='quick("How are my pending bets tracking right now? Plain English, one line each.")'>🎫 my bets</button>
 <button class='btn sec' onclick='clearChat()'>🗑 clear</button>
 </div>
 <div class='chat'><div id='chatlog'></div></div>
@@ -277,7 +277,7 @@ onpaste='[...(event.clipboardData||{}).items||[]].forEach(it=>{if(it.type&&it.ty
 </div>
 <div class='wrap dim' style='padding-top:0'>Gates: 1.8–2.5% min edge · 6% max (stale-line reject)
 · conf ≥6/10 · 5 cards / 6u per day · early-season sigma widening. NO PLAYS is a correct day.</div>
-<script>window.SLATE={"401911773": {"as_": 63.7, "aw": "Howard", "hm": "St. Bonaventure", "hs_": 60.4, "m": -3.3, "p2a": 41.699999999999996, "p2h": 47.72857142857143, "p3a": 29.03333333333333, "p3h": 28.471428571428568, "ss": null, "st": null, "t": 123.6}, "401913839": {"as_": 67.2, "aw": "Houston", "hm": "Rice", "hs_": 70.0, "m": 2.8, "p2a": 51.3, "p2h": 45.653333333333336, "p3a": 36.275, "p3h": 32.93333333333334, "ss": null, "st": null, "t": 136.8}, "401917748": {"as_": 65.5, "aw": "San Diego State", "hm": "Pacific", "hs_": 60.3, "m": -5.2, "p2a": 45.72666666666667, "p2h": 41.23076923076923, "p3a": 34.879999999999995, "p3h": 30.6, "ss": null, "st": null, "t": 125.4}, "401918559": {"as_": 56.1, "aw": "Jackson State", "hm": "Northwestern State", "hs_": 62.3, "m": 6.2, "p2a": 39.13333333333333, "p2h": 42.14, "p3a": 26.033333333333335, "p3h": 28.673333333333332, "ss": null, "st": null, "t": 118.1}, "401918589": {"as_": 59.9, "aw": "LSU New Orleans", "hm": "Bethune-Cookman", "hs_": 71.7, "m": 11.8, "p2a": 40.62857142857143, "p2h": 37.91538461538462, "p3a": 25.142857142857142, "p3h": 27.492307692307694, "ss": null, "st": null, "t": 131.1}, "401918900": {"as_": 38.3, "aw": "Cal State Bakersfield", "hm": "UCLA", "hs_": 80.9, "m": 42.6, "p2a": 38.80769230769231, "p2h": 54.19230769230769, "p3a": 26.8, "p3h": 33.753846153846155, "rh": 9, "ss": null, "st": null, "t": 118.8}, "401919429": {"as_": 73.0, "aw": "Monmouth", "hm": "Coppin State", "hs_": 57.7, "m": -15.2, "p2a": 49.214285714285715, "p2h": 41.724999999999994, "p3a": 30.314285714285713, "p3h": 24.874999999999996, "ss": null, "st": null, "t": 130.3}, "401919945": {"as_": 59.3, "aw": "Mercyhurst", "hm": "Cleveland State", "hs_": 66.5, "m": 7.1, "p2a": 45.03333333333333, "p2h": 48.99230769230769, "p3a": 30.720000000000002, "p3h": 27.869230769230768, "ss": null, "st": null, "t": 125.4}, "401921601": {"as_": 63.0, "aw": "Sacramento State", "hm": "Boise State", "hs_": 62.6, "m": -0.4, "p2a": 45.31428571428572, "p2h": 47.14285714285714, "p3a": 30.32857142857143, "p3h": 35.22857142857143, "ss": null, "st": null, "t": 125.2}, "401921855": {"as_": 82.4, "aw": "Michigan", "hm": "Maryland", "hs_": 75.2, "m": -7.2, "p2a": 56.15714285714285, "p2h": 51.0, "p3a": 41.91428571428572, "p3h": 34.22857142857143, "ra": 3, "rh": 15, "ss": null, "st": null, "t": 157.2}, "401923420": {"as_": 74.0, "aw": "South Carolina State", "hm": "Mississippi Valley State", "hs_": 68.3, "m": -5.8, "p2a": 39.65, "p2h": 37.513333333333335, "p3a": 29.55, "p3h": 20.16, "ss": null, "st": null, "t": 141.9}, "401927519": {"as_": 63.7, "aw": "Southern Miss", "hm": "Fresno State", "hs_": 70.5, "m": 6.8, "p2a": 46.39333333333333, "p2h": 46.107692307692304, "p3a": 28.86, "p3h": 30.36923076923077, "ss": null, "st": null, "t": 133.9}};window.BETCTX="PENDING BETS: UConn Huskies @ LSU Tigers spread away 1.5 -112 (1.0u, edge 0.0472); Temple Owls @ Ole Miss Rebels spread away 16.5 -110 (1.5u, edge 0.0573); Clemson Tigers @ Louisville Cardinals spread home -13.5 -110 (1.5u, edge 0.0551); Nebraska Cornhuskers @ California Golden Bears spread home 8.5 -109 (0.5u, edge 0.0547); Morgan State Lady Bears @ Miami Hurricanes spread away 50.5 -108 (1.5u, edge 0.0525) | SEASON RECORD: 81-66-0, +5.30u (+3.8% ROI) | MODEL ACCURACY 2026-12-10: 22 games, spread MAE 8.36, total MAE 9.26, sides 90.9%";
+<script>window.SLATE={"401911773": {"as_": 63.7, "aw": "Howard", "hm": "St. Bonaventure", "hs_": 60.4, "m": -3.3, "p2a": 41.699999999999996, "p2h": 47.72857142857143, "p3a": 29.03333333333333, "p3h": 28.471428571428568, "ss": null, "st": null, "t": 122.8}, "401913839": {"as_": 67.2, "aw": "Houston", "hm": "Rice", "hs_": 70.0, "m": 2.8, "p2a": 51.3, "p2h": 45.653333333333336, "p3a": 36.275, "p3h": 32.93333333333334, "ss": null, "st": null, "t": 136.0}, "401917748": {"as_": 65.5, "aw": "San Diego State", "hm": "Pacific", "hs_": 60.3, "m": -5.2, "p2a": 45.72666666666667, "p2h": 41.23076923076923, "p3a": 34.879999999999995, "p3h": 30.6, "ss": null, "st": null, "t": 124.6}, "401918559": {"as_": 56.1, "aw": "Jackson State", "hm": "Northwestern State", "hs_": 62.3, "m": 6.2, "p2a": 39.13333333333333, "p2h": 42.14, "p3a": 26.033333333333335, "p3h": 28.673333333333332, "ss": null, "st": null, "t": 117.3}, "401918589": {"as_": 59.9, "aw": "LSU New Orleans", "hm": "Bethune-Cookman", "hs_": 71.7, "m": 11.8, "p2a": 40.62857142857143, "p2h": 37.91538461538462, "p3a": 25.142857142857142, "p3h": 27.492307692307694, "ss": null, "st": null, "t": 130.3}, "401918900": {"as_": 38.3, "aw": "Cal State Bakersfield", "hm": "UCLA", "hs_": 80.9, "m": 42.6, "p2a": 38.80769230769231, "p2h": 54.19230769230769, "p3a": 26.8, "p3h": 33.753846153846155, "rh": 9, "ss": null, "st": null, "t": 118.0}, "401919429": {"as_": 73.0, "aw": "Monmouth", "hm": "Coppin State", "hs_": 57.7, "m": -15.2, "p2a": 49.214285714285715, "p2h": 41.724999999999994, "p3a": 30.314285714285713, "p3h": 24.874999999999996, "ss": null, "st": null, "t": 129.5}, "401919945": {"as_": 59.3, "aw": "Mercyhurst", "hm": "Cleveland State", "hs_": 66.5, "m": 7.1, "p2a": 45.03333333333333, "p2h": 48.99230769230769, "p3a": 30.720000000000002, "p3h": 27.869230769230768, "ss": null, "st": null, "t": 124.6}, "401921601": {"as_": 63.0, "aw": "Sacramento State", "hm": "Boise State", "hs_": 62.6, "m": -0.4, "p2a": 45.31428571428572, "p2h": 47.14285714285714, "p3a": 30.32857142857143, "p3h": 35.22857142857143, "ss": null, "st": null, "t": 124.4}, "401921855": {"as_": 82.4, "aw": "Michigan", "hm": "Maryland", "hs_": 75.2, "m": -7.2, "p2a": 56.15714285714285, "p2h": 51.0, "p3a": 41.91428571428572, "p3h": 34.22857142857143, "ra": 3, "rh": 15, "ss": null, "st": null, "t": 156.4}, "401923420": {"as_": 74.0, "aw": "South Carolina State", "hm": "Mississippi Valley State", "hs_": 68.3, "m": -5.8, "p2a": 39.65, "p2h": 37.513333333333335, "p3a": 29.55, "p3h": 20.16, "ss": null, "st": null, "t": 141.1}, "401927519": {"as_": 63.7, "aw": "Southern Miss", "hm": "Fresno State", "hs_": 70.5, "m": 6.8, "p2a": 46.39333333333333, "p2h": 46.107692307692304, "p3a": 28.86, "p3h": 30.36923076923077, "ss": null, "st": null, "t": 133.1}};window.BETCTX="PENDING BETS: UConn Huskies @ LSU Tigers spread away 1.5 -112 (1.0u, edge 0.0472); Temple Owls @ Ole Miss Rebels spread away 16.5 -110 (1.5u, edge 0.0573); Clemson Tigers @ Louisville Cardinals spread home -13.5 -110 (1.5u, edge 0.0551); Nebraska Cornhuskers @ California Golden Bears spread home 8.5 -109 (0.5u, edge 0.0547); Morgan State Lady Bears @ Miami Hurricanes spread away 50.5 -108 (1.5u, edge 0.0525) | SEASON RECORD: 81-66-0, +5.30u (+3.8% ROI) | MODEL ACCURACY 2026-12-10: 22 games, spread MAE 8.36, total MAE 9.26, sides 90.9%";
 function showTab(id){
   document.querySelectorAll('.pane').forEach(p=>p.style.display='none');
   document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
@@ -456,6 +456,11 @@ async function liveVerdict(){
   const price=parseInt(document.getElementById('livepr').value)||-110;
   const f=g.state==='pre'?1:Math.max(0,Math.min(1,minutesLeft(g)/40));
   const m=g.model;
+  // ACCURACY: the closing line is the market's best estimate of the game's
+  // true pace — anchor the rest-of-game rate there; the model only fills in
+  // when no line existed. (Books out-predicted the raw model all season.)
+  const rate_m=(m.bk_sp!==undefined)?-m.bk_sp:m.m;
+  const rate_t=(m.bk_t!==undefined)?m.bk_t:m.t;
   const played=40*(1-f);
   // variance read: luck-adjust the in-game signal, then blend the remaining-
   // game rate between pregame expectation and SUSTAINABLE observed form
@@ -474,14 +479,18 @@ async function liveVerdict(){
   }
   const margin=g.hs-g.as,total=g.hs+g.as;
   const w=g.state==='in'&&played>6?played/(played+60):0;
-  const sustM=played>6?(margin-(luckH-luckA))/played*40:m.m;
-  const sustT=played>6?(total-luckH-luckA)/played*40:m.t;
-  const em=margin+f*(m.m*(1-w)+sustM*w);
-  const et=total+f*(m.t*(1-w)+sustT*w);
+  const sustM=played>6?(margin-(luckH-luckA))/played*40:rate_m;
+  const sustT=played>6?(total-luckH-luckA)/played*40:rate_t;
+  const em=margin+f*(rate_m*(1-w)+sustM*w);
+  const et=total+f*(rate_t*(1-w)+sustT*w);
   const ss=(m.ss||12)*Math.sqrt(Math.max(f,0.05)), st=(m.st||16)*Math.sqrt(Math.max(f,0.05));
+  const closedTxt=(m.bk_sp!==undefined||m.bk_t!==undefined)
+    ?`game closed: ${m.bk_sp!==undefined?(m.hm||'home')+' '+(m.bk_sp>0?'+':'')+m.bk_sp:''}${m.bk_sp!==undefined&&m.bk_t!==undefined?' · ':''}${m.bk_t!==undefined?'O/U '+m.bk_t:''}`
+    :'no pregame line — using model pace';
   let rows=[...varRows,
+    `<div class='muted'>${closedTxt}</div>`,
     `<div class='muted'>projected finish: home margin ${em>0?'+':''}${em.toFixed(1)}, total ${et.toFixed(1)} · ${(f*100).toFixed(0)}% of game left`+
-    (w?` · rest-of-game blend: ${Math.round((1-w)*100)}% pregame / ${Math.round(w*100)}% luck-adjusted form`:'')+`</div>`];
+    (w?` · rest of game judged ${Math.round((1-w)*100)}% on the closing number, ${Math.round(w*100)}% on how they've actually played (luck stripped out)`:'')+`</div>`];
   let checks=[];
   if(!isNaN(sp)){
     const ph=phi((em+sp)/ss);
@@ -502,10 +511,10 @@ async function liveVerdict(){
     rows.push(`<div class='muted'>${c.label}: fair ${(c.p*100).toFixed(1)}% · edge ${(c.edge*100).toFixed(1)}%</div>`);
     if(c.edge>=0.035&&c.edge<=0.12&&(!best||c.edge>best.edge))best=c;});
   const stale=checks.some(c=>c.edge>0.12);
-  if(best)rows.push(`<div class='verdict v-go'>✅ VIABLE — ${best.label} (${fmtOdds(price)}): fair ${(best.p*100).toFixed(1)}%, edge ${(best.edge*100).toFixed(1)}% <span class='muted'>· live advisory, separate from pregame cards</span></div>`);
-  else if(stale)rows.push("<div class='verdict v-no'>⚠️ PASS — biggest 'edge' exceeds the 12% sanity reject. Re-check the line you entered.</div>");
-  else if(checks.length)rows.push("<div class='verdict v-no'>PASS — nothing clears the 3.5% live edge bar.</div>");
-  else rows.push("<div class='verdict v-no'>enter a live spread and/or total</div>");
+  if(best)rows.push(`<div class='verdict v-go'>✅ WORTH A BET — ${best.label} at ${fmtOdds(price)}. We make it ${(best.p*100).toFixed(0)}% to hit; the price only needs ${(100/(price>0?(price/100+1):(100/-price+1))).toFixed(0)}%. That gap is your edge (${(best.edge*100).toFixed(1)}%). <span class='muted'>live read — separate from the pregame cards</span></div>`);
+  else if(stale)rows.push("<div class='verdict v-no'>⚠️ HOLD ON — that number looks too good to be true, which usually means it was typed wrong or the line moved. Double-check it.</div>");
+  else if(checks.length)rows.push("<div class='verdict v-no'>SKIP — the price is about right. No side is worth the juice here.</div>");
+  else rows.push("<div class='verdict v-no'>enter the live spread and/or total your book is showing</div>");
   out.innerHTML=rows.join('');
 }
 function openLive(id){showTab('live');liveRefresh().then(()=>{
@@ -606,8 +615,9 @@ function chatContext(){
       live+=` | variance: ${A.loc} ${brk(A)}; ${H.loc} ${brk(H)}`;
     }
     const rank=(m.ra?` #${m.ra} away`:'' )+(m.rh?` #${m.rh} home`:'');
-    const bk=(m.bk_sp!==undefined?` | book: home ${m.bk_sp>0?'+':''}${m.bk_sp}`:'')+
-             (m.bk_t!==undefined?` O/U ${m.bk_t}`:'');
+    const bk=(m.bk_sp!==undefined?` | CLOSED: home ${m.bk_sp>0?'+':''}${m.bk_sp}`:'')+
+             (m.bk_t!==undefined?` O/U ${m.bk_t}`:'')+
+             (m.p3a||m.p3h?` | season 3P%: ${m.aw||'away'} ${m.p3a||'?'}, ${m.hm||'home'} ${m.p3h||'?'}`:'');
     const extra=(m.card?` | FIRED: ${m.card}`:'')+(m.inj?` | INJ: ${m.inj}`:'');
     lines.push(`${g.name}:${live}${rank} | model: ${m.aw||'away'} ${m.as_||'?'}-${m.hs_||'?'} ${m.hm||'home'} (home margin ${m.m>0?'+':''}${m.m}, total ${m.t}, sigma ${m.ss||12}/${m.st||16})${bk}${extra}${id===g.id?' [USER SELECTED THIS GAME]':''}`);
   });
@@ -635,23 +645,17 @@ async function sendChat(){
   for(const g of Object.values(LIVEGAMES)){
     if(g.state==='in'){try{await fetchBox(g.id);}catch(e){}}
   }
-  const system=`You are the betting copilot inside NCAAW Sharp — a market-anchored women's college basketball model built by your user, Scott. `+
-`VOICE: talk like a sharp, honest friend watching the games with him — plain English, short sentences, contractions, no jargon walls. `+
-`Lead with your answer in one plain sentence. Back it with 2-3 short points, weaving the key numbers in naturally `+
-`("the model makes this more like -9, so laying -12.5 means paying for three points that aren't there"). `+
-`Do all math silently — never show formulas, sigma, or Phi unless he asks how you got there. `+
-`Round everything sensibly (fair 54%, not 0.5417). Use team names, never event ids. `+
-`ALWAYS end with exactly one line formatted: "Verdict: BET 0.5u — <pick>" or "Verdict: PASS". `+
-`DISCIPLINE (non-negotiable): edges come from small disagreements with the market; most spots are passes and saying PASS is good advice; never suggest loosening gates or chasing. `+
-`Sizing (1u = 1% bankroll): ~5% edge = 1.5u max; ~3.5% = 1u; ~2% = 0.5u; never exceed 6u/day across 5 bets. `+
-`Live reference math (do silently): proj final home margin = current margin + model_margin x fraction_left; proj total = current total + model_total x fraction_left; `+
-`uncertainty shrinks with sqrt(fraction_left); viable live edge band 3.5%-12%; a bigger "edge" than 12% usually means a misread line — say that like a human ("that number looks off, double-check it"). `+
-`VARIANCE: live games carry 'luck' figures = points above sustainable shooting (3P ~31%, 2P ~46%, FT ~70% baselines). `+
-`Banked points stand, but NEVER project hot/cold shooting forward — a team at 80% from three has its lead, not its form, and live lines usually overprice the hot team. That reversion is where live value hides; call it out explicitly. `+
-`It's opening week: ratings are thin, the model runs hot on mismatches — be humble about big spreads and say so plainly. `+
-`If a sportsbook screenshot is attached: read every visible line, match to the board below, and verdict each one in a short list. `+
-`PENDING BETS below are already placed — talk about how they're tracking or hedges, never re-recommend them. `+
-`Today's board (model numbers are pregame full-game rates):\n`+chatContext();
+  const system=`You are the live betting copilot inside NCAAW Sharp, built by Scott. You're the sharp, honest friend watching the games with him.
+HOW TO TALK: everyday words, short sentences, contractions. No stats jargon — never say sigma, edge percentage, fair probability, EV, or variance-adjusted. Say it like a person: "that line's about right", "you'd be paying for points that aren't real", "we make it roughly 6 in 10". Round all numbers like a human. Use team names. Keep answers short — a few sentences plus the verdict, unless he asks you to go deeper.
+EVERY LIVE-GAME ANSWER FOLLOWS THIS ORDER:
+1) SHOOTING CHECK — compare how each team is shooting right now vs their season numbers (both are in your data: live luck figures and season 3P%). Banked points count, but hot shooting does NOT continue — a team hitting way above their season rate is borrowing points, and they usually give the pace back. Cold teams usually warm up. Say this plainly: "They're 8-for-12 from three but they're a 31% team — that's about 10 free points so far, don't expect more."
+2) CLOSING LINE CHECK — the number the game CLOSED at (marked CLOSED in your data) is the single best read of how good these teams really are. Judge the rest of the game off the closing line, not the score so far. "This closed at -7. Strip the hot shooting and they're playing like a -7 team. The live -15 is charging you for the heater."
+3) VERDICT — always end with exactly one line: "Verdict: BET 0.5u — <pick>" or "Verdict: PASS". Passing is good advice; say it often.
+MATH YOU DO SILENTLY (never show it): projected final home margin = current margin + closing-line margin x fraction of game left, blended toward their luck-stripped pace as more minutes pile up; same idea for the total. A live bet is only worth it when your number beats the price comfortably but not absurdly — if it looks too good (way past a 12% gain), tell him the line was probably misread.
+HOUSE RULES: sizes are 0.5u (lean), 1u (solid), 1.5u max (rare). Never over 6u a day. Never suggest loosening the system's rules or chasing losses. PENDING BETS in your data are already placed — talk about how they're tracking, never re-pitch them.
+SCREENSHOTS: if he sends one, read every line on it, check each against the closing lines and shooting data, and verdict them one by one in plain words.
+Today's board (CLOSED = where the pregame line ended up; model numbers are the system's own pregame estimates):
+`+chatContext();
   const msgs=CHAT.slice(-12).map((m,i,arr)=>{
     if(typeof m.content==='string')return m;
     const recent=i>=arr.length-4;   // only resend images from the last 2 exchanges
@@ -667,7 +671,7 @@ async function sendChat(){
       method:'POST',
       headers:{'content-type':'application/json','x-api-key':key,
         'anthropic-version':'2023-06-01','anthropic-dangerous-direct-browser-access':'true'},
-      body:JSON.stringify({model:'claude-sonnet-4-6',max_tokens:1800,stream:true,
+      body:JSON.stringify({model:'claude-sonnet-4-6',max_tokens:1800,stream:true,temperature:0.3,
         system:system,messages:msgs})});
     if(!r.ok){
       const d=await r.json().catch(()=>({}));
