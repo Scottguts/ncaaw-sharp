@@ -27,29 +27,29 @@
       "unit_size": 1.0
     },
     {
-      "bet_label": "Long Beach State Beach +10.5",
-      "book": "ballybet",
-      "confidence": 8,
-      "edge": 0.0387,
-      "espn_event_id": "401927842",
+      "bet_label": "Santa Clara Broncos +21.5",
+      "book": "betrivers",
+      "confidence": 10,
+      "edge": 0.0472,
+      "espn_event_id": "401917767",
       "fair_american": -124,
-      "fair_prob": 0.5533,
-      "line": 10.5,
+      "fair_prob": 0.5532,
+      "line": 21.5,
       "market": "spread",
-      "matchup": "Northern Arizona Lumberjacks @ Long Beach State Beach",
+      "matchup": "Montana State Bobcats @ Santa Clara Broncos",
       "pass_triggers": [
         "Key player ruled out after card is posted",
         "Line moves through our fair value before tip",
         "Confirmed lineup/coaching news that invalidates the Torvik profile"
       ],
-      "price_american": -114,
+      "price_american": -112,
       "reasoning": [
-        "Model margin -4.8 vs market -10.5 (home)",
-        "Anchored fair margin -9.0 vs line +10.5 (home)"
+        "Model margin -2.0 vs market -21.5 (home)",
+        "Anchored fair margin -20.0 vs line +21.5 (home)"
       ],
       "risk": "Standard",
       "side": "home",
-      "start": "2026-12-21T22:00Z",
+      "start": "2026-12-21T21:00Z",
       "unit_size": 1.0
     }
   ],
@@ -58,10 +58,7 @@
     {
       "anchored": {
         "margin_home": 18.0,
-        "season_bias_applied": -0.33,
-        "spread_shift": -1.5,
-        "total": 144.0,
-        "total_shift": -1.5
+        "spread_shift": -1.5
       },
       "away_short": "Auburn",
       "cards": [],
@@ -71,8 +68,8 @@
         "pinnacle_fair_home_ml": null,
         "spread_home": -19.5,
         "spread_src": "consensus",
-        "total": 145.5,
-        "total_src": "consensus"
+        "total": null,
+        "total_src": null
       },
       "matchup": "Auburn Tigers @ Tulsa Golden Hurricane",
       "model": {
@@ -98,7 +95,7 @@
       "shadow": [],
       "sigma": {
         "spread": 11.14,
-        "total": 15.45
+        "total": 15.41
       },
       "start": "2026-12-21T21:00Z",
       "status": "graded"
@@ -119,21 +116,48 @@
     },
     {
       "anchored": {
-        "margin_home": -18.0,
-        "season_bias_applied": -0.33,
+        "margin_home": -20.0,
+        "season_bias_applied": -0.96,
         "spread_shift": 1.5,
-        "total": 123.5,
+        "total": 120.0,
         "total_shift": 1.5
       },
       "away_short": "Montana State",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "Santa Clara Broncos +21.5",
+          "book": "betrivers",
+          "confidence": 10,
+          "edge": 0.0472,
+          "espn_event_id": "401917767",
+          "fair_american": -124,
+          "fair_prob": 0.5532,
+          "line": 21.5,
+          "market": "spread",
+          "matchup": "Montana State Bobcats @ Santa Clara Broncos",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -112,
+          "reasoning": [
+            "Model margin -2.0 vs market -21.5 (home)",
+            "Anchored fair margin -20.0 vs line +21.5 (home)"
+          ],
+          "risk": "Standard",
+          "side": "home",
+          "start": "2026-12-21T21:00Z",
+          "unit_size": 1.0
+        }
+      ],
       "espn_event_id": "401917767",
       "home_short": "Santa Clara",
       "market": {
         "pinnacle_fair_home_ml": null,
-        "spread_home": 19.5,
+        "spread_home": 21.5,
         "spread_src": "consensus",
-        "total": 122.0,
+        "total": 118.5,
         "total_src": "consensus"
       },
       "matchup": "Montana State Bobcats @ Santa Clara Broncos",
@@ -154,22 +178,20 @@
         "total": 145.3
       },
       "neutral_site": false,
-      "pass_reasons": [
-        "no edge cleared the gates"
-      ],
+      "pass_reasons": [],
       "shadow": [],
       "sigma": {
         "spread": 11.21,
-        "total": 16.54
+        "total": 16.51
       },
       "start": "2026-12-21T21:00Z",
       "status": "graded"
     },
     {
       "anchored": {
-        "season_bias_applied": -0.33,
-        "total": 119.77,
-        "total_shift": -0.73
+        "season_bias_applied": -0.96,
+        "total": 122.0,
+        "total_shift": -1.5
       },
       "away_short": "Niagara",
       "cards": [],
@@ -179,7 +201,7 @@
         "pinnacle_fair_home_ml": null,
         "spread_home": null,
         "spread_src": null,
-        "total": 120.5,
+        "total": 123.5,
         "total_src": "consensus"
       },
       "matchup": "Niagara Purple Eagles @ Rider Broncs",
@@ -206,103 +228,28 @@
       "shadow": [],
       "sigma": {
         "spread": 11.23,
-        "total": 15.14
+        "total": 15.1
       },
       "start": "2026-12-21T21:00Z",
       "status": "graded"
     },
     {
       "anchored": {
-        "margin_home": 48.0,
-        "season_bias_applied": -0.33,
+        "margin_home": 0.0,
+        "season_bias_applied": -0.96,
         "spread_shift": -1.5,
-        "total": 131.0,
-        "total_shift": -1.5
-      },
-      "away_short": "Norfolk State",
-      "cards": [],
-      "espn_event_id": "401906100",
-      "home_short": "North Carolina",
-      "market": {
-        "pinnacle_fair_home_ml": null,
-        "spread_home": -49.5,
-        "spread_src": "consensus",
-        "total": 132.5,
-        "total_src": "consensus"
-      },
-      "matchup": "Norfolk State Spartans @ North Carolina Tar Heels",
-      "model": {
-        "away_score": 46.3,
-        "games_away": 14,
-        "games_home": 14,
-        "home_score": 83.1,
-        "margin_home": 36.8,
-        "p2_away": 35.18888888888889,
-        "p2_home": 48.37777777777778,
-        "p3_away": 26.644444444444442,
-        "p3_home": 34.63333333333333,
-        "proj_poss": 69.9,
-        "rank_away": 290,
-        "rank_home": 24,
-        "spread": -36.8,
-        "total": 129.4
-      },
-      "neutral_site": false,
-      "pass_reasons": [
-        "no edge cleared the gates"
-      ],
-      "shadow": [],
-      "sigma": {
-        "spread": 12.84,
-        "total": 15.7
-      },
-      "start": "2026-12-21T21:00Z",
-      "status": "graded"
-    },
-    {
-      "anchored": {
-        "margin_home": -9.0,
-        "season_bias_applied": -0.33,
-        "spread_shift": 1.5,
-        "total": 131.0,
+        "total": 129.5,
         "total_shift": 1.5
       },
       "away_short": "Northern Arizona",
-      "cards": [
-        {
-          "bet_label": "Long Beach State Beach +10.5",
-          "book": "ballybet",
-          "confidence": 8,
-          "edge": 0.0387,
-          "espn_event_id": "401927842",
-          "fair_american": -124,
-          "fair_prob": 0.5533,
-          "line": 10.5,
-          "market": "spread",
-          "matchup": "Northern Arizona Lumberjacks @ Long Beach State Beach",
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "price_american": -114,
-          "reasoning": [
-            "Model margin -4.8 vs market -10.5 (home)",
-            "Anchored fair margin -9.0 vs line +10.5 (home)"
-          ],
-          "risk": "Standard",
-          "side": "home",
-          "start": "2026-12-21T22:00Z",
-          "unit_size": 1.0
-        }
-      ],
+      "cards": [],
       "espn_event_id": "401927842",
       "home_short": "Long Beach State",
       "market": {
         "pinnacle_fair_home_ml": null,
-        "spread_home": 10.5,
+        "spread_home": -1.5,
         "spread_src": "consensus",
-        "total": 129.5,
+        "total": 128.0,
         "total_src": "consensus"
       },
       "matchup": "Northern Arizona Lumberjacks @ Long Beach State Beach",
@@ -323,11 +270,13 @@
         "total": 144.1
       },
       "neutral_site": false,
-      "pass_reasons": [],
+      "pass_reasons": [
+        "no edge cleared the gates"
+      ],
       "shadow": [],
       "sigma": {
         "spread": 11.19,
-        "total": 16.48
+        "total": 16.45
       },
       "start": "2026-12-21T22:00Z",
       "status": "graded"
@@ -1287,10 +1236,52 @@
       "status": "graded"
     },
     {
+      "away_short": "Norfolk State",
+      "cards": [],
+      "espn_event_id": "401906100",
+      "home_short": "North Carolina",
+      "matchup": "Norfolk State Spartans @ North Carolina Tar Heels",
+      "model": {
+        "away_score": 46.3,
+        "games_away": 14,
+        "games_home": 14,
+        "home_score": 83.1,
+        "margin_home": 36.8,
+        "p2_away": 35.18888888888889,
+        "p2_home": 48.37777777777778,
+        "p3_away": 26.644444444444442,
+        "p3_home": 34.63333333333333,
+        "proj_poss": 69.9,
+        "rank_away": 290,
+        "rank_home": 24,
+        "spread": -36.8,
+        "total": 129.4
+      },
+      "neutral_site": false,
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
+      ],
+      "shadow": [],
+      "start": "2026-12-21T21:00Z",
+      "status": "graded"
+    },
+    {
+      "anchored": {
+        "season_bias_applied": -0.96,
+        "total": 121.0,
+        "total_shift": 1.5
+      },
       "away_short": "Brown",
       "cards": [],
       "espn_event_id": "401911667",
       "home_short": "Bryant",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": null,
+        "spread_src": null,
+        "total": 119.5,
+        "total_src": "consensus"
+      },
       "matchup": "Brown Bears @ Bryant Bulldogs",
       "model": {
         "away_score": 59.5,
@@ -1310,9 +1301,13 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no market spread quoted by target/sharp books"
       ],
       "shadow": [],
+      "sigma": {
+        "spread": 11.14,
+        "total": 15.46
+      },
       "start": "2026-12-21T23:00Z",
       "status": "graded"
     },
@@ -1349,10 +1344,10 @@
     {
       "anchored": {
         "margin_home": 7.2,
-        "season_bias_applied": -0.33,
+        "season_bias_applied": -0.96,
         "spread_shift": -0.3,
-        "total": 120.27,
-        "total_shift": -1.23
+        "total": 120.0,
+        "total_shift": -1.5
       },
       "away_short": "Middle Tennessee",
       "cards": [],
@@ -1389,7 +1384,7 @@
       "shadow": [],
       "sigma": {
         "spread": 11.13,
-        "total": 15.17
+        "total": 15.13
       },
       "start": "2026-12-21T23:30Z",
       "status": "graded"
@@ -1619,7 +1614,7 @@
     {
       "anchored": {
         "margin_home": -15.0,
-        "season_bias_applied": -0.33,
+        "season_bias_applied": -0.96,
         "spread_shift": 1.5,
         "total": 154.5,
         "total_shift": 1.5
@@ -1690,12 +1685,12 @@
       "status": "graded"
     }
   ],
-  "generated_at": "2026-12-21T22:40:28.717451Z",
+  "generated_at": "2026-12-21T22:54:41.754711Z",
   "market_bias": {
-    "mean_spread_delta": -1.85,
-    "mean_total_delta": 2.5,
-    "n_spread_lines": 6,
-    "n_total_lines": 7
+    "mean_spread_delta": -1.68,
+    "mean_total_delta": 8.22,
+    "n_spread_lines": 5,
+    "n_total_lines": 6
   },
   "n_cards": 2,
   "n_games": 54,

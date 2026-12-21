@@ -10,24 +10,23 @@
 - **Why:** Model margin -11.5 vs market -16.5 (home); Anchored fair margin -15.0 vs line +16.5 (home)
 - **Pass if:** Key player ruled out after card is posted; Line moves through our fair value before tip; Confirmed lineup/coaching news that invalidates the Torvik profile
 
-## Long Beach State Beach +10.5 (-114 ballybet)
+## Santa Clara Broncos +21.5 (-112 betrivers)
 
-- **Game:** Northern Arizona Lumberjacks @ Long Beach State Beach
-- **Market:** spread · **Fair:** 55.3% (-124) · **Edge:** 3.9%
-- **Confidence:** 8/10 · **Size:** 1.0u (Standard)
-- **Why:** Model margin -4.8 vs market -10.5 (home); Anchored fair margin -9.0 vs line +10.5 (home)
+- **Game:** Montana State Bobcats @ Santa Clara Broncos
+- **Market:** spread · **Fair:** 55.3% (-124) · **Edge:** 4.7%
+- **Confidence:** 10/10 · **Size:** 1.0u (Standard)
+- **Why:** Model margin -2.0 vs market -21.5 (home); Anchored fair margin -20.0 vs line +21.5 (home)
 - **Pass if:** Key player ruled out after card is posted; Line moves through our fair value before tip; Confirmed lineup/coaching news that invalidates the Torvik profile
 
 ---
 
 ### Full slate
 
-- **Auburn Tigers @ Tulsa Golden Hurricane** — model 66-59 (margin -6.8 home, total 125.3) · market: home -19.5 (consensus) · total 145.5 (consensus) · PASS: no edge cleared the gates
+- **Auburn Tigers @ Tulsa Golden Hurricane** — model 66-59 (margin -6.8 home, total 125.3) · market: home -19.5 (consensus) · PASS: no edge cleared the gates
 - **San José State Spartans @ San Diego Toreros** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
-- **Montana State Bobcats @ Santa Clara Broncos** — model 74-72 (margin -2.0 home, total 145.3) · market: home +19.5 (consensus) · total 122 (consensus) · PASS: no edge cleared the gates
-- **Niagara Purple Eagles @ Rider Broncs** — model 53-67 (margin +14.7 home, total 120.1) · market: total 120.5 (consensus) · PASS: no market spread quoted by target/sharp books
-- **Norfolk State Spartans @ North Carolina Tar Heels** — model 46-83 (margin +36.8 home, total 129.4) · market: home -49.5 (consensus) · total 132.5 (consensus) · PASS: no edge cleared the gates
-- **Northern Arizona Lumberjacks @ Long Beach State Beach** — model 74-70 (margin -4.8 home, total 144.1) · market: home +10.5 (consensus) · total 129.5 (consensus)
+- **Montana State Bobcats @ Santa Clara Broncos** — model 74-72 (margin -2.0 home, total 145.3) · market: home +21.5 (consensus) · total 118.5 (consensus)
+- **Niagara Purple Eagles @ Rider Broncs** — model 53-67 (margin +14.7 home, total 120.1) · market: total 123.5 (consensus) · PASS: no market spread quoted by target/sharp books
+- **Northern Arizona Lumberjacks @ Long Beach State Beach** — model 74-70 (margin -4.8 home, total 144.1) · market: home -1.5 (consensus) · total 128 (consensus) · PASS: no edge cleared the gates
 - **Seattle U Redhawks @ Idaho Vandals** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **Detroit Mercy Titans @ Michigan Wolverines** — model 50-99 (margin +49.7 home, total 148.9) · market: no line · PASS: no market line (nothing to anchor against)
 - **Tennessee State Lady Tigers @ Vanderbilt Commodores** — model 55-95 (margin +40.5 home, total 150.2) · market: no line · PASS: no market line (nothing to anchor against)
@@ -63,7 +62,8 @@
 - **La Sierra Golden Eagles @ Utah Tech Trailblazers** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **Coastal Carolina Chanticleers @ Alabama Crimson Tide** — model 65-84 (margin +18.9 home, total 149.1) · market: no line · PASS: no market line (nothing to anchor against)
 - **San Diego State Aztecs @ Saint Louis Billikens** — model 72-64 (margin -7.3 home, total 135.6) · market: no line · PASS: no market line (nothing to anchor against)
-- **Brown Bears @ Bryant Bulldogs** — model 60-66 (margin +6.9 home, total 126.0) · market: no line · PASS: no market line (nothing to anchor against)
+- **Norfolk State Spartans @ North Carolina Tar Heels** — model 46-83 (margin +36.8 home, total 129.4) · market: no line · PASS: no market line (nothing to anchor against)
+- **Brown Bears @ Bryant Bulldogs** — model 60-66 (margin +6.9 home, total 126.0) · market: total 119.5 (consensus) · PASS: no market spread quoted by target/sharp books
 - **Eastern Kentucky Colonels @ Bellarmine Knights** — model 76-61 (margin -14.8 home, total 137.3) · market: no line · PASS: no market line (nothing to anchor against)
 - **Middle Tennessee Blue Raiders @ South Florida Bulls** — model 57-64 (margin +7.2 home, total 120.6) · market: home -7.5 (consensus) · total 121.5 (consensus) · PASS: no edge cleared the gates
 - **Bowling Green Falcons @ Purdue Fort Wayne Mastodons** — model 69-66 (margin -2.6 home, total 135.3) · market: no line · PASS: no market line (nothing to anchor against)
@@ -77,4 +77,4 @@
 - **Hendrix Warriors @ Little Rock Trojans** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **Baylor Bears @ Houston Cougars** — model 84-73 (margin -11.5 home, total 157.2) · market: home +16.5 (consensus) · total 153 (consensus)
 
-_Generated 2026-12-21T22:40:28Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
+_Generated 2026-12-21T22:54:41Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_

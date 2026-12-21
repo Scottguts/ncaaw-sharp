@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "fetched_at": "2026-12-21T22:40:28.703115Z",
+  "fetched_at": "2026-12-21T22:54:41.744062Z",
   "games": [
     {
       "espn_event_id": "401923741",
@@ -9,17 +9,17 @@
       "name": "Auburn Tigers at Tulsa Golden Hurricane",
       "neutral_site": true,
       "conference_game": false,
-      "status": "STATUS_IN_PROGRESS",
-      "completed": false,
+      "status": "STATUS_FINAL",
+      "completed": true,
       "home": {
         "espn_id": "202",
         "location": "Tulsa",
         "display_name": "Tulsa Golden Hurricane",
         "canon": "tulsa",
         "conf": "Amer",
-        "record": "10-3",
-        "score": "76",
-        "winner": null
+        "record": "11-3",
+        "score": "87",
+        "winner": true
       },
       "away": {
         "espn_id": "2",
@@ -27,9 +27,9 @@
         "display_name": "Auburn Tigers",
         "canon": "auburn",
         "conf": "SEC",
-        "record": "10-3",
-        "score": "53",
-        "winner": null
+        "record": "10-4",
+        "score": "63",
+        "winner": false
       },
       "torvik_home": true,
       "torvik_away": true,
@@ -51,7 +51,7 @@
         "canon": "san diego",
         "conf": "WCC",
         "record": "8-5",
-        "score": "56",
+        "score": "64",
         "winner": null
       },
       "away": {
@@ -61,7 +61,7 @@
         "canon": "san jos st",
         "conf": "MWC",
         "record": "6-5",
-        "score": "54",
+        "score": "63",
         "winner": null
       },
       "torvik_home": true,
@@ -84,7 +84,7 @@
         "canon": "santa clara",
         "conf": "WCC",
         "record": "9-3",
-        "score": "41",
+        "score": "47",
         "winner": null
       },
       "away": {
@@ -94,7 +94,7 @@
         "canon": "montana st",
         "conf": "Big Sky",
         "record": "7-3",
-        "score": "60",
+        "score": "69",
         "winner": null
       },
       "torvik_home": true,
@@ -108,17 +108,17 @@
       "name": "Niagara Purple Eagles at Rider Broncs",
       "neutral_site": false,
       "conference_game": true,
-      "status": "STATUS_IN_PROGRESS",
-      "completed": false,
+      "status": "STATUS_FINAL",
+      "completed": true,
       "home": {
         "espn_id": "2520",
         "location": "Rider",
         "display_name": "Rider Broncs",
         "canon": "rider",
         "conf": "MAAC",
-        "record": "4-6",
-        "score": "67",
-        "winner": null
+        "record": "5-6",
+        "score": "76",
+        "winner": true
       },
       "away": {
         "espn_id": "315",
@@ -126,46 +126,13 @@
         "display_name": "Niagara Purple Eagles",
         "canon": "niagara",
         "conf": "MAAC",
-        "record": "2-10",
-        "score": "43",
-        "winner": null
+        "record": "2-11",
+        "score": "46",
+        "winner": false
       },
       "torvik_home": true,
       "torvik_away": true,
       "odds_event_id": "cf61e60f82debb1fea9ed0e6f763df7c"
-    },
-    {
-      "espn_event_id": "401906100",
-      "start": "2026-12-21T21:00Z",
-      "et_date": "2026-12-21",
-      "name": "Norfolk State Spartans at North Carolina Tar Heels",
-      "neutral_site": false,
-      "conference_game": false,
-      "status": "STATUS_IN_PROGRESS",
-      "completed": false,
-      "home": {
-        "espn_id": "153",
-        "location": "North Carolina",
-        "display_name": "North Carolina Tar Heels",
-        "canon": "north carolina",
-        "conf": "ACC",
-        "record": "11-3",
-        "score": "91",
-        "winner": null
-      },
-      "away": {
-        "espn_id": "2450",
-        "location": "Norfolk State",
-        "display_name": "Norfolk State Spartans",
-        "canon": "norfolk st",
-        "conf": "MEAC",
-        "record": "6-8",
-        "score": "39",
-        "winner": null
-      },
-      "torvik_home": true,
-      "torvik_away": true,
-      "odds_event_id": "28a086964372984431842440b1b80bfc"
     },
     {
       "espn_event_id": "401927842",
@@ -183,7 +150,7 @@
         "canon": "long beach st",
         "conf": "Big West",
         "record": "1-9",
-        "score": "16",
+        "score": "28",
         "winner": null
       },
       "away": {
@@ -207,7 +174,7 @@
       "name": "Seattle U Redhawks at Idaho Vandals",
       "neutral_site": false,
       "conference_game": false,
-      "status": "STATUS_IN_PROGRESS",
+      "status": "STATUS_HALFTIME",
       "completed": false,
       "home": {
         "espn_id": "70",
@@ -216,7 +183,7 @@
         "canon": "idaho",
         "conf": "Big Sky",
         "record": "11-1",
-        "score": "27",
+        "score": "35",
         "winner": null
       },
       "away": {
@@ -226,7 +193,7 @@
         "canon": "seattle u",
         "conf": "WCC",
         "record": "7-5",
-        "score": "24",
+        "score": "28",
         "winner": null
       },
       "torvik_home": true,
@@ -1356,6 +1323,39 @@
       "odds_event_id": null
     },
     {
+      "espn_event_id": "401906100",
+      "start": "2026-12-21T21:00Z",
+      "et_date": "2026-12-21",
+      "name": "Norfolk State Spartans at North Carolina Tar Heels",
+      "neutral_site": false,
+      "conference_game": false,
+      "status": "STATUS_FINAL",
+      "completed": true,
+      "home": {
+        "espn_id": "153",
+        "location": "North Carolina",
+        "display_name": "North Carolina Tar Heels",
+        "canon": "north carolina",
+        "conf": "ACC",
+        "record": "12-3",
+        "score": "91",
+        "winner": true
+      },
+      "away": {
+        "espn_id": "2450",
+        "location": "Norfolk State",
+        "display_name": "Norfolk State Spartans",
+        "canon": "norfolk st",
+        "conf": "MEAC",
+        "record": "6-9",
+        "score": "39",
+        "winner": false
+      },
+      "torvik_home": true,
+      "torvik_away": true,
+      "odds_event_id": null
+    },
+    {
       "espn_event_id": "401911667",
       "start": "2026-12-21T23:00Z",
       "et_date": "2026-12-21",
@@ -1386,7 +1386,7 @@
       },
       "torvik_home": true,
       "torvik_away": true,
-      "odds_event_id": null
+      "odds_event_id": "02958aec10fefbfa07ce8559eed82dfb"
     },
     {
       "espn_event_id": "401918516",
