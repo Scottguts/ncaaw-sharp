@@ -1,5 +1,58 @@
 {
-  "cards": [],
+  "cards": [
+    {
+      "bet_label": "Radford Highlanders +29.5",
+      "book": "draftkings",
+      "confidence": 8,
+      "edge": 0.055,
+      "espn_event_id": "401911516",
+      "fair_american": -121,
+      "fair_prob": 0.5478,
+      "line": 29.5,
+      "market": "spread",
+      "matchup": "Radford Highlanders @ Virginia Tech Hokies",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -108,
+      "reasoning": [
+        "Model margin +27.1 vs market +29.5 (home)",
+        "Anchored fair margin +28.0 vs line +29.5 (away)"
+      ],
+      "risk": "Strong",
+      "side": "away",
+      "start": "2026-12-21T17:00Z",
+      "unit_size": 1.5
+    },
+    {
+      "bet_label": "Detroit Mercy Titans +56.5",
+      "book": "draftkings",
+      "confidence": 9,
+      "edge": 0.0433,
+      "espn_event_id": "401927074",
+      "fair_american": -121,
+      "fair_prob": 0.5465,
+      "line": 56.5,
+      "market": "spread",
+      "matchup": "Detroit Mercy Titans @ Michigan Wolverines",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -110,
+      "reasoning": [
+        "Model margin +50.5 vs market +56.5 (home)",
+        "Anchored fair margin +55.0 vs line +56.5 (away)"
+      ],
+      "risk": "Standard",
+      "side": "away",
+      "start": "2026-12-21T17:00Z",
+      "unit_size": 1.0
+    }
+  ],
   "date": "2026-12-21",
   "games": [
     {
@@ -197,10 +250,51 @@
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": 55.0,
+        "season_bias_applied": -0.69,
+        "spread_shift": -1.5,
+        "total": 150.21,
+        "total_shift": -0.29
+      },
       "away_short": "Detroit Mercy",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "Detroit Mercy Titans +56.5",
+          "book": "draftkings",
+          "confidence": 9,
+          "edge": 0.0433,
+          "espn_event_id": "401927074",
+          "fair_american": -121,
+          "fair_prob": 0.5465,
+          "line": 56.5,
+          "market": "spread",
+          "matchup": "Detroit Mercy Titans @ Michigan Wolverines",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -110,
+          "reasoning": [
+            "Model margin +50.5 vs market +56.5 (home)",
+            "Anchored fair margin +55.0 vs line +56.5 (away)"
+          ],
+          "risk": "Standard",
+          "side": "away",
+          "start": "2026-12-21T17:00Z",
+          "unit_size": 1.0
+        }
+      ],
       "espn_event_id": "401927074",
       "home_short": "Michigan",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -56.5,
+        "spread_src": "consensus",
+        "total": 150.5,
+        "total_src": "consensus"
+      },
       "matchup": "Detroit Mercy Titans @ Michigan Wolverines",
       "model": {
         "away_score": 50.2,
@@ -219,18 +313,61 @@
         "total": 150.9
       },
       "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
+      "pass_reasons": [],
       "shadow": [],
+      "sigma": {
+        "spread": 12.84,
+        "total": 16.8
+      },
       "start": "2026-12-21T17:00Z",
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": 28.0,
+        "season_bias_applied": -0.69,
+        "spread_shift": -1.5,
+        "total": 133.0,
+        "total_shift": 1.5
+      },
       "away_short": "Radford",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "Radford Highlanders +29.5",
+          "book": "draftkings",
+          "confidence": 8,
+          "edge": 0.055,
+          "espn_event_id": "401911516",
+          "fair_american": -121,
+          "fair_prob": 0.5478,
+          "line": 29.5,
+          "market": "spread",
+          "matchup": "Radford Highlanders @ Virginia Tech Hokies",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -108,
+          "reasoning": [
+            "Model margin +27.1 vs market +29.5 (home)",
+            "Anchored fair margin +28.0 vs line +29.5 (away)"
+          ],
+          "risk": "Strong",
+          "side": "away",
+          "start": "2026-12-21T17:00Z",
+          "unit_size": 1.5
+        }
+      ],
       "espn_event_id": "401911516",
       "home_short": "Virginia Tech",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -29.5,
+        "spread_src": "consensus",
+        "total": 131.5,
+        "total_src": "consensus"
+      },
       "matchup": "Radford Highlanders @ Virginia Tech Hokies",
       "model": {
         "away_score": 53.5,
@@ -249,10 +386,39 @@
         "total": 134.1
       },
       "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
+      "pass_reasons": [],
+      "shadow": [
+        {
+          "bet_label": "Over 131.5",
+          "book": "draftkings",
+          "confidence": 6,
+          "edge": 0.0261,
+          "espn_event_id": "401911516",
+          "fair_american": -116,
+          "fair_prob": 0.5375,
+          "line": 131.5,
+          "market": "total",
+          "matchup": "Radford Highlanders @ Virginia Tech Hokies",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -110,
+          "reasoning": [
+            "Model total 134.1 vs market 131.5",
+            "Anchored fair total 133.0 vs line 131.5"
+          ],
+          "risk": "Shadow",
+          "side": "over",
+          "start": "2026-12-21T17:00Z",
+          "unit_size": 0.5
+        }
       ],
-      "shadow": [],
+      "sigma": {
+        "spread": 12.5,
+        "total": 15.95
+      },
       "start": "2026-12-21T17:00Z",
       "status": "graded"
     },
@@ -285,10 +451,24 @@
       "status": "skipped"
     },
     {
+      "anchored": {
+        "margin_home": 50.0,
+        "season_bias_applied": -0.69,
+        "spread_shift": -1.5,
+        "total": 150.0,
+        "total_shift": -1.5
+      },
       "away_short": "Tennessee State",
       "cards": [],
       "espn_event_id": "401918838",
       "home_short": "Vanderbilt",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -51.5,
+        "spread_src": "consensus",
+        "total": 151.5,
+        "total_src": "consensus"
+      },
       "matchup": "Tennessee State Lady Tigers @ Vanderbilt Commodores",
       "model": {
         "away_score": 55.0,
@@ -308,9 +488,40 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
-      "shadow": [],
+      "shadow": [
+        {
+          "bet_label": "Under 151.5",
+          "book": "ballybet",
+          "confidence": 6,
+          "edge": 0.027,
+          "espn_event_id": "401918838",
+          "fair_american": -115,
+          "fair_prob": 0.5356,
+          "line": 151.5,
+          "market": "total",
+          "matchup": "Tennessee State Lady Tigers @ Vanderbilt Commodores",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -109,
+          "reasoning": [
+            "Model total 150.3 vs market 151.5",
+            "Anchored fair total 150.0 vs line 151.5"
+          ],
+          "risk": "Shadow",
+          "side": "under",
+          "start": "2026-12-21T18:00Z",
+          "unit_size": 0.5
+        }
+      ],
+      "sigma": {
+        "spread": 12.84,
+        "total": 16.78
+      },
       "start": "2026-12-21T18:00Z",
       "status": "graded"
     },
@@ -585,10 +796,24 @@
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": -8.0,
+        "season_bias_applied": -0.69,
+        "spread_shift": 1.5,
+        "total": 141.0,
+        "total_shift": 1.5
+      },
       "away_short": "Ole Miss",
       "cards": [],
       "espn_event_id": "401929335",
       "home_short": "South Dakota State",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": 9.5,
+        "spread_src": "consensus",
+        "total": 139.5,
+        "total_src": "consensus"
+      },
       "matchup": "Ole Miss Rebels @ South Dakota State Jackrabbits",
       "model": {
         "away_score": 74.1,
@@ -608,9 +833,40 @@
       },
       "neutral_site": true,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
-      "shadow": [],
+      "shadow": [
+        {
+          "bet_label": "Over 139.5",
+          "book": "draftkings",
+          "confidence": 5,
+          "edge": 0.0244,
+          "espn_event_id": "401929335",
+          "fair_american": -116,
+          "fair_prob": 0.5366,
+          "line": 139.5,
+          "market": "total",
+          "matchup": "Ole Miss Rebels @ South Dakota State Jackrabbits",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -110,
+          "reasoning": [
+            "Model total 141.8 vs market 139.5",
+            "Anchored fair total 141.0 vs line 139.5"
+          ],
+          "risk": "Shadow",
+          "side": "over",
+          "start": "2026-12-21T18:15Z",
+          "unit_size": 0.5
+        }
+      ],
+      "sigma": {
+        "spread": 11.15,
+        "total": 16.34
+      },
       "start": "2026-12-21T18:15Z",
       "status": "graded"
     },
@@ -629,10 +885,24 @@
       "status": "skipped"
     },
     {
+      "anchored": {
+        "margin_home": 46.0,
+        "season_bias_applied": -0.69,
+        "spread_shift": -1.5,
+        "total": 153.81,
+        "total_shift": -0.69
+      },
       "away_short": "UL Monroe",
       "cards": [],
       "espn_event_id": "401918653",
       "home_short": "Oklahoma",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -47.5,
+        "spread_src": "consensus",
+        "total": 154.5,
+        "total_src": "consensus"
+      },
       "matchup": "UL Monroe Warhawks @ Oklahoma Sooners",
       "model": {
         "away_score": 59.0,
@@ -652,9 +922,13 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "shadow": [],
+      "sigma": {
+        "spread": 12.84,
+        "total": 16.8
+      },
       "start": "2026-12-21T19:00Z",
       "status": "graded"
     },
@@ -809,10 +1083,24 @@
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": 49.0,
+        "season_bias_applied": -0.69,
+        "spread_shift": -1.5,
+        "total": 160.0,
+        "total_shift": 1.5
+      },
       "away_short": "Morehead State",
       "cards": [],
       "espn_event_id": "401912963",
       "home_short": "Tennessee",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -50.5,
+        "spread_src": "consensus",
+        "total": 158.5,
+        "total_src": "consensus"
+      },
       "matchup": "Morehead State Eagles @ Tennessee Lady Volunteers",
       "model": {
         "away_score": 60.3,
@@ -832,17 +1120,35 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "shadow": [],
+      "sigma": {
+        "spread": 12.84,
+        "total": 16.8
+      },
       "start": "2026-12-21T19:00Z",
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": 6.8,
+        "season_bias_applied": -0.69,
+        "spread_shift": 0.3,
+        "total": 131.0,
+        "total_shift": 1.5
+      },
       "away_short": "Utah",
       "cards": [],
       "espn_event_id": "401922863",
       "home_short": "Arizona State",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -6.5,
+        "spread_src": "consensus",
+        "total": 129.5,
+        "total_src": "consensus"
+      },
       "matchup": "Utah Utes @ Arizona State Sun Devils",
       "model": {
         "away_score": 64.0,
@@ -862,9 +1168,13 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "shadow": [],
+      "sigma": {
+        "spread": 11.14,
+        "total": 15.98
+      },
       "start": "2026-12-21T20:00Z",
       "status": "graded"
     },
@@ -1047,10 +1357,24 @@
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": 38.0,
+        "season_bias_applied": -0.69,
+        "spread_shift": -1.5,
+        "total": 129.0,
+        "total_shift": 1.5
+      },
       "away_short": "Norfolk State",
       "cards": [],
       "espn_event_id": "401906100",
       "home_short": "North Carolina",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -39.5,
+        "spread_src": "consensus",
+        "total": 127.5,
+        "total_src": "consensus"
+      },
       "matchup": "Norfolk State Spartans @ North Carolina Tar Heels",
       "model": {
         "away_score": 47.0,
@@ -1070,9 +1394,13 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "shadow": [],
+      "sigma": {
+        "spread": 12.84,
+        "total": 15.75
+      },
       "start": "2026-12-21T21:00Z",
       "status": "graded"
     },
@@ -1419,10 +1747,24 @@
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": -14.0,
+        "season_bias_applied": -0.69,
+        "spread_shift": 1.5,
+        "total": 155.0,
+        "total_shift": 1.5
+      },
       "away_short": "Baylor",
       "cards": [],
       "espn_event_id": "401922862",
       "home_short": "Houston",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": 15.5,
+        "spread_src": "consensus",
+        "total": 153.5,
+        "total_src": "consensus"
+      },
       "matchup": "Baylor Bears @ Houston Cougars",
       "model": {
         "away_score": 84.8,
@@ -1442,9 +1784,13 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "shadow": [],
+      "sigma": {
+        "spread": 11.01,
+        "total": 16.8
+      },
       "start": "2026-12-22T01:00Z",
       "status": "graded"
     },
@@ -1463,16 +1809,95 @@
       "status": "skipped"
     }
   ],
-  "generated_at": "2026-12-21T05:20:36.097984Z",
+  "generated_at": "2026-12-21T13:29:59.659659Z",
   "market_bias": {
-    "mean_spread_delta": null,
-    "mean_total_delta": null,
-    "n_spread_lines": 0,
-    "n_total_lines": 0
+    "mean_spread_delta": -3.96,
+    "mean_total_delta": 2.24,
+    "n_spread_lines": 9,
+    "n_total_lines": 9
   },
-  "n_cards": 0,
+  "n_cards": 2,
   "n_games": 54,
   "odds_available": true,
-  "shadow_cards": [],
-  "total_units": 0
+  "shadow_cards": [
+    {
+      "bet_label": "Over 131.5",
+      "book": "draftkings",
+      "confidence": 6,
+      "edge": 0.0261,
+      "espn_event_id": "401911516",
+      "fair_american": -116,
+      "fair_prob": 0.5375,
+      "line": 131.5,
+      "market": "total",
+      "matchup": "Radford Highlanders @ Virginia Tech Hokies",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -110,
+      "reasoning": [
+        "Model total 134.1 vs market 131.5",
+        "Anchored fair total 133.0 vs line 131.5"
+      ],
+      "risk": "Shadow",
+      "side": "over",
+      "start": "2026-12-21T17:00Z",
+      "unit_size": 0.5
+    },
+    {
+      "bet_label": "Under 151.5",
+      "book": "ballybet",
+      "confidence": 6,
+      "edge": 0.027,
+      "espn_event_id": "401918838",
+      "fair_american": -115,
+      "fair_prob": 0.5356,
+      "line": 151.5,
+      "market": "total",
+      "matchup": "Tennessee State Lady Tigers @ Vanderbilt Commodores",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -109,
+      "reasoning": [
+        "Model total 150.3 vs market 151.5",
+        "Anchored fair total 150.0 vs line 151.5"
+      ],
+      "risk": "Shadow",
+      "side": "under",
+      "start": "2026-12-21T18:00Z",
+      "unit_size": 0.5
+    },
+    {
+      "bet_label": "Over 139.5",
+      "book": "draftkings",
+      "confidence": 5,
+      "edge": 0.0244,
+      "espn_event_id": "401929335",
+      "fair_american": -116,
+      "fair_prob": 0.5366,
+      "line": 139.5,
+      "market": "total",
+      "matchup": "Ole Miss Rebels @ South Dakota State Jackrabbits",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -110,
+      "reasoning": [
+        "Model total 141.8 vs market 139.5",
+        "Anchored fair total 141.0 vs line 139.5"
+      ],
+      "risk": "Shadow",
+      "side": "over",
+      "start": "2026-12-21T18:15Z",
+      "unit_size": 0.5
+    }
+  ],
+  "total_units": 2.5
 }
