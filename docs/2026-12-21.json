@@ -25,72 +25,71 @@
       "side": "home",
       "start": "2026-12-22T01:00Z",
       "unit_size": 1.0
+    },
+    {
+      "bet_label": "Long Beach State Beach +10.5",
+      "book": "ballybet",
+      "confidence": 8,
+      "edge": 0.0387,
+      "espn_event_id": "401927842",
+      "fair_american": -124,
+      "fair_prob": 0.5533,
+      "line": 10.5,
+      "market": "spread",
+      "matchup": "Northern Arizona Lumberjacks @ Long Beach State Beach",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -114,
+      "reasoning": [
+        "Model margin -4.8 vs market -10.5 (home)",
+        "Anchored fair margin -9.0 vs line +10.5 (home)"
+      ],
+      "risk": "Standard",
+      "side": "home",
+      "start": "2026-12-21T22:00Z",
+      "unit_size": 1.0
     }
   ],
   "date": "2026-12-21",
   "games": [
     {
-      "away_short": "Tennessee State",
-      "cards": [],
-      "espn_event_id": "401918838",
-      "home_short": "Vanderbilt",
-      "matchup": "Tennessee State Lady Tigers @ Vanderbilt Commodores",
-      "model": {
-        "away_score": 54.9,
-        "games_away": 13,
-        "games_home": 13,
-        "home_score": 94.8,
-        "margin_home": 40.0,
-        "p2_away": 40.370588235294115,
-        "p2_home": 55.77058823529412,
-        "p3_away": 28.652941176470588,
-        "p3_home": 32.09411764705882,
-        "proj_poss": 74.1,
-        "rank_away": 303,
-        "rank_home": 17,
-        "spread": -40.0,
-        "total": 149.7
-      },
-      "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
-      "shadow": [],
-      "start": "2026-12-21T18:00Z",
-      "status": "graded"
-    },
-    {
       "anchored": {
-        "margin_home": 3.0,
-        "spread_shift": 1.5
+        "margin_home": 18.0,
+        "season_bias_applied": -0.33,
+        "spread_shift": -1.5,
+        "total": 144.0,
+        "total_shift": -1.5
       },
-      "away_short": "South Dakota State",
+      "away_short": "Auburn",
       "cards": [],
-      "espn_event_id": "401929335",
-      "home_short": "Ole Miss",
+      "espn_event_id": "401923741",
+      "home_short": "Tulsa",
       "market": {
         "pinnacle_fair_home_ml": null,
-        "spread_home": -1.5,
+        "spread_home": -19.5,
         "spread_src": "consensus",
-        "total": null,
-        "total_src": null
+        "total": 145.5,
+        "total_src": "consensus"
       },
-      "matchup": "South Dakota State Jackrabbits @ Ole Miss Rebels",
+      "matchup": "Auburn Tigers @ Tulsa Golden Hurricane",
       "model": {
-        "away_score": 66.9,
+        "away_score": 66.0,
         "games_away": 13,
-        "games_home": 12,
-        "home_score": 72.9,
-        "margin_home": 6.0,
-        "p2_away": 51.45294117647059,
-        "p2_home": 50.949999999999996,
-        "p3_away": 37.241176470588236,
-        "p3_home": 29.25,
+        "games_home": 13,
+        "home_score": 59.2,
+        "margin_home": -6.8,
+        "p2_away": 46.89411764705882,
+        "p2_home": 50.88823529411765,
+        "p3_away": 29.370588235294118,
+        "p3_home": 31.611764705882354,
         "proj_poss": 70.9,
-        "rank_away": 59,
-        "rank_home": 33,
-        "spread": -6.0,
-        "total": 139.8
+        "rank_away": 54,
+        "rank_home": 91,
+        "spread": 6.8,
+        "total": 125.3
       },
       "neutral_site": true,
       "pass_reasons": [
@@ -98,47 +97,61 @@
       ],
       "shadow": [],
       "sigma": {
-        "spread": 11.16,
-        "total": 16.26
+        "spread": 11.14,
+        "total": 15.45
       },
-      "start": "2026-12-21T18:15Z",
+      "start": "2026-12-21T21:00Z",
       "status": "graded"
     },
     {
-      "anchored": {
-        "margin_home": 48.0,
-        "season_bias_applied": -0.34,
-        "spread_shift": -1.5,
-        "total": 164.0,
-        "total_shift": -1.5
-      },
-      "away_short": "UL Monroe",
+      "away_short": "San Jos\u00e9 State",
       "cards": [],
-      "espn_event_id": "401918653",
-      "home_short": "Oklahoma",
+      "espn_event_id": "401917768",
+      "home_short": "San Diego",
+      "matchup": "San Jos\u00e9 State Spartans @ San Diego Toreros",
+      "neutral_site": false,
+      "pass_reasons": [
+        "missing Torvik data (non-D-I opponent?)"
+      ],
+      "shadow": [],
+      "start": "2026-12-21T21:00Z",
+      "status": "skipped"
+    },
+    {
+      "anchored": {
+        "margin_home": -18.0,
+        "season_bias_applied": -0.33,
+        "spread_shift": 1.5,
+        "total": 123.5,
+        "total_shift": 1.5
+      },
+      "away_short": "Montana State",
+      "cards": [],
+      "espn_event_id": "401917767",
+      "home_short": "Santa Clara",
       "market": {
         "pinnacle_fair_home_ml": null,
-        "spread_home": -49.5,
+        "spread_home": 19.5,
         "spread_src": "consensus",
-        "total": 165.5,
+        "total": 122.0,
         "total_src": "consensus"
       },
-      "matchup": "UL Monroe Warhawks @ Oklahoma Sooners",
+      "matchup": "Montana State Bobcats @ Santa Clara Broncos",
       "model": {
-        "away_score": 58.8,
-        "games_away": 13,
-        "games_home": 13,
-        "home_score": 95.2,
-        "margin_home": 36.4,
-        "p2_away": 37.42941176470588,
-        "p2_home": 56.04705882352941,
-        "p3_away": 26.011764705882356,
-        "p3_home": 30.452941176470585,
-        "proj_poss": 76.5,
-        "rank_away": 282,
-        "rank_home": 21,
-        "spread": -36.4,
-        "total": 154.0
+        "away_score": 73.6,
+        "games_away": 10,
+        "games_home": 12,
+        "home_score": 71.6,
+        "margin_home": -2.0,
+        "p2_away": 46.42857142857143,
+        "p2_home": 46.675,
+        "p3_away": 26.728571428571428,
+        "p3_home": 32.475,
+        "proj_poss": 72.9,
+        "rank_away": 44,
+        "rank_home": 77,
+        "spread": 2.0,
+        "total": 145.3
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -146,179 +159,45 @@
       ],
       "shadow": [],
       "sigma": {
-        "spread": 12.84,
-        "total": 16.8
+        "spread": 11.21,
+        "total": 16.54
       },
-      "start": "2026-12-21T19:00Z",
+      "start": "2026-12-21T21:00Z",
       "status": "graded"
-    },
-    {
-      "away_short": "Southern Miss",
-      "cards": [],
-      "espn_event_id": "401915790",
-      "home_short": "VCU",
-      "matchup": "Southern Miss Lady Eagles @ VCU Rams",
-      "model": {
-        "away_score": 68.0,
-        "games_away": 14,
-        "games_home": 11,
-        "home_score": 72.2,
-        "margin_home": 4.2,
-        "p2_away": 44.68888888888889,
-        "p2_home": 47.739999999999995,
-        "p3_away": 29.0,
-        "p3_home": 30.96,
-        "proj_poss": 73.5,
-        "rank_away": 140,
-        "rank_home": 133,
-        "spread": -4.2,
-        "total": 140.2
-      },
-      "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
-      "shadow": [],
-      "start": "2026-12-21T18:00Z",
-      "status": "graded"
-    },
-    {
-      "away_short": "Canisius",
-      "cards": [],
-      "espn_event_id": "401915603",
-      "home_short": "Mount St. Mary's",
-      "matchup": "Canisius Golden Griffins @ Mount St. Mary's Mountaineers",
-      "model": {
-        "away_score": 69.8,
-        "games_away": 13,
-        "games_home": 13,
-        "home_score": 64.3,
-        "margin_home": -5.5,
-        "p2_away": 45.494117647058815,
-        "p2_home": 37.15294117647059,
-        "p3_away": 26.400000000000002,
-        "p3_home": 26.041176470588237,
-        "proj_poss": 70.9,
-        "rank_away": 280,
-        "rank_home": 343,
-        "spread": 5.5,
-        "total": 134.1
-      },
-      "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
-      "shadow": [],
-      "start": "2026-12-21T18:00Z",
-      "status": "graded"
-    },
-    {
-      "away_short": "Winthrop",
-      "cards": [],
-      "espn_event_id": "401909680",
-      "home_short": "East Carolina",
-      "matchup": "Winthrop Eagles @ East Carolina Pirates",
-      "model": {
-        "away_score": 62.0,
-        "games_away": 14,
-        "games_home": 11,
-        "home_score": 63.9,
-        "margin_home": 1.9,
-        "p2_away": 40.266666666666666,
-        "p2_home": 39.040000000000006,
-        "p3_away": 27.11111111111111,
-        "p3_home": 28.08,
-        "proj_poss": 71.8,
-        "rank_away": 271,
-        "rank_home": 273,
-        "spread": -1.9,
-        "total": 125.9
-      },
-      "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
-      "shadow": [],
-      "start": "2026-12-21T18:00Z",
-      "status": "graded"
-    },
-    {
-      "away_short": "Liberty",
-      "cards": [],
-      "espn_event_id": "401930118",
-      "home_short": "Saint Joseph's",
-      "matchup": "Liberty Flames @ Saint Joseph's Hawks",
-      "model": {
-        "away_score": 55.7,
-        "games_away": 13,
-        "games_home": 11,
-        "home_score": 63.1,
-        "margin_home": 7.4,
-        "p2_away": 44.523529411764706,
-        "p2_home": 45.14666666666667,
-        "p3_away": 30.58823529411765,
-        "p3_home": 33.75333333333334,
-        "proj_poss": 66.8,
-        "rank_away": 134,
-        "rank_home": 96,
-        "spread": -7.4,
-        "total": 118.9
-      },
-      "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
-      "shadow": [],
-      "start": "2026-12-21T18:25Z",
-      "status": "graded"
-    },
-    {
-      "away_short": "UAlbany",
-      "cards": [],
-      "espn_event_id": "401913809",
-      "home_short": "Massachusetts",
-      "matchup": "UAlbany Great Danes @ Massachusetts Minutewomen",
-      "neutral_site": false,
-      "pass_reasons": [
-        "missing Torvik data (non-D-I opponent?)"
-      ],
-      "shadow": [],
-      "start": "2026-12-21T18:30Z",
-      "status": "skipped"
     },
     {
       "anchored": {
-        "season_bias_applied": -0.34,
-        "total": 107.0,
-        "total_shift": 1.5
+        "season_bias_applied": -0.33,
+        "total": 119.77,
+        "total_shift": -0.73
       },
-      "away_short": "Delaware",
+      "away_short": "Niagara",
       "cards": [],
-      "espn_event_id": "401919539",
-      "home_short": "Bucknell",
+      "espn_event_id": "401916200",
+      "home_short": "Rider",
       "market": {
         "pinnacle_fair_home_ml": null,
         "spread_home": null,
         "spread_src": null,
-        "total": 105.5,
+        "total": 120.5,
         "total_src": "consensus"
       },
-      "matchup": "Delaware Blue Hens @ Bucknell Bison",
+      "matchup": "Niagara Purple Eagles @ Rider Broncs",
       "model": {
-        "away_score": 61.0,
-        "games_away": 10,
-        "games_home": 12,
-        "home_score": 60.9,
-        "margin_home": -0.1,
-        "p2_away": 43.4,
-        "p2_home": 47.824999999999996,
-        "p3_away": 30.728571428571428,
-        "p3_home": 29.475,
-        "proj_poss": 66.6,
-        "rank_away": 230,
-        "rank_home": 248,
-        "spread": 0.1,
-        "total": 121.9
+        "away_score": 52.7,
+        "games_away": 12,
+        "games_home": 10,
+        "home_score": 67.4,
+        "margin_home": 14.7,
+        "p2_away": 40.125,
+        "p2_home": 44.442857142857136,
+        "p3_away": 25.525,
+        "p3_home": 29.21428571428571,
+        "proj_poss": 68.4,
+        "rank_away": 361,
+        "rank_home": 286,
+        "spread": -14.7,
+        "total": 120.1
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -326,167 +205,47 @@
       ],
       "shadow": [],
       "sigma": {
-        "spread": 11.21,
-        "total": 15.25
+        "spread": 11.23,
+        "total": 15.14
       },
-      "start": "2026-12-21T19:00Z",
-      "status": "graded"
-    },
-    {
-      "away_short": "Longwood",
-      "cards": [],
-      "espn_event_id": "401918591",
-      "home_short": "Bethune-Cookman",
-      "matchup": "Longwood Lancers @ Bethune-Cookman Wildcats",
-      "model": {
-        "away_score": 62.1,
-        "games_away": 12,
-        "games_home": 12,
-        "home_score": 57.6,
-        "margin_home": -4.5,
-        "p2_away": 41.0,
-        "p2_home": 38.474999999999994,
-        "p3_away": 31.575000000000003,
-        "p3_home": 28.225,
-        "proj_poss": 71.1,
-        "rank_away": 236,
-        "rank_home": 277,
-        "spread": 4.5,
-        "total": 119.7
-      },
-      "neutral_site": true,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
-      "shadow": [],
-      "start": "2026-12-21T19:00Z",
-      "status": "graded"
-    },
-    {
-      "away_short": "Southeast Missouri State",
-      "cards": [],
-      "espn_event_id": "401918525",
-      "home_short": "Central Arkansas",
-      "matchup": "Southeast Missouri State Redhawks @ Central Arkansas Sugar Bears",
-      "model": {
-        "away_score": 55.0,
-        "games_away": 15,
-        "games_home": 11,
-        "home_score": 67.8,
-        "margin_home": 12.8,
-        "p2_away": 43.089473684210525,
-        "p2_home": 45.513333333333335,
-        "p3_away": 30.289473684210524,
-        "p3_home": 25.020000000000003,
-        "proj_poss": 68.9,
-        "rank_away": 298,
-        "rank_home": 175,
-        "spread": -12.8,
-        "total": 122.8
-      },
-      "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
-      "shadow": [],
-      "start": "2026-12-21T19:00Z",
-      "status": "graded"
-    },
-    {
-      "away_short": "Portland",
-      "cards": [],
-      "espn_event_id": "401917766",
-      "home_short": "New Mexico",
-      "matchup": "Portland Pilots @ New Mexico Lobos",
-      "model": {
-        "away_score": 74.0,
-        "games_away": 13,
-        "games_home": 10,
-        "home_score": 69.7,
-        "margin_home": -4.3,
-        "p2_away": 51.041176470588226,
-        "p2_home": 47.65714285714286,
-        "p3_away": 31.552941176470586,
-        "p3_home": 31.628571428571426,
-        "proj_poss": 72.6,
-        "rank_away": 87,
-        "rank_home": 144,
-        "spread": 4.3,
-        "total": 143.6
-      },
-      "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
-      "shadow": [],
-      "start": "2026-12-21T19:00Z",
-      "status": "graded"
-    },
-    {
-      "away_short": "Alabama State",
-      "cards": [],
-      "espn_event_id": "401912986",
-      "home_short": "Georgia",
-      "matchup": "Alabama State Lady Hornets @ Georgia Lady Bulldogs",
-      "model": {
-        "away_score": 47.8,
-        "games_away": 10,
-        "games_home": 13,
-        "home_score": 77.8,
-        "margin_home": 30.0,
-        "p2_away": 38.8,
-        "p2_home": 49.06470588235294,
-        "p3_away": 27.028571428571425,
-        "p3_home": 33.04705882352941,
-        "proj_poss": 71.0,
-        "rank_away": 309,
-        "rank_home": 49,
-        "spread": -30.0,
-        "total": 125.6
-      },
-      "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
-      "shadow": [],
-      "start": "2026-12-21T19:00Z",
+      "start": "2026-12-21T21:00Z",
       "status": "graded"
     },
     {
       "anchored": {
-        "margin_home": 59.0,
-        "season_bias_applied": -0.34,
+        "margin_home": 48.0,
+        "season_bias_applied": -0.33,
         "spread_shift": -1.5,
-        "total": 174.0,
+        "total": 131.0,
         "total_shift": -1.5
       },
-      "away_short": "Morehead State",
+      "away_short": "Norfolk State",
       "cards": [],
-      "espn_event_id": "401912963",
-      "home_short": "Tennessee",
+      "espn_event_id": "401906100",
+      "home_short": "North Carolina",
       "market": {
         "pinnacle_fair_home_ml": null,
-        "spread_home": -60.5,
+        "spread_home": -49.5,
         "spread_src": "consensus",
-        "total": 175.5,
+        "total": 132.5,
         "total_src": "consensus"
       },
-      "matchup": "Morehead State Eagles @ Tennessee Lady Volunteers",
+      "matchup": "Norfolk State Spartans @ North Carolina Tar Heels",
       "model": {
-        "away_score": 60.1,
+        "away_score": 46.3,
         "games_away": 14,
-        "games_home": 15,
-        "home_score": 101.4,
-        "margin_home": 41.3,
-        "p2_away": 45.7,
-        "p2_home": 49.38421052631578,
-        "p3_away": 29.455555555555556,
-        "p3_home": 31.921052631578945,
-        "proj_poss": 75.5,
-        "rank_away": 324,
-        "rank_home": 20,
-        "spread": -41.3,
-        "total": 161.5
+        "games_home": 14,
+        "home_score": 83.1,
+        "margin_home": 36.8,
+        "p2_away": 35.18888888888889,
+        "p2_home": 48.37777777777778,
+        "p3_away": 26.644444444444442,
+        "p3_home": 34.63333333333333,
+        "proj_poss": 69.9,
+        "rank_away": 290,
+        "rank_home": 24,
+        "spread": -36.8,
+        "total": 129.4
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -495,10 +254,97 @@
       "shadow": [],
       "sigma": {
         "spread": 12.84,
-        "total": 16.8
+        "total": 15.7
       },
-      "start": "2026-12-21T19:00Z",
+      "start": "2026-12-21T21:00Z",
       "status": "graded"
+    },
+    {
+      "anchored": {
+        "margin_home": -9.0,
+        "season_bias_applied": -0.33,
+        "spread_shift": 1.5,
+        "total": 131.0,
+        "total_shift": 1.5
+      },
+      "away_short": "Northern Arizona",
+      "cards": [
+        {
+          "bet_label": "Long Beach State Beach +10.5",
+          "book": "ballybet",
+          "confidence": 8,
+          "edge": 0.0387,
+          "espn_event_id": "401927842",
+          "fair_american": -124,
+          "fair_prob": 0.5533,
+          "line": 10.5,
+          "market": "spread",
+          "matchup": "Northern Arizona Lumberjacks @ Long Beach State Beach",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -114,
+          "reasoning": [
+            "Model margin -4.8 vs market -10.5 (home)",
+            "Anchored fair margin -9.0 vs line +10.5 (home)"
+          ],
+          "risk": "Standard",
+          "side": "home",
+          "start": "2026-12-21T22:00Z",
+          "unit_size": 1.0
+        }
+      ],
+      "espn_event_id": "401927842",
+      "home_short": "Long Beach State",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": 10.5,
+        "spread_src": "consensus",
+        "total": 129.5,
+        "total_src": "consensus"
+      },
+      "matchup": "Northern Arizona Lumberjacks @ Long Beach State Beach",
+      "model": {
+        "away_score": 74.4,
+        "games_away": 11,
+        "games_home": 10,
+        "home_score": 69.7,
+        "margin_home": -4.8,
+        "p2_away": 41.22,
+        "p2_home": 40.642857142857146,
+        "p3_away": 31.240000000000002,
+        "p3_home": 31.2,
+        "proj_poss": 73.0,
+        "rank_away": 265,
+        "rank_home": 334,
+        "spread": 4.8,
+        "total": 144.1
+      },
+      "neutral_site": false,
+      "pass_reasons": [],
+      "shadow": [],
+      "sigma": {
+        "spread": 11.19,
+        "total": 16.48
+      },
+      "start": "2026-12-21T22:00Z",
+      "status": "graded"
+    },
+    {
+      "away_short": "Seattle U",
+      "cards": [],
+      "espn_event_id": "401917765",
+      "home_short": "Idaho",
+      "matchup": "Seattle U Redhawks @ Idaho Vandals",
+      "neutral_site": false,
+      "pass_reasons": [
+        "missing Torvik data (non-D-I opponent?)"
+      ],
+      "shadow": [],
+      "start": "2026-12-21T22:00Z",
+      "status": "skipped"
     },
     {
       "away_short": "Detroit Mercy",
@@ -507,20 +353,20 @@
       "home_short": "Michigan",
       "matchup": "Detroit Mercy Titans @ Michigan Wolverines",
       "model": {
-        "away_score": 50.0,
-        "games_away": 13,
-        "games_home": 11,
-        "home_score": 100.4,
-        "margin_home": 50.4,
-        "p2_away": 42.93529411764706,
-        "p2_home": 56.2,
-        "p3_away": 29.52941176470588,
-        "p3_home": 41.41333333333333,
-        "proj_poss": 73.9,
-        "rank_away": 231,
+        "away_score": 49.6,
+        "games_away": 14,
+        "games_home": 12,
+        "home_score": 99.3,
+        "margin_home": 49.7,
+        "p2_away": 43.233333333333334,
+        "p2_home": 56.97500000000001,
+        "p3_away": 29.655555555555555,
+        "p3_home": 39.724999999999994,
+        "proj_poss": 74.2,
+        "rank_away": 229,
         "rank_home": 2,
-        "spread": -50.4,
-        "total": 150.3
+        "spread": -49.7,
+        "total": 148.9
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -528,6 +374,36 @@
       ],
       "shadow": [],
       "start": "2026-12-21T17:00Z",
+      "status": "graded"
+    },
+    {
+      "away_short": "Tennessee State",
+      "cards": [],
+      "espn_event_id": "401918838",
+      "home_short": "Vanderbilt",
+      "matchup": "Tennessee State Lady Tigers @ Vanderbilt Commodores",
+      "model": {
+        "away_score": 54.8,
+        "games_away": 14,
+        "games_home": 14,
+        "home_score": 95.3,
+        "margin_home": 40.5,
+        "p2_away": 40.522222222222226,
+        "p2_home": 56.044444444444444,
+        "p3_away": 27.955555555555556,
+        "p3_home": 32.56666666666666,
+        "proj_poss": 74.3,
+        "rank_away": 308,
+        "rank_home": 16,
+        "spread": -40.5,
+        "total": 150.2
+      },
+      "neutral_site": false,
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
+      ],
+      "shadow": [],
+      "start": "2026-12-21T18:00Z",
       "status": "graded"
     },
     {
@@ -537,20 +413,20 @@
       "home_short": "Virginia Tech",
       "matchup": "Radford Highlanders @ Virginia Tech Hokies",
       "model": {
-        "away_score": 53.4,
-        "games_away": 13,
-        "games_home": 13,
-        "home_score": 80.6,
-        "margin_home": 27.1,
-        "p2_away": 42.01764705882353,
-        "p2_home": 51.61764705882352,
-        "p3_away": 30.511764705882353,
-        "p3_home": 30.235294117647058,
-        "proj_poss": 72.2,
-        "rank_away": 189,
+        "away_score": 52.9,
+        "games_away": 14,
+        "games_home": 14,
+        "home_score": 81.4,
+        "margin_home": 28.5,
+        "p2_away": 41.6,
+        "p2_home": 51.97777777777778,
+        "p3_away": 29.41111111111111,
+        "p3_home": 29.91111111111111,
+        "proj_poss": 72.4,
+        "rank_away": 194,
         "rank_home": 25,
-        "spread": -27.1,
-        "total": 134.0
+        "spread": -28.5,
+        "total": 134.3
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -561,26 +437,116 @@
       "status": "graded"
     },
     {
+      "away_short": "South Dakota State",
+      "cards": [],
+      "espn_event_id": "401929335",
+      "home_short": "Ole Miss",
+      "matchup": "South Dakota State Jackrabbits @ Ole Miss Rebels",
+      "model": {
+        "away_score": 66.7,
+        "games_away": 14,
+        "games_home": 13,
+        "home_score": 71.9,
+        "margin_home": 5.2,
+        "p2_away": 52.4,
+        "p2_home": 50.61764705882353,
+        "p3_away": 36.03333333333333,
+        "p3_home": 28.852941176470587,
+        "proj_poss": 71.0,
+        "rank_away": 55,
+        "rank_home": 34,
+        "spread": -5.2,
+        "total": 138.5
+      },
+      "neutral_site": true,
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
+      ],
+      "shadow": [],
+      "start": "2026-12-21T18:15Z",
+      "status": "graded"
+    },
+    {
+      "away_short": "UL Monroe",
+      "cards": [],
+      "espn_event_id": "401918653",
+      "home_short": "Oklahoma",
+      "matchup": "UL Monroe Warhawks @ Oklahoma Sooners",
+      "model": {
+        "away_score": 58.7,
+        "games_away": 14,
+        "games_home": 14,
+        "home_score": 95.1,
+        "margin_home": 36.4,
+        "p2_away": 36.41111111111111,
+        "p2_home": 55.87777777777777,
+        "p3_away": 25.96666666666667,
+        "p3_home": 30.71111111111111,
+        "proj_poss": 76.7,
+        "rank_away": 280,
+        "rank_home": 21,
+        "spread": -36.4,
+        "total": 153.9
+      },
+      "neutral_site": false,
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
+      ],
+      "shadow": [],
+      "start": "2026-12-21T19:00Z",
+      "status": "graded"
+    },
+    {
+      "away_short": "Utah",
+      "cards": [],
+      "espn_event_id": "401922863",
+      "home_short": "Arizona State",
+      "matchup": "Utah Utes @ Arizona State Sun Devils",
+      "model": {
+        "away_score": 63.1,
+        "games_away": 13,
+        "games_home": 15,
+        "home_score": 69.7,
+        "margin_home": 6.6,
+        "p2_away": 55.970588235294116,
+        "p2_home": 51.77368421052632,
+        "p3_away": 35.629411764705885,
+        "p3_home": 30.78421052631579,
+        "proj_poss": 69.0,
+        "rank_away": 41,
+        "rank_home": 30,
+        "spread": -6.6,
+        "total": 132.8
+      },
+      "neutral_site": false,
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
+      ],
+      "shadow": [],
+      "start": "2026-12-21T20:00Z",
+      "status": "graded"
+    },
+    {
       "away_short": "Washington State",
       "cards": [],
       "espn_event_id": "401930117",
       "home_short": "Holy Cross",
       "matchup": "Washington State Cougars @ Holy Cross Crusaders",
       "model": {
-        "away_score": 64.0,
-        "games_away": 14,
-        "games_home": 11,
-        "home_score": 54.8,
-        "margin_home": -9.2,
-        "p2_away": 48.05555555555556,
-        "p2_home": 42.733333333333334,
-        "p3_away": 31.566666666666663,
-        "p3_home": 32.36,
-        "proj_poss": 68.1,
-        "rank_away": 132,
-        "rank_home": 224,
-        "spread": 9.2,
-        "total": 118.9
+        "away_score": 62.0,
+        "games_away": 15,
+        "games_home": 12,
+        "home_score": 53.1,
+        "margin_home": -8.9,
+        "p2_away": 47.742105263157896,
+        "p2_home": 42.925,
+        "p3_away": 31.447368421052634,
+        "p3_home": 31.625,
+        "proj_poss": 67.8,
+        "rank_away": 133,
+        "rank_home": 222,
+        "spread": 8.9,
+        "total": 115.2
       },
       "neutral_site": true,
       "pass_reasons": [
@@ -597,20 +563,20 @@
       "home_short": "Hofstra",
       "matchup": "Delaware State Hornets @ Hofstra Pride",
       "model": {
-        "away_score": 52.1,
-        "games_away": 13,
-        "games_home": 10,
-        "home_score": 68.9,
-        "margin_home": 16.8,
-        "p2_away": 36.311764705882354,
-        "p2_home": 37.48571428571429,
-        "p3_away": 29.376470588235293,
-        "p3_home": 29.414285714285718,
-        "proj_poss": 70.4,
-        "rank_away": 347,
-        "rank_home": 196,
-        "spread": -16.8,
-        "total": 121.1
+        "away_score": 52.0,
+        "games_away": 14,
+        "games_home": 11,
+        "home_score": 70.5,
+        "margin_home": 18.5,
+        "p2_away": 35.71111111111111,
+        "p2_home": 39.61333333333333,
+        "p3_away": 29.53333333333333,
+        "p3_home": 30.286666666666665,
+        "proj_poss": 70.7,
+        "rank_away": 348,
+        "rank_home": 189,
+        "spread": -18.5,
+        "total": 122.5
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -641,20 +607,20 @@
       "home_short": "Siena",
       "matchup": "Quinnipiac Bobcats @ Siena Saints",
       "model": {
-        "away_score": 62.0,
-        "games_away": 12,
-        "games_home": 13,
-        "home_score": 75.8,
-        "margin_home": 13.8,
-        "p2_away": 44.85,
-        "p2_home": 44.17058823529412,
-        "p3_away": 29.8,
-        "p3_home": 29.52941176470588,
-        "proj_poss": 71.2,
-        "rank_away": 319,
-        "rank_home": 193,
-        "spread": -13.8,
-        "total": 137.8
+        "away_score": 64.3,
+        "games_away": 13,
+        "games_home": 14,
+        "home_score": 74.6,
+        "margin_home": 10.3,
+        "p2_away": 45.8,
+        "p2_home": 44.01111111111111,
+        "p3_away": 30.88823529411765,
+        "p3_home": 29.366666666666667,
+        "proj_poss": 71.1,
+        "rank_away": 298,
+        "rank_home": 218,
+        "spread": -10.3,
+        "total": 138.8
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -671,20 +637,20 @@
       "home_short": "North Dakota State",
       "matchup": "Temple Owls @ North Dakota State Bison",
       "model": {
-        "away_score": 67.7,
-        "games_away": 12,
-        "games_home": 12,
-        "home_score": 68.5,
-        "margin_home": 0.8,
-        "p2_away": 43.2,
-        "p2_home": 48.55,
-        "p3_away": 30.725,
-        "p3_home": 31.275000000000002,
-        "proj_poss": 70.2,
-        "rank_away": 105,
-        "rank_home": 101,
-        "spread": -0.8,
-        "total": 136.2
+        "away_score": 67.3,
+        "games_away": 13,
+        "games_home": 13,
+        "home_score": 68.7,
+        "margin_home": 1.3,
+        "p2_away": 43.294117647058826,
+        "p2_home": 48.32352941176471,
+        "p3_away": 31.223529411764705,
+        "p3_home": 29.96470588235294,
+        "proj_poss": 70.7,
+        "rank_away": 107,
+        "rank_home": 100,
+        "spread": -1.3,
+        "total": 136.0
       },
       "neutral_site": true,
       "pass_reasons": [
@@ -701,20 +667,20 @@
       "home_short": "Stetson",
       "matchup": "Towson Tigers @ Stetson Hatters",
       "model": {
-        "away_score": 66.5,
-        "games_away": 10,
-        "games_home": 14,
-        "home_score": 55.4,
-        "margin_home": -11.1,
-        "p2_away": 42.85714285714286,
-        "p2_home": 41.67777777777778,
-        "p3_away": 30.0,
-        "p3_home": 25.633333333333333,
-        "proj_poss": 68.9,
-        "rank_away": 149,
-        "rank_home": 315,
-        "spread": 11.1,
-        "total": 121.9
+        "away_score": 67.0,
+        "games_away": 11,
+        "games_home": 15,
+        "home_score": 55.7,
+        "margin_home": -11.3,
+        "p2_away": 42.80666666666667,
+        "p2_home": 41.87894736842105,
+        "p3_away": 30.266666666666666,
+        "p3_home": 26.557894736842105,
+        "proj_poss": 68.8,
+        "rank_away": 145,
+        "rank_home": 316,
+        "spread": 11.3,
+        "total": 122.6
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -731,20 +697,20 @@
       "home_short": "Sacred Heart",
       "matchup": "Saint Peter's Peacocks @ Sacred Heart Pioneers",
       "model": {
-        "away_score": 48.4,
-        "games_away": 10,
-        "games_home": 12,
-        "home_score": 58.7,
-        "margin_home": 10.3,
-        "p2_away": 39.4,
-        "p2_home": 40.9,
-        "p3_away": 23.9,
-        "p3_home": 26.325000000000003,
-        "proj_poss": 65.5,
-        "rank_away": 340,
+        "away_score": 47.6,
+        "games_away": 11,
+        "games_home": 13,
+        "home_score": 57.5,
+        "margin_home": 9.9,
+        "p2_away": 39.36666666666667,
+        "p2_home": 40.71764705882353,
+        "p3_away": 23.453333333333333,
+        "p3_home": 26.482352941176472,
+        "proj_poss": 65.6,
+        "rank_away": 339,
         "rank_home": 281,
-        "spread": -10.3,
-        "total": 107.2
+        "spread": -9.9,
+        "total": 105.1
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -789,20 +755,20 @@
       "home_short": "Drexel",
       "matchup": "Buffalo Bulls @ Drexel Dragons",
       "model": {
-        "away_score": 56.5,
-        "games_away": 11,
-        "games_home": 12,
-        "home_score": 69.6,
-        "margin_home": 13.1,
-        "p2_away": 45.846666666666664,
-        "p2_home": 44.550000000000004,
-        "p3_away": 26.8,
-        "p3_home": 28.725,
-        "proj_poss": 69.0,
-        "rank_away": 293,
-        "rank_home": 166,
-        "spread": -13.1,
-        "total": 126.1
+        "away_score": 54.4,
+        "games_away": 12,
+        "games_home": 13,
+        "home_score": 69.0,
+        "margin_home": 14.5,
+        "p2_away": 45.25000000000001,
+        "p2_home": 44.78823529411764,
+        "p3_away": 25.875,
+        "p3_home": 28.764705882352942,
+        "proj_poss": 68.6,
+        "rank_away": 302,
+        "rank_home": 157,
+        "spread": -14.5,
+        "total": 123.4
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -819,20 +785,80 @@
       "home_short": "Abilene Christian",
       "matchup": "Florida Gulf Coast Eagles @ Abilene Christian Wildcats",
       "model": {
-        "away_score": 66.7,
-        "games_away": 13,
-        "games_home": 11,
+        "away_score": 66.3,
+        "games_away": 14,
+        "games_home": 12,
         "home_score": 77.0,
-        "margin_home": 10.3,
-        "p2_away": 49.61764705882353,
-        "p2_home": 53.54666666666667,
-        "p3_away": 31.78235294117647,
-        "p3_home": 34.96,
-        "proj_poss": 70.9,
-        "rank_away": 127,
+        "margin_home": 10.7,
+        "p2_away": 50.022222222222226,
+        "p2_home": 53.300000000000004,
+        "p3_away": 31.88888888888889,
+        "p3_home": 35.05,
+        "proj_poss": 71.1,
+        "rank_away": 131,
         "rank_home": 69,
-        "spread": -10.3,
-        "total": 143.7
+        "spread": -10.7,
+        "total": 143.4
+      },
+      "neutral_site": false,
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
+      ],
+      "shadow": [],
+      "start": "2026-12-21T18:00Z",
+      "status": "graded"
+    },
+    {
+      "away_short": "Southern Miss",
+      "cards": [],
+      "espn_event_id": "401915790",
+      "home_short": "VCU",
+      "matchup": "Southern Miss Lady Eagles @ VCU Rams",
+      "model": {
+        "away_score": 67.0,
+        "games_away": 15,
+        "games_home": 12,
+        "home_score": 71.1,
+        "margin_home": 4.2,
+        "p2_away": 44.526315789473685,
+        "p2_home": 47.875,
+        "p3_away": 29.45263157894737,
+        "p3_home": 30.725,
+        "proj_poss": 73.2,
+        "rank_away": 139,
+        "rank_home": 132,
+        "spread": -4.2,
+        "total": 138.1
+      },
+      "neutral_site": false,
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
+      ],
+      "shadow": [],
+      "start": "2026-12-21T18:00Z",
+      "status": "graded"
+    },
+    {
+      "away_short": "Canisius",
+      "cards": [],
+      "espn_event_id": "401915603",
+      "home_short": "Mount St. Mary's",
+      "matchup": "Canisius Golden Griffins @ Mount St. Mary's Mountaineers",
+      "model": {
+        "away_score": 69.2,
+        "games_away": 14,
+        "games_home": 14,
+        "home_score": 62.9,
+        "margin_home": -6.2,
+        "p2_away": 45.74444444444444,
+        "p2_home": 37.06666666666667,
+        "p3_away": 25.988888888888887,
+        "p3_home": 25.77777777777778,
+        "proj_poss": 71.2,
+        "rank_away": 275,
+        "rank_home": 346,
+        "spread": 6.2,
+        "total": 132.1
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -849,20 +875,20 @@
       "home_short": "Georgia Tech",
       "matchup": "West Georgia Wolves @ Georgia Tech Yellow Jackets",
       "model": {
-        "away_score": 63.3,
-        "games_away": 12,
-        "games_home": 13,
-        "home_score": 80.6,
-        "margin_home": 17.3,
-        "p2_away": 45.25000000000001,
-        "p2_home": 48.294117647058826,
-        "p3_away": 31.699999999999996,
-        "p3_home": 29.294117647058822,
-        "proj_poss": 71.5,
-        "rank_away": 246,
-        "rank_home": 89,
-        "spread": -17.3,
-        "total": 143.9
+        "away_score": 63.4,
+        "games_away": 13,
+        "games_home": 14,
+        "home_score": 80.2,
+        "margin_home": 16.8,
+        "p2_away": 45.035294117647055,
+        "p2_home": 48.41111111111111,
+        "p3_away": 31.45294117647059,
+        "p3_home": 28.244444444444447,
+        "proj_poss": 71.8,
+        "rank_away": 241,
+        "rank_home": 90,
+        "spread": -16.8,
+        "total": 143.5
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -879,20 +905,20 @@
       "home_short": "George Washington",
       "matchup": "Maine Black Bears @ George Washington Revolutionaries",
       "model": {
-        "away_score": 55.0,
-        "games_away": 12,
-        "games_home": 13,
-        "home_score": 69.6,
-        "margin_home": 14.6,
-        "p2_away": 45.62500000000001,
-        "p2_home": 44.09411764705883,
-        "p3_away": 28.525,
-        "p3_home": 36.6764705882353,
-        "proj_poss": 68.1,
-        "rank_away": 229,
-        "rank_home": 107,
-        "spread": -14.6,
-        "total": 124.6
+        "away_score": 54.8,
+        "games_away": 13,
+        "games_home": 14,
+        "home_score": 70.0,
+        "margin_home": 15.2,
+        "p2_away": 45.523529411764706,
+        "p2_home": 44.45555555555556,
+        "p3_away": 28.517647058823528,
+        "p3_home": 37.41111111111111,
+        "proj_poss": 67.9,
+        "rank_away": 236,
+        "rank_home": 104,
+        "spread": -15.2,
+        "total": 124.7
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -909,20 +935,20 @@
       "home_short": "St. Bonaventure",
       "matchup": "Le Moyne Dolphins @ St. Bonaventure Bonnies",
       "model": {
-        "away_score": 53.5,
-        "games_away": 13,
-        "games_home": 12,
-        "home_score": 66.4,
-        "margin_home": 12.9,
-        "p2_away": 39.07058823529412,
-        "p2_home": 46.625,
-        "p3_away": 27.623529411764704,
-        "p3_home": 29.6,
-        "proj_poss": 67.3,
-        "rank_away": 330,
-        "rank_home": 228,
-        "spread": -12.9,
-        "total": 119.9
+        "away_score": 53.0,
+        "games_away": 14,
+        "games_home": 13,
+        "home_score": 67.0,
+        "margin_home": 14.0,
+        "p2_away": 39.2,
+        "p2_home": 46.18235294117647,
+        "p3_away": 28.1,
+        "p3_home": 30.205882352941174,
+        "proj_poss": 67.2,
+        "rank_away": 335,
+        "rank_home": 225,
+        "spread": -14.0,
+        "total": 120.1
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -933,51 +959,257 @@
       "status": "graded"
     },
     {
-      "anchored": {
-        "margin_home": 8.0,
-        "season_bias_applied": -0.34,
-        "spread_shift": -1.5,
-        "total": 141.5,
-        "total_shift": -1.5
-      },
-      "away_short": "Utah",
+      "away_short": "Winthrop",
       "cards": [],
-      "espn_event_id": "401922863",
-      "home_short": "Arizona State",
-      "market": {
-        "pinnacle_fair_home_ml": null,
-        "spread_home": -9.5,
-        "spread_src": "consensus",
-        "total": 143.0,
-        "total_src": "consensus"
-      },
-      "matchup": "Utah Utes @ Arizona State Sun Devils",
+      "espn_event_id": "401909680",
+      "home_short": "East Carolina",
+      "matchup": "Winthrop Eagles @ East Carolina Pirates",
       "model": {
-        "away_score": 63.8,
-        "games_away": 12,
-        "games_home": 14,
-        "home_score": 70.3,
-        "margin_home": 6.6,
-        "p2_away": 56.599999999999994,
-        "p2_home": 52.08888888888889,
-        "p3_away": 35.75,
-        "p3_home": 30.766666666666666,
-        "proj_poss": 68.9,
-        "rank_away": 40,
-        "rank_home": 30,
-        "spread": -6.6,
-        "total": 134.1
+        "away_score": 60.7,
+        "games_away": 15,
+        "games_home": 12,
+        "home_score": 66.4,
+        "margin_home": 5.6,
+        "p2_away": 41.136842105263156,
+        "p2_home": 39.625,
+        "p3_away": 25.69473684210526,
+        "p3_home": 28.1,
+        "proj_poss": 72.0,
+        "rank_away": 283,
+        "rank_home": 262,
+        "spread": -5.6,
+        "total": 127.1
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no edge cleared the gates"
+        "no market line (nothing to anchor against)"
       ],
       "shadow": [],
-      "sigma": {
-        "spread": 11.14,
-        "total": 15.96
+      "start": "2026-12-21T18:00Z",
+      "status": "graded"
+    },
+    {
+      "away_short": "Liberty",
+      "cards": [],
+      "espn_event_id": "401930118",
+      "home_short": "Saint Joseph's",
+      "matchup": "Liberty Flames @ Saint Joseph's Hawks",
+      "model": {
+        "away_score": 55.1,
+        "games_away": 14,
+        "games_home": 12,
+        "home_score": 62.7,
+        "margin_home": 7.6,
+        "p2_away": 44.733333333333334,
+        "p2_home": 45.525000000000006,
+        "p3_away": 30.177777777777777,
+        "p3_home": 33.475,
+        "proj_poss": 66.9,
+        "rank_away": 134,
+        "rank_home": 93,
+        "spread": -7.6,
+        "total": 117.9
       },
-      "start": "2026-12-21T20:00Z",
+      "neutral_site": false,
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
+      ],
+      "shadow": [],
+      "start": "2026-12-21T18:25Z",
+      "status": "graded"
+    },
+    {
+      "away_short": "UAlbany",
+      "cards": [],
+      "espn_event_id": "401913809",
+      "home_short": "Massachusetts",
+      "matchup": "UAlbany Great Danes @ Massachusetts Minutewomen",
+      "neutral_site": false,
+      "pass_reasons": [
+        "missing Torvik data (non-D-I opponent?)"
+      ],
+      "shadow": [],
+      "start": "2026-12-21T18:30Z",
+      "status": "skipped"
+    },
+    {
+      "away_short": "Delaware",
+      "cards": [],
+      "espn_event_id": "401919539",
+      "home_short": "Bucknell",
+      "matchup": "Delaware Blue Hens @ Bucknell Bison",
+      "model": {
+        "away_score": 60.4,
+        "games_away": 11,
+        "games_home": 13,
+        "home_score": 59.3,
+        "margin_home": -1.1,
+        "p2_away": 43.74,
+        "p2_home": 47.529411764705884,
+        "p3_away": 30.52,
+        "p3_home": 29.14117647058824,
+        "proj_poss": 66.7,
+        "rank_away": 226,
+        "rank_home": 254,
+        "spread": 1.1,
+        "total": 119.7
+      },
+      "neutral_site": false,
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
+      ],
+      "shadow": [],
+      "start": "2026-12-21T19:00Z",
+      "status": "graded"
+    },
+    {
+      "away_short": "Longwood",
+      "cards": [],
+      "espn_event_id": "401918591",
+      "home_short": "Bethune-Cookman",
+      "matchup": "Longwood Lancers @ Bethune-Cookman Wildcats",
+      "model": {
+        "away_score": 60.8,
+        "games_away": 13,
+        "games_home": 13,
+        "home_score": 57.0,
+        "margin_home": -3.8,
+        "p2_away": 39.57058823529412,
+        "p2_home": 38.57058823529412,
+        "p3_away": 32.294117647058826,
+        "p3_home": 28.82941176470588,
+        "proj_poss": 70.5,
+        "rank_away": 245,
+        "rank_home": 274,
+        "spread": 3.8,
+        "total": 117.8
+      },
+      "neutral_site": true,
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
+      ],
+      "shadow": [],
+      "start": "2026-12-21T19:00Z",
+      "status": "graded"
+    },
+    {
+      "away_short": "Southeast Missouri State",
+      "cards": [],
+      "espn_event_id": "401918525",
+      "home_short": "Central Arkansas",
+      "matchup": "Southeast Missouri State Redhawks @ Central Arkansas Sugar Bears",
+      "model": {
+        "away_score": 54.5,
+        "games_away": 16,
+        "games_home": 12,
+        "home_score": 68.0,
+        "margin_home": 13.5,
+        "p2_away": 43.120000000000005,
+        "p2_home": 45.55,
+        "p3_away": 30.619999999999997,
+        "p3_home": 25.124999999999996,
+        "proj_poss": 68.6,
+        "rank_away": 300,
+        "rank_home": 167,
+        "spread": -13.5,
+        "total": 122.5
+      },
+      "neutral_site": false,
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
+      ],
+      "shadow": [],
+      "start": "2026-12-21T19:00Z",
+      "status": "graded"
+    },
+    {
+      "away_short": "Portland",
+      "cards": [],
+      "espn_event_id": "401917766",
+      "home_short": "New Mexico",
+      "matchup": "Portland Pilots @ New Mexico Lobos",
+      "model": {
+        "away_score": 76.5,
+        "games_away": 14,
+        "games_home": 11,
+        "home_score": 70.5,
+        "margin_home": -5.9,
+        "p2_away": 51.76666666666667,
+        "p2_home": 48.120000000000005,
+        "p3_away": 32.93333333333334,
+        "p3_home": 32.97333333333333,
+        "proj_poss": 72.8,
+        "rank_away": 83,
+        "rank_home": 154,
+        "spread": 5.9,
+        "total": 147.0
+      },
+      "neutral_site": false,
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
+      ],
+      "shadow": [],
+      "start": "2026-12-21T19:00Z",
+      "status": "graded"
+    },
+    {
+      "away_short": "Alabama State",
+      "cards": [],
+      "espn_event_id": "401912986",
+      "home_short": "Georgia",
+      "matchup": "Alabama State Lady Hornets @ Georgia Lady Bulldogs",
+      "model": {
+        "away_score": 46.3,
+        "games_away": 11,
+        "games_home": 14,
+        "home_score": 76.4,
+        "margin_home": 30.1,
+        "p2_away": 37.9,
+        "p2_home": 48.333333333333336,
+        "p3_away": 26.453333333333333,
+        "p3_home": 33.2,
+        "proj_poss": 70.9,
+        "rank_away": 314,
+        "rank_home": 48,
+        "spread": -30.1,
+        "total": 122.8
+      },
+      "neutral_site": false,
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
+      ],
+      "shadow": [],
+      "start": "2026-12-21T19:00Z",
+      "status": "graded"
+    },
+    {
+      "away_short": "Morehead State",
+      "cards": [],
+      "espn_event_id": "401912963",
+      "home_short": "Tennessee",
+      "matchup": "Morehead State Eagles @ Tennessee Lady Volunteers",
+      "model": {
+        "away_score": 60.5,
+        "games_away": 15,
+        "games_home": 16,
+        "home_score": 102.0,
+        "margin_home": 41.5,
+        "p2_away": 46.03157894736842,
+        "p2_home": 50.26,
+        "p3_away": 28.421052631578945,
+        "p3_home": 32.18,
+        "proj_poss": 75.9,
+        "rank_away": 325,
+        "rank_home": 20,
+        "spread": -41.5,
+        "total": 162.6
+      },
+      "neutral_site": false,
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
+      ],
+      "shadow": [],
+      "start": "2026-12-21T19:00Z",
       "status": "graded"
     },
     {
@@ -1001,20 +1233,20 @@
       "home_short": "Alabama",
       "matchup": "Coastal Carolina Chanticleers @ Alabama Crimson Tide",
       "model": {
-        "away_score": 66.1,
-        "games_away": 13,
-        "games_home": 15,
-        "home_score": 84.2,
-        "margin_home": 18.1,
-        "p2_away": 44.599999999999994,
-        "p2_home": 55.415789473684214,
-        "p3_away": 33.01764705882353,
-        "p3_home": 36.4,
+        "away_score": 65.1,
+        "games_away": 14,
+        "games_home": 16,
+        "home_score": 84.0,
+        "margin_home": 18.9,
+        "p2_away": 44.15555555555555,
+        "p2_home": 55.18000000000001,
+        "p3_away": 32.31111111111111,
+        "p3_home": 36.72,
         "proj_poss": 73.7,
-        "rank_away": 161,
-        "rank_home": 41,
-        "spread": -18.1,
-        "total": 150.4
+        "rank_away": 166,
+        "rank_home": 40,
+        "spread": -18.9,
+        "total": 149.1
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -1031,20 +1263,20 @@
       "home_short": "Saint Louis",
       "matchup": "San Diego State Aztecs @ Saint Louis Billikens",
       "model": {
-        "away_score": 72.0,
-        "games_away": 13,
-        "games_home": 14,
-        "home_score": 64.9,
-        "margin_home": -7.1,
-        "p2_away": 46.27058823529411,
-        "p2_home": 47.34444444444444,
-        "p3_away": 35.205882352941174,
-        "p3_home": 32.32222222222222,
-        "proj_poss": 71.3,
-        "rank_away": 116,
-        "rank_home": 181,
-        "spread": 7.1,
-        "total": 136.9
+        "away_score": 71.5,
+        "games_away": 14,
+        "games_home": 15,
+        "home_score": 64.1,
+        "margin_home": -7.3,
+        "p2_away": 46.37777777777778,
+        "p2_home": 47.42631578947369,
+        "p3_away": 35.111111111111114,
+        "p3_home": 32.031578947368416,
+        "proj_poss": 70.9,
+        "rank_away": 115,
+        "rank_home": 184,
+        "spread": 7.3,
+        "total": 135.6
       },
       "neutral_site": true,
       "pass_reasons": [
@@ -1055,248 +1287,25 @@
       "status": "graded"
     },
     {
-      "away_short": "Auburn",
-      "cards": [],
-      "espn_event_id": "401923741",
-      "home_short": "Tulsa",
-      "matchup": "Auburn Tigers @ Tulsa Golden Hurricane",
-      "model": {
-        "away_score": 66.1,
-        "games_away": 13,
-        "games_home": 13,
-        "home_score": 59.3,
-        "margin_home": -6.8,
-        "p2_away": 46.89411764705882,
-        "p2_home": 50.88823529411765,
-        "p3_away": 29.370588235294118,
-        "p3_home": 31.611764705882354,
-        "proj_poss": 70.9,
-        "rank_away": 54,
-        "rank_home": 91,
-        "spread": 6.8,
-        "total": 125.5
-      },
-      "neutral_site": true,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
-      "shadow": [],
-      "start": "2026-12-21T21:00Z",
-      "status": "graded"
-    },
-    {
-      "away_short": "San Jos\u00e9 State",
-      "cards": [],
-      "espn_event_id": "401917768",
-      "home_short": "San Diego",
-      "matchup": "San Jos\u00e9 State Spartans @ San Diego Toreros",
-      "neutral_site": false,
-      "pass_reasons": [
-        "missing Torvik data (non-D-I opponent?)"
-      ],
-      "shadow": [],
-      "start": "2026-12-21T21:00Z",
-      "status": "skipped"
-    },
-    {
-      "away_short": "Montana State",
-      "cards": [],
-      "espn_event_id": "401917767",
-      "home_short": "Santa Clara",
-      "matchup": "Montana State Bobcats @ Santa Clara Broncos",
-      "model": {
-        "away_score": 73.7,
-        "games_away": 10,
-        "games_home": 12,
-        "home_score": 71.8,
-        "margin_home": -1.9,
-        "p2_away": 46.42857142857143,
-        "p2_home": 46.675,
-        "p3_away": 26.728571428571428,
-        "p3_home": 32.475,
-        "proj_poss": 72.9,
-        "rank_away": 45,
-        "rank_home": 77,
-        "spread": 1.9,
-        "total": 145.5
-      },
-      "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
-      "shadow": [],
-      "start": "2026-12-21T21:00Z",
-      "status": "graded"
-    },
-    {
-      "away_short": "Niagara",
-      "cards": [],
-      "espn_event_id": "401916200",
-      "home_short": "Rider",
-      "matchup": "Niagara Purple Eagles @ Rider Broncs",
-      "model": {
-        "away_score": 52.9,
-        "games_away": 12,
-        "games_home": 10,
-        "home_score": 67.4,
-        "margin_home": 14.6,
-        "p2_away": 40.125,
-        "p2_home": 44.442857142857136,
-        "p3_away": 25.525,
-        "p3_home": 29.21428571428571,
-        "proj_poss": 68.4,
-        "rank_away": 361,
-        "rank_home": 287,
-        "spread": -14.6,
-        "total": 120.3
-      },
-      "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
-      "shadow": [],
-      "start": "2026-12-21T21:00Z",
-      "status": "graded"
-    },
-    {
-      "anchored": {
-        "margin_home": 39.0,
-        "season_bias_applied": -0.34,
-        "spread_shift": -1.5,
-        "total": 129.0,
-        "total_shift": 1.5
-      },
-      "away_short": "Norfolk State",
-      "cards": [],
-      "espn_event_id": "401906100",
-      "home_short": "North Carolina",
-      "market": {
-        "pinnacle_fair_home_ml": null,
-        "spread_home": -40.5,
-        "spread_src": "consensus",
-        "total": 127.5,
-        "total_src": "consensus"
-      },
-      "matchup": "Norfolk State Spartans @ North Carolina Tar Heels",
-      "model": {
-        "away_score": 46.5,
-        "games_away": 14,
-        "games_home": 14,
-        "home_score": 83.2,
-        "margin_home": 36.8,
-        "p2_away": 35.18888888888889,
-        "p2_home": 48.37777777777778,
-        "p3_away": 26.644444444444442,
-        "p3_home": 34.63333333333333,
-        "proj_poss": 69.9,
-        "rank_away": 290,
-        "rank_home": 24,
-        "spread": -36.8,
-        "total": 129.7
-      },
-      "neutral_site": false,
-      "pass_reasons": [
-        "no edge cleared the gates"
-      ],
-      "shadow": [
-        {
-          "bet_label": "Over 127.5",
-          "book": "draftkings",
-          "confidence": 6,
-          "edge": 0.0271,
-          "espn_event_id": "401906100",
-          "fair_american": -116,
-          "fair_prob": 0.538,
-          "line": 127.5,
-          "market": "total",
-          "matchup": "Norfolk State Spartans @ North Carolina Tar Heels",
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "price_american": -110,
-          "reasoning": [
-            "Model total 129.7 vs market 127.5",
-            "Anchored fair total 129.0 vs line 127.5"
-          ],
-          "risk": "Shadow",
-          "side": "over",
-          "start": "2026-12-21T21:00Z",
-          "unit_size": 0.5
-        }
-      ],
-      "sigma": {
-        "spread": 12.84,
-        "total": 15.72
-      },
-      "start": "2026-12-21T21:00Z",
-      "status": "graded"
-    },
-    {
-      "away_short": "Northern Arizona",
-      "cards": [],
-      "espn_event_id": "401927842",
-      "home_short": "Long Beach State",
-      "matchup": "Northern Arizona Lumberjacks @ Long Beach State Beach",
-      "model": {
-        "away_score": 74.7,
-        "games_away": 11,
-        "games_home": 10,
-        "home_score": 69.8,
-        "margin_home": -4.9,
-        "p2_away": 41.22,
-        "p2_home": 40.642857142857146,
-        "p3_away": 31.240000000000002,
-        "p3_home": 31.2,
-        "proj_poss": 73.0,
-        "rank_away": 264,
-        "rank_home": 335,
-        "spread": 4.9,
-        "total": 144.5
-      },
-      "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
-      "shadow": [],
-      "start": "2026-12-21T22:00Z",
-      "status": "graded"
-    },
-    {
-      "away_short": "Seattle U",
-      "cards": [],
-      "espn_event_id": "401917765",
-      "home_short": "Idaho",
-      "matchup": "Seattle U Redhawks @ Idaho Vandals",
-      "neutral_site": false,
-      "pass_reasons": [
-        "missing Torvik data (non-D-I opponent?)"
-      ],
-      "shadow": [],
-      "start": "2026-12-21T22:00Z",
-      "status": "skipped"
-    },
-    {
       "away_short": "Brown",
       "cards": [],
       "espn_event_id": "401911667",
       "home_short": "Bryant",
       "matchup": "Brown Bears @ Bryant Bulldogs",
       "model": {
-        "away_score": 59.6,
+        "away_score": 59.5,
         "games_away": 13,
         "games_home": 12,
         "home_score": 66.4,
-        "margin_home": 6.8,
+        "margin_home": 6.9,
         "p2_away": 44.970588235294116,
         "p2_home": 45.12500000000001,
         "p3_away": 27.841176470588238,
         "p3_home": 29.85,
-        "proj_poss": 68.9,
+        "proj_poss": 69.0,
         "rank_away": 247,
-        "rank_home": 203,
-        "spread": -6.8,
+        "rank_home": 202,
+        "spread": -6.9,
         "total": 126.0
       },
       "neutral_site": false,
@@ -1314,20 +1323,20 @@
       "home_short": "Bellarmine",
       "matchup": "Eastern Kentucky Colonels @ Bellarmine Knights",
       "model": {
-        "away_score": 76.3,
+        "away_score": 76.0,
         "games_away": 13,
         "games_home": 13,
-        "home_score": 61.4,
-        "margin_home": -14.9,
+        "home_score": 61.2,
+        "margin_home": -14.8,
         "p2_away": 44.811764705882354,
         "p2_home": 32.66470588235294,
         "p3_away": 27.929411764705883,
         "p3_home": 26.688235294117646,
         "proj_poss": 74.1,
-        "rank_away": 170,
+        "rank_away": 172,
         "rank_home": 353,
-        "spread": 14.9,
-        "total": 137.8
+        "spread": 14.8,
+        "total": 137.3
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -1338,32 +1347,50 @@
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": 7.2,
+        "season_bias_applied": -0.33,
+        "spread_shift": -0.3,
+        "total": 120.27,
+        "total_shift": -1.23
+      },
       "away_short": "Middle Tennessee",
       "cards": [],
       "espn_event_id": "401913872",
       "home_short": "South Florida",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -7.5,
+        "spread_src": "consensus",
+        "total": 121.5,
+        "total_src": "consensus"
+      },
       "matchup": "Middle Tennessee Blue Raiders @ South Florida Bulls",
       "model": {
-        "away_score": 56.8,
+        "away_score": 56.7,
         "games_away": 13,
         "games_home": 13,
-        "home_score": 64.0,
+        "home_score": 63.9,
         "margin_home": 7.2,
         "p2_away": 45.12941176470588,
         "p2_home": 49.794117647058826,
         "p3_away": 33.13529411764706,
         "p3_home": 34.11176470588235,
-        "proj_poss": 68.1,
-        "rank_away": 104,
+        "proj_poss": 68.2,
+        "rank_away": 105,
         "rank_home": 62,
         "spread": -7.2,
-        "total": 120.8
+        "total": 120.6
       },
       "neutral_site": true,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "shadow": [],
+      "sigma": {
+        "spread": 11.13,
+        "total": 15.17
+      },
       "start": "2026-12-21T23:30Z",
       "status": "graded"
     },
@@ -1374,10 +1401,10 @@
       "home_short": "Purdue Fort Wayne",
       "matchup": "Bowling Green Falcons @ Purdue Fort Wayne Mastodons",
       "model": {
-        "away_score": 69.1,
+        "away_score": 69.0,
         "games_away": 11,
         "games_home": 12,
-        "home_score": 66.5,
+        "home_score": 66.4,
         "margin_home": -2.6,
         "p2_away": 49.0,
         "p2_home": 48.45,
@@ -1387,7 +1414,7 @@
         "rank_away": 209,
         "rank_home": 256,
         "spread": 2.6,
-        "total": 135.6
+        "total": 135.3
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -1404,20 +1431,20 @@
       "home_short": "Northwestern",
       "matchup": "Eastern Illinois Panthers @ Northwestern Wildcats",
       "model": {
-        "away_score": 53.7,
+        "away_score": 53.5,
         "games_away": 14,
         "games_home": 14,
-        "home_score": 74.1,
+        "home_score": 74.0,
         "margin_home": 20.5,
         "p2_away": 42.27777777777778,
         "p2_home": 49.800000000000004,
         "p3_away": 28.844444444444445,
         "p3_home": 31.455555555555556,
         "proj_poss": 68.0,
-        "rank_away": 299,
-        "rank_home": 93,
+        "rank_away": 297,
+        "rank_home": 94,
         "spread": -20.5,
-        "total": 127.8
+        "total": 127.6
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -1451,17 +1478,17 @@
         "away_score": 63.8,
         "games_away": 13,
         "games_home": 12,
-        "home_score": 60.9,
-        "margin_home": -2.9,
+        "home_score": 60.8,
+        "margin_home": -3.0,
         "p2_away": 44.35882352941176,
         "p2_home": 42.150000000000006,
         "p3_away": 27.729411764705883,
         "p3_home": 29.45,
-        "proj_poss": 68.5,
-        "rank_away": 221,
-        "rank_home": 274,
-        "spread": 2.9,
-        "total": 124.7
+        "proj_poss": 68.6,
+        "rank_away": 220,
+        "rank_home": 273,
+        "spread": 3.0,
+        "total": 124.6
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -1478,20 +1505,20 @@
       "home_short": "Fairfield",
       "matchup": "Merrimack Warriors @ Fairfield Stags",
       "model": {
-        "away_score": 48.9,
+        "away_score": 48.6,
         "games_away": 11,
         "games_home": 13,
-        "home_score": 80.9,
-        "margin_home": 32.0,
+        "home_score": 80.8,
+        "margin_home": 32.1,
         "p2_away": 46.38666666666667,
         "p2_home": 54.76470588235294,
         "p3_away": 27.526666666666667,
         "p3_home": 36.36470588235294,
         "proj_poss": 70.2,
         "rank_away": 345,
-        "rank_home": 57,
-        "spread": -32.0,
-        "total": 129.8
+        "rank_home": 58,
+        "spread": -32.1,
+        "total": 129.4
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -1508,20 +1535,20 @@
       "home_short": "West Florida",
       "matchup": "North Alabama Lions @ West Florida Argonauts",
       "model": {
-        "away_score": 68.1,
+        "away_score": 67.9,
         "games_away": 11,
         "games_home": 13,
-        "home_score": 62.9,
+        "home_score": 62.7,
         "margin_home": -5.2,
         "p2_away": 45.46,
         "p2_home": 44.1,
         "p3_away": 25.35333333333333,
         "p3_home": 26.6,
         "proj_poss": 69.6,
-        "rank_away": 286,
-        "rank_home": 346,
+        "rank_away": 288,
+        "rank_home": 344,
         "spread": 5.2,
-        "total": 131.0
+        "total": 130.6
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -1552,20 +1579,20 @@
       "home_short": "Lamar",
       "matchup": "Northwestern State Lady Demons @ Lamar Cardinals",
       "model": {
-        "away_score": 54.0,
+        "away_score": 53.9,
         "games_away": 13,
         "games_home": 12,
-        "home_score": 65.0,
+        "home_score": 64.9,
         "margin_home": 11.0,
         "p2_away": 42.923529411764704,
         "p2_home": 40.125,
         "p3_away": 27.541176470588233,
         "p3_home": 28.124999999999996,
-        "proj_poss": 68.8,
-        "rank_away": 306,
-        "rank_home": 216,
+        "proj_poss": 68.9,
+        "rank_away": 307,
+        "rank_home": 215,
         "spread": -11.0,
-        "total": 119.0
+        "total": 118.8
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -1592,9 +1619,9 @@
     {
       "anchored": {
         "margin_home": -15.0,
-        "season_bias_applied": -0.34,
+        "season_bias_applied": -0.33,
         "spread_shift": 1.5,
-        "total": 155.0,
+        "total": 154.5,
         "total_shift": 1.5
       },
       "away_short": "Baylor",
@@ -1632,56 +1659,29 @@
         "pinnacle_fair_home_ml": null,
         "spread_home": 16.5,
         "spread_src": "consensus",
-        "total": 153.5,
+        "total": 153.0,
         "total_src": "consensus"
       },
       "matchup": "Baylor Bears @ Houston Cougars",
       "model": {
-        "away_score": 84.5,
+        "away_score": 84.4,
         "games_away": 13,
         "games_home": 13,
-        "home_score": 73.0,
+        "home_score": 72.8,
         "margin_home": -11.5,
         "p2_away": 55.1764705882353,
         "p2_home": 50.74705882352941,
         "p3_away": 37.44117647058823,
         "p3_home": 35.241176470588236,
         "proj_poss": 74.4,
-        "rank_away": 22,
-        "rank_home": 80,
+        "rank_away": 23,
+        "rank_home": 81,
         "spread": 11.5,
-        "total": 157.5
+        "total": 157.2
       },
       "neutral_site": false,
       "pass_reasons": [],
-      "shadow": [
-        {
-          "bet_label": "Over 153.5",
-          "book": "draftkings",
-          "confidence": 7,
-          "edge": 0.0315,
-          "espn_event_id": "401922862",
-          "fair_american": -115,
-          "fair_prob": 0.5356,
-          "line": 153.5,
-          "market": "total",
-          "matchup": "Baylor Bears @ Houston Cougars",
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "price_american": -108,
-          "reasoning": [
-            "Model total 157.5 vs market 153.5",
-            "Anchored fair total 155.0 vs line 153.5"
-          ],
-          "risk": "Shadow",
-          "side": "over",
-          "start": "2026-12-22T01:00Z",
-          "unit_size": 0.5
-        }
-      ],
+      "shadow": [],
       "sigma": {
         "spread": 11.02,
         "total": 16.8
@@ -1690,69 +1690,16 @@
       "status": "graded"
     }
   ],
-  "generated_at": "2026-12-21T20:09:39.012847Z",
+  "generated_at": "2026-12-21T22:40:28.717451Z",
   "market_bias": {
-    "mean_spread_delta": -4.9,
-    "mean_total_delta": -1.97,
+    "mean_spread_delta": -1.85,
+    "mean_total_delta": 2.5,
     "n_spread_lines": 6,
-    "n_total_lines": 6
+    "n_total_lines": 7
   },
-  "n_cards": 1,
+  "n_cards": 2,
   "n_games": 54,
   "odds_available": true,
-  "shadow_cards": [
-    {
-      "bet_label": "Over 127.5",
-      "book": "draftkings",
-      "confidence": 6,
-      "edge": 0.0271,
-      "espn_event_id": "401906100",
-      "fair_american": -116,
-      "fair_prob": 0.538,
-      "line": 127.5,
-      "market": "total",
-      "matchup": "Norfolk State Spartans @ North Carolina Tar Heels",
-      "pass_triggers": [
-        "Key player ruled out after card is posted",
-        "Line moves through our fair value before tip",
-        "Confirmed lineup/coaching news that invalidates the Torvik profile"
-      ],
-      "price_american": -110,
-      "reasoning": [
-        "Model total 129.7 vs market 127.5",
-        "Anchored fair total 129.0 vs line 127.5"
-      ],
-      "risk": "Shadow",
-      "side": "over",
-      "start": "2026-12-21T21:00Z",
-      "unit_size": 0.5
-    },
-    {
-      "bet_label": "Over 153.5",
-      "book": "draftkings",
-      "confidence": 7,
-      "edge": 0.0315,
-      "espn_event_id": "401922862",
-      "fair_american": -115,
-      "fair_prob": 0.5356,
-      "line": 153.5,
-      "market": "total",
-      "matchup": "Baylor Bears @ Houston Cougars",
-      "pass_triggers": [
-        "Key player ruled out after card is posted",
-        "Line moves through our fair value before tip",
-        "Confirmed lineup/coaching news that invalidates the Torvik profile"
-      ],
-      "price_american": -108,
-      "reasoning": [
-        "Model total 157.5 vs market 153.5",
-        "Anchored fair total 155.0 vs line 153.5"
-      ],
-      "risk": "Shadow",
-      "side": "over",
-      "start": "2026-12-22T01:00Z",
-      "unit_size": 0.5
-    }
-  ],
-  "total_units": 1.0
+  "shadow_cards": [],
+  "total_units": 2.0
 }
