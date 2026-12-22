@@ -46,4 +46,4 @@ Nothing cleared the gates today. A quiet day is a correct day.
 - **Coppin State Eagles @ Dayton Flyers** — model 59-79 (margin +19.9 home, total 137.6) · market: no line · PASS: no market line (nothing to anchor against)
 - **Green Bay Phoenix @ St. Thomas Tommies** — model 67-58 (margin -9.1 home, total 125.4) · market: no line · PASS: no market line (nothing to anchor against)
 
-_Generated 2026-12-22T12:52:01Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
+_Generated 2026-12-22T12:57:16Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
