@@ -1,13 +1,144 @@
 {
-  "cards": [],
+  "cards": [
+    {
+      "bet_label": "Florida Gators +37.5",
+      "book": "draftkings",
+      "confidence": 10,
+      "edge": 0.0525,
+      "espn_event_id": "401906901",
+      "fair_american": -121,
+      "fair_prob": 0.5465,
+      "line": 37.5,
+      "market": "spread",
+      "matchup": "Florida A&M Rattlers @ Florida Gators",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -108,
+      "reasoning": [
+        "Model margin +34.2 vs market -37.5 (home)",
+        "Anchored fair margin -36.0 vs line +37.5 (home)"
+      ],
+      "risk": "Strong",
+      "side": "home",
+      "start": "2026-12-22T18:00Z",
+      "unit_size": 1.5
+    },
+    {
+      "bet_label": "New Haven Chargers +38.5",
+      "book": "draftkings",
+      "confidence": 8,
+      "edge": 0.0433,
+      "espn_event_id": "401921309",
+      "fair_american": -121,
+      "fair_prob": 0.5465,
+      "line": 38.5,
+      "market": "spread",
+      "matchup": "New Haven Chargers @ St. John's Red Storm",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -110,
+      "reasoning": [
+        "Model margin +33.7 vs market +38.5 (home)",
+        "Anchored fair margin +37.0 vs line +38.5 (away)"
+      ],
+      "risk": "Standard",
+      "side": "away",
+      "start": "2026-12-22T18:00Z",
+      "unit_size": 1.0
+    },
+    {
+      "bet_label": "Furman Paladins +9.5",
+      "book": "ballybet",
+      "confidence": 6,
+      "edge": 0.0367,
+      "espn_event_id": "401906114",
+      "fair_american": -119,
+      "fair_prob": 0.543,
+      "line": 9.5,
+      "market": "spread",
+      "matchup": "Furman Paladins @ Wake Forest Demon Deacons",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -110,
+      "reasoning": [
+        "Model margin +8.3 vs market +9.5 (home)",
+        "Anchored fair margin +8.3 vs line +9.5 (away)"
+      ],
+      "risk": "Lean",
+      "side": "away",
+      "start": "2026-12-22T18:00Z",
+      "unit_size": 0.5
+    },
+    {
+      "bet_label": "Over 132.5",
+      "book": "draftkings",
+      "confidence": 7,
+      "edge": 0.0348,
+      "espn_event_id": "401923022",
+      "fair_american": -116,
+      "fair_prob": 0.5373,
+      "line": 132.5,
+      "market": "total",
+      "matchup": "Butler Bulldogs @ Creighton Bluejays",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -108,
+      "reasoning": [
+        "Model total 136.4 vs market 132.5",
+        "Anchored fair total 134.0 vs line 132.5"
+      ],
+      "risk": "Lean",
+      "side": "over",
+      "start": "2026-12-22T23:00Z",
+      "unit_size": 0.5
+    },
+    {
+      "bet_label": "Campbell Fighting Camels +32.5",
+      "book": "espnbet",
+      "confidence": 9,
+      "edge": 0.0287,
+      "espn_event_id": "401913704",
+      "fair_american": -122,
+      "fair_prob": 0.5502,
+      "line": 32.5,
+      "market": "spread",
+      "matchup": "Campbell Fighting Camels @ Richmond Spiders",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -115,
+      "reasoning": [
+        "Model margin +21.9 vs market +32.5 (home)",
+        "Anchored fair margin +31.0 vs line +32.5 (away)"
+      ],
+      "risk": "Lean",
+      "side": "away",
+      "start": "2026-12-22T16:00Z",
+      "unit_size": 0.5
+    }
+  ],
   "date": "2026-12-22",
   "games": [
     {
       "anchored": {
-        "margin_home": 6.5,
+        "margin_home": 0.0,
         "season_bias_applied": -1.66,
-        "spread_shift": -1.0,
-        "total": 123.0,
+        "spread_shift": 1.5,
+        "total": 116.5,
         "total_shift": 1.5
       },
       "away_short": "UMass Lowell",
@@ -16,9 +147,9 @@
       "home_short": "Northeastern",
       "market": {
         "pinnacle_fair_home_ml": null,
-        "spread_home": -7.5,
+        "spread_home": 1.5,
         "spread_src": "consensus",
-        "total": 121.5,
+        "total": 115.0,
         "total_src": "consensus"
       },
       "matchup": "UMass Lowell River Hawks @ Northeastern Huskies",
@@ -51,10 +182,51 @@
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": 31.0,
+        "season_bias_applied": -1.66,
+        "spread_shift": -1.5,
+        "total": 129.0,
+        "total_shift": 1.5
+      },
       "away_short": "Campbell",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "Campbell Fighting Camels +32.5",
+          "book": "espnbet",
+          "confidence": 9,
+          "edge": 0.0287,
+          "espn_event_id": "401913704",
+          "fair_american": -122,
+          "fair_prob": 0.5502,
+          "line": 32.5,
+          "market": "spread",
+          "matchup": "Campbell Fighting Camels @ Richmond Spiders",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -115,
+          "reasoning": [
+            "Model margin +21.9 vs market +32.5 (home)",
+            "Anchored fair margin +31.0 vs line +32.5 (away)"
+          ],
+          "risk": "Lean",
+          "side": "away",
+          "start": "2026-12-22T16:00Z",
+          "unit_size": 0.5
+        }
+      ],
       "espn_event_id": "401913704",
       "home_short": "Richmond",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -32.5,
+        "spread_src": "consensus",
+        "total": 127.5,
+        "total_src": "consensus"
+      },
       "matchup": "Campbell Fighting Camels @ Richmond Spiders",
       "model": {
         "away_score": 54.4,
@@ -73,10 +245,12 @@
         "total": 130.7
       },
       "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
+      "pass_reasons": [],
       "shadow": [],
+      "sigma": {
+        "spread": 11.88,
+        "total": 15.7
+      },
       "start": "2026-12-22T16:00Z",
       "status": "graded"
     },
@@ -159,10 +333,24 @@
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": 15.1,
+        "season_bias_applied": -1.66,
+        "spread_shift": -0.4,
+        "total": 127.0,
+        "total_shift": -1.5
+      },
       "away_short": "Western Michigan",
       "cards": [],
       "espn_event_id": "401921458",
       "home_short": "Purdue",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -15.5,
+        "spread_src": "consensus",
+        "total": 128.5,
+        "total_src": "consensus"
+      },
       "matchup": "Western Michigan Broncos @ Purdue Boilermakers",
       "model": {
         "away_score": 56.5,
@@ -182,9 +370,40 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
-      "shadow": [],
+      "shadow": [
+        {
+          "bet_label": "Under 128.5",
+          "book": "draftkings",
+          "confidence": 7,
+          "edge": 0.0279,
+          "espn_event_id": "401921458",
+          "fair_american": -117,
+          "fair_prob": 0.5384,
+          "line": 128.5,
+          "market": "total",
+          "matchup": "Western Michigan Broncos @ Purdue Boilermakers",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -110,
+          "reasoning": [
+            "Model total 128.1 vs market 128.5",
+            "Anchored fair total 127.0 vs line 128.5"
+          ],
+          "risk": "Shadow",
+          "side": "under",
+          "start": "2026-12-22T17:00Z",
+          "unit_size": 0.5
+        }
+      ],
+      "sigma": {
+        "spread": 11.27,
+        "total": 15.54
+      },
       "start": "2026-12-22T17:00Z",
       "status": "graded"
     },
@@ -268,7 +487,7 @@
         "season_bias_applied": -1.66,
         "spread_shift": -1.3,
         "total": 131.84,
-        "total_shift": 0.34
+        "total_shift": -0.16
       },
       "away_short": "Boston College",
       "cards": [],
@@ -278,7 +497,7 @@
         "pinnacle_fair_home_ml": null,
         "spread_home": -21.5,
         "spread_src": "consensus",
-        "total": 131.5,
+        "total": 132.0,
         "total_src": "consensus"
       },
       "matchup": "Boston College Eagles @ Miami Hurricanes",
@@ -416,19 +635,72 @@
     },
     {
       "anchored": {
-        "margin_home": 35.0,
+        "margin_home": 37.0,
         "season_bias_applied": -1.66,
         "spread_shift": -1.5,
         "total": 118.0,
         "total_shift": -1.5
       },
       "away_short": "New Haven",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "New Haven Chargers +38.5",
+          "book": "draftkings",
+          "confidence": 8,
+          "edge": 0.0433,
+          "espn_event_id": "401921309",
+          "fair_american": -121,
+          "fair_prob": 0.5465,
+          "line": 38.5,
+          "market": "spread",
+          "matchup": "New Haven Chargers @ St. John's Red Storm",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -110,
+          "reasoning": [
+            "Model margin +33.7 vs market +38.5 (home)",
+            "Anchored fair margin +37.0 vs line +38.5 (away)"
+          ],
+          "risk": "Standard",
+          "side": "away",
+          "start": "2026-12-22T18:00Z",
+          "unit_size": 1.0
+        },
+        {
+          "bet_label": "Under 119.5",
+          "book": "draftkings",
+          "confidence": 8,
+          "edge": 0.0404,
+          "espn_event_id": "401921309",
+          "fair_american": -117,
+          "fair_prob": 0.5402,
+          "line": 119.5,
+          "market": "total",
+          "matchup": "New Haven Chargers @ St. John's Red Storm",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -108,
+          "reasoning": [
+            "Model total 116.6 vs market 119.5",
+            "Anchored fair total 118.0 vs line 119.5"
+          ],
+          "risk": "Shadow(cap-cut)",
+          "side": "under",
+          "start": "2026-12-22T18:00Z",
+          "unit_size": 0.5
+        }
+      ],
       "espn_event_id": "401921309",
       "home_short": "St. John's",
       "market": {
         "pinnacle_fair_home_ml": null,
-        "spread_home": -36.5,
+        "spread_home": -38.5,
         "spread_src": "consensus",
         "total": 119.5,
         "total_src": "consensus"
@@ -451,9 +723,7 @@
         "total": 116.6
       },
       "neutral_site": false,
-      "pass_reasons": [
-        "no edge cleared the gates"
-      ],
+      "pass_reasons": [],
       "shadow": [],
       "sigma": {
         "spread": 12.84,
@@ -623,7 +893,60 @@
         "total_shift": -1.5
       },
       "away_short": "Florida A&M",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "Florida Gators +37.5",
+          "book": "draftkings",
+          "confidence": 10,
+          "edge": 0.0525,
+          "espn_event_id": "401906901",
+          "fair_american": -121,
+          "fair_prob": 0.5465,
+          "line": 37.5,
+          "market": "spread",
+          "matchup": "Florida A&M Rattlers @ Florida Gators",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -108,
+          "reasoning": [
+            "Model margin +34.2 vs market -37.5 (home)",
+            "Anchored fair margin -36.0 vs line +37.5 (home)"
+          ],
+          "risk": "Strong",
+          "side": "home",
+          "start": "2026-12-22T18:00Z",
+          "unit_size": 1.5
+        },
+        {
+          "bet_label": "Under 142.5",
+          "book": "draftkings",
+          "confidence": 6,
+          "edge": 0.0335,
+          "espn_event_id": "401906901",
+          "fair_american": -116,
+          "fair_prob": 0.5366,
+          "line": 142.5,
+          "market": "total",
+          "matchup": "Florida A&M Rattlers @ Florida Gators",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -108,
+          "reasoning": [
+            "Model total 142.3 vs market 142.5",
+            "Anchored fair total 141.0 vs line 142.5"
+          ],
+          "risk": "Shadow(cap-cut)",
+          "side": "under",
+          "start": "2026-12-22T18:00Z",
+          "unit_size": 0.5
+        }
+      ],
       "espn_event_id": "401906901",
       "home_short": "Florida",
       "market": {
@@ -651,9 +974,7 @@
         "total": 142.3
       },
       "neutral_site": false,
-      "pass_reasons": [
-        "no edge cleared the gates"
-      ],
+      "pass_reasons": [],
       "shadow": [],
       "sigma": {
         "spread": 12.84,
@@ -671,7 +992,34 @@
         "total_shift": 1.14
       },
       "away_short": "Furman",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "Furman Paladins +9.5",
+          "book": "ballybet",
+          "confidence": 6,
+          "edge": 0.0367,
+          "espn_event_id": "401906114",
+          "fair_american": -119,
+          "fair_prob": 0.543,
+          "line": 9.5,
+          "market": "spread",
+          "matchup": "Furman Paladins @ Wake Forest Demon Deacons",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -110,
+          "reasoning": [
+            "Model margin +8.3 vs market +9.5 (home)",
+            "Anchored fair margin +8.3 vs line +9.5 (away)"
+          ],
+          "risk": "Lean",
+          "side": "away",
+          "start": "2026-12-22T18:00Z",
+          "unit_size": 0.5
+        }
+      ],
       "espn_event_id": "401906114",
       "home_short": "Wake Forest",
       "market": {
@@ -699,9 +1047,7 @@
         "total": 144.3
       },
       "neutral_site": false,
-      "pass_reasons": [
-        "no edge cleared the gates"
-      ],
+      "pass_reasons": [],
       "shadow": [],
       "sigma": {
         "spread": 11.1,
@@ -1030,17 +1376,70 @@
       "anchored": {
         "margin_home": -3.2,
         "season_bias_applied": -1.66,
-        "spread_shift": 0.3,
+        "spread_shift": -0.7,
         "total": 134.0,
         "total_shift": 1.5
       },
       "away_short": "Butler",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "Butler Bulldogs ML",
+          "book": "espnbet",
+          "confidence": 6,
+          "edge": 0.0347,
+          "espn_event_id": "401923022",
+          "fair_american": -158,
+          "fair_prob": 0.6124,
+          "line": null,
+          "market": "moneyline",
+          "matchup": "Butler Bulldogs @ Creighton Bluejays",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -145,
+          "reasoning": [
+            "Model margin -3.2 vs market -2.5 (home)",
+            "Anchored fair margin -3.2, sigma 11.2"
+          ],
+          "risk": "Shadow(cap-cut)",
+          "side": "away",
+          "start": "2026-12-22T23:00Z",
+          "unit_size": 0.5
+        },
+        {
+          "bet_label": "Over 132.5",
+          "book": "draftkings",
+          "confidence": 7,
+          "edge": 0.0348,
+          "espn_event_id": "401923022",
+          "fair_american": -116,
+          "fair_prob": 0.5373,
+          "line": 132.5,
+          "market": "total",
+          "matchup": "Butler Bulldogs @ Creighton Bluejays",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -108,
+          "reasoning": [
+            "Model total 136.4 vs market 132.5",
+            "Anchored fair total 134.0 vs line 132.5"
+          ],
+          "risk": "Lean",
+          "side": "over",
+          "start": "2026-12-22T23:00Z",
+          "unit_size": 0.5
+        }
+      ],
       "espn_event_id": "401923022",
       "home_short": "Creighton",
       "market": {
         "pinnacle_fair_home_ml": null,
-        "spread_home": 3.5,
+        "spread_home": 2.5,
         "spread_src": "consensus",
         "total": 132.5,
         "total_src": "consensus"
@@ -1063,9 +1462,7 @@
         "total": 136.4
       },
       "neutral_site": false,
-      "pass_reasons": [
-        "no edge cleared the gates"
-      ],
+      "pass_reasons": [],
       "shadow": [],
       "sigma": {
         "spread": 11.21,
@@ -1195,16 +1592,121 @@
       "status": "graded"
     }
   ],
-  "generated_at": "2026-12-22T12:57:16.282257Z",
+  "generated_at": "2026-12-22T16:22:26.963105Z",
   "market_bias": {
-    "mean_spread_delta": 6.64,
-    "mean_total_delta": 1.51,
-    "n_spread_lines": 9,
-    "n_total_lines": 9
+    "mean_spread_delta": 4.98,
+    "mean_total_delta": 2.04,
+    "n_spread_lines": 11,
+    "n_total_lines": 11
   },
-  "n_cards": 0,
+  "n_cards": 5,
   "n_games": 37,
   "odds_available": true,
-  "shadow_cards": [],
-  "total_units": 0
+  "shadow_cards": [
+    {
+      "bet_label": "Under 128.5",
+      "book": "draftkings",
+      "confidence": 7,
+      "edge": 0.0279,
+      "espn_event_id": "401921458",
+      "fair_american": -117,
+      "fair_prob": 0.5384,
+      "line": 128.5,
+      "market": "total",
+      "matchup": "Western Michigan Broncos @ Purdue Boilermakers",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -110,
+      "reasoning": [
+        "Model total 128.1 vs market 128.5",
+        "Anchored fair total 127.0 vs line 128.5"
+      ],
+      "risk": "Shadow",
+      "side": "under",
+      "start": "2026-12-22T17:00Z",
+      "unit_size": 0.5
+    },
+    {
+      "bet_label": "Under 119.5",
+      "book": "draftkings",
+      "confidence": 8,
+      "edge": 0.0404,
+      "espn_event_id": "401921309",
+      "fair_american": -117,
+      "fair_prob": 0.5402,
+      "line": 119.5,
+      "market": "total",
+      "matchup": "New Haven Chargers @ St. John's Red Storm",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -108,
+      "reasoning": [
+        "Model total 116.6 vs market 119.5",
+        "Anchored fair total 118.0 vs line 119.5"
+      ],
+      "risk": "Shadow(cap-cut)",
+      "side": "under",
+      "start": "2026-12-22T18:00Z",
+      "unit_size": 0.5
+    },
+    {
+      "bet_label": "Under 142.5",
+      "book": "draftkings",
+      "confidence": 6,
+      "edge": 0.0335,
+      "espn_event_id": "401906901",
+      "fair_american": -116,
+      "fair_prob": 0.5366,
+      "line": 142.5,
+      "market": "total",
+      "matchup": "Florida A&M Rattlers @ Florida Gators",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -108,
+      "reasoning": [
+        "Model total 142.3 vs market 142.5",
+        "Anchored fair total 141.0 vs line 142.5"
+      ],
+      "risk": "Shadow(cap-cut)",
+      "side": "under",
+      "start": "2026-12-22T18:00Z",
+      "unit_size": 0.5
+    },
+    {
+      "bet_label": "Butler Bulldogs ML",
+      "book": "espnbet",
+      "confidence": 6,
+      "edge": 0.0347,
+      "espn_event_id": "401923022",
+      "fair_american": -158,
+      "fair_prob": 0.6124,
+      "line": null,
+      "market": "moneyline",
+      "matchup": "Butler Bulldogs @ Creighton Bluejays",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -145,
+      "reasoning": [
+        "Model margin -3.2 vs market -2.5 (home)",
+        "Anchored fair margin -3.2, sigma 11.2"
+      ],
+      "risk": "Shadow(cap-cut)",
+      "side": "away",
+      "start": "2026-12-22T23:00Z",
+      "unit_size": 0.5
+    }
+  ],
+  "total_units": 4.0
 }
