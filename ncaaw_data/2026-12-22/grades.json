@@ -1,97 +1,46 @@
 {
   "date": "2026-12-22",
-  "generated_at": "2026-12-22T21:20:21.648665Z",
+  "generated_at": "2026-12-22T22:45:58.466991Z",
   "market_bias": {
-    "n_spread_lines": 5,
-    "n_total_lines": 5,
-    "mean_spread_delta": -7.46,
-    "mean_total_delta": -3.5
+    "n_spread_lines": 4,
+    "n_total_lines": 3,
+    "mean_spread_delta": 2.7,
+    "mean_total_delta": 7.13
   },
   "odds_available": true,
   "n_games": 37,
-  "n_cards": 0,
-  "total_units": 0,
-  "cards": [],
+  "n_cards": 1,
+  "total_units": 1.0,
+  "cards": [
+    {
+      "bet_label": "Over 133.5",
+      "market": "total",
+      "side": "over",
+      "book": "betmgm",
+      "price_american": -105,
+      "line": 133.5,
+      "fair_prob": 0.5372,
+      "fair_american": -116,
+      "edge": 0.0489,
+      "confidence": 8,
+      "unit_size": 1.0,
+      "risk": "Standard",
+      "reasoning": [
+        "Model total 136.7 vs market 133.5",
+        "Anchored fair total 135.0 vs line 133.5"
+      ],
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "espn_event_id": "401923022",
+      "matchup": "Butler Bulldogs @ Creighton Bluejays",
+      "start": "2026-12-22T23:00Z"
+    }
+  ],
   "shadow_cards": [],
   "games": [
-    {
-      "espn_event_id": "401926053",
-      "matchup": "North Texas Mean Green @ Northern Colorado Bears",
-      "home_short": "Northern Colorado",
-      "away_short": "North Texas",
-      "start": "2026-12-22T20:00Z",
-      "neutral_site": false,
-      "status": "graded",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
-      "model": {
-        "away_score": 65.5,
-        "home_score": 68.9,
-        "spread": -3.4,
-        "total": 134.4,
-        "proj_poss": 70.8,
-        "margin_home": 3.4,
-        "games_home": 13,
-        "games_away": 12,
-        "rank_home": 141,
-        "rank_away": 146,
-        "p3_home": 33.27647058823529,
-        "p3_away": 30.075,
-        "p2_home": 46.15882352941176,
-        "p2_away": 43.95
-      }
-    },
-    {
-      "espn_event_id": "401920505",
-      "matchup": "Wyoming Cowgirls @ Denver Pioneers",
-      "home_short": "Denver",
-      "away_short": "Wyoming",
-      "start": "2026-12-22T20:00Z",
-      "neutral_site": false,
-      "status": "graded",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "no edge cleared the gates"
-      ],
-      "model": {
-        "away_score": 58.7,
-        "home_score": 56.7,
-        "spread": 2.0,
-        "total": 115.4,
-        "proj_poss": 67.8,
-        "margin_home": -2.0,
-        "games_home": 13,
-        "games_away": 12,
-        "rank_home": 289,
-        "rank_away": 251,
-        "p3_home": 26.917647058823526,
-        "p3_away": 33.425,
-        "p2_home": 40.11176470588235,
-        "p2_away": 41.05
-      },
-      "market": {
-        "spread_home": -26.5,
-        "total": 140.5,
-        "spread_src": "consensus",
-        "total_src": "consensus",
-        "pinnacle_fair_home_ml": null
-      },
-      "sigma": {
-        "spread": 11.21,
-        "total": 14.85
-      },
-      "anchored": {
-        "margin_home": 25.0,
-        "spread_shift": -1.5,
-        "total": 139.0,
-        "total_shift": -1.5,
-        "season_bias_applied": -0.56
-      }
-    },
     {
       "espn_event_id": "401918826",
       "matchup": "Lindenwood Lions @ Kansas City Roos",
@@ -107,54 +56,6 @@
       ]
     },
     {
-      "espn_event_id": "401906072",
-      "matchup": "Southern Utah Thunderbirds @ California Golden Bears",
-      "home_short": "California",
-      "away_short": "Southern Utah",
-      "start": "2026-12-22T20:00Z",
-      "neutral_site": false,
-      "status": "graded",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "no edge cleared the gates"
-      ],
-      "model": {
-        "away_score": 61.4,
-        "home_score": 80.4,
-        "spread": -19.0,
-        "total": 141.9,
-        "proj_poss": 71.8,
-        "margin_home": 19.0,
-        "games_home": 13,
-        "games_away": 13,
-        "rank_home": 36,
-        "rank_away": 162,
-        "p3_home": 33.62352941176471,
-        "p3_away": 32.470588235294116,
-        "p2_home": 49.652941176470584,
-        "p2_away": 43.92941176470589
-      },
-      "market": {
-        "spread_home": -32.5,
-        "total": 143.5,
-        "spread_src": "consensus",
-        "total_src": "consensus",
-        "pinnacle_fair_home_ml": null
-      },
-      "sigma": {
-        "spread": 11.59,
-        "total": 16.35
-      },
-      "anchored": {
-        "margin_home": 31.0,
-        "spread_shift": -1.5,
-        "total": 142.0,
-        "total_shift": -1.5,
-        "season_bias_applied": -0.56
-      }
-    },
-    {
       "espn_event_id": "401928069",
       "matchup": "Hawai'i Rainbow Wahine @ Fresno State Bulldogs",
       "home_short": "Fresno State",
@@ -168,38 +69,38 @@
         "no edge cleared the gates"
       ],
       "model": {
-        "away_score": 56.9,
+        "away_score": 57.0,
         "home_score": 67.8,
-        "spread": -10.8,
-        "total": 124.7,
+        "spread": -10.9,
+        "total": 124.8,
         "proj_poss": 70.2,
-        "margin_home": 10.8,
+        "margin_home": 10.9,
         "games_home": 12,
         "games_away": 11,
-        "rank_home": 104,
-        "rank_away": 181,
+        "rank_home": 103,
+        "rank_away": 182,
         "p3_home": 32.175000000000004,
         "p3_away": 27.393333333333334,
         "p2_home": 48.6,
         "p2_away": 45.81333333333333
       },
       "market": {
-        "spread_home": -9.5,
-        "total": 111.5,
+        "spread_home": -5.5,
+        "total": 114.5,
         "spread_src": "consensus",
         "total_src": "consensus",
         "pinnacle_fair_home_ml": null
       },
       "sigma": {
-        "spread": 11.04,
-        "total": 15.4
+        "spread": 11.03,
+        "total": 15.37
       },
       "anchored": {
-        "margin_home": 10.8,
-        "spread_shift": 1.3,
-        "total": 113.0,
+        "margin_home": 7.0,
+        "spread_shift": 1.5,
+        "total": 116.0,
         "total_shift": 1.5,
-        "season_bias_applied": -0.56
+        "season_bias_applied": -1.17
       }
     },
     {
@@ -217,37 +118,112 @@
       ],
       "model": {
         "away_score": 60.8,
-        "home_score": 72.4,
-        "spread": -11.6,
-        "total": 133.1,
+        "home_score": 72.5,
+        "spread": -11.7,
+        "total": 133.3,
         "proj_poss": 69.4,
-        "margin_home": 11.6,
+        "margin_home": 11.7,
         "games_home": 13,
         "games_away": 13,
         "rank_home": 184,
-        "rank_away": 282,
+        "rank_away": 285,
         "p3_home": 34.400000000000006,
         "p3_away": 29.33529411764706,
         "p2_home": 47.67647058823529,
         "p2_away": 42.08823529411765
       },
       "market": {
-        "spread_home": -8.5,
-        "total": 140.5,
+        "spread_home": -11.5,
+        "total": null,
+        "spread_src": "consensus",
+        "total_src": null,
+        "pinnacle_fair_home_ml": null
+      },
+      "sigma": {
+        "spread": 11.01,
+        "total": 15.88
+      },
+      "anchored": {
+        "margin_home": 11.7,
+        "spread_shift": 0.2
+      }
+    },
+    {
+      "espn_event_id": "401917771",
+      "matchup": "Loyola Marymount Lions @ Nevada Wolf Pack",
+      "home_short": "Nevada",
+      "away_short": "Loyola Marymount",
+      "start": "2026-12-22T22:00Z",
+      "neutral_site": false,
+      "status": "graded",
+      "cards": [],
+      "shadow": [],
+      "pass_reasons": [
+        "no edge cleared the gates"
+      ],
+      "model": {
+        "away_score": 70.8,
+        "home_score": 61.7,
+        "spread": 9.1,
+        "total": 132.4,
+        "proj_poss": 71.1,
+        "margin_home": -9.1,
+        "games_home": 13,
+        "games_away": 13,
+        "rank_home": 262,
+        "rank_away": 125,
+        "p3_home": 26.36470588235294,
+        "p3_away": 31.94705882352941,
+        "p2_home": 42.74117647058824,
+        "p2_away": 46.51764705882353
+      },
+      "market": {
+        "spread_home": 14.0,
+        "total": 124.5,
         "spread_src": "consensus",
         "total_src": "consensus",
         "pinnacle_fair_home_ml": null
       },
       "sigma": {
-        "spread": 11.02,
-        "total": 15.9
+        "spread": 11.08,
+        "total": 15.83
       },
       "anchored": {
-        "margin_home": 10.0,
+        "margin_home": -12.5,
         "spread_shift": 1.5,
-        "total": 139.0,
-        "total_shift": -1.5,
-        "season_bias_applied": -0.56
+        "total": 126.0,
+        "total_shift": 1.5,
+        "season_bias_applied": -1.17
+      }
+    },
+    {
+      "espn_event_id": "401917769",
+      "matchup": "Texas A&M-Corpus Christi Islanders @ Pacific Tigers",
+      "home_short": "Pacific",
+      "away_short": "Texas A&M-Corpus Christi",
+      "start": "2026-12-22T22:00Z",
+      "neutral_site": false,
+      "status": "graded",
+      "cards": [],
+      "shadow": [],
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
+      ],
+      "model": {
+        "away_score": 49.4,
+        "home_score": 62.7,
+        "spread": -13.3,
+        "total": 112.1,
+        "proj_poss": 66.6,
+        "margin_home": 13.3,
+        "games_home": 12,
+        "games_away": 11,
+        "rank_home": 196,
+        "rank_away": 324,
+        "p3_home": 33.375,
+        "p3_away": 26.653333333333332,
+        "p2_home": 40.175000000000004,
+        "p2_away": 41.346666666666664
       }
     },
     {
@@ -264,20 +240,20 @@
         "no market line (nothing to anchor against)"
       ],
       "model": {
-        "away_score": 56.0,
-        "home_score": 88.9,
-        "spread": -32.9,
-        "total": 144.9,
-        "proj_poss": 71.0,
-        "margin_home": 32.9,
-        "games_home": 12,
-        "games_away": 12,
-        "rank_home": 17,
-        "rank_away": 205,
-        "p3_home": 35.900000000000006,
-        "p3_away": 30.425,
-        "p2_home": 53.824999999999996,
-        "p2_away": 43.275000000000006
+        "away_score": 55.7,
+        "home_score": 90.2,
+        "spread": -34.5,
+        "total": 145.9,
+        "proj_poss": 71.3,
+        "margin_home": 34.5,
+        "games_home": 13,
+        "games_away": 13,
+        "rank_home": 16,
+        "rank_away": 220,
+        "p3_home": 37.294117647058826,
+        "p3_away": 29.84705882352941,
+        "p2_home": 53.84117647058823,
+        "p2_away": 43.04117647058824
       }
     },
     {
@@ -294,20 +270,20 @@
         "no market line (nothing to anchor against)"
       ],
       "model": {
-        "away_score": 59.6,
-        "home_score": 66.1,
-        "spread": -6.5,
-        "total": 125.7,
-        "proj_poss": 68.7,
-        "margin_home": 6.5,
-        "games_home": 9,
-        "games_away": 13,
-        "rank_home": 280,
-        "rank_away": 312,
-        "p3_home": 28.246153846153845,
-        "p3_away": 27.529411764705884,
-        "p2_home": 45.37692307692308,
-        "p2_away": 43.84705882352941
+        "away_score": 60.1,
+        "home_score": 66.9,
+        "spread": -6.7,
+        "total": 127.0,
+        "proj_poss": 68.6,
+        "margin_home": 6.7,
+        "games_home": 10,
+        "games_away": 14,
+        "rank_home": 281,
+        "rank_away": 316,
+        "p3_home": 29.65714285714286,
+        "p3_away": 28.411111111111115,
+        "p2_home": 44.08571428571429,
+        "p2_away": 44.41111111111111
       }
     },
     {
@@ -324,20 +300,20 @@
         "no market line (nothing to anchor against)"
       ],
       "model": {
-        "away_score": 54.4,
+        "away_score": 55.2,
         "home_score": 76.3,
-        "spread": -21.9,
-        "total": 130.7,
-        "proj_poss": 67.5,
-        "margin_home": 21.9,
-        "games_home": 13,
-        "games_away": 13,
-        "rank_home": 96,
-        "rank_away": 324,
-        "p3_home": 36.65294117647059,
-        "p3_away": 30.517647058823528,
-        "p2_home": 53.60588235294117,
-        "p2_away": 45.12352941176471
+        "spread": -21.1,
+        "total": 131.5,
+        "proj_poss": 67.7,
+        "margin_home": 21.1,
+        "games_home": 14,
+        "games_away": 14,
+        "rank_home": 100,
+        "rank_away": 321,
+        "p3_home": 36.57777777777778,
+        "p3_away": 30.066666666666663,
+        "p2_home": 53.27777777777778,
+        "p2_away": 45.68888888888889
       }
     },
     {
@@ -354,20 +330,20 @@
         "no market line (nothing to anchor against)"
       ],
       "model": {
-        "away_score": 65.9,
-        "home_score": 78.7,
-        "spread": -12.8,
-        "total": 144.5,
-        "proj_poss": 72.2,
-        "margin_home": 12.8,
-        "games_home": 12,
-        "games_away": 14,
-        "rank_home": 239,
-        "rank_away": 330,
-        "p3_home": 33.7,
-        "p3_away": 30.911111111111108,
-        "p2_home": 42.949999999999996,
-        "p2_away": 42.72222222222222
+        "away_score": 64.9,
+        "home_score": 78.5,
+        "spread": -13.6,
+        "total": 143.5,
+        "proj_poss": 71.8,
+        "margin_home": 13.6,
+        "games_home": 13,
+        "games_away": 15,
+        "rank_home": 232,
+        "rank_away": 334,
+        "p3_home": 33.288235294117655,
+        "p3_away": 31.173684210526318,
+        "p2_home": 44.12352941176471,
+        "p2_away": 42.294736842105266
       }
     },
     {
@@ -384,20 +360,20 @@
         "no market line (nothing to anchor against)"
       ],
       "model": {
-        "away_score": 56.5,
-        "home_score": 71.6,
-        "spread": -15.1,
-        "total": 128.1,
+        "away_score": 59.1,
+        "home_score": 71.5,
+        "spread": -12.4,
+        "total": 130.6,
         "proj_poss": 70.4,
-        "margin_home": 15.1,
-        "games_home": 12,
-        "games_away": 10,
-        "rank_home": 99,
-        "rank_away": 223,
-        "p3_home": 32.224999999999994,
-        "p3_away": 29.1,
-        "p2_home": 49.199999999999996,
-        "p2_away": 43.57142857142857
+        "margin_home": 12.4,
+        "games_home": 13,
+        "games_away": 11,
+        "rank_home": 116,
+        "rank_away": 198,
+        "p3_home": 31.9,
+        "p3_away": 29.613333333333333,
+        "p2_home": 49.05882352941177,
+        "p2_away": 44.82
       }
     },
     {
@@ -414,20 +390,20 @@
         "no market line (nothing to anchor against)"
       ],
       "model": {
-        "away_score": 52.0,
-        "home_score": 69.2,
-        "spread": -17.2,
-        "total": 121.2,
-        "proj_poss": 68.4,
-        "margin_home": 17.2,
-        "games_home": 14,
-        "games_away": 11,
-        "rank_home": 111,
-        "rank_away": 270,
-        "p3_home": 33.08888888888889,
-        "p3_away": 29.673333333333336,
-        "p2_home": 51.288888888888884,
-        "p2_away": 34.46
+        "away_score": 51.4,
+        "home_score": 68.4,
+        "spread": -17.0,
+        "total": 119.8,
+        "proj_poss": 68.3,
+        "margin_home": 17.0,
+        "games_home": 15,
+        "games_away": 12,
+        "rank_home": 110,
+        "rank_away": 268,
+        "p3_home": 32.263157894736835,
+        "p3_away": 30.075,
+        "p2_home": 51.23684210526316,
+        "p2_away": 33.650000000000006
       }
     },
     {
@@ -458,20 +434,20 @@
         "no market line (nothing to anchor against)"
       ],
       "model": {
-        "away_score": 68.5,
-        "home_score": 55.7,
-        "spread": 12.8,
-        "total": 124.2,
-        "proj_poss": 69.1,
-        "margin_home": -12.8,
-        "games_home": 13,
-        "games_away": 14,
-        "rank_home": 319,
-        "rank_away": 127,
-        "p3_home": 25.6,
-        "p3_away": 32.922222222222224,
-        "p2_home": 38.87647058823529,
-        "p2_away": 48.37777777777778
+        "away_score": 68.3,
+        "home_score": 55.8,
+        "spread": 12.5,
+        "total": 124.1,
+        "proj_poss": 69.0,
+        "margin_home": -12.5,
+        "games_home": 14,
+        "games_away": 15,
+        "rank_home": 317,
+        "rank_away": 130,
+        "p3_home": 26.0,
+        "p3_away": 32.53684210526316,
+        "p2_home": 38.68888888888888,
+        "p2_away": 48.821052631578944
       }
     },
     {
@@ -488,20 +464,20 @@
         "no market line (nothing to anchor against)"
       ],
       "model": {
-        "away_score": 56.6,
-        "home_score": 76.9,
-        "spread": -20.2,
-        "total": 133.5,
-        "proj_poss": 69.9,
-        "margin_home": 20.2,
-        "games_home": 14,
-        "games_away": 13,
-        "rank_home": 26,
-        "rank_away": 143,
-        "p3_home": 35.34444444444445,
-        "p3_away": 31.841176470588238,
-        "p2_home": 55.022222222222226,
-        "p2_away": 45.12941176470588
+        "away_score": 56.0,
+        "home_score": 77.7,
+        "spread": -21.8,
+        "total": 133.7,
+        "proj_poss": 69.7,
+        "margin_home": 21.8,
+        "games_home": 15,
+        "games_away": 14,
+        "rank_home": 25,
+        "rank_away": 149,
+        "p3_home": 35.49473684210526,
+        "p3_away": 31.644444444444446,
+        "p2_home": 55.10526315789474,
+        "p2_away": 44.42222222222222
       }
     },
     {
@@ -518,20 +494,20 @@
         "no market line (nothing to anchor against)"
       ],
       "model": {
-        "away_score": 60.7,
-        "home_score": 76.9,
-        "spread": -16.2,
-        "total": 137.6,
-        "proj_poss": 73.1,
-        "margin_home": 16.2,
-        "games_home": 14,
-        "games_away": 13,
-        "rank_home": 65,
-        "rank_away": 212,
-        "p3_home": 28.322222222222223,
-        "p3_away": 27.835294117647056,
-        "p2_home": 48.977777777777774,
-        "p2_away": 43.50588235294118
+        "away_score": 62.5,
+        "home_score": 78.2,
+        "spread": -15.7,
+        "total": 140.7,
+        "proj_poss": 73.7,
+        "margin_home": 15.7,
+        "games_home": 15,
+        "games_away": 14,
+        "rank_home": 67,
+        "rank_away": 205,
+        "p3_home": 28.989473684210523,
+        "p3_away": 27.522222222222222,
+        "p2_home": 49.578947368421055,
+        "p2_away": 43.166666666666664
       }
     },
     {
@@ -548,20 +524,20 @@
         "no market line (nothing to anchor against)"
       ],
       "model": {
-        "away_score": 56.5,
-        "home_score": 70.2,
-        "spread": -13.6,
-        "total": 126.7,
-        "proj_poss": 68.7,
-        "margin_home": 13.6,
-        "games_home": 11,
-        "games_away": 12,
-        "rank_home": 112,
-        "rank_away": 227,
-        "p3_home": 29.333333333333336,
-        "p3_away": 27.375,
-        "p2_home": 47.84,
-        "p2_away": 43.574999999999996
+        "away_score": 56.2,
+        "home_score": 70.7,
+        "spread": -14.5,
+        "total": 126.8,
+        "proj_poss": 68.9,
+        "margin_home": 14.5,
+        "games_home": 12,
+        "games_away": 13,
+        "rank_home": 105,
+        "rank_away": 234,
+        "p3_home": 30.174999999999997,
+        "p3_away": 27.158823529411766,
+        "p2_home": 47.974999999999994,
+        "p2_away": 43.41176470588236
       }
     },
     {
@@ -578,20 +554,20 @@
         "no market line (nothing to anchor against)"
       ],
       "model": {
-        "away_score": 49.1,
-        "home_score": 79.8,
-        "spread": -30.7,
-        "total": 128.9,
-        "proj_poss": 71.5,
-        "margin_home": 30.7,
-        "games_home": 13,
-        "games_away": 10,
+        "away_score": 50.2,
+        "home_score": 81.2,
+        "spread": -31.0,
+        "total": 131.4,
+        "proj_poss": 72.0,
+        "margin_home": 31.0,
+        "games_home": 14,
+        "games_away": 11,
         "rank_home": 94,
         "rank_away": 355,
-        "p3_home": 27.36470588235294,
-        "p3_away": 23.9,
-        "p2_home": 45.90588235294118,
-        "p2_away": 35.58571428571429
+        "p3_home": 27.411111111111108,
+        "p3_away": 23.713333333333335,
+        "p2_home": 46.26666666666667,
+        "p2_away": 36.50666666666667
       }
     },
     {
@@ -622,20 +598,20 @@
         "no market line (nothing to anchor against)"
       ],
       "model": {
-        "away_score": 41.4,
-        "home_score": 75.2,
-        "spread": -33.7,
-        "total": 116.6,
-        "proj_poss": 68.2,
-        "margin_home": 33.7,
-        "games_home": 14,
-        "games_away": 12,
+        "away_score": 42.6,
+        "home_score": 76.2,
+        "spread": -33.6,
+        "total": 118.9,
+        "proj_poss": 68.8,
+        "margin_home": 33.6,
+        "games_home": 15,
+        "games_away": 13,
         "rank_home": 37,
-        "rank_away": 332,
-        "p3_home": 30.77777777777778,
-        "p3_away": 26.95,
-        "p2_home": 50.888888888888886,
-        "p2_away": 41.775
+        "rank_away": 331,
+        "p3_home": 30.642105263157895,
+        "p3_away": 27.9,
+        "p2_home": 51.347368421052636,
+        "p2_away": 41.3235294117647
       }
     },
     {
@@ -652,20 +628,20 @@
         "no market line (nothing to anchor against)"
       ],
       "model": {
-        "away_score": 66.8,
-        "home_score": 59.9,
-        "spread": 6.9,
-        "total": 126.8,
-        "proj_poss": 70.1,
-        "margin_home": -6.9,
-        "games_home": 9,
-        "games_away": 14,
-        "rank_home": 165,
-        "rank_away": 74,
-        "p3_home": 30.3,
-        "p3_away": 28.944444444444443,
-        "p2_home": 47.57692307692307,
-        "p2_away": 46.888888888888886
+        "away_score": 67.6,
+        "home_score": 61.4,
+        "spread": 6.1,
+        "total": 129.0,
+        "proj_poss": 70.2,
+        "margin_home": -6.1,
+        "games_home": 10,
+        "games_away": 15,
+        "rank_home": 161,
+        "rank_away": 78,
+        "p3_home": 30.6,
+        "p3_away": 29.11578947368421,
+        "p2_home": 48.08571428571428,
+        "p2_away": 47.41578947368421
       }
     },
     {
@@ -696,20 +672,20 @@
         "no market line (nothing to anchor against)"
       ],
       "model": {
-        "away_score": 54.4,
-        "home_score": 72.1,
-        "spread": -17.7,
-        "total": 126.5,
-        "proj_poss": 68.2,
-        "margin_home": 17.7,
-        "games_home": 14,
-        "games_away": 11,
-        "rank_home": 53,
-        "rank_away": 170,
-        "p3_home": 33.72222222222222,
-        "p3_away": 31.2,
-        "p2_home": 51.41111111111111,
-        "p2_away": 42.013333333333335
+        "away_score": 55.9,
+        "home_score": 72.7,
+        "spread": -16.8,
+        "total": 128.6,
+        "proj_poss": 68.3,
+        "margin_home": 16.8,
+        "games_home": 15,
+        "games_away": 12,
+        "rank_home": 55,
+        "rank_away": 164,
+        "p3_home": 33.82105263157895,
+        "p3_away": 32.150000000000006,
+        "p2_home": 52.06842105263158,
+        "p2_away": 41.724999999999994
       }
     },
     {
@@ -726,20 +702,20 @@
         "no market line (nothing to anchor against)"
       ],
       "model": {
-        "away_score": 70.3,
-        "home_score": 66.6,
-        "spread": 3.7,
+        "away_score": 70.9,
+        "home_score": 66.2,
+        "spread": 4.7,
         "total": 137.0,
-        "proj_poss": 74.0,
-        "margin_home": -3.7,
-        "games_home": 17,
-        "games_away": 12,
+        "proj_poss": 74.4,
+        "margin_home": -4.7,
+        "games_home": 18,
+        "games_away": 13,
         "rank_home": 350,
-        "rank_away": 321,
-        "p3_home": 22.461904761904762,
-        "p3_away": 27.575,
-        "p2_home": 38.34285714285714,
-        "p2_away": 39.875
+        "rank_away": 312,
+        "p3_home": 22.209090909090907,
+        "p3_away": 26.60588235294118,
+        "p2_home": 38.690909090909095,
+        "p2_away": 41.517647058823535
       }
     },
     {
@@ -756,20 +732,20 @@
         "no market line (nothing to anchor against)"
       ],
       "model": {
-        "away_score": 41.0,
-        "home_score": 67.2,
-        "spread": -26.2,
-        "total": 108.1,
-        "proj_poss": 67.3,
-        "margin_home": 26.2,
-        "games_home": 9,
-        "games_away": 12,
-        "rank_home": 159,
+        "away_score": 39.8,
+        "home_score": 66.5,
+        "spread": -26.7,
+        "total": 106.3,
+        "proj_poss": 67.0,
+        "margin_home": 26.7,
+        "games_home": 10,
+        "games_away": 13,
+        "rank_home": 150,
         "rank_away": 360,
-        "p3_home": 33.215384615384615,
-        "p3_away": 23.625,
-        "p2_home": 41.43076923076923,
-        "p2_away": 38.5
+        "p3_home": 32.285714285714285,
+        "p3_away": 23.623529411764707,
+        "p2_home": 42.75714285714285,
+        "p2_away": 37.900000000000006
       }
     },
     {
@@ -786,20 +762,20 @@
         "no market line (nothing to anchor against)"
       ],
       "model": {
-        "away_score": 54.0,
-        "home_score": 88.3,
-        "spread": -34.2,
-        "total": 142.3,
-        "proj_poss": 71.3,
-        "margin_home": 34.2,
-        "games_home": 13,
-        "games_away": 11,
-        "rank_home": 51,
-        "rank_away": 337,
-        "p3_home": 32.747058823529414,
-        "p3_away": 30.186666666666667,
-        "p2_home": 49.65294117647059,
-        "p2_away": 38.92666666666666
+        "away_score": 54.1,
+        "home_score": 88.7,
+        "spread": -34.6,
+        "total": 142.9,
+        "proj_poss": 71.4,
+        "margin_home": 34.6,
+        "games_home": 14,
+        "games_away": 12,
+        "rank_home": 50,
+        "rank_away": 339,
+        "p3_home": 32.03333333333333,
+        "p3_away": 28.924999999999997,
+        "p2_home": 50.31111111111111,
+        "p2_away": 38.325
       }
     },
     {
@@ -816,20 +792,20 @@
         "no market line (nothing to anchor against)"
       ],
       "model": {
-        "away_score": 68.0,
-        "home_score": 76.3,
-        "spread": -8.3,
-        "total": 144.3,
-        "proj_poss": 73.7,
-        "margin_home": 8.3,
-        "games_home": 14,
-        "games_away": 14,
-        "rank_home": 106,
-        "rank_away": 148,
-        "p3_home": 33.06666666666666,
-        "p3_away": 32.8,
-        "p2_home": 51.644444444444446,
-        "p2_away": 45.65555555555555
+        "away_score": 66.9,
+        "home_score": 76.2,
+        "spread": -9.2,
+        "total": 143.1,
+        "proj_poss": 73.5,
+        "margin_home": 9.2,
+        "games_home": 15,
+        "games_away": 15,
+        "rank_home": 104,
+        "rank_away": 146,
+        "p3_home": 33.142105263157895,
+        "p3_away": 32.968421052631584,
+        "p2_home": 51.978947368421046,
+        "p2_away": 44.61578947368421
       }
     },
     {
@@ -860,20 +836,20 @@
         "no market line (nothing to anchor against)"
       ],
       "model": {
-        "away_score": 58.6,
-        "home_score": 65.8,
-        "spread": -7.2,
-        "total": 124.3,
-        "proj_poss": 68.7,
-        "margin_home": 7.2,
-        "games_home": 12,
-        "games_away": 13,
-        "rank_home": 144,
+        "away_score": 58.5,
+        "home_score": 65.4,
+        "spread": -6.9,
+        "total": 123.9,
+        "proj_poss": 68.8,
+        "margin_home": 6.9,
+        "games_home": 13,
+        "games_away": 14,
+        "rank_home": 145,
         "rank_away": 192,
-        "p3_home": 30.450000000000003,
-        "p3_away": 30.27058823529412,
-        "p2_home": 40.25,
-        "p2_away": 50.135294117647064
+        "p3_home": 29.829411764705885,
+        "p3_away": 30.27777777777778,
+        "p2_home": 40.45294117647059,
+        "p2_away": 50.544444444444444
       }
     },
     {
@@ -890,28 +866,28 @@
         "no market line (nothing to anchor against)"
       ],
       "model": {
-        "away_score": 52.5,
-        "home_score": 62.0,
-        "spread": -9.5,
-        "total": 114.5,
-        "proj_poss": 68.1,
-        "margin_home": 9.5,
-        "games_home": 13,
-        "games_away": 11,
-        "rank_home": 98,
-        "rank_away": 153,
-        "p3_home": 29.676470588235297,
-        "p3_away": 27.94,
-        "p2_home": 45.423529411764704,
-        "p2_away": 46.88666666666666
+        "away_score": 52.3,
+        "home_score": 64.2,
+        "spread": -11.9,
+        "total": 116.5,
+        "proj_poss": 67.7,
+        "margin_home": 11.9,
+        "games_home": 14,
+        "games_away": 12,
+        "rank_home": 88,
+        "rank_away": 174,
+        "p3_home": 31.077777777777776,
+        "p3_away": 27.25,
+        "p2_home": 45.833333333333336,
+        "p2_away": 46.55
       }
     },
     {
-      "espn_event_id": "401917771",
-      "matchup": "Loyola Marymount Lions @ Nevada Wolf Pack",
-      "home_short": "Nevada",
-      "away_short": "Loyola Marymount",
-      "start": "2026-12-22T22:00Z",
+      "espn_event_id": "401926053",
+      "matchup": "North Texas Mean Green @ Northern Colorado Bears",
+      "home_short": "Northern Colorado",
+      "away_short": "North Texas",
+      "start": "2026-12-22T20:00Z",
       "neutral_site": false,
       "status": "graded",
       "cards": [],
@@ -920,28 +896,58 @@
         "no market line (nothing to anchor against)"
       ],
       "model": {
-        "away_score": 70.8,
-        "home_score": 61.6,
-        "spread": 9.2,
-        "total": 132.4,
-        "proj_poss": 71.2,
-        "margin_home": -9.2,
-        "games_home": 13,
+        "away_score": 63.8,
+        "home_score": 68.9,
+        "spread": -5.1,
+        "total": 132.7,
+        "proj_poss": 70.6,
+        "margin_home": 5.1,
+        "games_home": 14,
+        "games_away": 13,
+        "rank_home": 134,
+        "rank_away": 151,
+        "p3_home": 32.955555555555556,
+        "p3_away": 29.094117647058823,
+        "p2_home": 46.37777777777778,
+        "p2_away": 43.523529411764706
+      }
+    },
+    {
+      "espn_event_id": "401920505",
+      "matchup": "Wyoming Cowgirls @ Denver Pioneers",
+      "home_short": "Denver",
+      "away_short": "Wyoming",
+      "start": "2026-12-22T20:00Z",
+      "neutral_site": false,
+      "status": "graded",
+      "cards": [],
+      "shadow": [],
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
+      ],
+      "model": {
+        "away_score": 57.8,
+        "home_score": 61.8,
+        "spread": -3.9,
+        "total": 119.6,
+        "proj_poss": 67.9,
+        "margin_home": 3.9,
+        "games_home": 14,
         "games_away": 13,
         "rank_home": 264,
-        "rank_away": 125,
-        "p3_home": 26.36470588235294,
-        "p3_away": 31.94705882352941,
-        "p2_home": 42.74117647058824,
-        "p2_away": 46.51764705882353
+        "rank_away": 271,
+        "p3_home": 27.744444444444444,
+        "p3_away": 32.28235294117648,
+        "p2_home": 41.611111111111114,
+        "p2_away": 42.55294117647059
       }
     },
     {
-      "espn_event_id": "401917769",
-      "matchup": "Texas A&M-Corpus Christi Islanders @ Pacific Tigers",
-      "home_short": "Pacific",
-      "away_short": "Texas A&M-Corpus Christi",
-      "start": "2026-12-22T22:00Z",
+      "espn_event_id": "401906072",
+      "matchup": "Southern Utah Thunderbirds @ California Golden Bears",
+      "home_short": "California",
+      "away_short": "Southern Utah",
+      "start": "2026-12-22T20:00Z",
       "neutral_site": false,
       "status": "graded",
       "cards": [],
@@ -950,20 +956,20 @@
         "no market line (nothing to anchor against)"
       ],
       "model": {
-        "away_score": 49.3,
-        "home_score": 62.6,
-        "spread": -13.3,
-        "total": 111.9,
-        "proj_poss": 66.6,
-        "margin_home": 13.3,
-        "games_home": 12,
-        "games_away": 11,
-        "rank_home": 196,
-        "rank_away": 323,
-        "p3_home": 33.375,
-        "p3_away": 26.653333333333332,
-        "p2_home": 40.175000000000004,
-        "p2_away": 41.346666666666664
+        "away_score": 61.8,
+        "home_score": 81.2,
+        "spread": -19.4,
+        "total": 143.0,
+        "proj_poss": 71.9,
+        "margin_home": 19.4,
+        "games_home": 14,
+        "games_away": 14,
+        "rank_home": 36,
+        "rank_away": 165,
+        "p3_home": 33.72222222222222,
+        "p3_away": 32.333333333333336,
+        "p2_home": 49.866666666666674,
+        "p2_away": 43.988888888888894
       }
     },
     {
@@ -974,22 +980,47 @@
       "start": "2026-12-22T23:00Z",
       "neutral_site": false,
       "status": "graded",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "no edge cleared the gates"
+      "cards": [
+        {
+          "bet_label": "Over 133.5",
+          "market": "total",
+          "side": "over",
+          "book": "betmgm",
+          "price_american": -105,
+          "line": 133.5,
+          "fair_prob": 0.5372,
+          "fair_american": -116,
+          "edge": 0.0489,
+          "confidence": 8,
+          "unit_size": 1.0,
+          "risk": "Standard",
+          "reasoning": [
+            "Model total 136.7 vs market 133.5",
+            "Anchored fair total 135.0 vs line 133.5"
+          ],
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "espn_event_id": "401923022",
+          "matchup": "Butler Bulldogs @ Creighton Bluejays",
+          "start": "2026-12-22T23:00Z"
+        }
       ],
+      "shadow": [],
+      "pass_reasons": [],
       "model": {
-        "away_score": 69.8,
-        "home_score": 66.6,
+        "away_score": 69.9,
+        "home_score": 66.8,
         "spread": 3.2,
-        "total": 136.4,
+        "total": 136.7,
         "proj_poss": 72.6,
         "margin_home": -3.2,
         "games_home": 12,
         "games_away": 14,
         "rank_home": 81,
-        "rank_away": 45,
+        "rank_away": 46,
         "p3_home": 31.3,
         "p3_away": 33.1,
         "p2_home": 45.65,
@@ -997,21 +1028,21 @@
       },
       "market": {
         "spread_home": 3.5,
-        "total": 133.0,
+        "total": 133.5,
         "spread_src": "consensus",
         "total_src": "consensus",
         "pinnacle_fair_home_ml": null
       },
       "sigma": {
         "spread": 11.21,
-        "total": 16.07
+        "total": 16.06
       },
       "anchored": {
         "margin_home": -3.2,
         "spread_shift": 0.3,
-        "total": 134.5,
+        "total": 135.0,
         "total_shift": 1.5,
-        "season_bias_applied": -0.56
+        "season_bias_applied": -1.17
       }
     },
     {
@@ -1028,7 +1059,7 @@
         "no market line (nothing to anchor against)"
       ],
       "model": {
-        "away_score": 70.7,
+        "away_score": 70.8,
         "home_score": 69.1,
         "spread": 1.6,
         "total": 139.9,
@@ -1036,8 +1067,8 @@
         "margin_home": -1.6,
         "games_home": 12,
         "games_away": 14,
-        "rank_home": 167,
-        "rank_away": 139,
+        "rank_home": 169,
+        "rank_away": 140,
         "p3_home": 30.025000000000002,
         "p3_away": 30.744444444444444,
         "p2_home": 45.175,
@@ -1058,16 +1089,16 @@
         "no market line (nothing to anchor against)"
       ],
       "model": {
-        "away_score": 65.9,
+        "away_score": 66.0,
         "home_score": 65.9,
-        "spread": -0.0,
+        "spread": 0.1,
         "total": 131.8,
         "proj_poss": 70.0,
-        "margin_home": 0.0,
+        "margin_home": -0.1,
         "games_home": 11,
         "games_away": 13,
-        "rank_home": 175,
-        "rank_away": 164,
+        "rank_home": 176,
+        "rank_away": 162,
         "p3_home": 31.16666666666667,
         "p3_away": 33.79411764705882,
         "p2_home": 42.18666666666667,
@@ -1088,7 +1119,7 @@
         "no market line (nothing to anchor against)"
       ],
       "model": {
-        "away_score": 58.9,
+        "away_score": 58.8,
         "home_score": 78.7,
         "spread": -19.9,
         "total": 137.6,
@@ -1096,8 +1127,8 @@
         "margin_home": 19.9,
         "games_home": 11,
         "games_away": 15,
-        "rank_home": 129,
-        "rank_away": 331,
+        "rank_home": 128,
+        "rank_away": 330,
         "p3_home": 36.553333333333335,
         "p3_away": 25.905263157894737,
         "p2_home": 45.43333333333334,
@@ -1118,10 +1149,10 @@
         "no market line (nothing to anchor against)"
       ],
       "model": {
-        "away_score": 67.2,
+        "away_score": 67.3,
         "home_score": 58.2,
         "spread": 9.1,
-        "total": 125.4,
+        "total": 125.5,
         "proj_poss": 67.8,
         "margin_home": -9.1,
         "games_home": 12,
