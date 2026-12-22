@@ -1,11 +1,11 @@
 {
   "date": "2026-12-22",
-  "generated_at": "2026-12-22T16:22:26.963105Z",
+  "generated_at": "2026-12-22T17:55:22.768388Z",
   "market_bias": {
     "n_spread_lines": 11,
     "n_total_lines": 11,
-    "mean_spread_delta": 4.98,
-    "mean_total_delta": 2.04
+    "mean_spread_delta": 4.75,
+    "mean_total_delta": -4.05
   },
   "odds_available": true,
   "n_games": 37,
@@ -117,59 +117,33 @@
       "start": "2026-12-22T23:00Z"
     },
     {
-      "bet_label": "Campbell Fighting Camels +32.5",
+      "bet_label": "Boston College Eagles +39.5",
       "market": "spread",
       "side": "away",
-      "book": "espnbet",
+      "book": "hardrockbet",
       "price_american": -115,
-      "line": 32.5,
-      "fair_prob": 0.5502,
-      "fair_american": -122,
-      "edge": 0.0287,
+      "line": 39.5,
+      "fair_prob": 0.551,
+      "fair_american": -123,
+      "edge": 0.0302,
       "confidence": 9,
       "unit_size": 0.5,
       "risk": "Lean",
       "reasoning": [
-        "Model margin +21.9 vs market +32.5 (home)",
-        "Anchored fair margin +31.0 vs line +32.5 (away)"
+        "Model margin +20.2 vs market +39.5 (home)",
+        "Anchored fair margin +38.0 vs line +39.5 (away)"
       ],
       "pass_triggers": [
         "Key player ruled out after card is posted",
         "Line moves through our fair value before tip",
         "Confirmed lineup/coaching news that invalidates the Torvik profile"
       ],
-      "espn_event_id": "401913704",
-      "matchup": "Campbell Fighting Camels @ Richmond Spiders",
-      "start": "2026-12-22T16:00Z"
+      "espn_event_id": "401918043",
+      "matchup": "Boston College Eagles @ Miami Hurricanes",
+      "start": "2026-12-22T17:00Z"
     }
   ],
   "shadow_cards": [
-    {
-      "bet_label": "Under 128.5",
-      "market": "total",
-      "side": "under",
-      "book": "draftkings",
-      "price_american": -110,
-      "line": 128.5,
-      "fair_prob": 0.5384,
-      "fair_american": -117,
-      "edge": 0.0279,
-      "confidence": 7,
-      "unit_size": 0.5,
-      "risk": "Shadow",
-      "reasoning": [
-        "Model total 128.1 vs market 128.5",
-        "Anchored fair total 127.0 vs line 128.5"
-      ],
-      "pass_triggers": [
-        "Key player ruled out after card is posted",
-        "Line moves through our fair value before tip",
-        "Confirmed lineup/coaching news that invalidates the Torvik profile"
-      ],
-      "espn_event_id": "401921458",
-      "matchup": "Western Michigan Broncos @ Purdue Boilermakers",
-      "start": "2026-12-22T17:00Z"
-    },
     {
       "bet_label": "Under 119.5",
       "market": "total",
@@ -251,127 +225,6 @@
   ],
   "games": [
     {
-      "espn_event_id": "401913821",
-      "matchup": "UMass Lowell River Hawks @ Northeastern Huskies",
-      "home_short": "Northeastern",
-      "away_short": "UMass Lowell",
-      "start": "2026-12-22T16:00Z",
-      "neutral_site": false,
-      "status": "graded",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "no edge cleared the gates"
-      ],
-      "model": {
-        "away_score": 59.6,
-        "home_score": 66.1,
-        "spread": -6.5,
-        "total": 125.7,
-        "proj_poss": 68.7,
-        "margin_home": 6.5,
-        "games_home": 9,
-        "games_away": 13,
-        "rank_home": 280,
-        "rank_away": 312,
-        "p3_home": 28.246153846153845,
-        "p3_away": 27.529411764705884,
-        "p2_home": 45.37692307692308,
-        "p2_away": 43.84705882352941
-      },
-      "market": {
-        "spread_home": 1.5,
-        "total": 115.0,
-        "spread_src": "consensus",
-        "total_src": "consensus",
-        "pinnacle_fair_home_ml": null
-      },
-      "sigma": {
-        "spread": 11.15,
-        "total": 15.4
-      },
-      "anchored": {
-        "margin_home": 0.0,
-        "spread_shift": 1.5,
-        "total": 116.5,
-        "total_shift": 1.5,
-        "season_bias_applied": -1.66
-      }
-    },
-    {
-      "espn_event_id": "401913704",
-      "matchup": "Campbell Fighting Camels @ Richmond Spiders",
-      "home_short": "Richmond",
-      "away_short": "Campbell",
-      "start": "2026-12-22T16:00Z",
-      "neutral_site": false,
-      "status": "graded",
-      "cards": [
-        {
-          "bet_label": "Campbell Fighting Camels +32.5",
-          "market": "spread",
-          "side": "away",
-          "book": "espnbet",
-          "price_american": -115,
-          "line": 32.5,
-          "fair_prob": 0.5502,
-          "fair_american": -122,
-          "edge": 0.0287,
-          "confidence": 9,
-          "unit_size": 0.5,
-          "risk": "Lean",
-          "reasoning": [
-            "Model margin +21.9 vs market +32.5 (home)",
-            "Anchored fair margin +31.0 vs line +32.5 (away)"
-          ],
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "espn_event_id": "401913704",
-          "matchup": "Campbell Fighting Camels @ Richmond Spiders",
-          "start": "2026-12-22T16:00Z"
-        }
-      ],
-      "shadow": [],
-      "pass_reasons": [],
-      "model": {
-        "away_score": 54.4,
-        "home_score": 76.3,
-        "spread": -21.9,
-        "total": 130.7,
-        "proj_poss": 67.5,
-        "margin_home": 21.9,
-        "games_home": 13,
-        "games_away": 13,
-        "rank_home": 96,
-        "rank_away": 324,
-        "p3_home": 36.65294117647059,
-        "p3_away": 30.517647058823528,
-        "p2_home": 53.60588235294117,
-        "p2_away": 45.12352941176471
-      },
-      "market": {
-        "spread_home": -32.5,
-        "total": 127.5,
-        "spread_src": "consensus",
-        "total_src": "consensus",
-        "pinnacle_fair_home_ml": null
-      },
-      "sigma": {
-        "spread": 11.88,
-        "total": 15.7
-      },
-      "anchored": {
-        "margin_home": 31.0,
-        "spread_shift": -1.5,
-        "total": 129.0,
-        "total_shift": 1.5,
-        "season_bias_applied": -1.66
-      }
-    },
-    {
       "espn_event_id": "401927067",
       "matchup": "Old Dominion Monarchs @ Illinois Fighting Illini",
       "home_short": "Illinois",
@@ -401,8 +254,8 @@
         "p2_away": 43.275000000000006
       },
       "market": {
-        "spread_home": -33.5,
-        "total": 143.5,
+        "spread_home": -44.5,
+        "total": 160.5,
         "spread_src": "consensus",
         "total_src": "consensus",
         "pinnacle_fair_home_ml": null
@@ -412,11 +265,59 @@
         "total": 16.45
       },
       "anchored": {
-        "margin_home": 32.9,
-        "spread_shift": -0.6,
-        "total": 143.24,
-        "total_shift": -0.26,
-        "season_bias_applied": -1.66
+        "margin_home": 43.0,
+        "spread_shift": -1.5,
+        "total": 159.0,
+        "total_shift": -1.5,
+        "season_bias_applied": -1.76
+      }
+    },
+    {
+      "espn_event_id": "401913821",
+      "matchup": "UMass Lowell River Hawks @ Northeastern Huskies",
+      "home_short": "Northeastern",
+      "away_short": "UMass Lowell",
+      "start": "2026-12-22T16:00Z",
+      "neutral_site": false,
+      "status": "graded",
+      "cards": [],
+      "shadow": [],
+      "pass_reasons": [
+        "no edge cleared the gates"
+      ],
+      "model": {
+        "away_score": 59.6,
+        "home_score": 66.1,
+        "spread": -6.5,
+        "total": 125.7,
+        "proj_poss": 68.7,
+        "margin_home": 6.5,
+        "games_home": 9,
+        "games_away": 13,
+        "rank_home": 280,
+        "rank_away": 312,
+        "p3_home": 28.246153846153845,
+        "p3_away": 27.529411764705884,
+        "p2_home": 45.37692307692308,
+        "p2_away": 43.84705882352941
+      },
+      "market": {
+        "spread_home": -9.5,
+        "total": 132.5,
+        "spread_src": "consensus",
+        "total_src": "consensus",
+        "pinnacle_fair_home_ml": null
+      },
+      "sigma": {
+        "spread": 11.15,
+        "total": 15.39
+      },
+      "anchored": {
+        "margin_home": 8.0,
+        "spread_shift": -1.5,
+        "total": 131.0,
+        "total_shift": -1.5,
+        "season_bias_applied": -1.76
       }
     },
     {
@@ -458,34 +359,7 @@
       "neutral_site": false,
       "status": "graded",
       "cards": [],
-      "shadow": [
-        {
-          "bet_label": "Under 128.5",
-          "market": "total",
-          "side": "under",
-          "book": "draftkings",
-          "price_american": -110,
-          "line": 128.5,
-          "fair_prob": 0.5384,
-          "fair_american": -117,
-          "edge": 0.0279,
-          "confidence": 7,
-          "unit_size": 0.5,
-          "risk": "Shadow",
-          "reasoning": [
-            "Model total 128.1 vs market 128.5",
-            "Anchored fair total 127.0 vs line 128.5"
-          ],
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "espn_event_id": "401921458",
-          "matchup": "Western Michigan Broncos @ Purdue Boilermakers",
-          "start": "2026-12-22T17:00Z"
-        }
-      ],
+      "shadow": [],
       "pass_reasons": [
         "no edge cleared the gates"
       ],
@@ -506,22 +380,22 @@
         "p2_away": 43.57142857142857
       },
       "market": {
-        "spread_home": -15.5,
-        "total": 128.5,
+        "spread_home": -2.0,
+        "total": 148.5,
         "spread_src": "consensus",
         "total_src": "consensus",
         "pinnacle_fair_home_ml": null
       },
       "sigma": {
         "spread": 11.27,
-        "total": 15.54
+        "total": 15.53
       },
       "anchored": {
-        "margin_home": 15.1,
-        "spread_shift": -0.4,
-        "total": 127.0,
+        "margin_home": 3.5,
+        "spread_shift": 1.5,
+        "total": 147.0,
         "total_shift": -1.5,
-        "season_bias_applied": -1.66
+        "season_bias_applied": -1.76
       }
     },
     {
@@ -606,11 +480,36 @@
       "start": "2026-12-22T17:00Z",
       "neutral_site": false,
       "status": "graded",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "no edge cleared the gates"
+      "cards": [
+        {
+          "bet_label": "Boston College Eagles +39.5",
+          "market": "spread",
+          "side": "away",
+          "book": "hardrockbet",
+          "price_american": -115,
+          "line": 39.5,
+          "fair_prob": 0.551,
+          "fair_american": -123,
+          "edge": 0.0302,
+          "confidence": 9,
+          "unit_size": 0.5,
+          "risk": "Lean",
+          "reasoning": [
+            "Model margin +20.2 vs market +39.5 (home)",
+            "Anchored fair margin +38.0 vs line +39.5 (away)"
+          ],
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "espn_event_id": "401918043",
+          "matchup": "Boston College Eagles @ Miami Hurricanes",
+          "start": "2026-12-22T17:00Z"
+        }
       ],
+      "shadow": [],
+      "pass_reasons": [],
       "model": {
         "away_score": 56.6,
         "home_score": 76.9,
@@ -628,22 +527,22 @@
         "p2_away": 45.12941176470588
       },
       "market": {
-        "spread_home": -21.5,
-        "total": 132.0,
+        "spread_home": -39.5,
+        "total": 133.5,
         "spread_src": "consensus",
         "total_src": "consensus",
         "pinnacle_fair_home_ml": null
       },
       "sigma": {
         "spread": 11.69,
-        "total": 15.87
+        "total": 15.86
       },
       "anchored": {
-        "margin_home": 20.2,
-        "spread_shift": -1.3,
-        "total": 131.84,
-        "total_shift": -0.16,
-        "season_bias_applied": -1.66
+        "margin_home": 38.0,
+        "spread_shift": -1.5,
+        "total": 132.0,
+        "total_shift": -1.5,
+        "season_bias_applied": -1.76
       }
     },
     {
@@ -674,6 +573,54 @@
         "p3_away": 27.835294117647056,
         "p2_home": 48.977777777777774,
         "p2_away": 43.50588235294118
+      }
+    },
+    {
+      "espn_event_id": "401913704",
+      "matchup": "Campbell Fighting Camels @ Richmond Spiders",
+      "home_short": "Richmond",
+      "away_short": "Campbell",
+      "start": "2026-12-22T16:00Z",
+      "neutral_site": false,
+      "status": "graded",
+      "cards": [],
+      "shadow": [],
+      "pass_reasons": [
+        "no edge cleared the gates"
+      ],
+      "model": {
+        "away_score": 54.4,
+        "home_score": 76.3,
+        "spread": -21.9,
+        "total": 130.7,
+        "proj_poss": 67.5,
+        "margin_home": 21.9,
+        "games_home": 13,
+        "games_away": 13,
+        "rank_home": 96,
+        "rank_away": 324,
+        "p3_home": 36.65294117647059,
+        "p3_away": 30.517647058823528,
+        "p2_home": 53.60588235294117,
+        "p2_away": 45.12352941176471
+      },
+      "market": {
+        "spread_home": -8.5,
+        "total": 138.5,
+        "spread_src": "consensus",
+        "total_src": "consensus",
+        "pinnacle_fair_home_ml": null
+      },
+      "sigma": {
+        "spread": 11.88,
+        "total": 15.69
+      },
+      "anchored": {
+        "margin_home": 10.0,
+        "spread_shift": 1.5,
+        "total": 137.0,
+        "total_shift": -1.5,
+        "season_bias_applied": -1.76
       }
     },
     {
@@ -846,7 +793,7 @@
         "spread_shift": -1.5,
         "total": 118.0,
         "total_shift": -1.5,
-        "season_bias_applied": -1.66
+        "season_bias_applied": -1.76
       }
     },
     {
@@ -936,9 +883,9 @@
       "anchored": {
         "margin_home": 17.7,
         "spread_shift": -0.8,
-        "total": 124.84,
-        "total_shift": -0.66,
-        "season_bias_applied": -1.66
+        "total": 124.74,
+        "total_shift": -0.76,
+        "season_bias_applied": -1.76
       }
     },
     {
@@ -1090,14 +1037,14 @@
       },
       "sigma": {
         "spread": 12.84,
-        "total": 16.32
+        "total": 16.31
       },
       "anchored": {
         "margin_home": -36.0,
         "spread_shift": 1.5,
         "total": 141.0,
         "total_shift": -1.5,
-        "season_bias_applied": -1.66
+        "season_bias_applied": -1.76
       }
     },
     {
@@ -1163,14 +1110,14 @@
       },
       "sigma": {
         "spread": 11.1,
-        "total": 16.42
+        "total": 16.41
       },
       "anchored": {
         "margin_home": 8.3,
         "spread_shift": -1.2,
-        "total": 142.64,
-        "total_shift": 1.14,
-        "season_bias_applied": -1.66
+        "total": 142.54,
+        "total_shift": 1.04,
+        "season_bias_applied": -1.76
       }
     },
     {
@@ -1359,14 +1306,14 @@
       },
       "sigma": {
         "spread": 11.59,
-        "total": 16.3
+        "total": 16.29
       },
       "anchored": {
         "margin_home": 22.0,
         "spread_shift": -1.5,
-        "total": 140.24,
-        "total_shift": -0.26,
-        "season_bias_applied": -1.66
+        "total": 140.14,
+        "total_shift": -0.36,
+        "season_bias_applied": -1.76
       }
     },
     {
@@ -1578,14 +1525,14 @@
       },
       "sigma": {
         "spread": 11.21,
-        "total": 16.02
+        "total": 16.01
       },
       "anchored": {
         "margin_home": -3.2,
         "spread_shift": -0.7,
         "total": 134.0,
         "total_shift": 1.5,
-        "season_bias_applied": -1.66
+        "season_bias_applied": -1.76
       }
     },
     {
