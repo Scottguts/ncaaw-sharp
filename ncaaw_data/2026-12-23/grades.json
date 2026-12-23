@@ -1,16 +1,16 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-23T12:40:13.833398Z",
+  "generated_at": "2026-12-23T13:01:38.199805Z",
   "market_bias": {
-    "n_spread_lines": 4,
-    "n_total_lines": 4,
-    "mean_spread_delta": 0.35,
-    "mean_total_delta": 3.73
+    "n_spread_lines": 5,
+    "n_total_lines": 5,
+    "mean_spread_delta": 0.5,
+    "mean_total_delta": 3.78
   },
   "odds_available": true,
   "n_games": 6,
-  "n_cards": 1,
-  "total_units": 1.0,
+  "n_cards": 2,
+  "total_units": 1.5,
   "cards": [
     {
       "bet_label": "Xavier Musketeers +10.5",
@@ -37,6 +37,32 @@
       "espn_event_id": "401923025",
       "matchup": "Xavier Musketeers @ Seton Hall Pirates",
       "start": "2026-12-23T17:00Z"
+    },
+    {
+      "bet_label": "Georgetown Hoyas -10.5",
+      "market": "spread",
+      "side": "home",
+      "book": "ballybet",
+      "price_american": -108,
+      "line": -10.5,
+      "fair_prob": 0.5325,
+      "fair_american": -114,
+      "edge": 0.0256,
+      "confidence": 6,
+      "unit_size": 0.5,
+      "risk": "Lean",
+      "reasoning": [
+        "Model margin +11.4 vs market +10.5 (home)",
+        "Anchored fair margin +11.4 vs line -10.5 (home)"
+      ],
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "espn_event_id": "401923023",
+      "matchup": "Providence Friars @ Georgetown Hoyas",
+      "start": "2026-12-23T17:00Z"
     }
   ],
   "shadow_cards": [
@@ -49,12 +75,12 @@
       "line": 126.5,
       "fair_prob": 0.5377,
       "fair_american": -116,
-      "edge": 0.0266,
+      "edge": 0.0265,
       "confidence": 8,
       "unit_size": 0.5,
       "risk": "Shadow",
       "reasoning": [
-        "Model total 133.0 vs market 126.5",
+        "Model total 133.3 vs market 126.5",
         "Anchored fair total 128.0 vs line 126.5"
       ],
       "pass_triggers": [
@@ -67,29 +93,29 @@
       "start": "2026-12-23T17:00Z"
     },
     {
-      "bet_label": "Georgetown Hoyas -10.5",
+      "bet_label": "High Point Panthers -16.5",
       "market": "spread",
       "side": "home",
-      "book": "draftkings",
-      "price_american": -110,
-      "line": -10.5,
-      "fair_prob": 0.5325,
-      "fair_american": -114,
-      "edge": 0.0167,
+      "book": "ballybet",
+      "price_american": -115,
+      "line": -16.5,
+      "fair_prob": 0.5416,
+      "fair_american": -118,
+      "edge": 0.0126,
       "confidence": 4,
       "unit_size": 0.5,
       "risk": "Shadow",
       "reasoning": [
-        "Model margin +11.4 vs market +10.5 (home)",
-        "Anchored fair margin +11.4 vs line -10.5 (home)"
+        "Model margin +17.7 vs market +16.5 (home)",
+        "Anchored fair margin +17.7 vs line -16.5 (home)"
       ],
       "pass_triggers": [
         "Key player ruled out after card is posted",
         "Line moves through our fair value before tip",
         "Confirmed lineup/coaching news that invalidates the Torvik profile"
       ],
-      "espn_event_id": "401923023",
-      "matchup": "Providence Friars @ Georgetown Hoyas",
+      "espn_event_id": "401919653",
+      "matchup": "Norfolk State Spartans @ High Point Panthers",
       "start": "2026-12-23T17:00Z"
     },
     {
@@ -106,7 +132,7 @@
       "unit_size": 0.5,
       "risk": "Shadow",
       "reasoning": [
-        "Model total 144.3 vs market 138.5",
+        "Model total 144.5 vs market 138.5",
         "Anchored fair total 140.0 vs line 138.5"
       ],
       "pass_triggers": [
@@ -166,12 +192,12 @@
           "line": 126.5,
           "fair_prob": 0.5377,
           "fair_american": -116,
-          "edge": 0.0266,
+          "edge": 0.0265,
           "confidence": 8,
           "unit_size": 0.5,
           "risk": "Shadow",
           "reasoning": [
-            "Model total 133.0 vs market 126.5",
+            "Model total 133.3 vs market 126.5",
             "Anchored fair total 128.0 vs line 126.5"
           ],
           "pass_triggers": [
@@ -186,10 +212,10 @@
       ],
       "pass_reasons": [],
       "model": {
-        "away_score": 62.9,
-        "home_score": 70.1,
+        "away_score": 63.1,
+        "home_score": 70.2,
         "spread": -7.1,
-        "total": 133.0,
+        "total": 133.3,
         "proj_poss": 70.9,
         "margin_home": 7.1,
         "games_home": 15,
@@ -217,7 +243,7 @@
         "spread_shift": -1.5,
         "total": 128.0,
         "total_shift": 1.5,
-        "season_bias_applied": -1.64
+        "season_bias_applied": -1.83
       }
     },
     {
@@ -228,21 +254,20 @@
       "start": "2026-12-23T17:00Z",
       "neutral_site": false,
       "status": "graded",
-      "cards": [],
-      "shadow": [
+      "cards": [
         {
           "bet_label": "Georgetown Hoyas -10.5",
           "market": "spread",
           "side": "home",
-          "book": "draftkings",
-          "price_american": -110,
+          "book": "ballybet",
+          "price_american": -108,
           "line": -10.5,
           "fair_prob": 0.5325,
           "fair_american": -114,
-          "edge": 0.0167,
-          "confidence": 4,
+          "edge": 0.0256,
+          "confidence": 6,
           "unit_size": 0.5,
-          "risk": "Shadow",
+          "risk": "Lean",
           "reasoning": [
             "Model margin +11.4 vs market +10.5 (home)",
             "Anchored fair margin +11.4 vs line -10.5 (home)"
@@ -257,20 +282,19 @@
           "start": "2026-12-23T17:00Z"
         }
       ],
-      "pass_reasons": [
-        "no edge cleared the gates"
-      ],
+      "shadow": [],
+      "pass_reasons": [],
       "model": {
-        "away_score": 56.6,
-        "home_score": 68.0,
+        "away_score": 56.7,
+        "home_score": 68.1,
         "spread": -11.4,
-        "total": 124.6,
+        "total": 124.8,
         "proj_poss": 69.2,
         "margin_home": 11.4,
         "games_home": 15,
         "games_away": 14,
         "rank_home": 109,
-        "rank_away": 193,
+        "rank_away": 194,
         "p3_home": 33.21578947368421,
         "p3_away": 24.322222222222223,
         "p2_home": 49.863157894736844,
@@ -290,9 +314,9 @@
       "anchored": {
         "margin_home": 11.4,
         "spread_shift": 0.9,
-        "total": 122.96,
-        "total_shift": -0.54,
-        "season_bias_applied": -1.64
+        "total": 122.97,
+        "total_shift": -0.53,
+        "season_bias_applied": -1.83
       }
     },
     {
@@ -304,25 +328,70 @@
       "neutral_site": false,
       "status": "graded",
       "cards": [],
-      "shadow": [],
+      "shadow": [
+        {
+          "bet_label": "High Point Panthers -16.5",
+          "market": "spread",
+          "side": "home",
+          "book": "ballybet",
+          "price_american": -115,
+          "line": -16.5,
+          "fair_prob": 0.5416,
+          "fair_american": -118,
+          "edge": 0.0126,
+          "confidence": 4,
+          "unit_size": 0.5,
+          "risk": "Shadow",
+          "reasoning": [
+            "Model margin +17.7 vs market +16.5 (home)",
+            "Anchored fair margin +17.7 vs line -16.5 (home)"
+          ],
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "espn_event_id": "401919653",
+          "matchup": "Norfolk State Spartans @ High Point Panthers",
+          "start": "2026-12-23T17:00Z"
+        }
+      ],
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "model": {
-        "away_score": 55.4,
-        "home_score": 73.1,
+        "away_score": 55.5,
+        "home_score": 73.2,
         "spread": -17.7,
-        "total": 128.5,
-        "proj_poss": 70.5,
+        "total": 128.7,
+        "proj_poss": 70.6,
         "margin_home": 17.7,
         "games_home": 14,
         "games_away": 15,
-        "rank_home": 115,
+        "rank_home": 114,
         "rank_away": 291,
         "p3_home": 29.8,
         "p3_away": 27.094736842105263,
         "p2_home": 47.63333333333333,
         "p2_away": 35.04210526315789
+      },
+      "market": {
+        "spread_home": -16.5,
+        "total": 125.5,
+        "spread_src": "consensus",
+        "total_src": "consensus",
+        "pinnacle_fair_home_ml": null
+      },
+      "sigma": {
+        "spread": 11.48,
+        "total": 15.57
+      },
+      "anchored": {
+        "margin_home": 17.7,
+        "spread_shift": 1.2,
+        "total": 126.87,
+        "total_shift": 1.37,
+        "season_bias_applied": -1.83
       }
     },
     {
@@ -349,7 +418,7 @@
           "unit_size": 0.5,
           "risk": "Shadow",
           "reasoning": [
-            "Model total 144.3 vs market 138.5",
+            "Model total 144.5 vs market 138.5",
             "Anchored fair total 140.0 vs line 138.5"
           ],
           "pass_triggers": [
@@ -366,11 +435,11 @@
         "no edge cleared the gates"
       ],
       "model": {
-        "away_score": 80.3,
-        "home_score": 64.0,
+        "away_score": 80.4,
+        "home_score": 64.1,
         "spread": 16.3,
-        "total": 144.3,
-        "proj_poss": 70.9,
+        "total": 144.5,
+        "proj_poss": 71.0,
         "margin_home": -16.3,
         "games_home": 14,
         "games_away": 14,
@@ -397,7 +466,7 @@
         "spread_shift": 1.5,
         "total": 140.0,
         "total_shift": 1.5,
-        "season_bias_applied": -1.64
+        "season_bias_applied": -1.83
       }
     },
     {
@@ -414,16 +483,16 @@
         "no edge cleared the gates"
       ],
       "model": {
-        "away_score": 55.9,
+        "away_score": 56.0,
         "home_score": 73.1,
-        "spread": -17.2,
-        "total": 129.0,
+        "spread": -17.1,
+        "total": 129.1,
         "proj_poss": 70.7,
-        "margin_home": 17.2,
+        "margin_home": 17.1,
         "games_home": 15,
         "games_away": 12,
         "rank_home": 96,
-        "rank_away": 256,
+        "rank_away": 257,
         "p3_home": 30.61052631578947,
         "p3_away": 26.624999999999996,
         "p2_home": 40.73157894736842,
@@ -437,15 +506,15 @@
         "pinnacle_fair_home_ml": null
       },
       "sigma": {
-        "spread": 11.44,
-        "total": 15.6
+        "spread": 11.43,
+        "total": 15.59
       },
       "anchored": {
-        "margin_home": 17.2,
-        "spread_shift": -0.3,
-        "total": 127.36,
-        "total_shift": -0.14,
-        "season_bias_applied": -1.64
+        "margin_home": 17.1,
+        "spread_shift": -0.4,
+        "total": 127.27,
+        "total_shift": -0.23,
+        "season_bias_applied": -1.83
       }
     },
     {
@@ -462,15 +531,15 @@
         "no market line (nothing to anchor against)"
       ],
       "model": {
-        "away_score": 70.9,
-        "home_score": 58.6,
-        "spread": 12.3,
-        "total": 129.5,
+        "away_score": 71.0,
+        "home_score": 58.8,
+        "spread": 12.2,
+        "total": 129.7,
         "proj_poss": 68.2,
-        "margin_home": -12.3,
+        "margin_home": -12.2,
         "games_home": 13,
         "games_away": 13,
-        "rank_home": 251,
+        "rank_home": 250,
         "rank_away": 86,
         "p3_home": 28.864705882352943,
         "p3_away": 33.95882352941177,
