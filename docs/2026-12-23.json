@@ -1,12 +1,80 @@
 {
-  "cards": [],
+  "cards": [
+    {
+      "bet_label": "Xavier Musketeers +10.5",
+      "book": "draftkings",
+      "confidence": 8,
+      "edge": 0.0479,
+      "espn_event_id": "401923025",
+      "fair_american": -124,
+      "fair_prob": 0.5536,
+      "line": 10.5,
+      "market": "spread",
+      "matchup": "Xavier Musketeers @ Seton Hall Pirates",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -112,
+      "reasoning": [
+        "Model margin +7.1 vs market +10.5 (home)",
+        "Anchored fair margin +9.0 vs line +10.5 (away)"
+      ],
+      "risk": "Standard",
+      "side": "away",
+      "start": "2026-12-23T17:00Z",
+      "unit_size": 1.0
+    }
+  ],
   "date": "2026-12-23",
   "games": [
     {
+      "anchored": {
+        "margin_home": 9.0,
+        "season_bias_applied": -1.64,
+        "spread_shift": -1.5,
+        "total": 128.0,
+        "total_shift": 1.5
+      },
       "away_short": "Xavier",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "Xavier Musketeers +10.5",
+          "book": "draftkings",
+          "confidence": 8,
+          "edge": 0.0479,
+          "espn_event_id": "401923025",
+          "fair_american": -124,
+          "fair_prob": 0.5536,
+          "line": 10.5,
+          "market": "spread",
+          "matchup": "Xavier Musketeers @ Seton Hall Pirates",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -112,
+          "reasoning": [
+            "Model margin +7.1 vs market +10.5 (home)",
+            "Anchored fair margin +9.0 vs line +10.5 (away)"
+          ],
+          "risk": "Standard",
+          "side": "away",
+          "start": "2026-12-23T17:00Z",
+          "unit_size": 1.0
+        }
+      ],
       "espn_event_id": "401923025",
       "home_short": "Seton Hall",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -10.5,
+        "spread_src": "consensus",
+        "total": 126.5,
+        "total_src": "consensus"
+      },
       "matchup": "Xavier Musketeers @ Seton Hall Pirates",
       "model": {
         "away_score": 62.9,
@@ -25,18 +93,61 @@
         "total": 133.0
       },
       "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
+      "pass_reasons": [],
+      "shadow": [
+        {
+          "bet_label": "Over 126.5",
+          "book": "draftkings",
+          "confidence": 8,
+          "edge": 0.0266,
+          "espn_event_id": "401923025",
+          "fair_american": -116,
+          "fair_prob": 0.5377,
+          "line": 126.5,
+          "market": "total",
+          "matchup": "Xavier Musketeers @ Seton Hall Pirates",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -110,
+          "reasoning": [
+            "Model total 133.0 vs market 126.5",
+            "Anchored fair total 128.0 vs line 126.5"
+          ],
+          "risk": "Shadow",
+          "side": "over",
+          "start": "2026-12-23T17:00Z",
+          "unit_size": 0.5
+        }
       ],
-      "shadow": [],
+      "sigma": {
+        "spread": 11.13,
+        "total": 15.84
+      },
       "start": "2026-12-23T17:00Z",
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": 11.4,
+        "season_bias_applied": -1.64,
+        "spread_shift": 0.9,
+        "total": 122.96,
+        "total_shift": -0.54
+      },
       "away_short": "Providence",
       "cards": [],
       "espn_event_id": "401923023",
       "home_short": "Georgetown",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -10.5,
+        "spread_src": "consensus",
+        "total": 123.5,
+        "total_src": "consensus"
+      },
       "matchup": "Providence Friars @ Georgetown Hoyas",
       "model": {
         "away_score": 56.6,
@@ -56,9 +167,40 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
-      "shadow": [],
+      "shadow": [
+        {
+          "bet_label": "Georgetown Hoyas -10.5",
+          "book": "draftkings",
+          "confidence": 4,
+          "edge": 0.0167,
+          "espn_event_id": "401923023",
+          "fair_american": -114,
+          "fair_prob": 0.5325,
+          "line": -10.5,
+          "market": "spread",
+          "matchup": "Providence Friars @ Georgetown Hoyas",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -110,
+          "reasoning": [
+            "Model margin +11.4 vs market +10.5 (home)",
+            "Anchored fair margin +11.4 vs line -10.5 (home)"
+          ],
+          "risk": "Shadow",
+          "side": "home",
+          "start": "2026-12-23T17:00Z",
+          "unit_size": 0.5
+        }
+      ],
+      "sigma": {
+        "spread": 11.02,
+        "total": 15.33
+      },
       "start": "2026-12-23T17:00Z",
       "status": "graded"
     },
@@ -93,10 +235,24 @@
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": -19.0,
+        "season_bias_applied": -1.64,
+        "spread_shift": 1.5,
+        "total": 140.0,
+        "total_shift": 1.5
+      },
       "away_short": "UConn",
       "cards": [],
       "espn_event_id": "401923024",
       "home_short": "Villanova",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": 20.5,
+        "spread_src": "consensus",
+        "total": 138.5,
+        "total_src": "consensus"
+      },
       "matchup": "UConn Huskies @ Villanova Wildcats",
       "model": {
         "away_score": 80.3,
@@ -116,17 +272,62 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
-      "shadow": [],
+      "shadow": [
+        {
+          "bet_label": "Over 138.5",
+          "book": "draftkings",
+          "confidence": 7,
+          "edge": 0.024,
+          "espn_event_id": "401923024",
+          "fair_american": -116,
+          "fair_prob": 0.5364,
+          "line": 138.5,
+          "market": "total",
+          "matchup": "UConn Huskies @ Villanova Wildcats",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -110,
+          "reasoning": [
+            "Model total 144.3 vs market 138.5",
+            "Anchored fair total 140.0 vs line 138.5"
+          ],
+          "risk": "Shadow",
+          "side": "over",
+          "start": "2026-12-23T18:00Z",
+          "unit_size": 0.5
+        }
+      ],
+      "sigma": {
+        "spread": 11.37,
+        "total": 16.42
+      },
       "start": "2026-12-23T18:00Z",
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": 17.2,
+        "season_bias_applied": -1.64,
+        "spread_shift": -0.3,
+        "total": 127.36,
+        "total_shift": -0.14
+      },
       "away_short": "Incarnate Word",
       "cards": [],
       "espn_event_id": "401915971",
       "home_short": "SMU",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -17.5,
+        "spread_src": "consensus",
+        "total": 127.5,
+        "total_src": "consensus"
+      },
       "matchup": "Incarnate Word Cardinals @ SMU Mustangs",
       "model": {
         "away_score": 55.9,
@@ -146,9 +347,13 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "shadow": [],
+      "sigma": {
+        "spread": 11.44,
+        "total": 15.6
+      },
       "start": "2026-12-23T18:00Z",
       "status": "graded"
     },
@@ -183,16 +388,95 @@
       "status": "graded"
     }
   ],
-  "generated_at": "2026-12-23T05:50:14.668603Z",
+  "generated_at": "2026-12-23T12:40:13.833398Z",
   "market_bias": {
-    "mean_spread_delta": null,
-    "mean_total_delta": null,
-    "n_spread_lines": 0,
-    "n_total_lines": 0
+    "mean_spread_delta": 0.35,
+    "mean_total_delta": 3.73,
+    "n_spread_lines": 4,
+    "n_total_lines": 4
   },
-  "n_cards": 0,
+  "n_cards": 1,
   "n_games": 6,
   "odds_available": true,
-  "shadow_cards": [],
-  "total_units": 0
+  "shadow_cards": [
+    {
+      "bet_label": "Over 126.5",
+      "book": "draftkings",
+      "confidence": 8,
+      "edge": 0.0266,
+      "espn_event_id": "401923025",
+      "fair_american": -116,
+      "fair_prob": 0.5377,
+      "line": 126.5,
+      "market": "total",
+      "matchup": "Xavier Musketeers @ Seton Hall Pirates",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -110,
+      "reasoning": [
+        "Model total 133.0 vs market 126.5",
+        "Anchored fair total 128.0 vs line 126.5"
+      ],
+      "risk": "Shadow",
+      "side": "over",
+      "start": "2026-12-23T17:00Z",
+      "unit_size": 0.5
+    },
+    {
+      "bet_label": "Georgetown Hoyas -10.5",
+      "book": "draftkings",
+      "confidence": 4,
+      "edge": 0.0167,
+      "espn_event_id": "401923023",
+      "fair_american": -114,
+      "fair_prob": 0.5325,
+      "line": -10.5,
+      "market": "spread",
+      "matchup": "Providence Friars @ Georgetown Hoyas",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -110,
+      "reasoning": [
+        "Model margin +11.4 vs market +10.5 (home)",
+        "Anchored fair margin +11.4 vs line -10.5 (home)"
+      ],
+      "risk": "Shadow",
+      "side": "home",
+      "start": "2026-12-23T17:00Z",
+      "unit_size": 0.5
+    },
+    {
+      "bet_label": "Over 138.5",
+      "book": "draftkings",
+      "confidence": 7,
+      "edge": 0.024,
+      "espn_event_id": "401923024",
+      "fair_american": -116,
+      "fair_prob": 0.5364,
+      "line": 138.5,
+      "market": "total",
+      "matchup": "UConn Huskies @ Villanova Wildcats",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -110,
+      "reasoning": [
+        "Model total 144.3 vs market 138.5",
+        "Anchored fair total 140.0 vs line 138.5"
+      ],
+      "risk": "Shadow",
+      "side": "over",
+      "start": "2026-12-23T18:00Z",
+      "unit_size": 0.5
+    }
+  ],
+  "total_units": 1.0
 }
