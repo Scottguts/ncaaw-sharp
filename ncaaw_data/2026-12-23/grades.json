@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-23T13:01:38.199805Z",
+  "generated_at": "2026-12-23T16:22:21.652431Z",
   "market_bias": {
     "n_spread_lines": 5,
     "n_total_lines": 5,
@@ -10,32 +10,32 @@
   "odds_available": true,
   "n_games": 6,
   "n_cards": 2,
-  "total_units": 1.5,
+  "total_units": 1.0,
   "cards": [
     {
-      "bet_label": "Xavier Musketeers +10.5",
+      "bet_label": "High Point Panthers -16.5",
       "market": "spread",
-      "side": "away",
-      "book": "draftkings",
-      "price_american": -112,
-      "line": 10.5,
-      "fair_prob": 0.5536,
-      "fair_american": -124,
-      "edge": 0.0479,
-      "confidence": 8,
-      "unit_size": 1.0,
-      "risk": "Standard",
+      "side": "home",
+      "book": "espnbet",
+      "price_american": -105,
+      "line": -16.5,
+      "fair_prob": 0.5416,
+      "fair_american": -118,
+      "edge": 0.0574,
+      "confidence": 6,
+      "unit_size": 0.5,
+      "risk": "Lean",
       "reasoning": [
-        "Model margin +7.1 vs market +10.5 (home)",
-        "Anchored fair margin +9.0 vs line +10.5 (away)"
+        "Model margin +17.7 vs market +16.5 (home)",
+        "Anchored fair margin +17.7 vs line -16.5 (home)"
       ],
       "pass_triggers": [
         "Key player ruled out after card is posted",
         "Line moves through our fair value before tip",
         "Confirmed lineup/coaching news that invalidates the Torvik profile"
       ],
-      "espn_event_id": "401923025",
-      "matchup": "Xavier Musketeers @ Seton Hall Pirates",
+      "espn_event_id": "401919653",
+      "matchup": "Norfolk State Spartans @ High Point Panthers",
       "start": "2026-12-23T17:00Z"
     },
     {
@@ -75,7 +75,7 @@
       "line": 126.5,
       "fair_prob": 0.5377,
       "fair_american": -116,
-      "edge": 0.0265,
+      "edge": 0.0266,
       "confidence": 8,
       "unit_size": 0.5,
       "risk": "Shadow",
@@ -93,21 +93,21 @@
       "start": "2026-12-23T17:00Z"
     },
     {
-      "bet_label": "High Point Panthers -16.5",
-      "market": "spread",
-      "side": "home",
-      "book": "ballybet",
-      "price_american": -115,
-      "line": -16.5,
-      "fair_prob": 0.5416,
-      "fair_american": -118,
-      "edge": 0.0126,
-      "confidence": 4,
+      "bet_label": "Over 125.5",
+      "market": "total",
+      "side": "over",
+      "book": "draftkings",
+      "price_american": -110,
+      "line": 125.5,
+      "fair_prob": 0.5339,
+      "fair_american": -115,
+      "edge": 0.0193,
+      "confidence": 5,
       "unit_size": 0.5,
       "risk": "Shadow",
       "reasoning": [
-        "Model margin +17.7 vs market +16.5 (home)",
-        "Anchored fair margin +17.7 vs line -16.5 (home)"
+        "Model total 128.7 vs market 125.5",
+        "Anchored fair total 126.8 vs line 125.5"
       ],
       "pass_triggers": [
         "Key player ruled out after card is posted",
@@ -122,7 +122,7 @@
       "bet_label": "Over 138.5",
       "market": "total",
       "side": "over",
-      "book": "draftkings",
+      "book": "betmgm",
       "price_american": -110,
       "line": 138.5,
       "fair_prob": 0.5364,
@@ -154,34 +154,7 @@
       "start": "2026-12-23T17:00Z",
       "neutral_site": false,
       "status": "graded",
-      "cards": [
-        {
-          "bet_label": "Xavier Musketeers +10.5",
-          "market": "spread",
-          "side": "away",
-          "book": "draftkings",
-          "price_american": -112,
-          "line": 10.5,
-          "fair_prob": 0.5536,
-          "fair_american": -124,
-          "edge": 0.0479,
-          "confidence": 8,
-          "unit_size": 1.0,
-          "risk": "Standard",
-          "reasoning": [
-            "Model margin +7.1 vs market +10.5 (home)",
-            "Anchored fair margin +9.0 vs line +10.5 (away)"
-          ],
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "espn_event_id": "401923025",
-          "matchup": "Xavier Musketeers @ Seton Hall Pirates",
-          "start": "2026-12-23T17:00Z"
-        }
-      ],
+      "cards": [],
       "shadow": [
         {
           "bet_label": "Over 126.5",
@@ -192,7 +165,7 @@
           "line": 126.5,
           "fair_prob": 0.5377,
           "fair_american": -116,
-          "edge": 0.0265,
+          "edge": 0.0266,
           "confidence": 8,
           "unit_size": 0.5,
           "risk": "Shadow",
@@ -210,7 +183,9 @@
           "start": "2026-12-23T17:00Z"
         }
       ],
-      "pass_reasons": [],
+      "pass_reasons": [
+        "no edge cleared the gates"
+      ],
       "model": {
         "away_score": 63.1,
         "home_score": 70.2,
@@ -243,7 +218,7 @@
         "spread_shift": -1.5,
         "total": 128.0,
         "total_shift": 1.5,
-        "season_bias_applied": -1.83
+        "season_bias_applied": -1.88
       }
     },
     {
@@ -314,9 +289,9 @@
       "anchored": {
         "margin_home": 11.4,
         "spread_shift": 0.9,
-        "total": 122.97,
-        "total_shift": -0.53,
-        "season_bias_applied": -1.83
+        "total": 122.92,
+        "total_shift": -0.58,
+        "season_bias_applied": -1.88
       }
     },
     {
@@ -327,21 +302,20 @@
       "start": "2026-12-23T17:00Z",
       "neutral_site": false,
       "status": "graded",
-      "cards": [],
-      "shadow": [
+      "cards": [
         {
           "bet_label": "High Point Panthers -16.5",
           "market": "spread",
           "side": "home",
-          "book": "ballybet",
-          "price_american": -115,
+          "book": "espnbet",
+          "price_american": -105,
           "line": -16.5,
           "fair_prob": 0.5416,
           "fair_american": -118,
-          "edge": 0.0126,
-          "confidence": 4,
+          "edge": 0.0574,
+          "confidence": 6,
           "unit_size": 0.5,
-          "risk": "Shadow",
+          "risk": "Lean",
           "reasoning": [
             "Model margin +17.7 vs market +16.5 (home)",
             "Anchored fair margin +17.7 vs line -16.5 (home)"
@@ -356,9 +330,35 @@
           "start": "2026-12-23T17:00Z"
         }
       ],
-      "pass_reasons": [
-        "no edge cleared the gates"
+      "shadow": [
+        {
+          "bet_label": "Over 125.5",
+          "market": "total",
+          "side": "over",
+          "book": "draftkings",
+          "price_american": -110,
+          "line": 125.5,
+          "fair_prob": 0.5339,
+          "fair_american": -115,
+          "edge": 0.0193,
+          "confidence": 5,
+          "unit_size": 0.5,
+          "risk": "Shadow",
+          "reasoning": [
+            "Model total 128.7 vs market 125.5",
+            "Anchored fair total 126.8 vs line 125.5"
+          ],
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "espn_event_id": "401919653",
+          "matchup": "Norfolk State Spartans @ High Point Panthers",
+          "start": "2026-12-23T17:00Z"
+        }
       ],
+      "pass_reasons": [],
       "model": {
         "away_score": 55.5,
         "home_score": 73.2,
@@ -384,14 +384,14 @@
       },
       "sigma": {
         "spread": 11.48,
-        "total": 15.57
+        "total": 15.56
       },
       "anchored": {
         "margin_home": 17.7,
         "spread_shift": 1.2,
-        "total": 126.87,
-        "total_shift": 1.37,
-        "season_bias_applied": -1.83
+        "total": 126.82,
+        "total_shift": 1.32,
+        "season_bias_applied": -1.88
       }
     },
     {
@@ -408,7 +408,7 @@
           "bet_label": "Over 138.5",
           "market": "total",
           "side": "over",
-          "book": "draftkings",
+          "book": "betmgm",
           "price_american": -110,
           "line": 138.5,
           "fair_prob": 0.5364,
@@ -466,7 +466,7 @@
         "spread_shift": 1.5,
         "total": 140.0,
         "total_shift": 1.5,
-        "season_bias_applied": -1.83
+        "season_bias_applied": -1.88
       }
     },
     {
@@ -512,9 +512,9 @@
       "anchored": {
         "margin_home": 17.1,
         "spread_shift": -0.4,
-        "total": 127.27,
-        "total_shift": -0.23,
-        "season_bias_applied": -1.83
+        "total": 127.22,
+        "total_shift": -0.28,
+        "season_bias_applied": -1.88
       }
     },
     {
