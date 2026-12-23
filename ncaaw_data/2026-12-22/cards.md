@@ -1,24 +1,14 @@
 # NCAAW Betting Card — 2026-12-22
 
-**1 play(s) · 1u total**
+## NO PLAYS
 
-## Over 133.5 (-105 betmgm)
-
-- **Game:** Butler Bulldogs @ Creighton Bluejays
-- **Market:** total · **Fair:** 53.7% (-116) · **Edge:** 4.9%
-- **Confidence:** 8/10 · **Size:** 1.0u (Standard)
-- **Why:** Model total 136.7 vs market 133.5; Anchored fair total 135.0 vs line 133.5
-- **Pass if:** Key player ruled out after card is posted; Line moves through our fair value before tip; Confirmed lineup/coaching news that invalidates the Torvik profile
+Nothing cleared the gates today. A quiet day is a correct day.
 
 ---
 
 ### Full slate
 
-- **Lindenwood Lions @ Kansas City Roos** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
-- **Hawai'i Rainbow Wahine @ Fresno State Bulldogs** — model 57-68 (margin +10.9 home, total 124.8) · market: home -5.5 (consensus) · total 114.5 (consensus) · PASS: no edge cleared the gates
-- **Saint Mary's Gaels @ Boise State Broncos** — model 61-72 (margin +11.7 home, total 133.3) · market: home -11.5 (consensus) · PASS: no edge cleared the gates
-- **Loyola Marymount Lions @ Nevada Wolf Pack** — model 71-62 (margin -9.1 home, total 132.4) · market: home +14 (consensus) · total 124.5 (consensus) · PASS: no edge cleared the gates
-- **Texas A&M-Corpus Christi Islanders @ Pacific Tigers** — model 49-63 (margin +13.3 home, total 112.1) · market: no line · PASS: no market line (nothing to anchor against)
+- **Southern Illinois Salukis @ Northern Iowa Panthers** — model 66-66 (margin -0.1 home, total 131.8) · market: home -14.5 (consensus) · PASS: no edge cleared the gates
 - **Old Dominion Monarchs @ Illinois Fighting Illini** — model 56-90 (margin +34.5 home, total 145.9) · market: no line · PASS: no market line (nothing to anchor against)
 - **UMass Lowell River Hawks @ Northeastern Huskies** — model 60-67 (margin +6.7 home, total 127.0) · market: no line · PASS: no market line (nothing to anchor against)
 - **Campbell Fighting Camels @ Richmond Spiders** — model 55-76 (margin +21.1 home, total 131.5) · market: no line · PASS: no market line (nothing to anchor against)
@@ -45,11 +35,15 @@
 - **Austin Peay Governors @ Missouri State Lady Bears** — model 52-64 (margin +11.9 home, total 116.5) · market: no line · PASS: no market line (nothing to anchor against)
 - **North Texas Mean Green @ Northern Colorado Bears** — model 64-69 (margin +5.1 home, total 132.7) · market: no line · PASS: no market line (nothing to anchor against)
 - **Wyoming Cowgirls @ Denver Pioneers** — model 58-62 (margin +3.9 home, total 119.6) · market: no line · PASS: no market line (nothing to anchor against)
+- **Lindenwood Lions @ Kansas City Roos** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **Southern Utah Thunderbirds @ California Golden Bears** — model 62-81 (margin +19.4 home, total 143.0) · market: no line · PASS: no market line (nothing to anchor against)
-- **Butler Bulldogs @ Creighton Bluejays** — model 70-67 (margin -3.2 home, total 136.7) · market: home +3.5 (consensus) · total 133.5 (consensus)
+- **Hawai'i Rainbow Wahine @ Fresno State Bulldogs** — model 57-68 (margin +10.9 home, total 124.8) · market: no line · PASS: no market line (nothing to anchor against)
+- **Saint Mary's Gaels @ Boise State Broncos** — model 61-72 (margin +11.7 home, total 133.3) · market: no line · PASS: no market line (nothing to anchor against)
+- **Loyola Marymount Lions @ Nevada Wolf Pack** — model 71-62 (margin -9.1 home, total 132.4) · market: no line · PASS: no market line (nothing to anchor against)
+- **Texas A&M-Corpus Christi Islanders @ Pacific Tigers** — model 49-63 (margin +13.3 home, total 112.1) · market: no line · PASS: no market line (nothing to anchor against)
+- **Butler Bulldogs @ Creighton Bluejays** — model 70-67 (margin -3.2 home, total 136.7) · market: no line · PASS: no market line (nothing to anchor against)
 - **Southern Indiana Screaming Eagles @ Arkansas State Red Wolves** — model 71-69 (margin -1.6 home, total 139.9) · market: no line · PASS: no market line (nothing to anchor against)
-- **Southern Illinois Salukis @ Northern Iowa Panthers** — model 66-66 (margin -0.1 home, total 131.8) · market: no line · PASS: no market line (nothing to anchor against)
 - **Coppin State Eagles @ Dayton Flyers** — model 59-79 (margin +19.9 home, total 137.6) · market: no line · PASS: no market line (nothing to anchor against)
 - **Green Bay Phoenix @ St. Thomas Tommies** — model 67-58 (margin -9.1 home, total 125.5) · market: no line · PASS: no market line (nothing to anchor against)
 
-_Generated 2026-12-22T22:45:58Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
+_Generated 2026-12-23T02:03:35Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_

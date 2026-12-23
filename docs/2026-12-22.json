@@ -1,217 +1,77 @@
 {
-  "cards": [
-    {
-      "bet_label": "Over 133.5",
-      "book": "betmgm",
-      "confidence": 8,
-      "edge": 0.0489,
-      "espn_event_id": "401923022",
-      "fair_american": -116,
-      "fair_prob": 0.5372,
-      "line": 133.5,
-      "market": "total",
-      "matchup": "Butler Bulldogs @ Creighton Bluejays",
-      "pass_triggers": [
-        "Key player ruled out after card is posted",
-        "Line moves through our fair value before tip",
-        "Confirmed lineup/coaching news that invalidates the Torvik profile"
-      ],
-      "price_american": -105,
-      "reasoning": [
-        "Model total 136.7 vs market 133.5",
-        "Anchored fair total 135.0 vs line 133.5"
-      ],
-      "risk": "Standard",
-      "side": "over",
-      "start": "2026-12-22T23:00Z",
-      "unit_size": 1.0
-    }
-  ],
+  "cards": [],
   "date": "2026-12-22",
   "games": [
     {
-      "away_short": "Lindenwood",
-      "cards": [],
-      "espn_event_id": "401918826",
-      "home_short": "Kansas City",
-      "matchup": "Lindenwood Lions @ Kansas City Roos",
-      "neutral_site": false,
-      "pass_reasons": [
-        "missing Torvik data (non-D-I opponent?)"
-      ],
-      "shadow": [],
-      "start": "2026-12-22T20:00Z",
-      "status": "skipped"
-    },
-    {
       "anchored": {
-        "margin_home": 7.0,
-        "season_bias_applied": -1.17,
-        "spread_shift": 1.5,
-        "total": 116.0,
-        "total_shift": 1.5
+        "margin_home": 13.0,
+        "spread_shift": -1.5
       },
-      "away_short": "Hawai'i",
+      "away_short": "Southern Illinois",
       "cards": [],
-      "espn_event_id": "401928069",
-      "home_short": "Fresno State",
+      "espn_event_id": "401922359",
+      "home_short": "Northern Iowa",
       "market": {
         "pinnacle_fair_home_ml": null,
-        "spread_home": -5.5,
-        "spread_src": "consensus",
-        "total": 114.5,
-        "total_src": "consensus"
-      },
-      "matchup": "Hawai'i Rainbow Wahine @ Fresno State Bulldogs",
-      "model": {
-        "away_score": 57.0,
-        "games_away": 11,
-        "games_home": 12,
-        "home_score": 67.8,
-        "margin_home": 10.9,
-        "p2_away": 45.81333333333333,
-        "p2_home": 48.6,
-        "p3_away": 27.393333333333334,
-        "p3_home": 32.175000000000004,
-        "proj_poss": 70.2,
-        "rank_away": 182,
-        "rank_home": 103,
-        "spread": -10.9,
-        "total": 124.8
-      },
-      "neutral_site": false,
-      "pass_reasons": [
-        "no edge cleared the gates"
-      ],
-      "shadow": [],
-      "sigma": {
-        "spread": 11.03,
-        "total": 15.37
-      },
-      "start": "2026-12-22T21:00Z",
-      "status": "graded"
-    },
-    {
-      "anchored": {
-        "margin_home": 11.7,
-        "spread_shift": 0.2
-      },
-      "away_short": "Saint Mary's",
-      "cards": [],
-      "espn_event_id": "401917770",
-      "home_short": "Boise State",
-      "market": {
-        "pinnacle_fair_home_ml": null,
-        "spread_home": -11.5,
+        "spread_home": -14.5,
         "spread_src": "consensus",
         "total": null,
         "total_src": null
       },
-      "matchup": "Saint Mary's Gaels @ Boise State Broncos",
+      "matchup": "Southern Illinois Salukis @ Northern Iowa Panthers",
       "model": {
-        "away_score": 60.8,
+        "away_score": 66.0,
         "games_away": 13,
-        "games_home": 13,
-        "home_score": 72.5,
-        "margin_home": 11.7,
-        "p2_away": 42.08823529411765,
-        "p2_home": 47.67647058823529,
-        "p3_away": 29.33529411764706,
-        "p3_home": 34.400000000000006,
-        "proj_poss": 69.4,
-        "rank_away": 285,
-        "rank_home": 184,
-        "spread": -11.7,
-        "total": 133.3
+        "games_home": 11,
+        "home_score": 65.9,
+        "margin_home": -0.1,
+        "p2_away": 46.09411764705882,
+        "p2_home": 42.18666666666667,
+        "p3_away": 33.79411764705882,
+        "p3_home": 31.16666666666667,
+        "proj_poss": 70.0,
+        "rank_away": 162,
+        "rank_home": 176,
+        "spread": 0.1,
+        "total": 131.8
       },
       "neutral_site": false,
       "pass_reasons": [
         "no edge cleared the gates"
       ],
-      "shadow": [],
-      "sigma": {
-        "spread": 11.01,
-        "total": 15.88
-      },
-      "start": "2026-12-22T21:00Z",
-      "status": "graded"
-    },
-    {
-      "anchored": {
-        "margin_home": -12.5,
-        "season_bias_applied": -1.17,
-        "spread_shift": 1.5,
-        "total": 126.0,
-        "total_shift": 1.5
-      },
-      "away_short": "Loyola Marymount",
-      "cards": [],
-      "espn_event_id": "401917771",
-      "home_short": "Nevada",
-      "market": {
-        "pinnacle_fair_home_ml": null,
-        "spread_home": 14.0,
-        "spread_src": "consensus",
-        "total": 124.5,
-        "total_src": "consensus"
-      },
-      "matchup": "Loyola Marymount Lions @ Nevada Wolf Pack",
-      "model": {
-        "away_score": 70.8,
-        "games_away": 13,
-        "games_home": 13,
-        "home_score": 61.7,
-        "margin_home": -9.1,
-        "p2_away": 46.51764705882353,
-        "p2_home": 42.74117647058824,
-        "p3_away": 31.94705882352941,
-        "p3_home": 26.36470588235294,
-        "proj_poss": 71.1,
-        "rank_away": 125,
-        "rank_home": 262,
-        "spread": 9.1,
-        "total": 132.4
-      },
-      "neutral_site": false,
-      "pass_reasons": [
-        "no edge cleared the gates"
+      "shadow": [
+        {
+          "bet_label": "Southern Illinois Salukis +14.5",
+          "book": "ballybet",
+          "confidence": 6,
+          "edge": 0.0142,
+          "espn_event_id": "401922359",
+          "fair_american": -124,
+          "fair_prob": 0.5532,
+          "line": 14.5,
+          "market": "spread",
+          "matchup": "Southern Illinois Salukis @ Northern Iowa Panthers",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -120,
+          "reasoning": [
+            "Model margin -0.1 vs market +14.5 (home)",
+            "Anchored fair margin +13.0 vs line +14.5 (away)"
+          ],
+          "risk": "Shadow",
+          "side": "away",
+          "start": "2026-12-23T00:00Z",
+          "unit_size": 0.5
+        }
       ],
-      "shadow": [],
       "sigma": {
-        "spread": 11.08,
-        "total": 15.83
+        "spread": 11.21,
+        "total": 15.74
       },
-      "start": "2026-12-22T22:00Z",
-      "status": "graded"
-    },
-    {
-      "away_short": "Texas A&M-Corpus Christi",
-      "cards": [],
-      "espn_event_id": "401917769",
-      "home_short": "Pacific",
-      "matchup": "Texas A&M-Corpus Christi Islanders @ Pacific Tigers",
-      "model": {
-        "away_score": 49.4,
-        "games_away": 11,
-        "games_home": 12,
-        "home_score": 62.7,
-        "margin_home": 13.3,
-        "p2_away": 41.346666666666664,
-        "p2_home": 40.175000000000004,
-        "p3_away": 26.653333333333332,
-        "p3_home": 33.375,
-        "proj_poss": 66.6,
-        "rank_away": 324,
-        "rank_home": 196,
-        "spread": -13.3,
-        "total": 112.1
-      },
-      "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
-      "shadow": [],
-      "start": "2026-12-22T22:00Z",
+      "start": "2026-12-23T00:00Z",
       "status": "graded"
     },
     {
@@ -931,6 +791,20 @@
       "status": "graded"
     },
     {
+      "away_short": "Lindenwood",
+      "cards": [],
+      "espn_event_id": "401918826",
+      "home_short": "Kansas City",
+      "matchup": "Lindenwood Lions @ Kansas City Roos",
+      "neutral_site": false,
+      "pass_reasons": [
+        "missing Torvik data (non-D-I opponent?)"
+      ],
+      "shadow": [],
+      "start": "2026-12-22T20:00Z",
+      "status": "skipped"
+    },
+    {
       "away_short": "Southern Utah",
       "cards": [],
       "espn_event_id": "401906072",
@@ -961,51 +835,130 @@
       "status": "graded"
     },
     {
-      "anchored": {
-        "margin_home": -3.2,
-        "season_bias_applied": -1.17,
-        "spread_shift": 0.3,
-        "total": 135.0,
-        "total_shift": 1.5
+      "away_short": "Hawai'i",
+      "cards": [],
+      "espn_event_id": "401928069",
+      "home_short": "Fresno State",
+      "matchup": "Hawai'i Rainbow Wahine @ Fresno State Bulldogs",
+      "model": {
+        "away_score": 57.0,
+        "games_away": 11,
+        "games_home": 12,
+        "home_score": 67.8,
+        "margin_home": 10.9,
+        "p2_away": 45.81333333333333,
+        "p2_home": 48.6,
+        "p3_away": 27.393333333333334,
+        "p3_home": 32.175000000000004,
+        "proj_poss": 70.2,
+        "rank_away": 182,
+        "rank_home": 103,
+        "spread": -10.9,
+        "total": 124.8
       },
-      "away_short": "Butler",
-      "cards": [
-        {
-          "bet_label": "Over 133.5",
-          "book": "betmgm",
-          "confidence": 8,
-          "edge": 0.0489,
-          "espn_event_id": "401923022",
-          "fair_american": -116,
-          "fair_prob": 0.5372,
-          "line": 133.5,
-          "market": "total",
-          "matchup": "Butler Bulldogs @ Creighton Bluejays",
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "price_american": -105,
-          "reasoning": [
-            "Model total 136.7 vs market 133.5",
-            "Anchored fair total 135.0 vs line 133.5"
-          ],
-          "risk": "Standard",
-          "side": "over",
-          "start": "2026-12-22T23:00Z",
-          "unit_size": 1.0
-        }
+      "neutral_site": false,
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
       ],
+      "shadow": [],
+      "start": "2026-12-22T21:00Z",
+      "status": "graded"
+    },
+    {
+      "away_short": "Saint Mary's",
+      "cards": [],
+      "espn_event_id": "401917770",
+      "home_short": "Boise State",
+      "matchup": "Saint Mary's Gaels @ Boise State Broncos",
+      "model": {
+        "away_score": 60.8,
+        "games_away": 13,
+        "games_home": 13,
+        "home_score": 72.5,
+        "margin_home": 11.7,
+        "p2_away": 42.08823529411765,
+        "p2_home": 47.67647058823529,
+        "p3_away": 29.33529411764706,
+        "p3_home": 34.400000000000006,
+        "proj_poss": 69.4,
+        "rank_away": 285,
+        "rank_home": 184,
+        "spread": -11.7,
+        "total": 133.3
+      },
+      "neutral_site": false,
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
+      ],
+      "shadow": [],
+      "start": "2026-12-22T21:00Z",
+      "status": "graded"
+    },
+    {
+      "away_short": "Loyola Marymount",
+      "cards": [],
+      "espn_event_id": "401917771",
+      "home_short": "Nevada",
+      "matchup": "Loyola Marymount Lions @ Nevada Wolf Pack",
+      "model": {
+        "away_score": 70.8,
+        "games_away": 13,
+        "games_home": 13,
+        "home_score": 61.7,
+        "margin_home": -9.1,
+        "p2_away": 46.51764705882353,
+        "p2_home": 42.74117647058824,
+        "p3_away": 31.94705882352941,
+        "p3_home": 26.36470588235294,
+        "proj_poss": 71.1,
+        "rank_away": 125,
+        "rank_home": 262,
+        "spread": 9.1,
+        "total": 132.4
+      },
+      "neutral_site": false,
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
+      ],
+      "shadow": [],
+      "start": "2026-12-22T22:00Z",
+      "status": "graded"
+    },
+    {
+      "away_short": "Texas A&M-Corpus Christi",
+      "cards": [],
+      "espn_event_id": "401917769",
+      "home_short": "Pacific",
+      "matchup": "Texas A&M-Corpus Christi Islanders @ Pacific Tigers",
+      "model": {
+        "away_score": 49.4,
+        "games_away": 11,
+        "games_home": 12,
+        "home_score": 62.7,
+        "margin_home": 13.3,
+        "p2_away": 41.346666666666664,
+        "p2_home": 40.175000000000004,
+        "p3_away": 26.653333333333332,
+        "p3_home": 33.375,
+        "proj_poss": 66.6,
+        "rank_away": 324,
+        "rank_home": 196,
+        "spread": -13.3,
+        "total": 112.1
+      },
+      "neutral_site": false,
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
+      ],
+      "shadow": [],
+      "start": "2026-12-22T22:00Z",
+      "status": "graded"
+    },
+    {
+      "away_short": "Butler",
+      "cards": [],
       "espn_event_id": "401923022",
       "home_short": "Creighton",
-      "market": {
-        "pinnacle_fair_home_ml": null,
-        "spread_home": 3.5,
-        "spread_src": "consensus",
-        "total": 133.5,
-        "total_src": "consensus"
-      },
       "matchup": "Butler Bulldogs @ Creighton Bluejays",
       "model": {
         "away_score": 69.9,
@@ -1024,12 +977,10 @@
         "total": 136.7
       },
       "neutral_site": false,
-      "pass_reasons": [],
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
+      ],
       "shadow": [],
-      "sigma": {
-        "spread": 11.21,
-        "total": 16.06
-      },
       "start": "2026-12-22T23:00Z",
       "status": "graded"
     },
@@ -1061,36 +1012,6 @@
       ],
       "shadow": [],
       "start": "2026-12-22T23:00Z",
-      "status": "graded"
-    },
-    {
-      "away_short": "Southern Illinois",
-      "cards": [],
-      "espn_event_id": "401922359",
-      "home_short": "Northern Iowa",
-      "matchup": "Southern Illinois Salukis @ Northern Iowa Panthers",
-      "model": {
-        "away_score": 66.0,
-        "games_away": 13,
-        "games_home": 11,
-        "home_score": 65.9,
-        "margin_home": -0.1,
-        "p2_away": 46.09411764705882,
-        "p2_home": 42.18666666666667,
-        "p3_away": 33.79411764705882,
-        "p3_home": 31.16666666666667,
-        "proj_poss": 70.0,
-        "rank_away": 162,
-        "rank_home": 176,
-        "spread": 0.1,
-        "total": 131.8
-      },
-      "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
-      "shadow": [],
-      "start": "2026-12-23T00:00Z",
       "status": "graded"
     },
     {
@@ -1154,16 +1075,43 @@
       "status": "graded"
     }
   ],
-  "generated_at": "2026-12-22T22:45:58.466991Z",
+  "generated_at": "2026-12-23T02:03:35.528186Z",
   "market_bias": {
-    "mean_spread_delta": 2.7,
-    "mean_total_delta": 7.13,
-    "n_spread_lines": 4,
-    "n_total_lines": 3
+    "mean_spread_delta": -14.6,
+    "mean_total_delta": null,
+    "n_spread_lines": 1,
+    "n_total_lines": 0
   },
-  "n_cards": 1,
+  "n_cards": 0,
   "n_games": 37,
   "odds_available": true,
-  "shadow_cards": [],
-  "total_units": 1.0
+  "shadow_cards": [
+    {
+      "bet_label": "Southern Illinois Salukis +14.5",
+      "book": "ballybet",
+      "confidence": 6,
+      "edge": 0.0142,
+      "espn_event_id": "401922359",
+      "fair_american": -124,
+      "fair_prob": 0.5532,
+      "line": 14.5,
+      "market": "spread",
+      "matchup": "Southern Illinois Salukis @ Northern Iowa Panthers",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -120,
+      "reasoning": [
+        "Model margin -0.1 vs market +14.5 (home)",
+        "Anchored fair margin +13.0 vs line +14.5 (away)"
+      ],
+      "risk": "Shadow",
+      "side": "away",
+      "start": "2026-12-23T00:00Z",
+      "unit_size": 0.5
+    }
+  ],
+  "total_units": 0
 }
