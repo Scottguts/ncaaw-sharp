@@ -11,4 +11,4 @@ Nothing cleared the gates today. A quiet day is a correct day.
 - **Alcorn State Lady Braves @ LSU Tigers** — model 38-105 (margin +66.6 home, total 143.6) · market: home -73.5 (consensus) · total 145.5 (consensus) · PASS: no edge cleared the gates
 - **Mississippi Valley State Devilettes @ Ole Miss Rebels** — model 48-100 (margin +52.0 home, total 147.2) · market: no line · PASS: no market line (nothing to anchor against)
 
-_Generated 2026-12-27T12:03:47Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
+_Generated 2026-12-27T12:47:51Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
