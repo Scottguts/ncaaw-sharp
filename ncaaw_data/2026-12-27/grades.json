@@ -1,11 +1,11 @@
 {
   "date": "2026-12-27",
-  "generated_at": "2026-12-27T05:31:09.136108Z",
+  "generated_at": "2026-12-27T12:03:47.774752Z",
   "market_bias": {
-    "n_spread_lines": 0,
-    "n_total_lines": 0,
-    "mean_spread_delta": null,
-    "mean_total_delta": null
+    "n_spread_lines": 1,
+    "n_total_lines": 1,
+    "mean_spread_delta": -6.9,
+    "mean_total_delta": -1.9
   },
   "odds_available": true,
   "n_games": 2,
@@ -25,7 +25,7 @@
       "cards": [],
       "shadow": [],
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "model": {
         "away_score": 38.5,
@@ -42,6 +42,24 @@
         "p3_away": 26.914285714285715,
         "p2_home": 56.477777777777774,
         "p2_away": 36.18571428571428
+      },
+      "market": {
+        "spread_home": -73.5,
+        "total": 145.5,
+        "spread_src": "consensus",
+        "total_src": "consensus",
+        "pinnacle_fair_home_ml": null
+      },
+      "sigma": {
+        "spread": 12.84,
+        "total": 16.3
+      },
+      "anchored": {
+        "margin_home": 72.0,
+        "spread_shift": -1.5,
+        "total": 144.0,
+        "total_shift": -1.5,
+        "season_bias_applied": -3.28
       }
     },
     {
