@@ -1,5 +1,84 @@
 {
-  "cards": [],
+  "cards": [
+    {
+      "bet_label": "Georgia Southern Eagles +22.5",
+      "book": "ballybet",
+      "confidence": 8,
+      "edge": 0.0572,
+      "espn_event_id": "401912987",
+      "fair_american": -123,
+      "fair_prob": 0.5514,
+      "line": 22.5,
+      "market": "spread",
+      "matchup": "Georgia Southern Eagles @ Georgia Lady Bulldogs",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -109,
+      "reasoning": [
+        "Model margin +19.3 vs market +22.5 (home)",
+        "Anchored fair margin +21.0 vs line +22.5 (away)"
+      ],
+      "risk": "Strong",
+      "side": "away",
+      "start": "2026-12-28T20:00Z",
+      "unit_size": 1.5
+    },
+    {
+      "bet_label": "Under 122.5",
+      "book": "ballybet",
+      "confidence": 8,
+      "edge": 0.0351,
+      "espn_event_id": "401913734",
+      "fair_american": -117,
+      "fair_prob": 0.5398,
+      "line": 122.5,
+      "market": "total",
+      "matchup": "Bethune-Cookman Wildcats @ Miami Hurricanes",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -109,
+      "reasoning": [
+        "Model total 121.6 vs market 122.5",
+        "Anchored fair total 121.0 vs line 122.5"
+      ],
+      "risk": "Standard",
+      "side": "under",
+      "start": "2026-12-29T00:00Z",
+      "unit_size": 1.0
+    },
+    {
+      "bet_label": "Charleston Cougars +33.5",
+      "book": "ballybet",
+      "confidence": 7,
+      "edge": 0.0344,
+      "espn_event_id": "401916023",
+      "fair_american": -121,
+      "fair_prob": 0.5465,
+      "line": 33.5,
+      "market": "spread",
+      "matchup": "Charleston Cougars @ Virginia Tech Hokies",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -112,
+      "reasoning": [
+        "Model margin +31.4 vs market +33.5 (home)",
+        "Anchored fair margin +32.0 vs line +33.5 (away)"
+      ],
+      "risk": "Lean",
+      "side": "away",
+      "start": "2026-12-28T19:00Z",
+      "unit_size": 0.5
+    }
+  ],
   "date": "2026-12-28",
   "games": [
     {
@@ -47,10 +126,51 @@
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": 32.0,
+        "season_bias_applied": -4.26,
+        "spread_shift": -1.5,
+        "total": 135.0,
+        "total_shift": -1.5
+      },
       "away_short": "Charleston",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "Charleston Cougars +33.5",
+          "book": "ballybet",
+          "confidence": 7,
+          "edge": 0.0344,
+          "espn_event_id": "401916023",
+          "fair_american": -121,
+          "fair_prob": 0.5465,
+          "line": 33.5,
+          "market": "spread",
+          "matchup": "Charleston Cougars @ Virginia Tech Hokies",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -112,
+          "reasoning": [
+            "Model margin +31.4 vs market +33.5 (home)",
+            "Anchored fair margin +32.0 vs line +33.5 (away)"
+          ],
+          "risk": "Lean",
+          "side": "away",
+          "start": "2026-12-28T19:00Z",
+          "unit_size": 0.5
+        }
+      ],
       "espn_event_id": "401916023",
       "home_short": "Virginia Tech",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -33.5,
+        "spread_src": "consensus",
+        "total": 136.5,
+        "total_src": "consensus"
+      },
       "matchup": "Charleston Cougars @ Virginia Tech Hokies",
       "model": {
         "away_score": 52.9,
@@ -69,10 +189,39 @@
         "total": 137.2
       },
       "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
+      "pass_reasons": [],
+      "shadow": [
+        {
+          "bet_label": "Under 136.5",
+          "book": "hardrockbet",
+          "confidence": 7,
+          "edge": 0.0262,
+          "espn_event_id": "401916023",
+          "fair_american": -116,
+          "fair_prob": 0.5375,
+          "line": 136.5,
+          "market": "total",
+          "matchup": "Charleston Cougars @ Virginia Tech Hokies",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -110,
+          "reasoning": [
+            "Model total 137.2 vs market 136.5",
+            "Anchored fair total 135.0 vs line 136.5"
+          ],
+          "risk": "Shadow",
+          "side": "under",
+          "start": "2026-12-28T19:00Z",
+          "unit_size": 0.5
+        }
       ],
-      "shadow": [],
+      "sigma": {
+        "spread": 12.84,
+        "total": 15.92
+      },
       "start": "2026-12-28T19:00Z",
       "status": "graded"
     },
@@ -179,10 +328,24 @@
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": 46.0,
+        "season_bias_applied": -4.26,
+        "spread_shift": -1.5,
+        "total": 138.14,
+        "total_shift": -0.36
+      },
       "away_short": "Kent State",
       "cards": [],
       "espn_event_id": "401929061",
       "home_short": "Kentucky",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -47.5,
+        "spread_src": "consensus",
+        "total": 138.5,
+        "total_src": "consensus"
+      },
       "matchup": "Kent State Golden Flashes @ Kentucky Wildcats",
       "model": {
         "away_score": 50.6,
@@ -202,17 +365,62 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "shadow": [],
+      "sigma": {
+        "spread": 12.84,
+        "total": 16.19
+      },
       "start": "2026-12-28T20:00Z",
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": 21.0,
+        "season_bias_applied": -4.26,
+        "spread_shift": -1.5,
+        "total": 136.14,
+        "total_shift": -0.36
+      },
       "away_short": "Georgia Southern",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "Georgia Southern Eagles +22.5",
+          "book": "ballybet",
+          "confidence": 8,
+          "edge": 0.0572,
+          "espn_event_id": "401912987",
+          "fair_american": -123,
+          "fair_prob": 0.5514,
+          "line": 22.5,
+          "market": "spread",
+          "matchup": "Georgia Southern Eagles @ Georgia Lady Bulldogs",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -109,
+          "reasoning": [
+            "Model margin +19.3 vs market +22.5 (home)",
+            "Anchored fair margin +21.0 vs line +22.5 (away)"
+          ],
+          "risk": "Strong",
+          "side": "away",
+          "start": "2026-12-28T20:00Z",
+          "unit_size": 1.5
+        }
+      ],
       "espn_event_id": "401912987",
       "home_short": "Georgia",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -22.5,
+        "spread_src": "consensus",
+        "total": 136.5,
+        "total_src": "consensus"
+      },
       "matchup": "Georgia Southern Eagles @ Georgia Lady Bulldogs",
       "model": {
         "away_score": 60.6,
@@ -231,10 +439,12 @@
         "total": 140.4
       },
       "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
+      "pass_reasons": [],
       "shadow": [],
+      "sigma": {
+        "spread": 11.62,
+        "total": 16.09
+      },
       "start": "2026-12-28T20:00Z",
       "status": "graded"
     },
@@ -387,10 +597,22 @@
       "status": "graded"
     },
     {
+      "anchored": {
+        "season_bias_applied": -4.26,
+        "total": 140.0,
+        "total_shift": -1.5
+      },
       "away_short": "Gardner-Webb",
       "cards": [],
       "espn_event_id": "401911502",
       "home_short": "South Carolina",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": null,
+        "spread_src": null,
+        "total": 141.5,
+        "total_src": "consensus"
+      },
       "matchup": "Gardner-Webb Runnin' Bulldogs @ South Carolina Gamecocks",
       "model": {
         "away_score": 33.9,
@@ -410,17 +632,35 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no market spread quoted by target/sharp books"
       ],
       "shadow": [],
+      "sigma": {
+        "spread": 12.84,
+        "total": 15.91
+      },
       "start": "2026-12-28T23:00Z",
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": 17.0,
+        "season_bias_applied": -4.26,
+        "spread_shift": -1.5,
+        "total": 139.34,
+        "total_shift": 0.84
+      },
       "away_short": "Syracuse",
       "cards": [],
       "espn_event_id": "401918268",
       "home_short": "Duke",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -18.5,
+        "spread_src": "consensus",
+        "total": 138.5,
+        "total_src": "consensus"
+      },
       "matchup": "Syracuse Orange @ Duke Blue Devils",
       "model": {
         "away_score": 63.8,
@@ -440,9 +680,13 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "shadow": [],
+      "sigma": {
+        "spread": 11.34,
+        "total": 16.25
+      },
       "start": "2026-12-28T23:00Z",
       "status": "graded"
     },
@@ -491,10 +735,22 @@
       "status": "graded"
     },
     {
+      "anchored": {
+        "season_bias_applied": -4.26,
+        "total": 157.0,
+        "total_shift": -1.5
+      },
       "away_short": "Notre Dame",
       "cards": [],
       "espn_event_id": "401918269",
       "home_short": "Pittsburgh",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": null,
+        "spread_src": null,
+        "total": 158.5,
+        "total_src": "consensus"
+      },
       "matchup": "Notre Dame Fighting Irish @ Pittsburgh Panthers",
       "model": {
         "away_score": 86.9,
@@ -514,9 +770,13 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no market spread quoted by target/sharp books"
       ],
       "shadow": [],
+      "sigma": {
+        "spread": 11.13,
+        "total": 16.8
+      },
       "start": "2026-12-29T00:00Z",
       "status": "graded"
     },
@@ -639,10 +899,51 @@
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": 38.0,
+        "season_bias_applied": -4.26,
+        "spread_shift": -1.5,
+        "total": 121.0,
+        "total_shift": -1.5
+      },
       "away_short": "Bethune-Cookman",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "Under 122.5",
+          "book": "ballybet",
+          "confidence": 8,
+          "edge": 0.0351,
+          "espn_event_id": "401913734",
+          "fair_american": -117,
+          "fair_prob": 0.5398,
+          "line": 122.5,
+          "market": "total",
+          "matchup": "Bethune-Cookman Wildcats @ Miami Hurricanes",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -109,
+          "reasoning": [
+            "Model total 121.6 vs market 122.5",
+            "Anchored fair total 121.0 vs line 122.5"
+          ],
+          "risk": "Standard",
+          "side": "under",
+          "start": "2026-12-29T00:00Z",
+          "unit_size": 1.0
+        }
+      ],
       "espn_event_id": "401913734",
       "home_short": "Miami",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -39.5,
+        "spread_src": "consensus",
+        "total": 122.5,
+        "total_src": "consensus"
+      },
       "matchup": "Bethune-Cookman Wildcats @ Miami Hurricanes",
       "model": {
         "away_score": 43.7,
@@ -661,10 +962,39 @@
         "total": 121.6
       },
       "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
+      "pass_reasons": [],
+      "shadow": [
+        {
+          "bet_label": "Bethune-Cookman Wildcats +39.5",
+          "book": "ballybet",
+          "confidence": 6,
+          "edge": 0.0136,
+          "espn_event_id": "401913734",
+          "fair_american": -121,
+          "fair_prob": 0.5465,
+          "line": 39.5,
+          "market": "spread",
+          "matchup": "Bethune-Cookman Wildcats @ Miami Hurricanes",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -117,
+          "reasoning": [
+            "Model margin +34.2 vs market +39.5 (home)",
+            "Anchored fair margin +38.0 vs line +39.5 (away)"
+          ],
+          "risk": "Shadow",
+          "side": "away",
+          "start": "2026-12-29T00:00Z",
+          "unit_size": 0.5
+        }
       ],
-      "shadow": [],
+      "sigma": {
+        "spread": 12.84,
+        "total": 14.99
+      },
       "start": "2026-12-29T00:00Z",
       "status": "graded"
     },
@@ -803,16 +1133,69 @@
       "status": "skipped"
     }
   ],
-  "generated_at": "2026-12-28T06:03:20.588292Z",
+  "generated_at": "2026-12-28T14:48:30.760398Z",
   "market_bias": {
-    "mean_spread_delta": null,
-    "mean_total_delta": null,
-    "n_spread_lines": 0,
-    "n_total_lines": 0
+    "mean_spread_delta": -3.86,
+    "mean_total_delta": 1.43,
+    "n_spread_lines": 5,
+    "n_total_lines": 7
   },
-  "n_cards": 0,
+  "n_cards": 3,
   "n_games": 32,
   "odds_available": true,
-  "shadow_cards": [],
-  "total_units": 0
+  "shadow_cards": [
+    {
+      "bet_label": "Under 136.5",
+      "book": "hardrockbet",
+      "confidence": 7,
+      "edge": 0.0262,
+      "espn_event_id": "401916023",
+      "fair_american": -116,
+      "fair_prob": 0.5375,
+      "line": 136.5,
+      "market": "total",
+      "matchup": "Charleston Cougars @ Virginia Tech Hokies",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -110,
+      "reasoning": [
+        "Model total 137.2 vs market 136.5",
+        "Anchored fair total 135.0 vs line 136.5"
+      ],
+      "risk": "Shadow",
+      "side": "under",
+      "start": "2026-12-28T19:00Z",
+      "unit_size": 0.5
+    },
+    {
+      "bet_label": "Bethune-Cookman Wildcats +39.5",
+      "book": "ballybet",
+      "confidence": 6,
+      "edge": 0.0136,
+      "espn_event_id": "401913734",
+      "fair_american": -121,
+      "fair_prob": 0.5465,
+      "line": 39.5,
+      "market": "spread",
+      "matchup": "Bethune-Cookman Wildcats @ Miami Hurricanes",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -117,
+      "reasoning": [
+        "Model margin +34.2 vs market +39.5 (home)",
+        "Anchored fair margin +38.0 vs line +39.5 (away)"
+      ],
+      "risk": "Shadow",
+      "side": "away",
+      "start": "2026-12-29T00:00Z",
+      "unit_size": 0.5
+    }
+  ],
+  "total_units": 3.0
 }
