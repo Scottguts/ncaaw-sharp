@@ -1,22 +1,30 @@
 {
   "date": "2026-12-28",
-  "generated_at": "2026-12-28T21:26:22.866435Z",
+  "generated_at": "2026-12-28T22:51:19.253353Z",
   "calibration": [
     {
-      "p": 0.454,
+      "p": 0.546,
+      "hit": true
+    },
+    {
+      "p": 0.446,
+      "hit": false
+    },
+    {
+      "p": 0.449,
       "hit": true
     }
   ],
   "summary": {
-    "n": 4,
-    "spread_mae": 5.08,
-    "total_mae": 9.43,
+    "n": 7,
+    "spread_mae": 10.06,
+    "total_mae": 11.17,
     "su_pct": 100.0,
     "fired": {
       "w": 0,
-      "l": 1,
+      "l": 2,
       "p": 0,
-      "units": -0.5
+      "units": -2.0
     }
   },
   "games": [
@@ -55,6 +63,23 @@
       "had_card": false
     },
     {
+      "matchup": "Kent State Golden Flashes @ Kentucky Wildcats",
+      "away_short": "Kent State",
+      "home_short": "Kentucky",
+      "model_away": 50.6,
+      "model_home": 91.8,
+      "act_away": 42,
+      "act_home": 81,
+      "model_margin_home": 41.3,
+      "act_margin_home": 39,
+      "model_total": 142.4,
+      "act_total": 123,
+      "spread_err": 2.3,
+      "total_err": 19.4,
+      "side_right": true,
+      "had_card": false
+    },
+    {
       "matchup": "Charleston Cougars @ Virginia Tech Hokies",
       "away_short": "Charleston",
       "home_short": "Virginia Tech",
@@ -69,7 +94,7 @@
       "spread_err": -4.6,
       "total_err": -2.8,
       "side_right": true,
-      "had_card": true
+      "had_card": false
     },
     {
       "matchup": "NJIT Highlanders @ Drexel Dragons",
@@ -85,6 +110,40 @@
       "act_total": 116,
       "spread_err": -13.1,
       "total_err": -4.6,
+      "side_right": true,
+      "had_card": false
+    },
+    {
+      "matchup": "Georgia Southern Eagles @ Georgia Lady Bulldogs",
+      "away_short": "Georgia Southern",
+      "home_short": "Georgia",
+      "model_away": 60.6,
+      "model_home": 79.8,
+      "act_away": 44,
+      "act_home": 82,
+      "model_margin_home": 19.3,
+      "act_margin_home": 38,
+      "model_total": 140.4,
+      "act_total": 126,
+      "spread_err": -18.7,
+      "total_err": 14.4,
+      "side_right": true,
+      "had_card": true
+    },
+    {
+      "matchup": "Vermont Catamounts @ Dartmouth Big Green",
+      "away_short": "Vermont",
+      "home_short": "Dartmouth",
+      "model_away": 63.1,
+      "model_home": 59.2,
+      "act_away": 81,
+      "act_home": 48,
+      "model_margin_home": -3.9,
+      "act_margin_home": -33,
+      "model_total": 122.3,
+      "act_total": 129,
+      "spread_err": 29.1,
+      "total_err": -6.7,
       "side_right": true,
       "had_card": false
     }
