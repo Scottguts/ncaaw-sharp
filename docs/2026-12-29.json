@@ -1,5 +1,32 @@
 {
-  "cards": [],
+  "cards": [
+    {
+      "bet_label": "Illinois Fighting Illini +4.5",
+      "book": "betrivers",
+      "confidence": 7,
+      "edge": 0.0343,
+      "espn_event_id": "401921856",
+      "fair_american": -124,
+      "fair_prob": 0.5532,
+      "line": 4.5,
+      "market": "spread",
+      "matchup": "Iowa Hawkeyes @ Illinois Fighting Illini",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -115,
+      "reasoning": [
+        "Model margin -1.0 vs market -4.5 (home)",
+        "Anchored fair margin -3.0 vs line +4.5 (home)"
+      ],
+      "risk": "Lean",
+      "side": "home",
+      "start": "2026-12-29T18:00Z",
+      "unit_size": 0.5
+    }
+  ],
   "date": "2026-12-29",
   "games": [
     {
@@ -17,16 +44,57 @@
       "status": "skipped"
     },
     {
+      "anchored": {
+        "margin_home": -3.0,
+        "season_bias_applied": -3.82,
+        "spread_shift": 1.5,
+        "total": 142.0,
+        "total_shift": 1.5
+      },
       "away_short": "Iowa",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "Illinois Fighting Illini +4.5",
+          "book": "betrivers",
+          "confidence": 7,
+          "edge": 0.0343,
+          "espn_event_id": "401921856",
+          "fair_american": -124,
+          "fair_prob": 0.5532,
+          "line": 4.5,
+          "market": "spread",
+          "matchup": "Iowa Hawkeyes @ Illinois Fighting Illini",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -115,
+          "reasoning": [
+            "Model margin -1.0 vs market -4.5 (home)",
+            "Anchored fair margin -3.0 vs line +4.5 (home)"
+          ],
+          "risk": "Lean",
+          "side": "home",
+          "start": "2026-12-29T18:00Z",
+          "unit_size": 0.5
+        }
+      ],
       "espn_event_id": "401921856",
       "home_short": "Illinois",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": 4.5,
+        "spread_src": "consensus",
+        "total": 140.5,
+        "total_src": "consensus"
+      },
       "matchup": "Iowa Hawkeyes @ Illinois Fighting Illini",
       "model": {
-        "away_score": 74.3,
+        "away_score": 74.4,
         "games_away": 13,
         "games_home": 13,
-        "home_score": 73.3,
+        "home_score": 73.4,
         "margin_home": -1.0,
         "p2_away": 59.470588235294116,
         "p2_home": 53.84117647058823,
@@ -36,13 +104,15 @@
         "rank_away": 9,
         "rank_home": 16,
         "spread": 1.0,
-        "total": 147.6
+        "total": 147.8
       },
       "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
+      "pass_reasons": [],
       "shadow": [],
+      "sigma": {
+        "spread": 11.21,
+        "total": 16.49
+      },
       "start": "2026-12-29T18:00Z",
       "status": "graded"
     },
@@ -123,20 +193,20 @@
       "home_short": "Chicago State",
       "matchup": "Howard Bison @ Chicago State Cougars",
       "model": {
-        "away_score": 78.0,
+        "away_score": 78.1,
         "games_away": 15,
         "games_home": 15,
-        "home_score": 62.3,
-        "margin_home": -15.7,
+        "home_score": 62.4,
+        "margin_home": -15.6,
         "p2_away": 41.69473684210526,
         "p2_home": 37.24736842105263,
         "p3_away": 28.531578947368423,
         "p3_home": 24.121052631578948,
-        "proj_poss": 73.4,
+        "proj_poss": 73.3,
         "rank_away": 178,
         "rank_home": 357,
-        "spread": 15.7,
-        "total": 140.3
+        "spread": 15.6,
+        "total": 140.5
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -153,20 +223,20 @@
       "home_short": "Stetson",
       "matchup": "Central Arkansas Sugar Bears @ Stetson Hatters",
       "model": {
-        "away_score": 65.6,
+        "away_score": 65.8,
         "games_away": 12,
         "games_home": 15,
-        "home_score": 56.1,
+        "home_score": 56.2,
         "margin_home": -9.6,
         "p2_away": 45.55,
         "p2_home": 41.87894736842105,
         "p3_away": 25.124999999999996,
         "p3_home": 26.557894736842105,
-        "proj_poss": 69.0,
+        "proj_poss": 68.9,
         "rank_away": 168,
-        "rank_home": 320,
+        "rank_home": 321,
         "spread": 9.6,
-        "total": 121.7
+        "total": 122.0
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -183,10 +253,10 @@
       "home_short": "Marist",
       "matchup": "Mount St. Mary's Mountaineers @ Marist Red Foxes",
       "model": {
-        "away_score": 60.5,
+        "away_score": 60.6,
         "games_away": 14,
         "games_home": 13,
-        "home_score": 71.3,
+        "home_score": 71.4,
         "margin_home": 10.8,
         "p2_away": 37.06666666666667,
         "p2_home": 41.82352941176471,
@@ -196,7 +266,7 @@
         "rank_away": 344,
         "rank_home": 281,
         "spread": -10.8,
-        "total": 131.8
+        "total": 132.0
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -213,10 +283,10 @@
       "home_short": "Wisconsin",
       "matchup": "USC Trojans @ Wisconsin Badgers",
       "model": {
-        "away_score": 83.2,
+        "away_score": 83.4,
         "games_away": 14,
         "games_home": 14,
-        "home_score": 66.9,
+        "home_score": 67.0,
         "margin_home": -16.4,
         "p2_away": 56.32222222222222,
         "p2_home": 55.93333333333334,
@@ -224,9 +294,9 @@
         "p3_home": 33.41111111111111,
         "proj_poss": 72.9,
         "rank_away": 6,
-        "rank_home": 53,
+        "rank_home": 54,
         "spread": 16.4,
-        "total": 150.1
+        "total": 150.4
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -271,10 +341,10 @@
       "home_short": "Valparaiso",
       "matchup": "Indiana State Sycamores @ Valparaiso Beacons",
       "model": {
-        "away_score": 76.3,
+        "away_score": 76.4,
         "games_away": 14,
         "games_home": 14,
-        "home_score": 75.8,
+        "home_score": 75.9,
         "margin_home": -0.5,
         "p2_away": 43.78888888888889,
         "p2_home": 41.74444444444445,
@@ -282,9 +352,9 @@
         "p3_home": 29.199999999999996,
         "proj_poss": 74.8,
         "rank_away": 257,
-        "rank_home": 275,
+        "rank_home": 274,
         "spread": 0.5,
-        "total": 152.1
+        "total": 152.4
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -315,11 +385,11 @@
       "home_short": "Towson",
       "matchup": "Maryland Eastern Shore Hawks @ Towson Tigers",
       "model": {
-        "away_score": 56.0,
+        "away_score": 56.2,
         "games_away": 14,
         "games_home": 11,
-        "home_score": 73.4,
-        "margin_home": 17.4,
+        "home_score": 73.5,
+        "margin_home": 17.3,
         "p2_away": 40.766666666666666,
         "p2_home": 42.80666666666667,
         "p3_away": 20.788888888888888,
@@ -327,8 +397,8 @@
         "proj_poss": 69.6,
         "rank_away": 323,
         "rank_home": 145,
-        "spread": -17.4,
-        "total": 129.4
+        "spread": -17.3,
+        "total": 129.7
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -345,11 +415,11 @@
       "home_short": "Michigan",
       "matchup": "Michigan State Spartans @ Michigan Wolverines",
       "model": {
-        "away_score": 68.5,
+        "away_score": 68.6,
         "games_away": 13,
         "games_home": 12,
-        "home_score": 86.1,
-        "margin_home": 17.6,
+        "home_score": 86.3,
+        "margin_home": 17.7,
         "p2_away": 56.188235294117646,
         "p2_home": 56.97500000000001,
         "p3_away": 32.09411764705882,
@@ -357,8 +427,8 @@
         "proj_poss": 74.3,
         "rank_away": 27,
         "rank_home": 2,
-        "spread": -17.6,
-        "total": 154.7
+        "spread": -17.7,
+        "total": 154.9
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -375,10 +445,10 @@
       "home_short": "Penn State",
       "matchup": "Purdue Boilermakers @ Penn State Lady Lions",
       "model": {
-        "away_score": 73.6,
+        "away_score": 73.8,
         "games_away": 13,
         "games_home": 13,
-        "home_score": 67.4,
+        "home_score": 67.6,
         "margin_home": -6.2,
         "p2_away": 49.05882352941177,
         "p2_home": 43.535294117647055,
@@ -388,7 +458,7 @@
         "rank_away": 114,
         "rank_home": 199,
         "spread": 6.2,
-        "total": 141.1
+        "total": 141.3
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -419,20 +489,20 @@
       "home_short": "Saint Peter's",
       "matchup": "Manhattan Jaspers @ Saint Peter's Peacocks",
       "model": {
-        "away_score": 58.7,
+        "away_score": 58.6,
         "games_away": 12,
         "games_home": 11,
-        "home_score": 60.2,
-        "margin_home": 1.5,
+        "home_score": 60.4,
+        "margin_home": 1.7,
         "p2_away": 43.52499999999999,
         "p2_home": 39.36666666666667,
         "p3_away": 27.875000000000004,
         "p3_home": 23.453333333333333,
-        "proj_poss": 68.3,
-        "rank_away": 337,
-        "rank_home": 339,
-        "spread": -1.5,
-        "total": 118.8
+        "proj_poss": 68.2,
+        "rank_away": 339,
+        "rank_home": 340,
+        "spread": -1.7,
+        "total": 119.0
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -449,20 +519,20 @@
       "home_short": "Iona",
       "matchup": "Merrimack Warriors @ Iona Gaels",
       "model": {
-        "away_score": 56.0,
+        "away_score": 56.1,
         "games_away": 12,
         "games_home": 14,
-        "home_score": 71.4,
-        "margin_home": 15.5,
+        "home_score": 71.5,
+        "margin_home": 15.4,
         "p2_away": 46.85000000000001,
         "p2_home": 44.48888888888889,
         "p3_away": 27.775000000000002,
         "p3_home": 28.122222222222224,
-        "proj_poss": 70.4,
-        "rank_away": 346,
+        "proj_poss": 70.3,
+        "rank_away": 347,
         "rank_home": 213,
-        "spread": -15.5,
-        "total": 127.4
+        "spread": -15.4,
+        "total": 127.6
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -479,20 +549,20 @@
       "home_short": "Siena",
       "matchup": "Fairfield Stags @ Siena Saints",
       "model": {
-        "away_score": 77.7,
+        "away_score": 77.8,
         "games_away": 14,
         "games_home": 14,
-        "home_score": 63.2,
+        "home_score": 63.3,
         "margin_home": -14.5,
         "p2_away": 55.55555555555556,
         "p2_home": 44.01111111111111,
         "p3_away": 38.455555555555556,
         "p3_home": 29.366666666666667,
         "proj_poss": 71.3,
-        "rank_away": 54,
-        "rank_home": 218,
+        "rank_away": 53,
+        "rank_home": 217,
         "spread": 14.5,
-        "total": 140.9
+        "total": 141.1
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -509,10 +579,10 @@
       "home_short": "Buffalo",
       "matchup": "Cornell Big Red @ Buffalo Bulls",
       "model": {
-        "away_score": 63.9,
+        "away_score": 64.1,
         "games_away": 13,
         "games_home": 12,
-        "home_score": 64.5,
+        "home_score": 64.6,
         "margin_home": 0.6,
         "p2_away": 46.48823529411764,
         "p2_home": 45.25000000000001,
@@ -522,7 +592,7 @@
         "rank_away": 292,
         "rank_home": 303,
         "spread": -0.6,
-        "total": 128.5
+        "total": 128.7
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -539,20 +609,20 @@
       "home_short": "Chattanooga",
       "matchup": "Samford Bulldogs @ Chattanooga Mocs",
       "model": {
-        "away_score": 60.4,
+        "away_score": 60.5,
         "games_away": 14,
         "games_home": 14,
-        "home_score": 67.7,
+        "home_score": 67.9,
         "margin_home": 7.3,
         "p2_away": 41.544444444444444,
         "p2_home": 47.87777777777777,
         "p3_away": 31.58888888888889,
         "p3_home": 30.07777777777778,
         "proj_poss": 69.0,
-        "rank_away": 208,
-        "rank_home": 161,
+        "rank_away": 207,
+        "rank_home": 160,
         "spread": -7.3,
-        "total": 128.1
+        "total": 128.4
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -569,20 +639,20 @@
       "home_short": "Western Carolina",
       "matchup": "Mercer Bears @ Western Carolina Catamounts",
       "model": {
-        "away_score": 54.1,
+        "away_score": 54.2,
         "games_away": 13,
         "games_home": 15,
-        "home_score": 64.5,
+        "home_score": 64.6,
         "margin_home": 10.4,
         "p2_away": 40.56470588235294,
         "p2_home": 43.58421052631579,
         "p3_away": 31.38235294117647,
         "p3_home": 30.61578947368421,
-        "proj_poss": 67.8,
+        "proj_poss": 67.7,
         "rank_away": 295,
         "rank_home": 204,
         "spread": -10.4,
-        "total": 118.6
+        "total": 118.9
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -599,11 +669,11 @@
       "home_short": "Ohio State",
       "matchup": "Oregon Ducks @ Ohio State Buckeyes",
       "model": {
-        "away_score": 70.0,
+        "away_score": 70.1,
         "games_away": 15,
         "games_home": 14,
-        "home_score": 81.4,
-        "margin_home": 11.5,
+        "home_score": 81.6,
+        "margin_home": 11.4,
         "p2_away": 50.73684210526315,
         "p2_home": 50.21111111111111,
         "p3_away": 32.915789473684214,
@@ -611,8 +681,8 @@
         "proj_poss": 72.9,
         "rank_away": 37,
         "rank_home": 13,
-        "spread": -11.5,
-        "total": 151.4
+        "spread": -11.4,
+        "total": 151.7
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -643,20 +713,20 @@
       "home_short": "Quinnipiac",
       "matchup": "Rider Broncs @ Quinnipiac Bobcats",
       "model": {
-        "away_score": 61.3,
+        "away_score": 61.4,
         "games_away": 11,
         "games_home": 13,
         "home_score": 60.6,
-        "margin_home": -0.7,
+        "margin_home": -0.8,
         "p2_away": 45.35333333333333,
         "p2_home": 45.8,
         "p3_away": 29.913333333333334,
         "p3_home": 30.88823529411765,
         "proj_poss": 67.1,
         "rank_away": 279,
-        "rank_home": 296,
-        "spread": 0.7,
-        "total": 121.8
+        "rank_home": 297,
+        "spread": 0.8,
+        "total": 122.0
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -701,10 +771,10 @@
       "home_short": "Southern Illinois",
       "matchup": "Murray State Racers @ Southern Illinois Salukis",
       "model": {
-        "away_score": 84.1,
+        "away_score": 84.3,
         "games_away": 14,
         "games_home": 14,
-        "home_score": 77.0,
+        "home_score": 77.2,
         "margin_home": -7.1,
         "p2_away": 50.87777777777778,
         "p2_home": 46.05555555555556,
@@ -714,7 +784,7 @@
         "rank_away": 85,
         "rank_home": 165,
         "spread": 7.1,
-        "total": 161.1
+        "total": 161.4
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -731,10 +801,10 @@
       "home_short": "Indiana",
       "matchup": "Rutgers Scarlet Knights @ Indiana Hoosiers",
       "model": {
-        "away_score": 67.6,
+        "away_score": 67.7,
         "games_away": 15,
         "games_home": 14,
-        "home_score": 76.7,
+        "home_score": 76.8,
         "margin_home": 9.1,
         "p2_away": 43.32105263157895,
         "p2_home": 52.888888888888886,
@@ -744,7 +814,7 @@
         "rank_away": 58,
         "rank_home": 32,
         "spread": -9.1,
-        "total": 144.3
+        "total": 144.5
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -761,20 +831,20 @@
       "home_short": "Columbia",
       "matchup": "Oregon State Beavers @ Columbia Lions",
       "model": {
-        "away_score": 62.3,
+        "away_score": 62.4,
         "games_away": 13,
         "games_home": 14,
-        "home_score": 70.0,
+        "home_score": 70.1,
         "margin_home": 7.7,
         "p2_away": 50.66470588235294,
         "p2_home": 46.366666666666674,
         "p3_away": 32.305882352941175,
         "p3_home": 37.36666666666667,
         "proj_poss": 68.6,
-        "rank_away": 80,
-        "rank_home": 52,
+        "rank_away": 78,
+        "rank_home": 51,
         "spread": -7.7,
-        "total": 132.3
+        "total": 132.5
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -805,20 +875,20 @@
       "home_short": "North Florida",
       "matchup": "Tarleton State Texans @ North Florida Ospreys",
       "model": {
-        "away_score": 59.5,
+        "away_score": 59.6,
         "games_away": 12,
         "games_home": 15,
-        "home_score": 65.6,
-        "margin_home": 6.2,
+        "home_score": 65.7,
+        "margin_home": 6.1,
         "p2_away": 39.925,
         "p2_home": 42.22631578947368,
         "p3_away": 30.75,
         "p3_home": 32.58421052631579,
         "proj_poss": 68.9,
-        "rank_away": 237,
-        "rank_home": 201,
-        "spread": -6.2,
-        "total": 125.1
+        "rank_away": 236,
+        "rank_home": 202,
+        "spread": -6.1,
+        "total": 125.3
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -835,11 +905,11 @@
       "home_short": "UNC Greensboro",
       "matchup": "Furman Paladins @ UNC Greensboro Spartans",
       "model": {
-        "away_score": 68.0,
+        "away_score": 68.1,
         "games_away": 15,
         "games_home": 13,
-        "home_score": 60.6,
-        "margin_home": -7.4,
+        "home_score": 60.7,
+        "margin_home": -7.5,
         "p2_away": 44.61578947368421,
         "p2_home": 42.08823529411765,
         "p3_away": 32.968421052631584,
@@ -847,8 +917,8 @@
         "proj_poss": 71.0,
         "rank_away": 147,
         "rank_home": 269,
-        "spread": 7.4,
-        "total": 128.6
+        "spread": 7.5,
+        "total": 128.8
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -865,20 +935,20 @@
       "home_short": "East Tennessee State",
       "matchup": "Tennessee Tech Golden Eagles @ East Tennessee State Buccaneers",
       "model": {
-        "away_score": 55.0,
+        "away_score": 55.2,
         "games_away": 13,
         "games_home": 14,
-        "home_score": 64.6,
+        "home_score": 64.7,
         "margin_home": 9.6,
         "p2_away": 42.71176470588235,
         "p2_home": 44.24444444444444,
         "p3_away": 29.14117647058824,
         "p3_home": 29.033333333333335,
         "proj_poss": 68.0,
-        "rank_away": 222,
+        "rank_away": 220,
         "rank_home": 148,
         "spread": -9.6,
-        "total": 119.6
+        "total": 119.9
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -909,10 +979,10 @@
       "home_short": "Illinois State",
       "matchup": "Belmont Bruins @ Illinois State Redbirds",
       "model": {
-        "away_score": 61.0,
+        "away_score": 61.1,
         "games_away": 13,
         "games_home": 13,
-        "home_score": 72.4,
+        "home_score": 72.6,
         "margin_home": 11.5,
         "p2_away": 40.45294117647059,
         "p2_home": 52.699999999999996,
@@ -922,7 +992,7 @@
         "rank_away": 146,
         "rank_home": 73,
         "spread": -11.5,
-        "total": 133.4
+        "total": 133.7
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -939,11 +1009,11 @@
       "home_short": "Nebraska",
       "matchup": "Washington Huskies @ Nebraska Cornhuskers",
       "model": {
-        "away_score": 71.0,
+        "away_score": 71.2,
         "games_away": 13,
         "games_home": 12,
-        "home_score": 70.8,
-        "margin_home": -0.2,
+        "home_score": 70.9,
+        "margin_home": -0.3,
         "p2_away": 55.88235294117647,
         "p2_home": 56.35,
         "p3_away": 38.61176470588235,
@@ -951,8 +1021,8 @@
         "proj_poss": 70.1,
         "rank_away": 12,
         "rank_home": 15,
-        "spread": 0.2,
-        "total": 141.8
+        "spread": 0.3,
+        "total": 142.2
       },
       "neutral_site": false,
       "pass_reasons": [
@@ -991,16 +1061,16 @@
       "status": "skipped"
     }
   ],
-  "generated_at": "2026-12-29T06:56:39.576984Z",
+  "generated_at": "2026-12-29T13:17:53.696106Z",
   "market_bias": {
-    "mean_spread_delta": null,
-    "mean_total_delta": null,
-    "n_spread_lines": 0,
-    "n_total_lines": 0
+    "mean_spread_delta": 3.5,
+    "mean_total_delta": 7.3,
+    "n_spread_lines": 1,
+    "n_total_lines": 1
   },
-  "n_cards": 0,
+  "n_cards": 1,
   "n_games": 42,
   "odds_available": true,
   "shadow_cards": [],
-  "total_units": 0
+  "total_units": 0.5
 }
