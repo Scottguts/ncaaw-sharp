@@ -57,4 +57,4 @@
 - **Evansville Purple Aces @ UIC Flames** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **Point Loma Nazarene Sea Lions @ San Diego State Aztecs** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 
-_Generated 2026-12-29T13:17:53Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
+_Generated 2026-12-29T13:56:20Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
