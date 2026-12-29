@@ -1,6 +1,6 @@
 # NCAAW Betting Card — 2026-12-29
 
-**2 play(s) · 1.5u total**
+**1 play(s) · 0.5u total**
 
 ## Purdue Boilermakers -4.5 (-112 draftkings)
 
@@ -10,19 +10,13 @@
 - **Why:** Model margin -6.2 vs market -4.5 (home); Anchored fair margin -6.0 vs line -4.5 (away)
 - **Pass if:** Key player ruled out after card is posted; Line moves through our fair value before tip; Confirmed lineup/coaching news that invalidates the Torvik profile
 
-## Under 148.5 (-110 betmgm)
-
-- **Game:** Iowa Hawkeyes @ Illinois Fighting Illini
-- **Market:** total · **Fair:** 54.8% (-121) · **Edge:** 4.7%
-- **Confidence:** 9/10 · **Size:** 1.0u (Standard)
-- **Why:** Model total 147.8 vs market 148; Anchored fair total 146.5 vs line 148.5
-- **Pass if:** Key player ruled out after card is posted; Line moves through our fair value before tip; Confirmed lineup/coaching news that invalidates the Torvik profile
-
 ---
 
 ### Full slate
 
-- **Iowa Hawkeyes @ Illinois Fighting Illini** — model 74-73 (margin -1.0 home, total 147.8) · market: home +5.5 (consensus) · total 148 (consensus)
+- **Maryland Eastern Shore Hawks @ Towson Tigers** — model 56-74 (margin +17.3 home, total 129.7) · market: home -19.5 (consensus) · total 113.5 (consensus) · PASS: no edge cleared the gates
+- **USC Trojans @ Wisconsin Badgers** — model 83-67 (margin -16.4 home, total 150.4) · market: no line · PASS: no market line (nothing to anchor against)
+- **Iowa Hawkeyes @ Illinois Fighting Illini** — model 74-73 (margin -1.0 home, total 147.8) · market: no line · PASS: no market line (nothing to anchor against)
 - **Ohio Wesleyan Battling Bishops @ Ohio Bobcats** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **IU Wesleyan Wildcats @ Central Michigan Chippewas** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **Rust Bearcats @ Alabama State Lady Hornets** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
@@ -32,12 +26,10 @@
 - **Howard Bison @ Chicago State Cougars** — model 78-62 (margin -15.6 home, total 140.5) · market: no line · PASS: no market line (nothing to anchor against)
 - **Central Arkansas Sugar Bears @ Stetson Hatters** — model 66-56 (margin -9.6 home, total 122.0) · market: no line · PASS: no market line (nothing to anchor against)
 - **Mount St. Mary's Mountaineers @ Marist Red Foxes** — model 61-71 (margin +10.8 home, total 132.0) · market: no line · PASS: no market line (nothing to anchor against)
-- **USC Trojans @ Wisconsin Badgers** — model 83-67 (margin -16.4 home, total 150.4) · market: home +18.5 (consensus) · total 146.5 (consensus) · PASS: no edge cleared the gates
 - **UNT Dallas Trailblazers @ Sam Houston Bearkats** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **Southern Arkansas Muleriders @ Texas Southern Tigers** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **Indiana State Sycamores @ Valparaiso Beacons** — model 76-76 (margin -0.5 home, total 152.4) · market: no line · PASS: no market line (nothing to anchor against)
 - **Bloomfield Deacons @ Fairleigh Dickinson Knights** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
-- **Maryland Eastern Shore Hawks @ Towson Tigers** — model 56-74 (margin +17.3 home, total 129.7) · market: no line · PASS: no market line (nothing to anchor against)
 - **Michigan State Spartans @ Michigan Wolverines** — model 69-86 (margin +17.7 home, total 154.9) · market: home +20.5 (consensus) · total 149.5 (consensus) · PASS: no edge cleared the gates
 - **Purdue Boilermakers @ Penn State Lady Lions** — model 74-68 (margin -6.2 home, total 141.3) · market: home +4.5 (consensus) · total 135.5 (consensus)
 - **Allegheny Gators @ Mercyhurst Lakers** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
@@ -65,4 +57,4 @@
 - **Evansville Purple Aces @ UIC Flames** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **Point Loma Nazarene Sea Lions @ San Diego State Aztecs** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 
-_Generated 2026-12-29T18:41:53Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
+_Generated 2026-12-29T22:06:31Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
