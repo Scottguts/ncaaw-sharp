@@ -1,25 +1,66 @@
 {
   "date": "2026-12-28",
-  "generated_at": "2026-12-29T00:34:04.886746Z",
+  "generated_at": "2026-12-29T06:56:39.079178Z",
   "calibration": [
     {
-      "p": 0.454,
+      "p": 0.546,
       "hit": true
+    },
+    {
+      "p": 0.554,
+      "hit": true
+    },
+    {
+      "p": 0.447,
+      "hit": false
+    },
+    {
+      "p": 0.452,
+      "hit": false
+    },
+    {
+      "p": 0.547,
+      "hit": true
+    },
+    {
+      "p": 0.454,
+      "hit": false
+    },
+    {
+      "p": 0.453,
+      "hit": false
     }
   ],
   "summary": {
-    "n": 10,
-    "spread_mae": 8.81,
-    "total_mae": 12.77,
-    "su_pct": 100.0,
+    "n": 22,
+    "spread_mae": 9.43,
+    "total_mae": 11.7,
+    "su_pct": 95.5,
     "fired": {
-      "w": 0,
+      "w": 2,
       "l": 2,
       "p": 0,
-      "units": -2.0
+      "units": -0.17
     }
   },
   "games": [
+    {
+      "matchup": "Gardner-Webb Runnin' Bulldogs @ South Carolina Gamecocks",
+      "away_short": "Gardner-Webb",
+      "home_short": "South Carolina",
+      "model_away": 33.9,
+      "model_home": 103.2,
+      "act_away": 38,
+      "act_home": 107,
+      "model_margin_home": 69.3,
+      "act_margin_home": 69,
+      "model_total": 137.0,
+      "act_total": 145,
+      "spread_err": 0.3,
+      "total_err": -8.0,
+      "side_right": true,
+      "had_card": false
+    },
     {
       "matchup": "Morgan State Lady Bears @ Old Dominion Monarchs",
       "away_short": "Morgan State",
@@ -72,6 +113,40 @@
       "had_card": false
     },
     {
+      "matchup": "Syracuse Orange @ Duke Blue Devils",
+      "away_short": "Syracuse",
+      "home_short": "Duke",
+      "model_away": 63.8,
+      "model_home": 79.8,
+      "act_away": 55,
+      "act_home": 74,
+      "model_margin_home": 16.0,
+      "act_margin_home": 19,
+      "model_total": 143.6,
+      "act_total": 129,
+      "spread_err": -3.0,
+      "total_err": 14.6,
+      "side_right": true,
+      "had_card": false
+    },
+    {
+      "matchup": "Notre Dame Fighting Irish @ Pittsburgh Panthers",
+      "away_short": "Notre Dame",
+      "home_short": "Pittsburgh",
+      "model_away": 86.9,
+      "model_home": 73.4,
+      "act_away": 95,
+      "act_home": 78,
+      "model_margin_home": -13.5,
+      "act_margin_home": -17,
+      "model_total": 160.3,
+      "act_total": 173,
+      "spread_err": 3.5,
+      "total_err": -12.7,
+      "side_right": true,
+      "had_card": false
+    },
+    {
       "matchup": "Charleston Cougars @ Virginia Tech Hokies",
       "away_short": "Charleston",
       "home_short": "Virginia Tech",
@@ -106,6 +181,40 @@
       "had_card": false
     },
     {
+      "matchup": "Bethune-Cookman Wildcats @ Miami Hurricanes",
+      "away_short": "Bethune-Cookman",
+      "home_short": "Miami",
+      "model_away": 43.7,
+      "model_home": 77.9,
+      "act_away": 36,
+      "act_home": 75,
+      "model_margin_home": 34.2,
+      "act_margin_home": 39,
+      "model_total": 121.6,
+      "act_total": 111,
+      "spread_err": -4.8,
+      "total_err": 10.6,
+      "side_right": true,
+      "had_card": false
+    },
+    {
+      "matchup": "UL Monroe Warhawks @ Arkansas Razorbacks",
+      "away_short": "UL Monroe",
+      "home_short": "Arkansas",
+      "model_away": 67.8,
+      "model_home": 87.2,
+      "act_away": 66,
+      "act_home": 93,
+      "model_margin_home": 19.4,
+      "act_margin_home": 27,
+      "model_total": 155.0,
+      "act_total": 159,
+      "spread_err": -7.6,
+      "total_err": -4.0,
+      "side_right": true,
+      "had_card": false
+    },
+    {
       "matchup": "Cal Poly Mustangs @ Stanford Cardinal",
       "away_short": "Cal Poly",
       "home_short": "Stanford",
@@ -119,6 +228,40 @@
       "act_total": 91,
       "spread_err": 7.9,
       "total_err": 33.6,
+      "side_right": true,
+      "had_card": false
+    },
+    {
+      "matchup": "South Alabama Jaguars @ Auburn Tigers",
+      "away_short": "South Alabama",
+      "home_short": "Auburn",
+      "model_away": 50.3,
+      "model_home": 78.3,
+      "act_away": 61,
+      "act_home": 79,
+      "model_margin_home": 28.0,
+      "act_margin_home": 18,
+      "model_total": 128.6,
+      "act_total": 140,
+      "spread_err": 10.0,
+      "total_err": -11.4,
+      "side_right": true,
+      "had_card": false
+    },
+    {
+      "matchup": "Norfolk State Spartans @ Virginia Cavaliers",
+      "away_short": "Norfolk State",
+      "home_short": "Virginia",
+      "model_away": 52.1,
+      "model_home": 79.7,
+      "act_away": 41,
+      "act_home": 80,
+      "model_margin_home": 27.6,
+      "act_margin_home": 39,
+      "model_total": 131.8,
+      "act_total": 121,
+      "spread_err": -11.4,
+      "total_err": 10.8,
       "side_right": true,
       "had_card": false
     },
@@ -157,6 +300,74 @@
       "had_card": false
     },
     {
+      "matchup": "Harvard Crimson @ Texas Longhorns",
+      "away_short": "Harvard",
+      "home_short": "Texas",
+      "model_away": 54.8,
+      "model_home": 82.9,
+      "act_away": 60,
+      "act_home": 76,
+      "model_margin_home": 28.1,
+      "act_margin_home": 16,
+      "model_total": 137.7,
+      "act_total": 136,
+      "spread_err": 12.1,
+      "total_err": 1.7,
+      "side_right": true,
+      "had_card": true
+    },
+    {
+      "matchup": "Little Rock Trojans @ Vanderbilt Commodores",
+      "away_short": "Little Rock",
+      "home_short": "Vanderbilt",
+      "model_away": 47.7,
+      "model_home": 86.8,
+      "act_away": 46,
+      "act_home": 98,
+      "model_margin_home": 39.1,
+      "act_margin_home": 52,
+      "model_total": 134.5,
+      "act_total": 144,
+      "spread_err": -12.9,
+      "total_err": -9.5,
+      "side_right": true,
+      "had_card": false
+    },
+    {
+      "matchup": "Kennesaw State Owls @ Clemson Tigers",
+      "away_short": "Kennesaw State",
+      "home_short": "Clemson",
+      "model_away": 44.4,
+      "model_home": 77.6,
+      "act_away": 52,
+      "act_home": 71,
+      "model_margin_home": 33.1,
+      "act_margin_home": 19,
+      "model_total": 122.0,
+      "act_total": 123,
+      "spread_err": 14.1,
+      "total_err": -1.0,
+      "side_right": true,
+      "had_card": false
+    },
+    {
+      "matchup": "UNC Wilmington Seahawks @ North Carolina Tar Heels",
+      "away_short": "UNC Wilmington",
+      "home_short": "North Carolina",
+      "model_away": 48.7,
+      "model_home": 75.2,
+      "act_away": 53,
+      "act_home": 96,
+      "model_margin_home": 26.5,
+      "act_margin_home": 43,
+      "model_total": 123.8,
+      "act_total": 149,
+      "spread_err": -16.5,
+      "total_err": -25.2,
+      "side_right": true,
+      "had_card": false
+    },
+    {
       "matchup": "Georgia Southern Eagles @ Georgia Lady Bulldogs",
       "away_short": "Georgia Southern",
       "home_short": "Georgia",
@@ -171,6 +382,23 @@
       "spread_err": -18.2,
       "total_err": 13.2,
       "side_right": true,
+      "had_card": false
+    },
+    {
+      "matchup": "UT Arlington Mavericks @ West Florida Argonauts",
+      "away_short": "UT Arlington",
+      "home_short": "West Florida",
+      "model_away": 77.8,
+      "model_home": 66.6,
+      "act_away": 56,
+      "act_home": 68,
+      "model_margin_home": -11.2,
+      "act_margin_home": 12,
+      "model_total": 144.3,
+      "act_total": 124,
+      "spread_err": -23.2,
+      "total_err": 20.3,
+      "side_right": false,
       "had_card": false
     },
     {
