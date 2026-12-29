@@ -2,9 +2,9 @@
   "cards": [
     {
       "bet_label": "Purdue Boilermakers -4.5",
-      "book": "betmgm",
+      "book": "draftkings",
       "confidence": 6,
-      "edge": 0.0567,
+      "edge": 0.0477,
       "espn_event_id": "401921859",
       "fair_american": -124,
       "fair_prob": 0.5535,
@@ -16,7 +16,7 @@
         "Line moves through our fair value before tip",
         "Confirmed lineup/coaching news that invalidates the Torvik profile"
       ],
-      "price_american": -110,
+      "price_american": -112,
       "reasoning": [
         "Model margin -6.2 vs market -4.5 (home)",
         "Anchored fair margin -6.0 vs line -4.5 (away)"
@@ -25,41 +25,80 @@
       "side": "away",
       "start": "2026-12-29T23:00Z",
       "unit_size": 0.5
+    },
+    {
+      "bet_label": "Under 148.5",
+      "book": "betmgm",
+      "confidence": 9,
+      "edge": 0.0468,
+      "espn_event_id": "401921856",
+      "fair_american": -121,
+      "fair_prob": 0.5483,
+      "line": 148.5,
+      "market": "total",
+      "matchup": "Iowa Hawkeyes @ Illinois Fighting Illini",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -110,
+      "reasoning": [
+        "Model total 147.8 vs market 148",
+        "Anchored fair total 146.5 vs line 148.5"
+      ],
+      "risk": "Standard",
+      "side": "under",
+      "start": "2026-12-29T18:00Z",
+      "unit_size": 1.0
     }
   ],
   "date": "2026-12-29",
   "games": [
     {
-      "away_short": "Ohio Wesleyan",
-      "cards": [],
-      "espn_event_id": "401929153",
-      "home_short": "Ohio",
-      "matchup": "Ohio Wesleyan Battling Bishops @ Ohio Bobcats",
-      "neutral_site": false,
-      "pass_reasons": [
-        "missing Torvik data (non-D-I opponent?)"
-      ],
-      "shadow": [],
-      "start": "2026-12-29T17:00Z",
-      "status": "skipped"
-    },
-    {
       "anchored": {
-        "margin_home": -3.0,
-        "season_bias_applied": -3.94,
+        "margin_home": -4.0,
+        "season_bias_applied": -4.17,
         "spread_shift": 1.5,
-        "total": 142.0,
-        "total_shift": 1.5
+        "total": 146.5,
+        "total_shift": -1.5
       },
       "away_short": "Iowa",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "Under 148.5",
+          "book": "betmgm",
+          "confidence": 9,
+          "edge": 0.0468,
+          "espn_event_id": "401921856",
+          "fair_american": -121,
+          "fair_prob": 0.5483,
+          "line": 148.5,
+          "market": "total",
+          "matchup": "Iowa Hawkeyes @ Illinois Fighting Illini",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -110,
+          "reasoning": [
+            "Model total 147.8 vs market 148",
+            "Anchored fair total 146.5 vs line 148.5"
+          ],
+          "risk": "Standard",
+          "side": "under",
+          "start": "2026-12-29T18:00Z",
+          "unit_size": 1.0
+        }
+      ],
       "espn_event_id": "401921856",
       "home_short": "Illinois",
       "market": {
         "pinnacle_fair_home_ml": null,
-        "spread_home": 4.5,
+        "spread_home": 5.5,
         "spread_src": "consensus",
-        "total": 140.5,
+        "total": 148.0,
         "total_src": "consensus"
       },
       "matchup": "Iowa Hawkeyes @ Illinois Fighting Illini",
@@ -80,43 +119,28 @@
         "total": 147.8
       },
       "neutral_site": false,
-      "pass_reasons": [
-        "no edge cleared the gates"
-      ],
-      "shadow": [
-        {
-          "bet_label": "Over 140.5",
-          "book": "draftkings",
-          "confidence": 6,
-          "edge": 0.0238,
-          "espn_event_id": "401921856",
-          "fair_american": -116,
-          "fair_prob": 0.5363,
-          "line": 140.5,
-          "market": "total",
-          "matchup": "Iowa Hawkeyes @ Illinois Fighting Illini",
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "price_american": -110,
-          "reasoning": [
-            "Model total 147.8 vs market 140.5",
-            "Anchored fair total 142.0 vs line 140.5"
-          ],
-          "risk": "Shadow",
-          "side": "over",
-          "start": "2026-12-29T18:00Z",
-          "unit_size": 0.5
-        }
-      ],
+      "pass_reasons": [],
+      "shadow": [],
       "sigma": {
         "spread": 11.21,
-        "total": 16.48
+        "total": 16.47
       },
       "start": "2026-12-29T18:00Z",
       "status": "graded"
+    },
+    {
+      "away_short": "Ohio Wesleyan",
+      "cards": [],
+      "espn_event_id": "401929153",
+      "home_short": "Ohio",
+      "matchup": "Ohio Wesleyan Battling Bishops @ Ohio Bobcats",
+      "neutral_site": false,
+      "pass_reasons": [
+        "missing Torvik data (non-D-I opponent?)"
+      ],
+      "shadow": [],
+      "start": "2026-12-29T17:00Z",
+      "status": "skipped"
     },
     {
       "away_short": "IU Wesleyan",
@@ -281,10 +305,10 @@
     {
       "anchored": {
         "margin_home": -17.0,
-        "season_bias_applied": -3.94,
+        "season_bias_applied": -4.17,
         "spread_shift": 1.5,
-        "total": 146.46,
-        "total_shift": -0.04
+        "total": 146.23,
+        "total_shift": -0.27
       },
       "away_short": "USC",
       "cards": [],
@@ -321,7 +345,7 @@
       "shadow": [],
       "sigma": {
         "spread": 11.37,
-        "total": 16.62
+        "total": 16.6
       },
       "start": "2026-12-29T20:00Z",
       "status": "graded"
@@ -431,10 +455,10 @@
     {
       "anchored": {
         "margin_home": -19.0,
-        "season_bias_applied": -3.94,
+        "season_bias_applied": -4.17,
         "spread_shift": 1.5,
-        "total": 150.96,
-        "total_shift": 1.46
+        "total": 150.73,
+        "total_shift": 1.23
       },
       "away_short": "Michigan State",
       "cards": [],
@@ -468,34 +492,7 @@
       "pass_reasons": [
         "no edge cleared the gates"
       ],
-      "shadow": [
-        {
-          "bet_label": "Over 149.5",
-          "book": "betmgm",
-          "confidence": 5,
-          "edge": 0.0207,
-          "espn_event_id": "401921857",
-          "fair_american": -115,
-          "fair_prob": 0.5346,
-          "line": 149.5,
-          "market": "total",
-          "matchup": "Michigan State Spartans @ Michigan Wolverines",
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "price_american": -110,
-          "reasoning": [
-            "Model total 154.9 vs market 149.5",
-            "Anchored fair total 151.0 vs line 149.5"
-          ],
-          "risk": "Shadow",
-          "side": "over",
-          "start": "2026-12-29T23:00Z",
-          "unit_size": 0.5
-        }
-      ],
+      "shadow": [],
       "sigma": {
         "spread": 11.48,
         "total": 16.8
@@ -506,7 +503,7 @@
     {
       "anchored": {
         "margin_home": -6.0,
-        "season_bias_applied": -3.94,
+        "season_bias_applied": -4.17,
         "spread_shift": -1.5,
         "total": 137.0,
         "total_shift": 1.5
@@ -515,9 +512,9 @@
       "cards": [
         {
           "bet_label": "Purdue Boilermakers -4.5",
-          "book": "betmgm",
+          "book": "draftkings",
           "confidence": 6,
-          "edge": 0.0567,
+          "edge": 0.0477,
           "espn_event_id": "401921859",
           "fair_american": -124,
           "fair_prob": 0.5535,
@@ -529,7 +526,7 @@
             "Line moves through our fair value before tip",
             "Confirmed lineup/coaching news that invalidates the Torvik profile"
           ],
-          "price_american": -110,
+          "price_american": -112,
           "reasoning": [
             "Model margin -6.2 vs market -4.5 (home)",
             "Anchored fair margin -6.0 vs line -4.5 (away)"
@@ -543,7 +540,7 @@
           "bet_label": "Over 135.5",
           "book": "draftkings",
           "confidence": 6,
-          "edge": 0.0342,
+          "edge": 0.0343,
           "espn_event_id": "401921859",
           "fair_american": -116,
           "fair_prob": 0.537,
@@ -597,7 +594,7 @@
       "shadow": [],
       "sigma": {
         "spread": 11.15,
-        "total": 16.15
+        "total": 16.14
       },
       "start": "2026-12-29T23:00Z",
       "status": "graded"
@@ -799,7 +796,7 @@
     {
       "anchored": {
         "margin_home": 12.0,
-        "season_bias_applied": -3.94,
+        "season_bias_applied": -4.17,
         "spread_shift": -1.5,
         "total": 147.0,
         "total_shift": 1.5
@@ -840,8 +837,8 @@
         {
           "bet_label": "Over 145.5",
           "book": "draftkings",
-          "confidence": 7,
-          "edge": 0.032,
+          "confidence": 6,
+          "edge": 0.023,
           "espn_event_id": "401921858",
           "fair_american": -115,
           "fair_prob": 0.5358,
@@ -853,7 +850,7 @@
             "Line moves through our fair value before tip",
             "Confirmed lineup/coaching news that invalidates the Torvik profile"
           ],
-          "price_american": -108,
+          "price_american": -110,
           "reasoning": [
             "Model total 151.7 vs market 145.5",
             "Anchored fair total 147.0 vs line 145.5"
@@ -866,7 +863,7 @@
       ],
       "sigma": {
         "spread": 11.02,
-        "total": 16.68
+        "total": 16.67
       },
       "start": "2026-12-29T23:30Z",
       "status": "graded"
@@ -976,10 +973,10 @@
     {
       "anchored": {
         "margin_home": 9.1,
-        "season_bias_applied": -3.94,
-        "spread_shift": -0.9,
-        "total": 140.56,
-        "total_shift": 1.06
+        "season_bias_applied": -4.17,
+        "spread_shift": -1.4,
+        "total": 140.33,
+        "total_shift": 0.83
       },
       "away_short": "Rutgers",
       "cards": [],
@@ -987,7 +984,7 @@
       "home_short": "Indiana",
       "market": {
         "pinnacle_fair_home_ml": null,
-        "spread_home": -10.0,
+        "spread_home": -10.5,
         "spread_src": "consensus",
         "total": 139.5,
         "total_src": "consensus"
@@ -1016,7 +1013,7 @@
       "shadow": [],
       "sigma": {
         "spread": 11.08,
-        "total": 16.31
+        "total": 16.3
       },
       "start": "2026-12-30T00:00Z",
       "status": "graded"
@@ -1202,7 +1199,7 @@
     {
       "anchored": {
         "margin_home": 4.0,
-        "season_bias_applied": -3.94,
+        "season_bias_applied": -4.17,
         "spread_shift": -1.5,
         "total": 138.0,
         "total_shift": 1.5
@@ -1242,7 +1239,7 @@
       "shadow": [],
       "sigma": {
         "spread": 11.21,
-        "total": 16.2
+        "total": 16.18
       },
       "start": "2026-12-30T01:00Z",
       "status": "graded"
@@ -1276,74 +1273,22 @@
       "status": "skipped"
     }
   ],
-  "generated_at": "2026-12-29T16:20:34.848411Z",
+  "generated_at": "2026-12-29T18:41:53.250899Z",
   "market_bias": {
-    "mean_spread_delta": 4.76,
-    "mean_total_delta": 5.61,
+    "mean_spread_delta": 4.83,
+    "mean_total_delta": 4.54,
     "n_spread_lines": 7,
     "n_total_lines": 7
   },
-  "n_cards": 1,
+  "n_cards": 2,
   "n_games": 42,
   "odds_available": true,
   "shadow_cards": [
     {
-      "bet_label": "Over 140.5",
-      "book": "draftkings",
-      "confidence": 6,
-      "edge": 0.0238,
-      "espn_event_id": "401921856",
-      "fair_american": -116,
-      "fair_prob": 0.5363,
-      "line": 140.5,
-      "market": "total",
-      "matchup": "Iowa Hawkeyes @ Illinois Fighting Illini",
-      "pass_triggers": [
-        "Key player ruled out after card is posted",
-        "Line moves through our fair value before tip",
-        "Confirmed lineup/coaching news that invalidates the Torvik profile"
-      ],
-      "price_american": -110,
-      "reasoning": [
-        "Model total 147.8 vs market 140.5",
-        "Anchored fair total 142.0 vs line 140.5"
-      ],
-      "risk": "Shadow",
-      "side": "over",
-      "start": "2026-12-29T18:00Z",
-      "unit_size": 0.5
-    },
-    {
-      "bet_label": "Over 149.5",
-      "book": "betmgm",
-      "confidence": 5,
-      "edge": 0.0207,
-      "espn_event_id": "401921857",
-      "fair_american": -115,
-      "fair_prob": 0.5346,
-      "line": 149.5,
-      "market": "total",
-      "matchup": "Michigan State Spartans @ Michigan Wolverines",
-      "pass_triggers": [
-        "Key player ruled out after card is posted",
-        "Line moves through our fair value before tip",
-        "Confirmed lineup/coaching news that invalidates the Torvik profile"
-      ],
-      "price_american": -110,
-      "reasoning": [
-        "Model total 154.9 vs market 149.5",
-        "Anchored fair total 151.0 vs line 149.5"
-      ],
-      "risk": "Shadow",
-      "side": "over",
-      "start": "2026-12-29T23:00Z",
-      "unit_size": 0.5
-    },
-    {
       "bet_label": "Over 145.5",
       "book": "draftkings",
-      "confidence": 7,
-      "edge": 0.032,
+      "confidence": 6,
+      "edge": 0.023,
       "espn_event_id": "401921858",
       "fair_american": -115,
       "fair_prob": 0.5358,
@@ -1355,7 +1300,7 @@
         "Line moves through our fair value before tip",
         "Confirmed lineup/coaching news that invalidates the Torvik profile"
       ],
-      "price_american": -108,
+      "price_american": -110,
       "reasoning": [
         "Model total 151.7 vs market 145.5",
         "Anchored fair total 147.0 vs line 145.5"
@@ -1369,7 +1314,7 @@
       "bet_label": "Over 135.5",
       "book": "draftkings",
       "confidence": 6,
-      "edge": 0.0342,
+      "edge": 0.0343,
       "espn_event_id": "401921859",
       "fair_american": -116,
       "fair_prob": 0.537,
@@ -1392,5 +1337,5 @@
       "unit_size": 0.5
     }
   ],
-  "total_units": 0.5
+  "total_units": 1.5
 }

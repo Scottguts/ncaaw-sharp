@@ -1,21 +1,29 @@
 # NCAAW Betting Card — 2026-12-29
 
-**1 play(s) · 0.5u total**
+**2 play(s) · 1.5u total**
 
-## Purdue Boilermakers -4.5 (-110 betmgm)
+## Purdue Boilermakers -4.5 (-112 draftkings)
 
 - **Game:** Purdue Boilermakers @ Penn State Lady Lions
-- **Market:** spread · **Fair:** 55.4% (-124) · **Edge:** 5.7%
+- **Market:** spread · **Fair:** 55.4% (-124) · **Edge:** 4.8%
 - **Confidence:** 6/10 · **Size:** 0.5u (Lean)
 - **Why:** Model margin -6.2 vs market -4.5 (home); Anchored fair margin -6.0 vs line -4.5 (away)
+- **Pass if:** Key player ruled out after card is posted; Line moves through our fair value before tip; Confirmed lineup/coaching news that invalidates the Torvik profile
+
+## Under 148.5 (-110 betmgm)
+
+- **Game:** Iowa Hawkeyes @ Illinois Fighting Illini
+- **Market:** total · **Fair:** 54.8% (-121) · **Edge:** 4.7%
+- **Confidence:** 9/10 · **Size:** 1.0u (Standard)
+- **Why:** Model total 147.8 vs market 148; Anchored fair total 146.5 vs line 148.5
 - **Pass if:** Key player ruled out after card is posted; Line moves through our fair value before tip; Confirmed lineup/coaching news that invalidates the Torvik profile
 
 ---
 
 ### Full slate
 
+- **Iowa Hawkeyes @ Illinois Fighting Illini** — model 74-73 (margin -1.0 home, total 147.8) · market: home +5.5 (consensus) · total 148 (consensus)
 - **Ohio Wesleyan Battling Bishops @ Ohio Bobcats** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
-- **Iowa Hawkeyes @ Illinois Fighting Illini** — model 74-73 (margin -1.0 home, total 147.8) · market: home +4.5 (consensus) · total 140.5 (consensus) · PASS: no edge cleared the gates
 - **IU Wesleyan Wildcats @ Central Michigan Chippewas** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **Rust Bearcats @ Alabama State Lady Hornets** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **Notre Dame (MD) Gators @ Delaware State Hornets** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
@@ -45,7 +53,7 @@
 - **Saginaw Valley State Cardinals @ Toledo Rockets** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **Allen Yellow Jackets @ Alabama A&M Bulldogs** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **Murray State Racers @ Southern Illinois Salukis** — model 84-77 (margin -7.1 home, total 161.4) · market: no line · PASS: no market line (nothing to anchor against)
-- **Rutgers Scarlet Knights @ Indiana Hoosiers** — model 68-77 (margin +9.1 home, total 144.5) · market: home -10 (consensus) · total 139.5 (consensus) · PASS: no edge cleared the gates
+- **Rutgers Scarlet Knights @ Indiana Hoosiers** — model 68-77 (margin +9.1 home, total 144.5) · market: home -10.5 (consensus) · total 139.5 (consensus) · PASS: no edge cleared the gates
 - **Oregon State Beavers @ Columbia Lions** — model 62-70 (margin +7.7 home, total 132.5) · market: no line · PASS: no market line (nothing to anchor against)
 - **Dillard Blue Devils @ Louisiana Ragin' Cajuns** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **Tarleton State Texans @ North Florida Ospreys** — model 60-66 (margin +6.1 home, total 125.3) · market: no line · PASS: no market line (nothing to anchor against)
@@ -57,4 +65,4 @@
 - **Evansville Purple Aces @ UIC Flames** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **Point Loma Nazarene Sea Lions @ San Diego State Aztecs** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 
-_Generated 2026-12-29T16:20:34Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
+_Generated 2026-12-29T18:41:53Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
