@@ -1,34 +1,22 @@
 {
   "date": "2026-12-29",
-  "generated_at": "2026-12-30T02:37:05.847186Z",
+  "generated_at": "2026-12-30T06:01:56.318657Z",
   "calibration": [
     {
-      "p": 0.552,
-      "hit": true
-    },
-    {
-      "p": 0.446,
+      "p": 0.447,
       "hit": false
-    },
-    {
-      "p": 0.446,
-      "hit": true
-    },
-    {
-      "p": 0.45,
-      "hit": true
     }
   ],
   "summary": {
-    "n": 24,
-    "spread_mae": 11.38,
-    "total_mae": 11.55,
-    "su_pct": 83.3,
+    "n": 25,
+    "spread_mae": 10.99,
+    "total_mae": 11.32,
+    "su_pct": 84.0,
     "fired": {
-      "w": 1,
+      "w": 2,
       "l": 1,
       "p": 0,
-      "units": -0.05
+      "units": 1.32
     }
   },
   "games": [
@@ -63,6 +51,23 @@
       "act_total": 113,
       "spread_err": -1.1,
       "total_err": 15.8,
+      "side_right": true,
+      "had_card": false
+    },
+    {
+      "matchup": "Washington Huskies @ Nebraska Cornhuskers",
+      "away_short": "Washington",
+      "home_short": "Nebraska",
+      "model_away": 71.3,
+      "model_home": 71.0,
+      "act_away": 75,
+      "act_home": 73,
+      "model_margin_home": -0.3,
+      "act_margin_home": -2,
+      "model_total": 142.2,
+      "act_total": 148,
+      "spread_err": 1.7,
+      "total_err": -5.8,
       "side_right": true,
       "had_card": false
     },
@@ -115,7 +120,7 @@
       "spread_err": 4.8,
       "total_err": 12.3,
       "side_right": true,
-      "had_card": true
+      "had_card": false
     },
     {
       "matchup": "Michigan State Spartans @ Michigan Wolverines",
