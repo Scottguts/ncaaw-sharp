@@ -32,7 +32,7 @@
 - **Bucknell Bison @ Colgate Raiders** — model 61-53 (margin -8.1 home, total 113.4) · market: home +10.5 (consensus) · total 113.5 (consensus)
 - **American University Eagles @ Lehigh Mountain Hawks** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **South Dakota Mines Hardrockers @ Colorado State Rams** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
-- **Minnesota Golden Gophers @ Maryland Terrapins** — model 73-78 (margin +4.9 home, total 151.8) · market: home -5.5 (consensus) · total 145.5 (consensus) · PASS: no edge cleared the gates
+- **Minnesota Golden Gophers @ Maryland Terrapins** — model 73-78 (margin +4.9 home, total 151.8) · market: home -5.5 (consensus) · total 146.5 (consensus) · PASS: no edge cleared the gates
 - **Fort Lauderdale Eagles @ Florida A&M Rattlers** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **Culver Stockton Wildcats @ Western Illinois Leathernecks** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **Houston Cougars @ Utah Utes** — model 68-79 (margin +10.3 home, total 147.2) · market: no line · PASS: no market line (nothing to anchor against)
@@ -51,20 +51,20 @@
 - **George Washington Revolutionaries @ La Salle Explorers** — model 68-61 (margin -7.1 home, total 129.8) · market: no line · PASS: no market line (nothing to anchor against)
 - **Fresno State Bulldogs @ Ball State Cardinals** — model 69-69 (margin -0.1 home, total 138.6) · market: no line · PASS: no market line (nothing to anchor against)
 - **UNC Asheville Bulldogs @ South Carolina Upstate Spartans** — model 58-70 (margin +12.3 home, total 128.4) · market: no line · PASS: no market line (nothing to anchor against)
-- **UCF Knights @ Cincinnati Bearcats** — model 67-74 (margin +6.8 home, total 141.4) · market: no line · PASS: no market spread quoted by target/sharp books
+- **UCF Knights @ Cincinnati Bearcats** — model 67-74 (margin +6.8 home, total 141.4) · market: home -8.5 (consensus) · total 137.5 (consensus) · PASS: no edge cleared the gates
 - **Morehead State Eagles @ UT Martin Skyhawks** — model 73-72 (margin -0.6 home, total 145.6) · market: no line · PASS: no market line (nothing to anchor against)
 - **Saint Mary (KS) Spires @ Kansas City Roos** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
-- **Kansas Jayhawks @ West Virginia Mountaineers** — model 66-77 (margin +10.4 home, total 142.7) · market: no line · PASS: no market line (nothing to anchor against)
+- **Kansas Jayhawks @ West Virginia Mountaineers** — model 66-77 (margin +10.4 home, total 142.7) · market: home -13.5 (consensus) · total 137.5 (consensus) · PASS: no edge cleared the gates
 - **Loyola Chicago Ramblers @ Davidson Wildcats** — model 55-71 (margin +16.0 home, total 125.3) · market: no line · PASS: no market line (nothing to anchor against)
 - **UTSA Roadrunners @ Florida Atlantic Owls** — model 61-59 (margin -2.1 home, total 120.7) · market: no line · PASS: no market line (nothing to anchor against)
 - **Gardner-Webb Runnin' Bulldogs @ Radford Highlanders** — model 48-69 (margin +20.6 home, total 117.2) · market: no line · PASS: no market line (nothing to anchor against)
-- **Georgetown Hoyas @ Villanova Wildcats** — model 65-78 (margin +12.8 home, total 142.3) · market: no line · PASS: no market spread quoted by target/sharp books
+- **Georgetown Hoyas @ Villanova Wildcats** — model 65-78 (margin +12.8 home, total 142.3) · market: home -11.5 (consensus) · total 137.5 (consensus) · PASS: no edge cleared the gates
 - **Texas Tech Lady Raiders @ Baylor Bears** — model 66-80 (margin +13.5 home, total 145.8) · market: no line · PASS: no market line (nothing to anchor against)
 - **Arizona Wildcats @ Oklahoma State Cowgirls** — model 69-85 (margin +16.6 home, total 154.0) · market: no line · PASS: no market line (nothing to anchor against)
 - **Drake Bulldogs @ Bradley Braves** — model 61-67 (margin +5.8 home, total 128.0) · market: no line · PASS: no market line (nothing to anchor against)
 - **Buena Vista Beavers @ North Dakota Fighting Hawks** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **Marshall Thundering Herd @ Troy Trojans** — model 76-69 (margin -7.7 home, total 145.4) · market: no line · PASS: no market line (nothing to anchor against)
-- **TCU Horned Frogs @ Iowa State Cyclones** — model 71-64 (margin -7.1 home, total 135.7) · market: no line · PASS: no market line (nothing to anchor against)
+- **TCU Horned Frogs @ Iowa State Cyclones** — model 71-64 (margin -7.1 home, total 135.7) · market: home +8.5 (consensus) · total 132.5 (consensus) · PASS: no edge cleared the gates
 - **Wichita State Shockers @ Tulane Green Wave** — model 57-71 (margin +13.8 home, total 127.5) · market: no line · PASS: no market line (nothing to anchor against)
 - **South Florida Bulls @ North Texas Mean Green** — model 73-64 (margin -9.0 home, total 136.4) · market: no line · PASS: no market line (nothing to anchor against)
 - **Mount Marty Lancers @ Omaha Mavericks** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
@@ -77,10 +77,10 @@
 - **Northwestern Wildcats @ UCLA Bruins** — model 56-77 (margin +21.3 home, total 132.5) · market: no line · PASS: no market line (nothing to anchor against)
 - **South Dakota State Jackrabbits @ Gonzaga Bulldogs** — model 74-72 (margin -2.5 home, total 146.0) · market: no line · PASS: no market line (nothing to anchor against)
 - **UTEP Miners @ New Mexico Lobos** — model 58-69 (margin +11.2 home, total 126.6) · market: no line · PASS: no market line (nothing to anchor against)
-- **Kansas State Wildcats @ BYU Cougars** — model 64-70 (margin +6.1 home, total 134.1) · market: no line · PASS: no market spread quoted by target/sharp books
+- **Kansas State Wildcats @ BYU Cougars** — model 64-70 (margin +6.1 home, total 134.1) · market: home -5.5 (consensus) · total 129.5 (consensus) · PASS: no edge cleared the gates
 - **Cal State Los Angeles Golden Eagles @ Washington State Cougars** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **UC Davis Aggies @ UNLV Lady Rebels** — model 64-77 (margin +12.8 home, total 141.0) · market: no line · PASS: no market line (nothing to anchor against)
 - **Grand Canyon Lopes @ San José State Spartans** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **Nevada Wolf Pack @ Hawai'i Rainbow Wahine** — model 57-66 (margin +9.8 home, total 122.9) · market: no line · PASS: no market line (nothing to anchor against)
 
-_Generated 2026-12-30T12:40:34Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
+_Generated 2026-12-30T13:08:26Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_

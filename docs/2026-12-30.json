@@ -148,7 +148,7 @@
     {
       "anchored": {
         "margin_home": 0.4,
-        "season_bias_applied": -3.67,
+        "season_bias_applied": -3.58,
         "spread_shift": -1.1,
         "total": 126.0,
         "total_shift": -1.5
@@ -213,7 +213,7 @@
       "shadow": [],
       "sigma": {
         "spread": 11.21,
-        "total": 15.49
+        "total": 15.5
       },
       "start": "2026-12-30T18:00Z",
       "status": "graded"
@@ -279,7 +279,7 @@
     {
       "anchored": {
         "margin_home": -9.0,
-        "season_bias_applied": -3.67,
+        "season_bias_applied": -3.58,
         "spread_shift": 1.5,
         "total": 112.0,
         "total_shift": -1.5
@@ -407,9 +407,9 @@
     {
       "anchored": {
         "margin_home": 4.9,
-        "season_bias_applied": -3.67,
+        "season_bias_applied": -3.58,
         "spread_shift": -0.6,
-        "total": 147.0,
+        "total": 148.0,
         "total_shift": 1.5
       },
       "away_short": "Minnesota",
@@ -420,7 +420,7 @@
         "pinnacle_fair_home_ml": null,
         "spread_home": -5.5,
         "spread_src": "consensus",
-        "total": 145.5,
+        "total": 146.5,
         "total_src": "consensus"
       },
       "matchup": "Minnesota Golden Gophers @ Maryland Terrapins",
@@ -447,7 +447,7 @@
       "shadow": [],
       "sigma": {
         "spread": 11.19,
-        "total": 16.7
+        "total": 16.71
       },
       "start": "2026-12-30T21:00Z",
       "status": "graded"
@@ -913,16 +913,23 @@
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": 7.0,
+        "season_bias_applied": -3.58,
+        "spread_shift": -1.5,
+        "total": 137.82,
+        "total_shift": 0.32
+      },
       "away_short": "UCF",
       "cards": [],
       "espn_event_id": "401922866",
       "home_short": "Cincinnati",
       "market": {
         "pinnacle_fair_home_ml": null,
-        "spread_home": null,
-        "spread_src": null,
-        "total": null,
-        "total_src": null
+        "spread_home": -8.5,
+        "spread_src": "consensus",
+        "total": 137.5,
+        "total_src": "consensus"
       },
       "matchup": "UCF Knights @ Cincinnati Bearcats",
       "model": {
@@ -943,7 +950,7 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market spread quoted by target/sharp books"
+        "no edge cleared the gates"
       ],
       "shadow": [],
       "sigma": {
@@ -998,10 +1005,24 @@
       "status": "skipped"
     },
     {
+      "anchored": {
+        "margin_home": 12.0,
+        "season_bias_applied": -3.58,
+        "spread_shift": -1.5,
+        "total": 139.0,
+        "total_shift": 1.5
+      },
       "away_short": "Kansas",
       "cards": [],
       "espn_event_id": "401922868",
       "home_short": "West Virginia",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -13.5,
+        "spread_src": "consensus",
+        "total": 137.5,
+        "total_src": "consensus"
+      },
       "matchup": "Kansas Jayhawks @ West Virginia Mountaineers",
       "model": {
         "away_score": 66.1,
@@ -1021,9 +1042,13 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "shadow": [],
+      "sigma": {
+        "spread": 11.05,
+        "total": 16.24
+      },
       "start": "2026-12-31T00:00Z",
       "status": "graded"
     },
@@ -1118,16 +1143,23 @@
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": 12.8,
+        "season_bias_applied": -3.58,
+        "spread_shift": 1.3,
+        "total": 138.72,
+        "total_shift": 1.22
+      },
       "away_short": "Georgetown",
       "cards": [],
       "espn_event_id": "401923027",
       "home_short": "Villanova",
       "market": {
         "pinnacle_fair_home_ml": null,
-        "spread_home": null,
-        "spread_src": null,
-        "total": null,
-        "total_src": null
+        "spread_home": -11.5,
+        "spread_src": "consensus",
+        "total": 137.5,
+        "total_src": "consensus"
       },
       "matchup": "Georgetown Hoyas @ Villanova Wildcats",
       "model": {
@@ -1148,12 +1180,12 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market spread quoted by target/sharp books"
+        "no edge cleared the gates"
       ],
       "shadow": [],
       "sigma": {
         "spread": 11.07,
-        "total": 16.21
+        "total": 16.22
       },
       "start": "2026-12-31T00:00Z",
       "status": "graded"
@@ -1293,10 +1325,24 @@
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": -7.1,
+        "season_bias_applied": -3.58,
+        "spread_shift": 1.4,
+        "total": 132.12,
+        "total_shift": -0.38
+      },
       "away_short": "TCU",
       "cards": [],
       "espn_event_id": "401922870",
       "home_short": "Iowa State",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": 8.5,
+        "spread_src": "consensus",
+        "total": 132.5,
+        "total_src": "consensus"
+      },
       "matchup": "TCU Horned Frogs @ Iowa State Cyclones",
       "model": {
         "away_score": 71.4,
@@ -1316,9 +1362,13 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "shadow": [],
+      "sigma": {
+        "spread": 11.13,
+        "total": 15.88
+      },
       "start": "2026-12-31T00:30Z",
       "status": "graded"
     },
@@ -1651,16 +1701,23 @@
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": 6.1,
+        "season_bias_applied": -3.58,
+        "spread_shift": 0.6,
+        "total": 130.52,
+        "total_shift": 1.02
+      },
       "away_short": "Kansas State",
       "cards": [],
       "espn_event_id": "401922869",
       "home_short": "BYU",
       "market": {
         "pinnacle_fair_home_ml": null,
-        "spread_home": null,
-        "spread_src": null,
-        "total": null,
-        "total_src": null
+        "spread_home": -5.5,
+        "spread_src": "consensus",
+        "total": 129.5,
+        "total_src": "consensus"
       },
       "matchup": "Kansas State Wildcats @ BYU Cougars",
       "model": {
@@ -1681,12 +1738,12 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market spread quoted by target/sharp books"
+        "no edge cleared the gates"
       ],
       "shadow": [],
       "sigma": {
         "spread": 11.16,
-        "total": 15.78
+        "total": 15.79
       },
       "start": "2026-12-31T02:00Z",
       "status": "graded"
@@ -1780,12 +1837,12 @@
       "status": "graded"
     }
   ],
-  "generated_at": "2026-12-30T12:40:34.499997Z",
+  "generated_at": "2026-12-30T13:08:26.390307Z",
   "market_bias": {
-    "mean_spread_delta": 0.23,
-    "mean_total_delta": 2.67,
-    "n_spread_lines": 3,
-    "n_total_lines": 3
+    "mean_spread_delta": -0.1,
+    "mean_total_delta": 3.59,
+    "n_spread_lines": 8,
+    "n_total_lines": 8
   },
   "n_cards": 2,
   "n_games": 60,
