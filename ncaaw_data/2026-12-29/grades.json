@@ -1,33 +1,34 @@
 {
   "date": "2026-12-29",
-  "generated_at": "2026-12-29T22:40:31.302712Z",
+  "generated_at": "2026-12-30T02:37:06.521139Z",
   "market_bias": {
-    "n_spread_lines": 5,
-    "n_total_lines": 5,
-    "mean_spread_delta": 5.42,
-    "mean_total_delta": 5.6
+    "n_spread_lines": 1,
+    "n_total_lines": 1,
+    "mean_spread_delta": -1.8,
+    "mean_total_delta": 0.7
   },
   "odds_available": true,
   "n_games": 42,
-  "n_cards": 2,
-  "total_units": 2.0,
-  "cards": [
+  "n_cards": 0,
+  "total_units": 0,
+  "cards": [],
+  "shadow_cards": [
     {
-      "bet_label": "Washington Huskies +5.5",
-      "market": "spread",
-      "side": "away",
-      "book": "ballybet",
+      "bet_label": "Under 141.5",
+      "market": "total",
+      "side": "under",
+      "book": "betmgm",
       "price_american": -110,
-      "line": 5.5,
-      "fair_prob": 0.5532,
-      "fair_american": -124,
-      "edge": 0.0562,
-      "confidence": 9,
-      "unit_size": 1.5,
-      "risk": "Strong",
+      "line": 141.5,
+      "fair_prob": 0.5369,
+      "fair_american": -116,
+      "edge": 0.025,
+      "confidence": 7,
+      "unit_size": 0.5,
+      "risk": "Shadow",
       "reasoning": [
-        "Model margin -0.3 vs market +5.5 (home)",
-        "Anchored fair margin +4.0 vs line +5.5 (away)"
+        "Model total 142.2 vs market 141.5",
+        "Anchored fair total 140.0 vs line 141.5"
       ],
       "pass_triggers": [
         "Key player ruled out after card is posted",
@@ -37,63 +38,142 @@
       "espn_event_id": "401922063",
       "matchup": "Washington Huskies @ Nebraska Cornhuskers",
       "start": "2026-12-30T01:00Z"
-    },
-    {
-      "bet_label": "Purdue Boilermakers -4.5",
-      "market": "spread",
-      "side": "away",
-      "book": "draftkings",
-      "price_american": -112,
-      "line": -4.5,
-      "fair_prob": 0.5535,
-      "fair_american": -124,
-      "edge": 0.0477,
-      "confidence": 6,
-      "unit_size": 0.5,
-      "risk": "Lean",
-      "reasoning": [
-        "Model margin -6.2 vs market -4.5 (home)",
-        "Anchored fair margin -6.0 vs line -4.5 (away)"
-      ],
-      "pass_triggers": [
-        "Key player ruled out after card is posted",
-        "Line moves through our fair value before tip",
-        "Confirmed lineup/coaching news that invalidates the Torvik profile"
-      ],
-      "espn_event_id": "401921859",
-      "matchup": "Purdue Boilermakers @ Penn State Lady Lions",
-      "start": "2026-12-29T23:00Z"
-    }
-  ],
-  "shadow_cards": [
-    {
-      "bet_label": "Over 145.5",
-      "market": "total",
-      "side": "over",
-      "book": "draftkings",
-      "price_american": -110,
-      "line": 145.5,
-      "fair_prob": 0.5359,
-      "fair_american": -115,
-      "edge": 0.023,
-      "confidence": 5,
-      "unit_size": 0.5,
-      "risk": "Shadow",
-      "reasoning": [
-        "Model total 151.7 vs market 145.5",
-        "Anchored fair total 147.0 vs line 145.5"
-      ],
-      "pass_triggers": [
-        "Key player ruled out after card is posted",
-        "Line moves through our fair value before tip",
-        "Confirmed lineup/coaching news that invalidates the Torvik profile"
-      ],
-      "espn_event_id": "401921858",
-      "matchup": "Oregon Ducks @ Ohio State Buckeyes",
-      "start": "2026-12-29T23:30Z"
     }
   ],
   "games": [
+    {
+      "espn_event_id": "401922063",
+      "matchup": "Washington Huskies @ Nebraska Cornhuskers",
+      "home_short": "Nebraska",
+      "away_short": "Washington",
+      "start": "2026-12-30T01:00Z",
+      "neutral_site": false,
+      "status": "graded",
+      "cards": [],
+      "shadow": [
+        {
+          "bet_label": "Under 141.5",
+          "market": "total",
+          "side": "under",
+          "book": "betmgm",
+          "price_american": -110,
+          "line": 141.5,
+          "fair_prob": 0.5369,
+          "fair_american": -116,
+          "edge": 0.025,
+          "confidence": 7,
+          "unit_size": 0.5,
+          "risk": "Shadow",
+          "reasoning": [
+            "Model total 142.2 vs market 141.5",
+            "Anchored fair total 140.0 vs line 141.5"
+          ],
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "espn_event_id": "401922063",
+          "matchup": "Washington Huskies @ Nebraska Cornhuskers",
+          "start": "2026-12-30T01:00Z"
+        }
+      ],
+      "pass_reasons": [
+        "no edge cleared the gates"
+      ],
+      "model": {
+        "away_score": 71.3,
+        "home_score": 71.0,
+        "spread": 0.3,
+        "total": 142.2,
+        "proj_poss": 70.1,
+        "margin_home": -0.3,
+        "games_home": 12,
+        "games_away": 13,
+        "rank_home": 15,
+        "rank_away": 12,
+        "p3_home": 36.15,
+        "p3_away": 38.61176470588235,
+        "p2_home": 56.35,
+        "p2_away": 55.88235294117647
+      },
+      "market": {
+        "spread_home": -1.5,
+        "total": 141.5,
+        "spread_src": "consensus",
+        "total_src": "consensus",
+        "pinnacle_fair_home_ml": null
+      },
+      "sigma": {
+        "spread": 11.21,
+        "total": 16.19
+      },
+      "anchored": {
+        "margin_home": 0.0,
+        "spread_shift": -1.5,
+        "total": 140.0,
+        "total_shift": -1.5,
+        "season_bias_applied": -4.09
+      }
+    },
+    {
+      "espn_event_id": "401922382",
+      "matchup": "Evansville Purple Aces @ UIC Flames",
+      "home_short": "UIC",
+      "away_short": "Evansville",
+      "start": "2026-12-30T01:00Z",
+      "neutral_site": false,
+      "status": "skipped",
+      "cards": [],
+      "shadow": [],
+      "pass_reasons": [
+        "missing Torvik data (non-D-I opponent?)"
+      ]
+    },
+    {
+      "espn_event_id": "401928543",
+      "matchup": "Point Loma Nazarene Sea Lions @ San Diego State Aztecs",
+      "home_short": "San Diego State",
+      "away_short": "Point Loma Nazarene",
+      "start": "2026-12-30T02:00Z",
+      "neutral_site": false,
+      "status": "skipped",
+      "cards": [],
+      "shadow": [],
+      "pass_reasons": [
+        "missing Torvik data (non-D-I opponent?)"
+      ]
+    },
+    {
+      "espn_event_id": "401921857",
+      "matchup": "Michigan State Spartans @ Michigan Wolverines",
+      "home_short": "Michigan",
+      "away_short": "Michigan State",
+      "start": "2026-12-29T23:00Z",
+      "neutral_site": false,
+      "status": "graded",
+      "cards": [],
+      "shadow": [],
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
+      ],
+      "model": {
+        "away_score": 68.6,
+        "home_score": 86.3,
+        "spread": -17.6,
+        "total": 154.9,
+        "proj_poss": 74.3,
+        "margin_home": 17.6,
+        "games_home": 12,
+        "games_away": 13,
+        "rank_home": 2,
+        "rank_away": 27,
+        "p3_home": 39.724999999999994,
+        "p3_away": 32.09411764705882,
+        "p2_home": 56.97500000000001,
+        "p2_away": 56.188235294117646
+      }
+    },
     {
       "espn_event_id": "401922062",
       "matchup": "USC Trojans @ Wisconsin Badgers",
@@ -152,6 +232,36 @@
         "p3_away": 33.922222222222224,
         "p2_home": 53.84444444444445,
         "p2_away": 58.388888888888886
+      }
+    },
+    {
+      "espn_event_id": "401921858",
+      "matchup": "Oregon Ducks @ Ohio State Buckeyes",
+      "home_short": "Ohio State",
+      "away_short": "Oregon",
+      "start": "2026-12-29T23:30Z",
+      "neutral_site": false,
+      "status": "graded",
+      "cards": [],
+      "shadow": [],
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
+      ],
+      "model": {
+        "away_score": 70.1,
+        "home_score": 81.5,
+        "spread": -11.4,
+        "total": 151.7,
+        "proj_poss": 72.9,
+        "margin_home": 11.4,
+        "games_home": 14,
+        "games_away": 15,
+        "rank_home": 13,
+        "rank_away": 37,
+        "p3_home": 33.98888888888889,
+        "p3_away": 32.915789473684214,
+        "p2_home": 50.21111111111111,
+        "p2_away": 50.73684210526315
       }
     },
     {
@@ -431,54 +541,6 @@
       }
     },
     {
-      "espn_event_id": "401921857",
-      "matchup": "Michigan State Spartans @ Michigan Wolverines",
-      "home_short": "Michigan",
-      "away_short": "Michigan State",
-      "start": "2026-12-29T23:00Z",
-      "neutral_site": false,
-      "status": "graded",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "no edge cleared the gates"
-      ],
-      "model": {
-        "away_score": 68.6,
-        "home_score": 86.3,
-        "spread": -17.6,
-        "total": 154.9,
-        "proj_poss": 74.3,
-        "margin_home": 17.6,
-        "games_home": 12,
-        "games_away": 13,
-        "rank_home": 2,
-        "rank_away": 27,
-        "p3_home": 39.724999999999994,
-        "p3_away": 32.09411764705882,
-        "p2_home": 56.97500000000001,
-        "p2_away": 56.188235294117646
-      },
-      "market": {
-        "spread_home": 20.5,
-        "total": 149.5,
-        "spread_src": "consensus",
-        "total_src": "consensus",
-        "pinnacle_fair_home_ml": null
-      },
-      "sigma": {
-        "spread": 11.48,
-        "total": 16.8
-      },
-      "anchored": {
-        "margin_home": -19.0,
-        "spread_shift": 1.5,
-        "total": 150.47,
-        "total_shift": 0.97,
-        "season_bias_applied": -4.43
-      }
-    },
-    {
       "espn_event_id": "401921859",
       "matchup": "Purdue Boilermakers @ Penn State Lady Lions",
       "home_short": "Penn State",
@@ -486,36 +548,11 @@
       "start": "2026-12-29T23:00Z",
       "neutral_site": false,
       "status": "graded",
-      "cards": [
-        {
-          "bet_label": "Purdue Boilermakers -4.5",
-          "market": "spread",
-          "side": "away",
-          "book": "draftkings",
-          "price_american": -112,
-          "line": -4.5,
-          "fair_prob": 0.5535,
-          "fair_american": -124,
-          "edge": 0.0477,
-          "confidence": 6,
-          "unit_size": 0.5,
-          "risk": "Lean",
-          "reasoning": [
-            "Model margin -6.2 vs market -4.5 (home)",
-            "Anchored fair margin -6.0 vs line -4.5 (away)"
-          ],
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "espn_event_id": "401921859",
-          "matchup": "Purdue Boilermakers @ Penn State Lady Lions",
-          "start": "2026-12-29T23:00Z"
-        }
-      ],
+      "cards": [],
       "shadow": [],
-      "pass_reasons": [],
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
+      ],
       "model": {
         "away_score": 73.7,
         "home_score": 67.5,
@@ -531,24 +568,6 @@
         "p3_away": 31.9,
         "p2_home": 43.535294117647055,
         "p2_away": 49.05882352941177
-      },
-      "market": {
-        "spread_home": 4.5,
-        "total": 135.5,
-        "spread_src": "consensus",
-        "total_src": "consensus",
-        "pinnacle_fair_home_ml": null
-      },
-      "sigma": {
-        "spread": 11.15,
-        "total": 16.12
-      },
-      "anchored": {
-        "margin_home": -6.0,
-        "spread_shift": -1.5,
-        "total": 136.87,
-        "total_shift": 1.37,
-        "season_bias_applied": -4.43
       }
     },
     {
@@ -746,81 +765,6 @@
       }
     },
     {
-      "espn_event_id": "401921858",
-      "matchup": "Oregon Ducks @ Ohio State Buckeyes",
-      "home_short": "Ohio State",
-      "away_short": "Oregon",
-      "start": "2026-12-29T23:30Z",
-      "neutral_site": false,
-      "status": "graded",
-      "cards": [],
-      "shadow": [
-        {
-          "bet_label": "Over 145.5",
-          "market": "total",
-          "side": "over",
-          "book": "draftkings",
-          "price_american": -110,
-          "line": 145.5,
-          "fair_prob": 0.5359,
-          "fair_american": -115,
-          "edge": 0.023,
-          "confidence": 5,
-          "unit_size": 0.5,
-          "risk": "Shadow",
-          "reasoning": [
-            "Model total 151.7 vs market 145.5",
-            "Anchored fair total 147.0 vs line 145.5"
-          ],
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "espn_event_id": "401921858",
-          "matchup": "Oregon Ducks @ Ohio State Buckeyes",
-          "start": "2026-12-29T23:30Z"
-        }
-      ],
-      "pass_reasons": [
-        "no edge cleared the gates"
-      ],
-      "model": {
-        "away_score": 70.1,
-        "home_score": 81.5,
-        "spread": -11.4,
-        "total": 151.7,
-        "proj_poss": 72.9,
-        "margin_home": 11.4,
-        "games_home": 14,
-        "games_away": 15,
-        "rank_home": 13,
-        "rank_away": 37,
-        "p3_home": 33.98888888888889,
-        "p3_away": 32.915789473684214,
-        "p2_home": 50.21111111111111,
-        "p2_away": 50.73684210526315
-      },
-      "market": {
-        "spread_home": -13.5,
-        "total": 145.5,
-        "spread_src": "consensus",
-        "total_src": "consensus",
-        "pinnacle_fair_home_ml": null
-      },
-      "sigma": {
-        "spread": 11.02,
-        "total": 16.66
-      },
-      "anchored": {
-        "margin_home": 12.0,
-        "spread_shift": -1.5,
-        "total": 147.0,
-        "total_shift": 1.5,
-        "season_bias_applied": -4.43
-      }
-    },
-    {
       "espn_event_id": "401929170",
       "matchup": "Davenport Panthers @ Eastern Michigan Eagles",
       "home_short": "Eastern Michigan",
@@ -933,7 +877,7 @@
       "cards": [],
       "shadow": [],
       "pass_reasons": [
-        "no edge cleared the gates"
+        "no market line (nothing to anchor against)"
       ],
       "model": {
         "away_score": 67.7,
@@ -950,24 +894,6 @@
         "p3_away": 36.06842105263158,
         "p2_home": 52.888888888888886,
         "p2_away": 43.32105263157895
-      },
-      "market": {
-        "spread_home": -10.5,
-        "total": 139.5,
-        "spread_src": "consensus",
-        "total_src": "consensus",
-        "pinnacle_fair_home_ml": null
-      },
-      "sigma": {
-        "spread": 11.08,
-        "total": 16.28
-      },
-      "anchored": {
-        "margin_home": 9.1,
-        "spread_shift": -1.4,
-        "total": 139.97,
-        "total_shift": 0.47,
-        "season_bias_applied": -4.43
       }
     },
     {
@@ -1147,107 +1073,6 @@
         "p2_home": 52.699999999999996,
         "p2_away": 40.45294117647059
       }
-    },
-    {
-      "espn_event_id": "401922063",
-      "matchup": "Washington Huskies @ Nebraska Cornhuskers",
-      "home_short": "Nebraska",
-      "away_short": "Washington",
-      "start": "2026-12-30T01:00Z",
-      "neutral_site": false,
-      "status": "graded",
-      "cards": [
-        {
-          "bet_label": "Washington Huskies +5.5",
-          "market": "spread",
-          "side": "away",
-          "book": "ballybet",
-          "price_american": -110,
-          "line": 5.5,
-          "fair_prob": 0.5532,
-          "fair_american": -124,
-          "edge": 0.0562,
-          "confidence": 9,
-          "unit_size": 1.5,
-          "risk": "Strong",
-          "reasoning": [
-            "Model margin -0.3 vs market +5.5 (home)",
-            "Anchored fair margin +4.0 vs line +5.5 (away)"
-          ],
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "espn_event_id": "401922063",
-          "matchup": "Washington Huskies @ Nebraska Cornhuskers",
-          "start": "2026-12-30T01:00Z"
-        }
-      ],
-      "shadow": [],
-      "pass_reasons": [],
-      "model": {
-        "away_score": 71.3,
-        "home_score": 71.0,
-        "spread": 0.3,
-        "total": 142.2,
-        "proj_poss": 70.1,
-        "margin_home": -0.3,
-        "games_home": 12,
-        "games_away": 13,
-        "rank_home": 15,
-        "rank_away": 12,
-        "p3_home": 36.15,
-        "p3_away": 38.61176470588235,
-        "p2_home": 56.35,
-        "p2_away": 55.88235294117647
-      },
-      "market": {
-        "spread_home": -5.5,
-        "total": 136.5,
-        "spread_src": "consensus",
-        "total_src": "consensus",
-        "pinnacle_fair_home_ml": null
-      },
-      "sigma": {
-        "spread": 11.21,
-        "total": 16.17
-      },
-      "anchored": {
-        "margin_home": 4.0,
-        "spread_shift": -1.5,
-        "total": 137.77,
-        "total_shift": 1.27,
-        "season_bias_applied": -4.43
-      }
-    },
-    {
-      "espn_event_id": "401922382",
-      "matchup": "Evansville Purple Aces @ UIC Flames",
-      "home_short": "UIC",
-      "away_short": "Evansville",
-      "start": "2026-12-30T01:00Z",
-      "neutral_site": false,
-      "status": "skipped",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "missing Torvik data (non-D-I opponent?)"
-      ]
-    },
-    {
-      "espn_event_id": "401928543",
-      "matchup": "Point Loma Nazarene Sea Lions @ San Diego State Aztecs",
-      "home_short": "San Diego State",
-      "away_short": "Point Loma Nazarene",
-      "start": "2026-12-30T02:00Z",
-      "neutral_site": false,
-      "status": "skipped",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "missing Torvik data (non-D-I opponent?)"
-      ]
     }
   ]
 }
