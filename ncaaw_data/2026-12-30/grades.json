@@ -1,11 +1,11 @@
 {
   "date": "2026-12-30",
-  "generated_at": "2026-12-30T16:20:30.078781Z",
+  "generated_at": "2026-12-30T18:22:05.372340Z",
   "market_bias": {
-    "n_spread_lines": 11,
-    "n_total_lines": 11,
-    "mean_spread_delta": -1.01,
-    "mean_total_delta": 3.33
+    "n_spread_lines": 15,
+    "n_total_lines": 15,
+    "mean_spread_delta": 0.29,
+    "mean_total_delta": 4.48
   },
   "odds_available": true,
   "n_games": 60,
@@ -37,32 +37,6 @@
       "espn_event_id": "401922870",
       "matchup": "TCU Horned Frogs @ Iowa State Cyclones",
       "start": "2026-12-31T00:30Z"
-    },
-    {
-      "bet_label": "Creighton Bluejays ML",
-      "market": "moneyline",
-      "side": "away",
-      "book": "ballybet",
-      "price_american": 117,
-      "line": null,
-      "fair_prob": 0.4858,
-      "fair_american": 106,
-      "edge": 0.0541,
-      "confidence": 6,
-      "unit_size": 0.5,
-      "risk": "Lean",
-      "reasoning": [
-        "Model margin +0.4 vs market +1.5 (home)",
-        "Anchored fair margin +0.4, sigma 11.2"
-      ],
-      "pass_triggers": [
-        "Key player ruled out after card is posted",
-        "Line moves through our fair value before tip",
-        "Confirmed lineup/coaching news that invalidates the Torvik profile"
-      ],
-      "espn_event_id": "401923026",
-      "matchup": "Creighton Bluejays @ Seton Hall Pirates",
-      "start": "2026-12-30T18:00Z"
     },
     {
       "bet_label": "Villanova Wildcats -11.5",
@@ -141,9 +115,61 @@
       "espn_event_id": "401922868",
       "matchup": "Kansas Jayhawks @ West Virginia Mountaineers",
       "start": "2026-12-31T00:00Z"
+    },
+    {
+      "bet_label": "Colgate Raiders +10.5",
+      "market": "spread",
+      "side": "home",
+      "book": "ballybet",
+      "price_american": -117,
+      "line": 10.5,
+      "fair_prob": 0.5537,
+      "fair_american": -124,
+      "edge": 0.027,
+      "confidence": 7,
+      "unit_size": 0.5,
+      "risk": "Lean",
+      "reasoning": [
+        "Model margin -8.1 vs market -10.5 (home)",
+        "Anchored fair margin -9.0 vs line +10.5 (home)"
+      ],
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "espn_event_id": "401919540",
+      "matchup": "Bucknell Bison @ Colgate Raiders",
+      "start": "2026-12-30T19:00Z"
     }
   ],
   "shadow_cards": [
+    {
+      "bet_label": "Over 128.5",
+      "market": "total",
+      "side": "over",
+      "book": "espnbet",
+      "price_american": -110,
+      "line": 128.5,
+      "fair_prob": 0.5377,
+      "fair_american": -116,
+      "edge": 0.0265,
+      "confidence": 7,
+      "unit_size": 0.5,
+      "risk": "Shadow",
+      "reasoning": [
+        "Model total 135.4 vs market 128.5",
+        "Anchored fair total 130.0 vs line 128.5"
+      ],
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "espn_event_id": "401928875",
+      "matchup": "Dayton Flyers @ George Mason Patriots",
+      "start": "2026-12-30T17:00Z"
+    },
     {
       "bet_label": "Under 113.5",
       "market": "total",
@@ -197,6 +223,32 @@
       "start": "2026-12-31T00:00Z"
     },
     {
+      "bet_label": "Under 133.5",
+      "market": "total",
+      "side": "under",
+      "book": "draftkings",
+      "price_american": -108,
+      "line": 133.5,
+      "fair_prob": 0.5346,
+      "fair_american": -115,
+      "edge": 0.0295,
+      "confidence": 6,
+      "unit_size": 0.5,
+      "risk": "Shadow",
+      "reasoning": [
+        "Model total 135.7 vs market 133.5",
+        "Anchored fair total 132.1 vs line 133.5"
+      ],
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "espn_event_id": "401922870",
+      "matchup": "TCU Horned Frogs @ Iowa State Cyclones",
+      "start": "2026-12-31T00:30Z"
+    },
+    {
       "bet_label": "Over 127.5",
       "market": "total",
       "side": "over",
@@ -223,56 +275,82 @@
       "start": "2026-12-31T01:00Z"
     },
     {
-      "bet_label": "Colgate Raiders +10.5",
-      "market": "spread",
-      "side": "home",
-      "book": "ballybet",
-      "price_american": -117,
-      "line": 10.5,
-      "fair_prob": 0.5537,
-      "fair_american": -124,
-      "edge": 0.027,
+      "bet_label": "Under 131.5",
+      "market": "total",
+      "side": "under",
+      "book": "betmgm",
+      "price_american": -110,
+      "line": 131.5,
+      "fair_prob": 0.5381,
+      "fair_american": -116,
+      "edge": 0.0272,
       "confidence": 7,
       "unit_size": 0.5,
-      "risk": "Shadow(cap-cut)",
+      "risk": "Shadow",
       "reasoning": [
-        "Model margin -8.1 vs market -10.5 (home)",
-        "Anchored fair margin -9.0 vs line +10.5 (home)"
+        "Model total 132.5 vs market 131.5",
+        "Anchored fair total 130.0 vs line 131.5"
       ],
       "pass_triggers": [
         "Key player ruled out after card is posted",
         "Line moves through our fair value before tip",
         "Confirmed lineup/coaching news that invalidates the Torvik profile"
       ],
-      "espn_event_id": "401919540",
-      "matchup": "Bucknell Bison @ Colgate Raiders",
-      "start": "2026-12-30T19:00Z"
+      "espn_event_id": "401922065",
+      "matchup": "Northwestern Wildcats @ UCLA Bruins",
+      "start": "2026-12-31T02:00Z"
     },
     {
-      "bet_label": "Under 133.5",
+      "bet_label": "Under 124.5",
       "market": "total",
       "side": "under",
       "book": "draftkings",
-      "price_american": -108,
-      "line": 133.5,
-      "fair_prob": 0.5365,
-      "fair_american": -116,
-      "edge": 0.0332,
+      "price_american": -110,
+      "line": 124.5,
+      "fair_prob": 0.5384,
+      "fair_american": -117,
+      "edge": 0.0278,
+      "confidence": 6,
+      "unit_size": 0.5,
+      "risk": "Shadow",
+      "reasoning": [
+        "Model total 126.6 vs market 124.5",
+        "Anchored fair total 123.0 vs line 124.5"
+      ],
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "espn_event_id": "401928091",
+      "matchup": "UTEP Miners @ New Mexico Lobos",
+      "start": "2026-12-31T02:00Z"
+    },
+    {
+      "bet_label": "New Mexico Lobos -10.5",
+      "market": "spread",
+      "side": "home",
+      "book": "draftkings",
+      "price_american": -105,
+      "line": -10.5,
+      "fair_prob": 0.5253,
+      "fair_american": -111,
+      "edge": 0.0256,
       "confidence": 6,
       "unit_size": 0.5,
       "risk": "Shadow(cap-cut)",
       "reasoning": [
-        "Model total 135.7 vs market 133.5",
-        "Anchored fair total 132.0 vs line 133.5"
+        "Model margin +11.2 vs market +10.5 (home)",
+        "Anchored fair margin +11.2 vs line -10.5 (home)"
       ],
       "pass_triggers": [
         "Key player ruled out after card is posted",
         "Line moves through our fair value before tip",
         "Confirmed lineup/coaching news that invalidates the Torvik profile"
       ],
-      "espn_event_id": "401922870",
-      "matchup": "TCU Horned Frogs @ Iowa State Cyclones",
-      "start": "2026-12-31T00:30Z"
+      "espn_event_id": "401928091",
+      "matchup": "UTEP Miners @ New Mexico Lobos",
+      "start": "2026-12-31T02:00Z"
     }
   ],
   "games": [
@@ -285,7 +363,34 @@
       "neutral_site": false,
       "status": "graded",
       "cards": [],
-      "shadow": [],
+      "shadow": [
+        {
+          "bet_label": "Over 128.5",
+          "market": "total",
+          "side": "over",
+          "book": "espnbet",
+          "price_american": -110,
+          "line": 128.5,
+          "fair_prob": 0.5377,
+          "fair_american": -116,
+          "edge": 0.0265,
+          "confidence": 7,
+          "unit_size": 0.5,
+          "risk": "Shadow",
+          "reasoning": [
+            "Model total 135.4 vs market 128.5",
+            "Anchored fair total 130.0 vs line 128.5"
+          ],
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "espn_event_id": "401928875",
+          "matchup": "Dayton Flyers @ George Mason Patriots",
+          "start": "2026-12-30T17:00Z"
+        }
+      ],
       "pass_reasons": [
         "no edge cleared the gates"
       ],
@@ -306,8 +411,8 @@
         "p2_away": 45.849999999999994
       },
       "market": {
-        "spread_home": -12.5,
-        "total": 131.5,
+        "spread_home": 1.5,
+        "total": 128.5,
         "spread_src": "consensus",
         "total_src": "consensus",
         "pinnacle_fair_home_ml": null
@@ -317,11 +422,11 @@
         "total": 15.86
       },
       "anchored": {
-        "margin_home": 11.0,
-        "spread_shift": -1.5,
-        "total": 131.75,
-        "total_shift": 0.25,
-        "season_bias_applied": -3.65
+        "margin_home": 0.0,
+        "spread_shift": 1.5,
+        "total": 130.0,
+        "total_shift": 1.5,
+        "season_bias_applied": -3.58
       }
     },
     {
@@ -392,36 +497,11 @@
       "start": "2026-12-30T18:00Z",
       "neutral_site": false,
       "status": "graded",
-      "cards": [
-        {
-          "bet_label": "Creighton Bluejays ML",
-          "market": "moneyline",
-          "side": "away",
-          "book": "ballybet",
-          "price_american": 117,
-          "line": null,
-          "fair_prob": 0.4858,
-          "fair_american": 106,
-          "edge": 0.0541,
-          "confidence": 6,
-          "unit_size": 0.5,
-          "risk": "Lean",
-          "reasoning": [
-            "Model margin +0.4 vs market +1.5 (home)",
-            "Anchored fair margin +0.4, sigma 11.2"
-          ],
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "espn_event_id": "401923026",
-          "matchup": "Creighton Bluejays @ Seton Hall Pirates",
-          "start": "2026-12-30T18:00Z"
-        }
-      ],
+      "cards": [],
       "shadow": [],
-      "pass_reasons": [],
+      "pass_reasons": [
+        "no edge cleared the gates"
+      ],
       "model": {
         "away_score": 64.5,
         "home_score": 64.9,
@@ -439,22 +519,22 @@
         "p2_away": 45.48823529411764
       },
       "market": {
-        "spread_home": -1.5,
-        "total": 127.5,
+        "spread_home": 2.5,
+        "total": 113.5,
         "spread_src": "consensus",
         "total_src": "consensus",
         "pinnacle_fair_home_ml": null
       },
       "sigma": {
         "spread": 11.21,
-        "total": 15.49
+        "total": 15.5
       },
       "anchored": {
-        "margin_home": 0.4,
-        "spread_shift": -1.1,
-        "total": 126.0,
-        "total_shift": -1.5,
-        "season_bias_applied": -3.65
+        "margin_home": -1.0,
+        "spread_shift": 1.5,
+        "total": 115.0,
+        "total_shift": 1.5,
+        "season_bias_applied": -3.58
       }
     },
     {
@@ -550,7 +630,7 @@
           "edge": 0.027,
           "confidence": 7,
           "unit_size": 0.5,
-          "risk": "Shadow(cap-cut)",
+          "risk": "Lean",
           "reasoning": [
             "Model margin -8.1 vs market -10.5 (home)",
             "Anchored fair margin -9.0 vs line +10.5 (home)"
@@ -626,7 +706,7 @@
         "spread_shift": 1.5,
         "total": 112.0,
         "total_shift": -1.5,
-        "season_bias_applied": -3.65
+        "season_bias_applied": -3.58
       }
     },
     {
@@ -688,21 +768,21 @@
       },
       "market": {
         "spread_home": -5.5,
-        "total": 145.5,
+        "total": 146.0,
         "spread_src": "consensus",
         "total_src": "consensus",
         "pinnacle_fair_home_ml": null
       },
       "sigma": {
         "spread": 11.19,
-        "total": 16.7
+        "total": 16.71
       },
       "anchored": {
         "margin_home": 4.9,
         "spread_shift": -0.6,
-        "total": 147.0,
+        "total": 147.5,
         "total_shift": 1.5,
-        "season_bias_applied": -3.65
+        "season_bias_applied": -3.58
       }
     },
     {
@@ -1102,7 +1182,7 @@
       "cards": [],
       "shadow": [],
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "model": {
         "away_score": 69.4,
@@ -1119,6 +1199,24 @@
         "p3_away": 32.33333333333333,
         "p2_home": 46.85,
         "p2_away": 46.53333333333333
+      },
+      "market": {
+        "spread_home": -2.5,
+        "total": 136.5,
+        "spread_src": "consensus",
+        "total_src": "consensus",
+        "pinnacle_fair_home_ml": null
+      },
+      "sigma": {
+        "spread": 11.21,
+        "total": 16.03
+      },
+      "anchored": {
+        "margin_home": 1.0,
+        "spread_shift": -1.5,
+        "total": 135.02,
+        "total_shift": -1.48,
+        "season_bias_applied": -3.58
       }
     },
     {
@@ -1182,7 +1280,7 @@
       },
       "market": {
         "spread_home": -8.5,
-        "total": 138.5,
+        "total": 138.0,
         "spread_src": "consensus",
         "total_src": "consensus",
         "pinnacle_fair_home_ml": null
@@ -1194,9 +1292,9 @@
       "anchored": {
         "margin_home": 7.0,
         "spread_shift": -1.5,
-        "total": 137.75,
-        "total_shift": -0.75,
-        "season_bias_applied": -3.65
+        "total": 137.82,
+        "total_shift": -0.18,
+        "season_bias_applied": -3.58
       }
     },
     {
@@ -1340,7 +1438,7 @@
         "spread_shift": -1.5,
         "total": 139.0,
         "total_shift": 1.5,
-        "season_bias_applied": -3.65
+        "season_bias_applied": -3.58
       }
     },
     {
@@ -1501,9 +1599,9 @@
       "anchored": {
         "margin_home": 12.8,
         "spread_shift": 1.3,
-        "total": 138.65,
-        "total_shift": 0.15,
-        "season_bias_applied": -3.65
+        "total": 138.72,
+        "total_shift": 0.22,
+        "season_bias_applied": -3.58
       }
     },
     {
@@ -1674,7 +1772,9 @@
           "espn_event_id": "401922870",
           "matchup": "TCU Horned Frogs @ Iowa State Cyclones",
           "start": "2026-12-31T00:30Z"
-        },
+        }
+      ],
+      "shadow": [
         {
           "bet_label": "Under 133.5",
           "market": "total",
@@ -1682,15 +1782,15 @@
           "book": "draftkings",
           "price_american": -108,
           "line": 133.5,
-          "fair_prob": 0.5365,
-          "fair_american": -116,
-          "edge": 0.0332,
+          "fair_prob": 0.5346,
+          "fair_american": -115,
+          "edge": 0.0295,
           "confidence": 6,
           "unit_size": 0.5,
-          "risk": "Shadow(cap-cut)",
+          "risk": "Shadow",
           "reasoning": [
             "Model total 135.7 vs market 133.5",
-            "Anchored fair total 132.0 vs line 133.5"
+            "Anchored fair total 132.1 vs line 133.5"
           ],
           "pass_triggers": [
             "Key player ruled out after card is posted",
@@ -1702,7 +1802,6 @@
           "start": "2026-12-31T00:30Z"
         }
       ],
-      "shadow": [],
       "pass_reasons": [],
       "model": {
         "away_score": 71.4,
@@ -1734,9 +1833,9 @@
       "anchored": {
         "margin_home": -9.0,
         "spread_shift": 1.5,
-        "total": 132.05,
-        "total_shift": -1.45,
-        "season_bias_applied": -3.65
+        "total": 132.12,
+        "total_shift": -1.38,
+        "season_bias_applied": -3.58
       }
     },
     {
@@ -1910,7 +2009,7 @@
         "spread_shift": -1.0,
         "total": 129.0,
         "total_shift": 1.5,
-        "season_bias_applied": -3.65
+        "season_bias_applied": -3.58
       }
     },
     {
@@ -2056,7 +2155,34 @@
       "neutral_site": false,
       "status": "graded",
       "cards": [],
-      "shadow": [],
+      "shadow": [
+        {
+          "bet_label": "Under 131.5",
+          "market": "total",
+          "side": "under",
+          "book": "betmgm",
+          "price_american": -110,
+          "line": 131.5,
+          "fair_prob": 0.5381,
+          "fair_american": -116,
+          "edge": 0.0272,
+          "confidence": 7,
+          "unit_size": 0.5,
+          "risk": "Shadow",
+          "reasoning": [
+            "Model total 132.5 vs market 131.5",
+            "Anchored fair total 130.0 vs line 131.5"
+          ],
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "espn_event_id": "401922065",
+          "matchup": "Northwestern Wildcats @ UCLA Bruins",
+          "start": "2026-12-31T02:00Z"
+        }
+      ],
       "pass_reasons": [
         "no edge cleared the gates"
       ],
@@ -2077,22 +2203,22 @@
         "p2_away": 50.06842105263158
       },
       "market": {
-        "spread_home": -26.5,
-        "total": 132.0,
+        "spread_home": -27.5,
+        "total": 131.5,
         "spread_src": "consensus",
         "total_src": "consensus",
         "pinnacle_fair_home_ml": null
       },
       "sigma": {
         "spread": 11.81,
-        "total": 15.68
+        "total": 15.69
       },
       "anchored": {
-        "margin_home": 25.0,
+        "margin_home": 26.0,
         "spread_shift": -1.5,
-        "total": 130.5,
+        "total": 130.0,
         "total_shift": -1.5,
-        "season_bias_applied": -3.65
+        "season_bias_applied": -3.58
       }
     },
     {
@@ -2106,7 +2232,7 @@
       "cards": [],
       "shadow": [],
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "model": {
         "away_score": 74.2,
@@ -2123,6 +2249,24 @@
         "p3_away": 36.03333333333333,
         "p2_home": 46.576470588235296,
         "p2_away": 52.4
+      },
+      "market": {
+        "spread_home": 1.5,
+        "total": 141.5,
+        "spread_src": "consensus",
+        "total_src": "consensus",
+        "pinnacle_fair_home_ml": null
+      },
+      "sigma": {
+        "spread": 11.21,
+        "total": 16.41
+      },
+      "anchored": {
+        "margin_home": -2.5,
+        "spread_shift": -1.0,
+        "total": 142.42,
+        "total_shift": 0.92,
+        "season_bias_applied": -3.58
       }
     },
     {
@@ -2133,11 +2277,63 @@
       "start": "2026-12-31T02:00Z",
       "neutral_site": false,
       "status": "graded",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
+      "cards": [
+        {
+          "bet_label": "New Mexico Lobos -10.5",
+          "market": "spread",
+          "side": "home",
+          "book": "draftkings",
+          "price_american": -105,
+          "line": -10.5,
+          "fair_prob": 0.5253,
+          "fair_american": -111,
+          "edge": 0.0256,
+          "confidence": 6,
+          "unit_size": 0.5,
+          "risk": "Shadow(cap-cut)",
+          "reasoning": [
+            "Model margin +11.2 vs market +10.5 (home)",
+            "Anchored fair margin +11.2 vs line -10.5 (home)"
+          ],
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "espn_event_id": "401928091",
+          "matchup": "UTEP Miners @ New Mexico Lobos",
+          "start": "2026-12-31T02:00Z"
+        }
       ],
+      "shadow": [
+        {
+          "bet_label": "Under 124.5",
+          "market": "total",
+          "side": "under",
+          "book": "draftkings",
+          "price_american": -110,
+          "line": 124.5,
+          "fair_prob": 0.5384,
+          "fair_american": -117,
+          "edge": 0.0278,
+          "confidence": 6,
+          "unit_size": 0.5,
+          "risk": "Shadow",
+          "reasoning": [
+            "Model total 126.6 vs market 124.5",
+            "Anchored fair total 123.0 vs line 124.5"
+          ],
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "espn_event_id": "401928091",
+          "matchup": "UTEP Miners @ New Mexico Lobos",
+          "start": "2026-12-31T02:00Z"
+        }
+      ],
+      "pass_reasons": [],
       "model": {
         "away_score": 57.7,
         "home_score": 68.9,
@@ -2153,6 +2349,24 @@
         "p3_away": 25.970588235294116,
         "p2_home": 48.120000000000005,
         "p2_away": 40.241176470588236
+      },
+      "market": {
+        "spread_home": -10.5,
+        "total": 124.5,
+        "spread_src": "consensus",
+        "total_src": "consensus",
+        "pinnacle_fair_home_ml": null
+      },
+      "sigma": {
+        "spread": 11.03,
+        "total": 15.33
+      },
+      "anchored": {
+        "margin_home": 11.2,
+        "spread_shift": 0.7,
+        "total": 123.02,
+        "total_shift": -1.48,
+        "season_bias_applied": -3.58
       }
     },
     {
@@ -2193,14 +2407,14 @@
       },
       "sigma": {
         "spread": 11.16,
-        "total": 15.78
+        "total": 15.79
       },
       "anchored": {
         "margin_home": 6.1,
         "spread_shift": 0.6,
-        "total": 130.45,
-        "total_shift": 0.95,
-        "season_bias_applied": -3.65
+        "total": 130.52,
+        "total_shift": 1.02,
+        "season_bias_applied": -3.58
       }
     },
     {
@@ -2272,7 +2486,7 @@
       "cards": [],
       "shadow": [],
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "model": {
         "away_score": 56.6,
@@ -2289,6 +2503,24 @@
         "p3_away": 28.055555555555557,
         "p2_home": 46.025,
         "p2_away": 42.94444444444444
+      },
+      "market": {
+        "spread_home": -8.5,
+        "total": 118.5,
+        "spread_src": "consensus",
+        "total_src": "consensus",
+        "pinnacle_fair_home_ml": null
+      },
+      "sigma": {
+        "spread": 11.06,
+        "total": 15.11
+      },
+      "anchored": {
+        "margin_home": 9.8,
+        "spread_shift": 1.3,
+        "total": 119.32,
+        "total_shift": 0.82,
+        "season_bias_applied": -3.58
       }
     }
   ]
