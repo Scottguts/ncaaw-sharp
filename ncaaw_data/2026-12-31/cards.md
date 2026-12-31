@@ -1,14 +1,28 @@
 # NCAAW Betting Card — 2026-12-31
 
-## NO PLAYS
+**2 play(s) · 1.5u total**
 
-Nothing cleared the gates today. A quiet day is a correct day.
+## Georgia Lady Bulldogs +19.5 (-112 draftkings)
+
+- **Game:** Texas Longhorns @ Georgia Lady Bulldogs
+- **Market:** spread · **Fair:** 55.2% (-123) · **Edge:** 4.5%
+- **Confidence:** 8/10 · **Size:** 1.0u (Standard)
+- **Why:** Model margin -17.3 vs market -19.5 (home); Anchored fair margin -18.0 vs line +19.5 (home)
+- **Pass if:** Key player ruled out after card is posted; Line moves through our fair value before tip; Confirmed lineup/coaching news that invalidates the Torvik profile
+
+## Over 133.5 (-103 ballybet)
+
+- **Game:** Kentucky Wildcats @ Florida Gators
+- **Market:** total · **Fair:** 52.7% (-112) · **Edge:** 3.9%
+- **Confidence:** 6/10 · **Size:** 0.5u (Lean)
+- **Why:** Model total 138.8 vs market 133.5; Anchored fair total 134.6 vs line 133.5
+- **Pass if:** Key player ruled out after card is posted; Line moves through our fair value before tip; Confirmed lineup/coaching news that invalidates the Torvik profile
 
 ---
 
 ### Full slate
 
-- **Louisville Cardinals @ Boston College Eagles** — model 88-60 (margin -27.3 home, total 147.9) · market: no line · PASS: no market line (nothing to anchor against)
+- **Louisville Cardinals @ Boston College Eagles** — model 88-60 (margin -27.3 home, total 147.9) · market: home +27.5 (consensus) · total 143.5 (consensus) · PASS: no edge cleared the gates
 - **LSU New Orleans Privateers @ East Texas A&M Lions** — model 63-81 (margin +17.5 home, total 144.0) · market: no line · PASS: no market line (nothing to anchor against)
 - **Bellarmine Knights @ North Alabama Lions** — model 58-72 (margin +13.5 home, total 129.8) · market: no line · PASS: no market line (nothing to anchor against)
 - **Marquette Golden Eagles @ Providence Friars** — model 64-58 (margin -5.9 home, total 122.1) · market: no line · PASS: no market line (nothing to anchor against)
@@ -21,8 +35,8 @@ Nothing cleared the gates today. A quiet day is a correct day.
 - **SMU Mustangs @ Wake Forest Demon Deacons** — model 68-69 (margin +1.2 home, total 136.3) · market: no line · PASS: no market line (nothing to anchor against)
 - **Vermont Catamounts @ Maine Black Bears** — model 65-60 (margin -4.2 home, total 125.3) · market: no line · PASS: no market line (nothing to anchor against)
 - **UMBC Retrievers @ Binghamton Bearcats** — model 64-64 (margin -0.8 home, total 128.0) · market: no line · PASS: no market line (nothing to anchor against)
-- **Texas Longhorns @ Georgia Lady Bulldogs** — model 77-60 (margin -17.3 home, total 137.4) · market: no line · PASS: no market line (nothing to anchor against)
-- **Virginia Tech Hokies @ Pittsburgh Panthers** — model 79-70 (margin -9.4 home, total 148.6) · market: no line · PASS: no market line (nothing to anchor against)
+- **Texas Longhorns @ Georgia Lady Bulldogs** — model 77-60 (margin -17.3 home, total 137.4) · market: home +19.5 (consensus) · total 129.5 (consensus)
+- **Virginia Tech Hokies @ Pittsburgh Panthers** — model 79-70 (margin -9.4 home, total 148.6) · market: home +12.5 (consensus) · total 143.5 (consensus) · PASS: no edge cleared the gates
 - **Little Rock Trojans @ Stetson Hatters** — model 61-61 (margin -0.2 home, total 121.8) · market: no line · PASS: no market line (nothing to anchor against)
 - **Northwestern State Lady Demons @ Nicholls Colonels** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **Northern Iowa Panthers @ Indiana State Sycamores** — model 75-69 (margin -6.3 home, total 144.6) · market: no line · PASS: no market line (nothing to anchor against)
@@ -39,7 +53,7 @@ Nothing cleared the gates today. A quiet day is a correct day.
 - **Lipscomb Bisons @ West Georgia Wolves** — model 69-76 (margin +6.4 home, total 144.6) · market: no line · PASS: no market line (nothing to anchor against)
 - **Queens University Royals @ Austin Peay Governors** — model 52-66 (margin +14.0 home, total 118.9) · market: no line · PASS: no market line (nothing to anchor against)
 - **UAlbany Great Danes @ UMass Lowell River Hawks** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
-- **Kentucky Wildcats @ Florida Gators** — model 75-64 (margin -11.8 home, total 138.8) · market: no line · PASS: no market line (nothing to anchor against)
+- **Kentucky Wildcats @ Florida Gators** — model 75-64 (margin -11.8 home, total 138.8) · market: home +16.5 (consensus) · total 133.5 (consensus)
 - **Memphis Tigers @ Tulsa Golden Hurricane** — model 65-73 (margin +7.7 home, total 137.6) · market: no line · PASS: no market line (nothing to anchor against)
 - **Weber State Wildcats @ Northern Arizona Lumberjacks** — model 76-74 (margin -1.7 home, total 150.3) · market: no line · PASS: no market line (nothing to anchor against)
 - **Tennessee Lady Volunteers @ Texas A&M Aggies** — model 86-72 (margin -13.9 home, total 157.8) · market: no line · PASS: no market line (nothing to anchor against)
@@ -55,8 +69,8 @@ Nothing cleared the gates today. A quiet day is a correct day.
 - **West Florida Argonauts @ Eastern Kentucky Colonels** — model 60-78 (margin +18.0 home, total 137.5) · market: no line · PASS: no market line (nothing to anchor against)
 - **Bryant Bulldogs @ New Hampshire Wildcats** — model 60-59 (margin -0.9 home, total 118.5) · market: no line · PASS: no market line (nothing to anchor against)
 - **Mississippi State Bulldogs @ Missouri Tigers** — model 85-78 (margin -6.4 home, total 162.9) · market: no line · PASS: no market line (nothing to anchor against)
-- **California Golden Bears @ Notre Dame Fighting Irish** — model 72-85 (margin +12.7 home, total 157.5) · market: no line · PASS: no market line (nothing to anchor against)
-- **UConn Huskies @ Xavier Musketeers** — model 87-60 (margin -27.6 home, total 146.8) · market: no line · PASS: no market line (nothing to anchor against)
+- **California Golden Bears @ Notre Dame Fighting Irish** — model 72-85 (margin +12.7 home, total 157.5) · market: home -18.5 (consensus) · total 154.5 (consensus) · PASS: no edge cleared the gates
+- **UConn Huskies @ Xavier Musketeers** — model 87-60 (margin -27.6 home, total 146.8) · market: home +32.5 (consensus) · total 142.5 (consensus) · PASS: no edge cleared the gates
 - **Long Beach State Beach @ UC Irvine Anteaters** — model 52-71 (margin +19.6 home, total 122.9) · market: no line · PASS: no market line (nothing to anchor against)
 - **California Baptist Lancers @ UC Santa Barbara Gauchos** — model 64-70 (margin +5.8 home, total 133.2) · market: no line · PASS: no market line (nothing to anchor against)
 - **Cal State Fullerton Titans @ UC San Diego Tritons** — model 66-80 (margin +14.8 home, total 145.9) · market: no line · PASS: no market line (nothing to anchor against)
@@ -80,4 +94,4 @@ Nothing cleared the gates today. A quiet day is a correct day.
 - **Eastern Washington Eagles @ Southern Utah Thunderbirds** — model 72-70 (margin -2.4 home, total 142.3) · market: no line · PASS: no market line (nothing to anchor against)
 - **Arkansas Razorbacks @ Vanderbilt Commodores** — model 73-92 (margin +19.5 home, total 165.3) · market: no line · PASS: no market line (nothing to anchor against)
 
-_Generated 2026-12-31T06:02:58Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
+_Generated 2026-12-31T13:27:52Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_

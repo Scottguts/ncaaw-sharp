@@ -1,12 +1,79 @@
 {
-  "cards": [],
+  "cards": [
+    {
+      "bet_label": "Georgia Lady Bulldogs +19.5",
+      "book": "draftkings",
+      "confidence": 8,
+      "edge": 0.0451,
+      "espn_event_id": "401912828",
+      "fair_american": -123,
+      "fair_prob": 0.5521,
+      "line": 19.5,
+      "market": "spread",
+      "matchup": "Texas Longhorns @ Georgia Lady Bulldogs",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -112,
+      "reasoning": [
+        "Model margin -17.3 vs market -19.5 (home)",
+        "Anchored fair margin -18.0 vs line +19.5 (home)"
+      ],
+      "risk": "Standard",
+      "side": "home",
+      "start": "2026-12-31T19:00Z",
+      "unit_size": 1.0
+    },
+    {
+      "bet_label": "Over 133.5",
+      "book": "ballybet",
+      "confidence": 6,
+      "edge": 0.039,
+      "espn_event_id": "401912827",
+      "fair_american": -112,
+      "fair_prob": 0.5272,
+      "line": 133.5,
+      "market": "total",
+      "matchup": "Kentucky Wildcats @ Florida Gators",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -103,
+      "reasoning": [
+        "Model total 138.8 vs market 133.5",
+        "Anchored fair total 134.6 vs line 133.5"
+      ],
+      "risk": "Lean",
+      "side": "over",
+      "start": "2026-12-31T20:00Z",
+      "unit_size": 0.5
+    }
+  ],
   "date": "2026-12-31",
   "games": [
     {
+      "anchored": {
+        "margin_home": -27.3,
+        "season_bias_applied": -4.21,
+        "spread_shift": 0.2,
+        "total": 143.69,
+        "total_shift": 0.19
+      },
       "away_short": "Louisville",
       "cards": [],
       "espn_event_id": "401918044",
       "home_short": "Boston College",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": 27.5,
+        "spread_src": "consensus",
+        "total": 143.5,
+        "total_src": "consensus"
+      },
       "matchup": "Louisville Cardinals @ Boston College Eagles",
       "model": {
         "away_score": 87.6,
@@ -26,9 +93,13 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "shadow": [],
+      "sigma": {
+        "spread": 12.52,
+        "total": 16.47
+      },
       "start": "2026-12-31T17:00Z",
       "status": "graded"
     },
@@ -377,10 +448,51 @@
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": -18.0,
+        "season_bias_applied": -4.21,
+        "spread_shift": 1.5,
+        "total": 131.0,
+        "total_shift": 1.5
+      },
       "away_short": "Texas",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "Georgia Lady Bulldogs +19.5",
+          "book": "draftkings",
+          "confidence": 8,
+          "edge": 0.0451,
+          "espn_event_id": "401912828",
+          "fair_american": -123,
+          "fair_prob": 0.5521,
+          "line": 19.5,
+          "market": "spread",
+          "matchup": "Texas Longhorns @ Georgia Lady Bulldogs",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -112,
+          "reasoning": [
+            "Model margin -17.3 vs market -19.5 (home)",
+            "Anchored fair margin -18.0 vs line +19.5 (home)"
+          ],
+          "risk": "Standard",
+          "side": "home",
+          "start": "2026-12-31T19:00Z",
+          "unit_size": 1.0
+        }
+      ],
       "espn_event_id": "401912828",
       "home_short": "Georgia",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": 19.5,
+        "spread_src": "consensus",
+        "total": 129.5,
+        "total_src": "consensus"
+      },
       "matchup": "Texas Longhorns @ Georgia Lady Bulldogs",
       "model": {
         "away_score": 77.4,
@@ -399,18 +511,61 @@
         "total": 137.4
       },
       "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
+      "pass_reasons": [],
+      "shadow": [
+        {
+          "bet_label": "Over 129.5",
+          "book": "betmgm",
+          "confidence": 7,
+          "edge": 0.0261,
+          "espn_event_id": "401912828",
+          "fair_american": -116,
+          "fair_prob": 0.5375,
+          "line": 129.5,
+          "market": "total",
+          "matchup": "Texas Longhorns @ Georgia Lady Bulldogs",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -110,
+          "reasoning": [
+            "Model total 137.4 vs market 129.5",
+            "Anchored fair total 131.0 vs line 129.5"
+          ],
+          "risk": "Shadow",
+          "side": "over",
+          "start": "2026-12-31T19:00Z",
+          "unit_size": 0.5
+        }
       ],
-      "shadow": [],
+      "sigma": {
+        "spread": 11.45,
+        "total": 15.94
+      },
       "start": "2026-12-31T19:00Z",
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": -11.0,
+        "season_bias_applied": -4.21,
+        "spread_shift": 1.5,
+        "total": 144.39,
+        "total_shift": 0.89
+      },
       "away_short": "Virginia Tech",
       "cards": [],
       "espn_event_id": "401918277",
       "home_short": "Pittsburgh",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": 12.5,
+        "spread_src": "consensus",
+        "total": 143.5,
+        "total_src": "consensus"
+      },
       "matchup": "Virginia Tech Hokies @ Pittsburgh Panthers",
       "model": {
         "away_score": 79.0,
@@ -430,9 +585,13 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "shadow": [],
+      "sigma": {
+        "spread": 11.07,
+        "total": 16.51
+      },
       "start": "2026-12-31T19:00Z",
       "status": "graded"
     },
@@ -869,10 +1028,51 @@
       "status": "skipped"
     },
     {
+      "anchored": {
+        "margin_home": -15.0,
+        "season_bias_applied": -4.21,
+        "spread_shift": 1.5,
+        "total": 134.59,
+        "total_shift": 1.09
+      },
       "away_short": "Kentucky",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "Over 133.5",
+          "book": "ballybet",
+          "confidence": 6,
+          "edge": 0.039,
+          "espn_event_id": "401912827",
+          "fair_american": -112,
+          "fair_prob": 0.5272,
+          "line": 133.5,
+          "market": "total",
+          "matchup": "Kentucky Wildcats @ Florida Gators",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -103,
+          "reasoning": [
+            "Model total 138.8 vs market 133.5",
+            "Anchored fair total 134.6 vs line 133.5"
+          ],
+          "risk": "Lean",
+          "side": "over",
+          "start": "2026-12-31T20:00Z",
+          "unit_size": 0.5
+        }
+      ],
       "espn_event_id": "401912827",
       "home_short": "Florida",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": 16.5,
+        "spread_src": "consensus",
+        "total": 133.5,
+        "total_src": "consensus"
+      },
       "matchup": "Kentucky Wildcats @ Florida Gators",
       "model": {
         "away_score": 75.3,
@@ -891,10 +1091,12 @@
         "total": 138.8
       },
       "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
+      "pass_reasons": [],
       "shadow": [],
+      "sigma": {
+        "spread": 11.01,
+        "total": 16.01
+      },
       "start": "2026-12-31T20:00Z",
       "status": "graded"
     },
@@ -1333,10 +1535,24 @@
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": 17.0,
+        "season_bias_applied": -4.21,
+        "spread_shift": -1.5,
+        "total": 153.29,
+        "total_shift": -1.21
+      },
       "away_short": "California",
       "cards": [],
       "espn_event_id": "401918270",
       "home_short": "Notre Dame",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -18.5,
+        "spread_src": "consensus",
+        "total": 154.5,
+        "total_src": "consensus"
+      },
       "matchup": "California Golden Bears @ Notre Dame Fighting Irish",
       "model": {
         "away_score": 72.4,
@@ -1356,17 +1572,35 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "shadow": [],
+      "sigma": {
+        "spread": 11.06,
+        "total": 16.8
+      },
       "start": "2026-12-31T22:00Z",
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": -31.0,
+        "season_bias_applied": -4.21,
+        "spread_shift": 1.5,
+        "total": 142.59,
+        "total_shift": 0.09
+      },
       "away_short": "UConn",
       "cards": [],
       "espn_event_id": "401923030",
       "home_short": "Xavier",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": 32.5,
+        "spread_src": "consensus",
+        "total": 142.5,
+        "total_src": "consensus"
+      },
       "matchup": "UConn Huskies @ Xavier Musketeers",
       "model": {
         "away_score": 87.2,
@@ -1386,9 +1620,13 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "shadow": [],
+      "sigma": {
+        "spread": 12.56,
+        "total": 16.42
+      },
       "start": "2026-12-31T22:00Z",
       "status": "graded"
     },
@@ -2037,16 +2275,43 @@
       "status": "graded"
     }
   ],
-  "generated_at": "2026-12-31T06:02:58.066055Z",
+  "generated_at": "2026-12-31T13:27:52.153891Z",
   "market_bias": {
-    "mean_spread_delta": null,
-    "mean_total_delta": null,
-    "n_spread_lines": 0,
-    "n_total_lines": 0
+    "mean_spread_delta": 1.55,
+    "mean_total_delta": 5.0,
+    "n_spread_lines": 6,
+    "n_total_lines": 6
   },
-  "n_cards": 0,
+  "n_cards": 2,
   "n_games": 71,
   "odds_available": true,
-  "shadow_cards": [],
-  "total_units": 0
+  "shadow_cards": [
+    {
+      "bet_label": "Over 129.5",
+      "book": "betmgm",
+      "confidence": 7,
+      "edge": 0.0261,
+      "espn_event_id": "401912828",
+      "fair_american": -116,
+      "fair_prob": 0.5375,
+      "line": 129.5,
+      "market": "total",
+      "matchup": "Texas Longhorns @ Georgia Lady Bulldogs",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -110,
+      "reasoning": [
+        "Model total 137.4 vs market 129.5",
+        "Anchored fair total 131.0 vs line 129.5"
+      ],
+      "risk": "Shadow",
+      "side": "over",
+      "start": "2026-12-31T19:00Z",
+      "unit_size": 0.5
+    }
+  ],
+  "total_units": 1.5
 }
