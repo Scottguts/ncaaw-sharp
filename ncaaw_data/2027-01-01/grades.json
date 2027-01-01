@@ -1,33 +1,33 @@
 {
   "date": "2027-01-01",
-  "generated_at": "2027-01-01T16:37:55.444360Z",
+  "generated_at": "2027-01-01T18:48:02.981813Z",
   "market_bias": {
-    "n_spread_lines": 4,
-    "n_total_lines": 4,
-    "mean_spread_delta": 1.3,
-    "mean_total_delta": 2.55
+    "n_spread_lines": 7,
+    "n_total_lines": 7,
+    "mean_spread_delta": -1.56,
+    "mean_total_delta": 4.77
   },
   "odds_available": true,
   "n_games": 18,
   "n_cards": 2,
-  "total_units": 1.0,
+  "total_units": 2.0,
   "cards": [
     {
-      "bet_label": "Under 122.5",
-      "market": "total",
-      "side": "under",
-      "book": "ballybet",
-      "price_american": -109,
-      "line": 122.5,
-      "fair_prob": 0.5394,
-      "fair_american": -117,
-      "edge": 0.0343,
-      "confidence": 7,
-      "unit_size": 0.5,
-      "risk": "Lean",
+      "bet_label": "Oregon State Beavers +16.5",
+      "market": "spread",
+      "side": "away",
+      "book": "espnbet",
+      "price_american": -110,
+      "line": 16.5,
+      "fair_prob": 0.5536,
+      "fair_american": -124,
+      "edge": 0.0569,
+      "confidence": 10,
+      "unit_size": 1.5,
+      "risk": "Strong",
       "reasoning": [
-        "Model total 122.4 vs market 122.5",
-        "Anchored fair total 121.0 vs line 122.5"
+        "Model margin +7.1 vs market +16.5 (home)",
+        "Anchored fair margin +15.0 vs line +16.5 (away)"
       ],
       "pass_triggers": [
         "Key player ruled out after card is posted",
@@ -93,21 +93,21 @@
       "start": "2027-01-01T19:00Z"
     },
     {
-      "bet_label": "Under 143.5",
-      "market": "total",
-      "side": "under",
-      "book": "betmgm",
+      "bet_label": "Penn State Lady Lions +16.5",
+      "market": "spread",
+      "side": "home",
+      "book": "draftkings",
       "price_american": -110,
-      "line": 143.5,
-      "fair_prob": 0.5367,
-      "fair_american": -116,
-      "edge": 0.0246,
-      "confidence": 6,
+      "line": 16.5,
+      "fair_prob": 0.5353,
+      "fair_american": -115,
+      "edge": 0.0219,
+      "confidence": 5,
       "unit_size": 0.5,
       "risk": "Shadow",
       "reasoning": [
-        "Model total 142.4 vs market 143.5",
-        "Anchored fair total 142.0 vs line 143.5"
+        "Model margin -15.5 vs market -16.5 (home)",
+        "Anchored fair margin -15.5 vs line +16.5 (home)"
       ],
       "pass_triggers": [
         "Key player ruled out after card is posted",
@@ -150,8 +150,8 @@
         "p2_away": 57.15294117647059
       },
       "market": {
-        "spread_home": 31.5,
-        "total": 146.5,
+        "spread_home": 29.5,
+        "total": 138.5,
         "spread_src": "consensus",
         "total_src": "consensus",
         "pinnacle_fair_home_ml": null
@@ -161,11 +161,11 @@
         "total": 16.8
       },
       "anchored": {
-        "margin_home": -30.0,
+        "margin_home": -28.0,
         "spread_shift": 1.5,
-        "total": 148.0,
+        "total": 140.0,
         "total_shift": 1.5,
-        "season_bias_applied": -2.23
+        "season_bias_applied": -2.18
       }
     },
     {
@@ -239,7 +239,7 @@
       "cards": [],
       "shadow": [],
       "pass_reasons": [
-        "no market spread quoted by target/sharp books"
+        "no edge cleared the gates"
       ],
       "model": {
         "away_score": 66.2,
@@ -258,15 +258,22 @@
         "p2_away": 44.5578947368421
       },
       "market": {
-        "spread_home": null,
-        "total": null,
-        "spread_src": null,
-        "total_src": null,
+        "spread_home": -12.5,
+        "total": 132.5,
+        "spread_src": "consensus",
+        "total_src": "consensus",
         "pinnacle_fair_home_ml": null
       },
       "sigma": {
         "spread": 11.2,
         "total": 16.0
+      },
+      "anchored": {
+        "margin_home": 11.0,
+        "spread_shift": -1.5,
+        "total": 134.0,
+        "total_shift": 1.5,
+        "season_bias_applied": -2.18
       }
     },
     {
@@ -280,7 +287,7 @@
       "cards": [],
       "shadow": [],
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "model": {
         "away_score": 60.1,
@@ -297,6 +304,24 @@
         "p3_away": 28.72222222222222,
         "p2_home": 45.74444444444444,
         "p2_away": 42.1
+      },
+      "market": {
+        "spread_home": -2.5,
+        "total": 113.5,
+        "spread_src": "consensus",
+        "total_src": "consensus",
+        "pinnacle_fair_home_ml": null
+      },
+      "sigma": {
+        "spread": 11.21,
+        "total": 15.23
+      },
+      "anchored": {
+        "margin_home": 3.2,
+        "spread_shift": 0.7,
+        "total": 115.0,
+        "total_shift": 1.5,
+        "season_bias_applied": -2.18
       }
     },
     {
@@ -309,21 +334,21 @@
       "status": "graded",
       "cards": [
         {
-          "bet_label": "Under 122.5",
-          "market": "total",
-          "side": "under",
-          "book": "ballybet",
-          "price_american": -109,
-          "line": 122.5,
-          "fair_prob": 0.5394,
-          "fair_american": -117,
-          "edge": 0.0343,
-          "confidence": 7,
-          "unit_size": 0.5,
-          "risk": "Lean",
+          "bet_label": "Oregon State Beavers +16.5",
+          "market": "spread",
+          "side": "away",
+          "book": "espnbet",
+          "price_american": -110,
+          "line": 16.5,
+          "fair_prob": 0.5536,
+          "fair_american": -124,
+          "edge": 0.0569,
+          "confidence": 10,
+          "unit_size": 1.5,
+          "risk": "Strong",
           "reasoning": [
-            "Model total 122.4 vs market 122.5",
-            "Anchored fair total 121.0 vs line 122.5"
+            "Model margin +7.1 vs market +16.5 (home)",
+            "Anchored fair margin +15.0 vs line +16.5 (away)"
           ],
           "pass_triggers": [
             "Key player ruled out after card is posted",
@@ -354,22 +379,22 @@
         "p2_away": 49.766666666666666
       },
       "market": {
-        "spread_home": -7.5,
-        "total": 122.5,
+        "spread_home": -16.5,
+        "total": 125.5,
         "spread_src": "consensus",
         "total_src": "consensus",
         "pinnacle_fair_home_ml": null
       },
       "sigma": {
         "spread": 11.13,
-        "total": 15.16
+        "total": 15.17
       },
       "anchored": {
-        "margin_home": 7.1,
-        "spread_shift": -0.4,
-        "total": 121.0,
+        "margin_home": 15.0,
+        "spread_shift": -1.5,
+        "total": 124.0,
         "total_shift": -1.5,
-        "season_bias_applied": -2.23
+        "season_bias_applied": -2.18
       }
     },
     {
@@ -413,7 +438,7 @@
       "cards": [],
       "shadow": [],
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "model": {
         "away_score": 61.8,
@@ -430,6 +455,24 @@
         "p3_away": 33.0,
         "p2_home": 44.72222222222222,
         "p2_away": 43.32941176470588
+      },
+      "market": {
+        "spread_home": -1.5,
+        "total": 123.5,
+        "spread_src": "consensus",
+        "total_src": "consensus",
+        "pinnacle_fair_home_ml": null
+      },
+      "sigma": {
+        "spread": 11.21,
+        "total": 15.48
+      },
+      "anchored": {
+        "margin_home": 3.0,
+        "spread_shift": 1.5,
+        "total": 125.0,
+        "total_shift": 1.5,
+        "season_bias_applied": -2.18
       }
     },
     {
@@ -559,7 +602,7 @@
         "spread_shift": 0.8,
         "total": 145.0,
         "total_shift": 1.5,
-        "season_bias_applied": -2.23
+        "season_bias_applied": -2.18
       }
     },
     {
@@ -677,21 +720,21 @@
       "cards": [],
       "shadow": [
         {
-          "bet_label": "Under 143.5",
-          "market": "total",
-          "side": "under",
-          "book": "betmgm",
+          "bet_label": "Penn State Lady Lions +16.5",
+          "market": "spread",
+          "side": "home",
+          "book": "draftkings",
           "price_american": -110,
-          "line": 143.5,
-          "fair_prob": 0.5367,
-          "fair_american": -116,
-          "edge": 0.0246,
-          "confidence": 6,
+          "line": 16.5,
+          "fair_prob": 0.5353,
+          "fair_american": -115,
+          "edge": 0.0219,
+          "confidence": 5,
           "unit_size": 0.5,
           "risk": "Shadow",
           "reasoning": [
-            "Model total 142.4 vs market 143.5",
-            "Anchored fair total 142.0 vs line 143.5"
+            "Model margin -15.5 vs market -16.5 (home)",
+            "Anchored fair margin -15.5 vs line +16.5 (home)"
           ],
           "pass_triggers": [
             "Key player ruled out after card is posted",
@@ -731,14 +774,14 @@
       },
       "sigma": {
         "spread": 11.3,
-        "total": 16.29
+        "total": 16.3
       },
       "anchored": {
         "margin_home": -15.5,
         "spread_shift": 1.0,
         "total": 142.0,
         "total_shift": -1.5,
-        "season_bias_applied": -2.23
+        "season_bias_applied": -2.18
       }
     },
     {
