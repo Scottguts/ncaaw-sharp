@@ -1,74 +1,27 @@
 # NCAAW Betting Card — 2026-12-31
 
-**5 play(s) · 5u total**
+## NO PLAYS
 
-## Under 118.5 (-105 betmgm)
-
-- **Game:** Stanford Cardinal @ Clemson Tigers
-- **Market:** total · **Fair:** 54.0% (-117) · **Edge:** 5.5%
-- **Confidence:** 8/10 · **Size:** 1.5u (Strong)
-- **Why:** Model total 119.5 vs market 118.5; Anchored fair total 117.0 vs line 118.5
-- **Pass if:** Key player ruled out after card is posted; Line moves through our fair value before tip; Confirmed lineup/coaching news that invalidates the Torvik profile
-
-## Virginia Cavaliers +14.5 (-112 draftkings)
-
-- **Game:** Duke Blue Devils @ Virginia Cavaliers
-- **Market:** spread · **Fair:** 55.4% (-124) · **Edge:** 4.9%
-- **Confidence:** 8/10 · **Size:** 1.0u (Standard)
-- **Why:** Model margin -11.0 vs market -14.5 (home); Anchored fair margin -13.0 vs line +14.5 (home)
-- **Pass if:** Key player ruled out after card is posted; Line moves through our fair value before tip; Confirmed lineup/coaching news that invalidates the Torvik profile
-
-## North Carolina Tar Heels -7.5 (+105 ballybet)
-
-- **Game:** North Carolina Tar Heels @ Syracuse Orange
-- **Market:** spread · **Fair:** 51.1% (-104) · **Edge:** 4.7%
-- **Confidence:** 6/10 · **Size:** 0.5u (Lean)
-- **Why:** Model margin -7.8 vs market -7.0 (home); Anchored fair margin -7.8 vs line -7.5 (away)
-- **Pass if:** Key player ruled out after card is posted; Line moves through our fair value before tip; Confirmed lineup/coaching news that invalidates the Torvik profile
-
-## Under 164.5 (-105 betmgm)
-
-- **Game:** Arkansas Razorbacks @ Vanderbilt Commodores
-- **Market:** total · **Fair:** 53.6% (-115) · **Edge:** 4.6%
-- **Confidence:** 8/10 · **Size:** 1.0u (Standard)
-- **Why:** Model total 164.7 vs market 164.5; Anchored fair total 163.0 vs line 164.5
-- **Pass if:** Key player ruled out after card is posted; Line moves through our fair value before tip; Confirmed lineup/coaching news that invalidates the Torvik profile
-
-## Under 156.5 (-110 espnbet)
-
-- **Game:** California Golden Bears @ Notre Dame Fighting Irish
-- **Market:** total · **Fair:** 54.7% (-121) · **Edge:** 4.5%
-- **Confidence:** 8/10 · **Size:** 1.0u (Standard)
-- **Why:** Model total 156.7 vs market 156; Anchored fair total 154.5 vs line 156.5
-- **Pass if:** Key player ruled out after card is posted; Line moves through our fair value before tip; Confirmed lineup/coaching news that invalidates the Torvik profile
+Nothing cleared the gates today. A quiet day is a correct day.
 
 ---
 
 ### Full slate
 
-- **California Golden Bears @ Notre Dame Fighting Irish** — model 72-85 (margin +12.7 home, total 156.7) · market: home -8.5 (consensus) · total 156 (consensus)
-- **UConn Huskies @ Xavier Musketeers** — model 87-59 (margin -27.5 home, total 146.1) · market: home +39.5 (consensus) · total 143.5 (consensus) · PASS: no edge cleared the gates
-- **Sacramento State Hornets @ Cal State Northridge Matadors** — model 68-60 (margin -7.7 home, total 128.3) · market: no line · PASS: no market line (nothing to anchor against)
-- **SE Louisiana Lady Lions @ Lamar Cardinals** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
-- **South Dakota Coyotes @ Boise State Broncos** — model 69-69 (margin +0.3 home, total 137.9) · market: no line · PASS: no market line (nothing to anchor against)
-- **San Francisco Dons @ Pepperdine Waves** — model 73-70 (margin -2.6 home, total 142.9) · market: home +7.5 (consensus) · PASS: no edge cleared the gates
-- **Santa Clara Broncos @ Denver Pioneers** — model 78-64 (margin -13.5 home, total 141.7) · market: no line · PASS: no market line (nothing to anchor against)
-- **Montana Lady Griz @ Northern Colorado Bears** — model 64-72 (margin +7.6 home, total 135.7) · market: no line · PASS: no market line (nothing to anchor against)
-- **Idaho Vandals @ Utah Tech Trailblazers** — model 82-64 (margin -17.8 home, total 146.2) · market: no line · PASS: no market line (nothing to anchor against)
-- **West Florida Argonauts @ Eastern Kentucky Colonels** — model 59-78 (margin +18.3 home, total 137.0) · market: no line · PASS: no market line (nothing to anchor against)
-- **Bryant Bulldogs @ New Hampshire Wildcats** — model 59-58 (margin -0.9 home, total 117.5) · market: no line · PASS: no market line (nothing to anchor against)
-- **Mississippi State Bulldogs @ Missouri Tigers** — model 84-78 (margin -6.5 home, total 162.2) · market: home +7.5 (consensus) · total 143.5 (consensus) · PASS: no edge cleared the gates
-- **Long Beach State Beach @ UC Irvine Anteaters** — model 51-71 (margin +19.6 home, total 122.1) · market: no line · PASS: no market line (nothing to anchor against)
-- **California Baptist Lancers @ UC Santa Barbara Gauchos** — model 63-69 (margin +5.9 home, total 132.5) · market: no line · PASS: no market line (nothing to anchor against)
-- **Cal State Fullerton Titans @ UC San Diego Tritons** — model 65-80 (margin +14.7 home, total 145.1) · market: no line · PASS: no market line (nothing to anchor against)
-- **Seattle U Redhawks @ Loyola Marymount Lions** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
-- **Portland Pilots @ Pacific Tigers** — model 76-68 (margin -8.1 home, total 143.5) · market: no line · PASS: no market line (nothing to anchor against)
-- **Saint Mary's Gaels @ San Diego Toreros** — model 59-71 (margin +11.5 home, total 130.0) · market: no line · PASS: no market line (nothing to anchor against)
-- **Montana State Bobcats @ Portland State Vikings** — model 78-56 (margin -21.2 home, total 133.8) · market: no line · PASS: no market line (nothing to anchor against)
-- **Old Dominion Monarchs @ UL Monroe Warhawks** — model 71-68 (margin -3.5 home, total 139.0) · market: no line · PASS: no market line (nothing to anchor against)
+- **Arkansas Razorbacks @ Vanderbilt Commodores** — model 73-92 (margin +19.6 home, total 164.7) · market: home -33.5 (consensus) · total 179.5 (consensus) · PASS: no edge cleared the gates
+- **Duke Blue Devils @ Virginia Cavaliers** — model 76-65 (margin -11.0 home, total 140.7) · market: home +3.5 (consensus) · total 141.5 (consensus) · PASS: no edge cleared the gates
+- **Oklahoma Sooners @ Ole Miss Rebels** — model 80-76 (margin -3.5 home, total 155.6) · market: home +6.5 (consensus) · total 151.5 (consensus) · PASS: no edge cleared the gates
+- **Georgia State Panthers @ South Alabama Jaguars** — model 64-68 (margin +4.1 home, total 132.8) · market: no line · PASS: no market line (nothing to anchor against)
+- **Coastal Carolina Chanticleers @ Louisiana Tech Lady Techsters** — model 62-75 (margin +13.5 home, total 137.1) · market: no line · PASS: no market line (nothing to anchor against)
+- **Utah Valley Wolverines @ Cal State Bakersfield Roadrunners** — model 61-52 (margin -9.2 home, total 113.7) · market: no line · PASS: no market line (nothing to anchor against)
+- **Eastern Washington Eagles @ Southern Utah Thunderbirds** — model 72-70 (margin -2.4 home, total 141.4) · market: no line · PASS: no market line (nothing to anchor against)
+- **Alabama Crimson Tide @ South Carolina Gamecocks** — model 66-93 (margin +26.6 home, total 158.6) · market: no line · PASS: no market line (nothing to anchor against)
 - **Texas Longhorns @ Georgia Lady Bulldogs** — model 77-59 (margin -17.7 home, total 135.6) · market: no line · PASS: no market line (nothing to anchor against)
 - **Kentucky Wildcats @ Florida Gators** — model 76-63 (margin -12.6 home, total 138.5) · market: no line · PASS: no market line (nothing to anchor against)
+- **LSU Tigers @ Auburn Tigers** — model 85-64 (margin -20.3 home, total 148.8) · market: no line · PASS: no market line (nothing to anchor against)
+- **California Golden Bears @ Notre Dame Fighting Irish** — model 72-85 (margin +12.7 home, total 156.7) · market: no line · PASS: no market line (nothing to anchor against)
 - **Louisville Cardinals @ Boston College Eagles** — model 86-60 (margin -26.1 home, total 146.5) · market: no line · PASS: no market line (nothing to anchor against)
+- **UConn Huskies @ Xavier Musketeers** — model 87-59 (margin -27.5 home, total 146.1) · market: no line · PASS: no market line (nothing to anchor against)
 - **Virginia Tech Hokies @ Pittsburgh Panthers** — model 80-70 (margin -10.5 home, total 150.3) · market: no line · PASS: no market line (nothing to anchor against)
 - **LSU New Orleans Privateers @ East Texas A&M Lions** — model 62-82 (margin +19.9 home, total 144.1) · market: no line · PASS: no market line (nothing to anchor against)
 - **Marquette Golden Eagles @ Providence Friars** — model 64-58 (margin -6.1 home, total 122.0) · market: no line · PASS: no market line (nothing to anchor against)
@@ -102,20 +55,29 @@
 - **Weber State Wildcats @ Northern Arizona Lumberjacks** — model 78-76 (margin -2.9 home, total 153.8) · market: no line · PASS: no market line (nothing to anchor against)
 - **Tennessee Lady Volunteers @ Texas A&M Aggies** — model 86-72 (margin -14.2 home, total 158.4) · market: no line · PASS: no market line (nothing to anchor against)
 - **Georgia Southern Eagles @ Louisiana Ragin' Cajuns** — model 77-74 (margin -3.0 home, total 150.8) · market: no line · PASS: no market line (nothing to anchor against)
+- **Sacramento State Hornets @ Cal State Northridge Matadors** — model 68-60 (margin -7.7 home, total 128.3) · market: no line · PASS: no market line (nothing to anchor against)
+- **SE Louisiana Lady Lions @ Lamar Cardinals** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
+- **South Dakota Coyotes @ Boise State Broncos** — model 69-69 (margin +0.3 home, total 137.9) · market: no line · PASS: no market line (nothing to anchor against)
+- **San Francisco Dons @ Pepperdine Waves** — model 73-70 (margin -2.6 home, total 142.9) · market: no line · PASS: no market line (nothing to anchor against)
+- **Santa Clara Broncos @ Denver Pioneers** — model 78-64 (margin -13.5 home, total 141.7) · market: no line · PASS: no market line (nothing to anchor against)
+- **Montana Lady Griz @ Northern Colorado Bears** — model 64-72 (margin +7.6 home, total 135.7) · market: no line · PASS: no market line (nothing to anchor against)
+- **Idaho Vandals @ Utah Tech Trailblazers** — model 82-64 (margin -17.8 home, total 146.2) · market: no line · PASS: no market line (nothing to anchor against)
+- **West Florida Argonauts @ Eastern Kentucky Colonels** — model 59-78 (margin +18.3 home, total 137.0) · market: no line · PASS: no market line (nothing to anchor against)
+- **Bryant Bulldogs @ New Hampshire Wildcats** — model 59-58 (margin -0.9 home, total 117.5) · market: no line · PASS: no market line (nothing to anchor against)
+- **Mississippi State Bulldogs @ Missouri Tigers** — model 84-78 (margin -6.5 home, total 162.2) · market: no line · PASS: no market line (nothing to anchor against)
+- **Long Beach State Beach @ UC Irvine Anteaters** — model 51-71 (margin +19.6 home, total 122.1) · market: no line · PASS: no market line (nothing to anchor against)
+- **California Baptist Lancers @ UC Santa Barbara Gauchos** — model 63-69 (margin +5.9 home, total 132.5) · market: no line · PASS: no market line (nothing to anchor against)
+- **Cal State Fullerton Titans @ UC San Diego Tritons** — model 65-80 (margin +14.7 home, total 145.1) · market: no line · PASS: no market line (nothing to anchor against)
+- **Seattle U Redhawks @ Loyola Marymount Lions** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
+- **Portland Pilots @ Pacific Tigers** — model 76-68 (margin -8.1 home, total 143.5) · market: no line · PASS: no market line (nothing to anchor against)
+- **Saint Mary's Gaels @ San Diego Toreros** — model 59-71 (margin +11.5 home, total 130.0) · market: no line · PASS: no market line (nothing to anchor against)
+- **Montana State Bobcats @ Portland State Vikings** — model 78-56 (margin -21.2 home, total 133.8) · market: no line · PASS: no market line (nothing to anchor against)
+- **Old Dominion Monarchs @ UL Monroe Warhawks** — model 71-68 (margin -3.5 home, total 139.0) · market: no line · PASS: no market line (nothing to anchor against)
 - **Tennessee State Lady Tigers @ Southern Indiana Screaming Eagles** — model 61-79 (margin +17.8 home, total 139.3) · market: no line · PASS: no market line (nothing to anchor against)
-- **Stanford Cardinal @ Clemson Tigers** — model 54-66 (margin +12.5 home, total 119.5) · market: home -10.5 (consensus) · total 118.5 (consensus)
-- **North Carolina Tar Heels @ Syracuse Orange** — model 76-68 (margin -7.8 home, total 144.5) · market: home +7 (consensus) · total 139.5 (consensus)
-- **Alabama Crimson Tide @ South Carolina Gamecocks** — model 66-93 (margin +26.6 home, total 158.6) · market: home -31.5 (consensus) · total 155.5 (consensus) · PASS: no edge cleared the gates
-- **LSU Tigers @ Auburn Tigers** — model 85-64 (margin -20.3 home, total 148.8) · market: home +30.5 (consensus) · total 142.5 (consensus) · PASS: no edge cleared the gates
+- **Stanford Cardinal @ Clemson Tigers** — model 54-66 (margin +12.5 home, total 119.5) · market: no line · PASS: no market line (nothing to anchor against)
+- **North Carolina Tar Heels @ Syracuse Orange** — model 76-68 (margin -7.8 home, total 144.5) · market: no line · PASS: no market line (nothing to anchor against)
 - **Illinois State Redbirds @ Murray State Racers** — model 80-83 (margin +3.3 home, total 162.2) · market: no line · PASS: no market line (nothing to anchor against)
 - **UC Riverside Highlanders @ Cal Poly Mustangs** — model 56-62 (margin +5.5 home, total 118.5) · market: no line · PASS: no market line (nothing to anchor against)
 - **App State Mountaineers @ Southern Miss Lady Eagles** — model 66-73 (margin +7.1 home, total 138.5) · market: no line · PASS: no market line (nothing to anchor against)
-- **Georgia State Panthers @ South Alabama Jaguars** — model 64-68 (margin +4.1 home, total 132.8) · market: no line · PASS: no market line (nothing to anchor against)
-- **Coastal Carolina Chanticleers @ Louisiana Tech Lady Techsters** — model 62-75 (margin +13.5 home, total 137.1) · market: no line · PASS: no market line (nothing to anchor against)
-- **Duke Blue Devils @ Virginia Cavaliers** — model 76-65 (margin -11.0 home, total 140.7) · market: home +14.5 (consensus) · total 135.5 (consensus)
-- **Oklahoma Sooners @ Ole Miss Rebels** — model 80-76 (margin -3.5 home, total 155.6) · market: home +5.5 (consensus) · total 150 (consensus) · PASS: no edge cleared the gates
-- **Utah Valley Wolverines @ Cal State Bakersfield Roadrunners** — model 61-52 (margin -9.2 home, total 113.7) · market: no line · PASS: no market line (nothing to anchor against)
-- **Eastern Washington Eagles @ Southern Utah Thunderbirds** — model 72-70 (margin -2.4 home, total 141.4) · market: no line · PASS: no market line (nothing to anchor against)
-- **Arkansas Razorbacks @ Vanderbilt Commodores** — model 73-92 (margin +19.6 home, total 164.7) · market: home -30.5 (consensus) · total 164.5 (consensus)
 
-_Generated 2026-12-31T22:48:16Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
+_Generated 2027-01-01T02:33:57Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
