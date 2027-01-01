@@ -1,45 +1,18 @@
 {
   "date": "2027-01-01",
-  "generated_at": "2027-01-01T22:03:03.279947Z",
+  "generated_at": "2027-01-01T22:42:12.392480Z",
   "market_bias": {
     "n_spread_lines": 1,
     "n_total_lines": 1,
-    "mean_spread_delta": 12.0,
-    "mean_total_delta": 5.9
+    "mean_spread_delta": 6.5,
+    "mean_total_delta": 12.8
   },
   "odds_available": true,
   "n_games": 18,
   "n_cards": 0,
   "total_units": 0,
   "cards": [],
-  "shadow_cards": [
-    {
-      "bet_label": "Over 136.5",
-      "market": "total",
-      "side": "over",
-      "book": "betmgm",
-      "price_american": -110,
-      "line": 136.5,
-      "fair_prob": 0.5367,
-      "fair_american": -116,
-      "edge": 0.0247,
-      "confidence": 6,
-      "unit_size": 0.5,
-      "risk": "Shadow",
-      "reasoning": [
-        "Model total 142.4 vs market 136.5",
-        "Anchored fair total 138.0 vs line 136.5"
-      ],
-      "pass_triggers": [
-        "Key player ruled out after card is posted",
-        "Line moves through our fair value before tip",
-        "Confirmed lineup/coaching news that invalidates the Torvik profile"
-      ],
-      "espn_event_id": "401922068",
-      "matchup": "Oregon Ducks @ Penn State Lady Lions",
-      "start": "2027-01-01T21:00Z"
-    }
-  ],
+  "shadow_cards": [],
   "games": [
     {
       "espn_event_id": "401922068",
@@ -50,47 +23,20 @@
       "neutral_site": false,
       "status": "graded",
       "cards": [],
-      "shadow": [
-        {
-          "bet_label": "Over 136.5",
-          "market": "total",
-          "side": "over",
-          "book": "betmgm",
-          "price_american": -110,
-          "line": 136.5,
-          "fair_prob": 0.5367,
-          "fair_american": -116,
-          "edge": 0.0247,
-          "confidence": 6,
-          "unit_size": 0.5,
-          "risk": "Shadow",
-          "reasoning": [
-            "Model total 142.4 vs market 136.5",
-            "Anchored fair total 138.0 vs line 136.5"
-          ],
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "espn_event_id": "401922068",
-          "matchup": "Oregon Ducks @ Penn State Lady Lions",
-          "start": "2027-01-01T21:00Z"
-        }
-      ],
+      "shadow": [],
       "pass_reasons": [
         "no edge cleared the gates"
       ],
       "model": {
-        "away_score": 79.0,
-        "home_score": 63.5,
+        "away_score": 78.6,
+        "home_score": 63.2,
         "spread": 15.5,
-        "total": 142.4,
-        "proj_poss": 70.7,
+        "total": 141.8,
+        "proj_poss": 70.6,
         "margin_home": -15.5,
         "games_home": 14,
         "games_away": 16,
-        "rank_home": 206,
+        "rank_home": 207,
         "rank_away": 40,
         "p3_home": 33.17777777777778,
         "p3_away": 32.980000000000004,
@@ -98,22 +44,22 @@
         "p2_away": 49.14
       },
       "market": {
-        "spread_home": 27.5,
-        "total": 136.5,
+        "spread_home": 22.0,
+        "total": 129.0,
         "spread_src": "consensus",
         "total_src": "consensus",
         "pinnacle_fair_home_ml": null
       },
       "sigma": {
         "spread": 11.3,
-        "total": 16.27
+        "total": 16.26
       },
       "anchored": {
-        "margin_home": -26.0,
+        "margin_home": -20.5,
         "spread_shift": 1.5,
-        "total": 138.0,
+        "total": 130.5,
         "total_shift": 1.5,
-        "season_bias_applied": -2.73
+        "season_bias_applied": -2.27
       }
     },
     {
@@ -130,20 +76,20 @@
         "no market line (nothing to anchor against)"
       ],
       "model": {
-        "away_score": 90.3,
-        "home_score": 62.6,
-        "spread": 27.7,
-        "total": 152.9,
-        "proj_poss": 73.6,
-        "margin_home": -27.7,
-        "games_home": 14,
-        "games_away": 13,
-        "rank_home": 106,
+        "away_score": 88.9,
+        "home_score": 61.8,
+        "spread": 27.2,
+        "total": 150.7,
+        "proj_poss": 73.5,
+        "margin_home": -27.2,
+        "games_home": 15,
+        "games_away": 14,
+        "rank_home": 105,
         "rank_away": 3,
-        "p3_home": 33.044444444444444,
-        "p3_away": 38.93529411764706,
-        "p2_home": 48.44444444444444,
-        "p2_away": 57.15294117647059
+        "p3_home": 32.48947368421052,
+        "p3_away": 38.02222222222222,
+        "p2_home": 48.44210526315789,
+        "p2_away": 57.78888888888889
       }
     },
     {
@@ -160,20 +106,20 @@
         "no market line (nothing to anchor against)"
       ],
       "model": {
-        "away_score": 77.1,
-        "home_score": 71.4,
-        "spread": 5.7,
-        "total": 148.5,
+        "away_score": 77.0,
+        "home_score": 71.0,
+        "spread": 5.9,
+        "total": 148.0,
         "proj_poss": 72.9,
-        "margin_home": -5.7,
-        "games_home": 14,
-        "games_away": 14,
+        "margin_home": -5.9,
+        "games_home": 15,
+        "games_away": 15,
         "rank_home": 27,
         "rank_away": 7,
-        "p3_home": 31.866666666666667,
-        "p3_away": 33.922222222222224,
-        "p2_home": 56.166666666666664,
-        "p2_away": 58.388888888888886
+        "p3_home": 32.194736842105264,
+        "p3_away": 32.963157894736845,
+        "p2_home": 55.34736842105263,
+        "p2_away": 58.76315789473684
       }
     },
     {
@@ -190,20 +136,20 @@
         "no market line (nothing to anchor against)"
       ],
       "model": {
-        "away_score": 64.9,
-        "home_score": 53.9,
-        "spread": 10.9,
-        "total": 118.8,
-        "proj_poss": 69.3,
-        "margin_home": -10.9,
-        "games_home": 13,
-        "games_away": 13,
+        "away_score": 63.9,
+        "home_score": 52.5,
+        "spread": 11.4,
+        "total": 116.4,
+        "proj_poss": 69.1,
+        "margin_home": -11.4,
+        "games_home": 14,
+        "games_away": 14,
         "rank_home": 360,
-        "rank_away": 285,
-        "p3_home": 25.82352941176471,
-        "p3_away": 26.482352941176472,
-        "p2_home": 40.070588235294125,
-        "p2_away": 40.71764705882353
+        "rank_away": 281,
+        "p3_home": 25.12222222222222,
+        "p3_away": 26.65555555555555,
+        "p2_home": 39.92222222222222,
+        "p2_away": 40.92222222222222
       }
     },
     {
@@ -220,20 +166,20 @@
         "no market line (nothing to anchor against)"
       ],
       "model": {
-        "away_score": 65.4,
-        "home_score": 64.0,
-        "spread": 1.4,
-        "total": 129.3,
-        "proj_poss": 71.2,
-        "margin_home": -1.4,
-        "games_home": 13,
-        "games_away": 13,
-        "rank_home": 346,
-        "rank_away": 332,
-        "p3_home": 27.964705882352938,
-        "p3_away": 28.147058823529413,
-        "p2_home": 46.641176470588235,
-        "p2_away": 44.56470588235294
+        "away_score": 65.9,
+        "home_score": 63.2,
+        "spread": 2.7,
+        "total": 129.1,
+        "proj_poss": 70.7,
+        "margin_home": -2.7,
+        "games_home": 14,
+        "games_away": 14,
+        "rank_home": 349,
+        "rank_away": 329,
+        "p3_home": 28.71111111111111,
+        "p3_away": 29.27777777777778,
+        "p2_home": 45.8,
+        "p2_away": 44.77777777777777
       }
     },
     {
@@ -250,20 +196,20 @@
         "no market line (nothing to anchor against)"
       ],
       "model": {
-        "away_score": 66.2,
-        "home_score": 70.5,
-        "spread": -4.3,
-        "total": 136.7,
-        "proj_poss": 71.3,
-        "margin_home": 4.3,
-        "games_home": 15,
-        "games_away": 15,
-        "rank_home": 210,
-        "rank_away": 218,
-        "p3_home": 28.289473684210527,
-        "p3_away": 29.900000000000002,
-        "p2_home": 45.16842105263158,
-        "p2_away": 44.5578947368421
+        "away_score": 64.9,
+        "home_score": 70.8,
+        "spread": -5.9,
+        "total": 135.7,
+        "proj_poss": 71.0,
+        "margin_home": 5.9,
+        "games_home": 16,
+        "games_away": 16,
+        "rank_home": 202,
+        "rank_away": 228,
+        "p3_home": 29.580000000000002,
+        "p3_away": 30.04,
+        "p2_home": 44.9,
+        "p2_away": 44.24
       }
     },
     {
@@ -280,20 +226,20 @@
         "no market line (nothing to anchor against)"
       ],
       "model": {
-        "away_score": 60.1,
-        "home_score": 63.3,
-        "spread": -3.2,
-        "total": 123.4,
-        "proj_poss": 68.6,
-        "margin_home": 3.2,
-        "games_home": 14,
-        "games_away": 14,
-        "rank_home": 275,
-        "rank_away": 278,
-        "p3_home": 25.988888888888887,
-        "p3_away": 28.72222222222222,
-        "p2_home": 45.74444444444444,
-        "p2_away": 42.1
+        "away_score": 59.6,
+        "home_score": 62.4,
+        "spread": -2.7,
+        "total": 122.0,
+        "proj_poss": 68.5,
+        "margin_home": 2.7,
+        "games_home": 15,
+        "games_away": 15,
+        "rank_home": 276,
+        "rank_away": 277,
+        "p3_home": 26.27894736842105,
+        "p3_away": 28.273684210526312,
+        "p2_home": 45.76315789473685,
+        "p2_away": 42.694736842105264
       }
     },
     {
@@ -310,20 +256,20 @@
         "no market line (nothing to anchor against)"
       ],
       "model": {
-        "away_score": 57.7,
-        "home_score": 64.7,
-        "spread": -7.1,
-        "total": 122.4,
-        "proj_poss": 66.3,
-        "margin_home": 7.1,
-        "games_home": 14,
-        "games_away": 14,
-        "rank_home": 59,
-        "rank_away": 84,
-        "p3_home": 32.63333333333333,
-        "p3_away": 32.67777777777778,
-        "p2_home": 48.24444444444445,
-        "p2_away": 49.766666666666666
+        "away_score": 56.5,
+        "home_score": 64.9,
+        "spread": -8.4,
+        "total": 121.4,
+        "proj_poss": 66.0,
+        "margin_home": 8.4,
+        "games_home": 15,
+        "games_away": 15,
+        "rank_home": 55,
+        "rank_away": 89,
+        "p3_home": 33.94736842105263,
+        "p3_away": 31.405263157894737,
+        "p2_home": 47.89473684210526,
+        "p2_away": 49.46842105263158
       }
     },
     {
@@ -340,20 +286,20 @@
         "no market line (nothing to anchor against)"
       ],
       "model": {
-        "away_score": 52.0,
-        "home_score": 66.6,
-        "spread": -14.6,
-        "total": 118.5,
+        "away_score": 50.9,
+        "home_score": 65.7,
+        "spread": -14.8,
+        "total": 116.5,
         "proj_poss": 68.0,
-        "margin_home": 14.6,
-        "games_home": 11,
-        "games_away": 14,
-        "rank_home": 177,
-        "rank_away": 318,
-        "p3_home": 30.773333333333333,
-        "p3_away": 30.066666666666663,
-        "p2_home": 42.00666666666667,
-        "p2_away": 45.68888888888889
+        "margin_home": 14.8,
+        "games_home": 12,
+        "games_away": 15,
+        "rank_home": 173,
+        "rank_away": 320,
+        "p3_home": 30.25,
+        "p3_away": 29.521052631578947,
+        "p2_home": 41.95,
+        "p2_away": 44.92631578947369
       }
     },
     {
@@ -370,20 +316,20 @@
         "no market line (nothing to anchor against)"
       ],
       "model": {
-        "away_score": 61.8,
-        "home_score": 65.7,
-        "spread": -3.9,
-        "total": 127.6,
-        "proj_poss": 69.3,
-        "margin_home": 3.9,
-        "games_home": 14,
-        "games_away": 13,
-        "rank_home": 146,
-        "rank_away": 153,
-        "p3_home": 29.355555555555558,
-        "p3_away": 33.0,
-        "p2_home": 44.72222222222222,
-        "p2_away": 43.32941176470588
+        "away_score": 60.4,
+        "home_score": 65.3,
+        "spread": -4.9,
+        "total": 125.6,
+        "proj_poss": 68.9,
+        "margin_home": 4.9,
+        "games_home": 15,
+        "games_away": 14,
+        "rank_home": 142,
+        "rank_away": 156,
+        "p3_home": 29.257894736842104,
+        "p3_away": 33.47777777777778,
+        "p2_home": 44.73157894736842,
+        "p2_away": 42.611111111111114
       }
     },
     {
@@ -400,20 +346,20 @@
         "no market line (nothing to anchor against)"
       ],
       "model": {
-        "away_score": 63.6,
-        "home_score": 57.4,
-        "spread": 6.2,
-        "total": 120.9,
-        "proj_poss": 68.1,
-        "margin_home": -6.2,
-        "games_home": 10,
-        "games_away": 11,
-        "rank_home": 282,
-        "rank_away": 188,
-        "p3_home": 29.65714285714286,
-        "p3_away": 30.286666666666665,
-        "p2_home": 44.08571428571429,
-        "p2_away": 39.61333333333333
+        "away_score": 62.9,
+        "home_score": 56.2,
+        "spread": 6.7,
+        "total": 119.2,
+        "proj_poss": 68.0,
+        "margin_home": -6.7,
+        "games_home": 11,
+        "games_away": 12,
+        "rank_home": 285,
+        "rank_away": 180,
+        "p3_home": 29.093333333333334,
+        "p3_away": 30.599999999999998,
+        "p2_home": 44.10666666666666,
+        "p2_away": 39.9
       }
     },
     {
@@ -444,20 +390,20 @@
         "no market line (nothing to anchor against)"
       ],
       "model": {
-        "away_score": 50.8,
-        "home_score": 73.1,
-        "spread": -22.3,
-        "total": 123.9,
-        "proj_poss": 67.2,
-        "margin_home": 22.3,
-        "games_home": 15,
-        "games_away": 12,
-        "rank_home": 54,
-        "rank_away": 263,
-        "p3_home": 38.16315789473684,
-        "p3_away": 31.150000000000002,
-        "p2_home": 56.05263157894737,
-        "p2_away": 45.85000000000001
+        "away_score": 48.6,
+        "home_score": 74.4,
+        "spread": -25.7,
+        "total": 123.0,
+        "proj_poss": 66.9,
+        "margin_home": 25.7,
+        "games_home": 16,
+        "games_away": 13,
+        "rank_home": 52,
+        "rank_away": 267,
+        "p3_home": 37.94,
+        "p3_away": 31.72941176470588,
+        "p2_home": 56.8,
+        "p2_away": 44.829411764705874
       }
     },
     {
@@ -474,20 +420,20 @@
         "no market line (nothing to anchor against)"
       ],
       "model": {
-        "away_score": 55.0,
-        "home_score": 61.3,
-        "spread": -6.3,
-        "total": 116.4,
-        "proj_poss": 67.4,
-        "margin_home": 6.3,
-        "games_home": 13,
-        "games_away": 11,
-        "rank_home": 241,
-        "rank_away": 277,
-        "p3_home": 25.094117647058823,
-        "p3_away": 22.9,
-        "p2_home": 46.535294117647055,
-        "p2_away": 39.946666666666665
+        "away_score": 52.5,
+        "home_score": 59.7,
+        "spread": -7.3,
+        "total": 112.2,
+        "proj_poss": 67.2,
+        "margin_home": 7.3,
+        "games_home": 14,
+        "games_away": 12,
+        "rank_home": 235,
+        "rank_away": 284,
+        "p3_home": 24.344444444444445,
+        "p3_away": 23.525,
+        "p2_home": 46.35555555555556,
+        "p2_away": 39.2
       }
     },
     {
@@ -505,19 +451,19 @@
       ],
       "model": {
         "away_score": 58.7,
-        "home_score": 58.2,
-        "spread": 0.5,
-        "total": 116.9,
-        "proj_poss": 67.4,
-        "margin_home": -0.5,
-        "games_home": 12,
-        "games_away": 12,
-        "rank_home": 159,
-        "rank_away": 144,
-        "p3_home": 32.150000000000006,
-        "p3_away": 29.875,
-        "p2_home": 41.724999999999994,
-        "p2_away": 42.75
+        "home_score": 57.3,
+        "spread": 1.4,
+        "total": 116.0,
+        "proj_poss": 67.5,
+        "margin_home": -1.4,
+        "games_home": 13,
+        "games_away": 13,
+        "rank_home": 164,
+        "rank_away": 137,
+        "p3_home": 32.517647058823535,
+        "p3_away": 29.623529411764707,
+        "p2_home": 40.811764705882354,
+        "p2_away": 42.688235294117646
       }
     },
     {
@@ -534,16 +480,16 @@
         "no market line (nothing to anchor against)"
       ],
       "model": {
-        "away_score": 62.2,
-        "home_score": 59.3,
-        "spread": 3.0,
-        "total": 121.5,
-        "proj_poss": 67.6,
-        "margin_home": -3.0,
+        "away_score": 61.9,
+        "home_score": 59.1,
+        "spread": 2.8,
+        "total": 121.0,
+        "proj_poss": 67.5,
+        "margin_home": -2.8,
         "games_home": 12,
         "games_away": 14,
-        "rank_home": 344,
-        "rank_away": 309,
+        "rank_home": 343,
+        "rank_away": 310,
         "p3_home": 22.625,
         "p3_away": 30.244444444444444,
         "p2_home": 38.65,
@@ -564,15 +510,15 @@
         "no market line (nothing to anchor against)"
       ],
       "model": {
-        "away_score": 62.4,
-        "home_score": 61.1,
+        "away_score": 62.1,
+        "home_score": 60.8,
         "spread": 1.3,
-        "total": 123.6,
-        "proj_poss": 68.9,
+        "total": 122.9,
+        "proj_poss": 68.8,
         "margin_home": -1.3,
         "games_home": 11,
         "games_away": 14,
-        "rank_home": 164,
+        "rank_home": 163,
         "rank_away": 140,
         "p3_home": 32.39333333333333,
         "p3_away": 30.044444444444444,
@@ -594,15 +540,15 @@
         "no market line (nothing to anchor against)"
       ],
       "model": {
-        "away_score": 60.9,
-        "home_score": 69.9,
-        "spread": -9.0,
-        "total": 130.7,
-        "proj_poss": 70.5,
-        "margin_home": 9.0,
+        "away_score": 60.6,
+        "home_score": 69.6,
+        "spread": -8.9,
+        "total": 130.2,
+        "proj_poss": 70.4,
+        "margin_home": 8.9,
         "games_home": 15,
         "games_away": 15,
-        "rank_home": 196,
+        "rank_home": 197,
         "rank_away": 265,
         "p3_home": 30.373684210526314,
         "p3_away": 29.263157894736842,
