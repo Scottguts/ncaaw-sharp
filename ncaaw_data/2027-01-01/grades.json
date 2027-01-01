@@ -1,17 +1,43 @@
 {
   "date": "2027-01-01",
-  "generated_at": "2027-01-01T13:56:06.890187Z",
+  "generated_at": "2027-01-01T16:37:55.444360Z",
   "market_bias": {
-    "n_spread_lines": 3,
-    "n_total_lines": 3,
-    "mean_spread_delta": -1.8,
-    "mean_total_delta": 3.1
+    "n_spread_lines": 4,
+    "n_total_lines": 4,
+    "mean_spread_delta": 1.3,
+    "mean_total_delta": 2.55
   },
   "odds_available": true,
   "n_games": 18,
-  "n_cards": 1,
-  "total_units": 0.5,
+  "n_cards": 2,
+  "total_units": 1.0,
   "cards": [
+    {
+      "bet_label": "Under 122.5",
+      "market": "total",
+      "side": "under",
+      "book": "ballybet",
+      "price_american": -109,
+      "line": 122.5,
+      "fair_prob": 0.5394,
+      "fair_american": -117,
+      "edge": 0.0343,
+      "confidence": 7,
+      "unit_size": 0.5,
+      "risk": "Lean",
+      "reasoning": [
+        "Model total 122.4 vs market 122.5",
+        "Anchored fair total 121.0 vs line 122.5"
+      ],
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "espn_event_id": "401915331",
+      "matchup": "Oregon State Beavers @ Princeton Tigers",
+      "start": "2027-01-01T18:00Z"
+    },
     {
       "bet_label": "Over 143.5",
       "market": "total",
@@ -65,6 +91,32 @@
       "espn_event_id": "401922066",
       "matchup": "Iowa Hawkeyes @ Michigan State Spartans",
       "start": "2027-01-01T19:00Z"
+    },
+    {
+      "bet_label": "Under 143.5",
+      "market": "total",
+      "side": "under",
+      "book": "betmgm",
+      "price_american": -110,
+      "line": 143.5,
+      "fair_prob": 0.5367,
+      "fair_american": -116,
+      "edge": 0.0246,
+      "confidence": 6,
+      "unit_size": 0.5,
+      "risk": "Shadow",
+      "reasoning": [
+        "Model total 142.4 vs market 143.5",
+        "Anchored fair total 142.0 vs line 143.5"
+      ],
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "espn_event_id": "401922068",
+      "matchup": "Oregon Ducks @ Penn State Lady Lions",
+      "start": "2027-01-01T21:00Z"
     }
   ],
   "games": [
@@ -98,8 +150,8 @@
         "p2_away": 57.15294117647059
       },
       "market": {
-        "spread_home": 22.5,
-        "total": 143.5,
+        "spread_home": 31.5,
+        "total": 146.5,
         "spread_src": "consensus",
         "total_src": "consensus",
         "pinnacle_fair_home_ml": null
@@ -109,9 +161,9 @@
         "total": 16.8
       },
       "anchored": {
-        "margin_home": -24.0,
-        "spread_shift": -1.5,
-        "total": 145.0,
+        "margin_home": -30.0,
+        "spread_shift": 1.5,
+        "total": 148.0,
         "total_shift": 1.5,
         "season_bias_applied": -2.23
       }
@@ -187,7 +239,7 @@
       "cards": [],
       "shadow": [],
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no market spread quoted by target/sharp books"
       ],
       "model": {
         "away_score": 66.2,
@@ -204,6 +256,17 @@
         "p3_away": 29.900000000000002,
         "p2_home": 45.16842105263158,
         "p2_away": 44.5578947368421
+      },
+      "market": {
+        "spread_home": null,
+        "total": null,
+        "spread_src": null,
+        "total_src": null,
+        "pinnacle_fair_home_ml": null
+      },
+      "sigma": {
+        "spread": 11.2,
+        "total": 16.0
       }
     },
     {
@@ -244,11 +307,36 @@
       "start": "2027-01-01T18:00Z",
       "neutral_site": false,
       "status": "graded",
-      "cards": [],
-      "shadow": [],
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
+      "cards": [
+        {
+          "bet_label": "Under 122.5",
+          "market": "total",
+          "side": "under",
+          "book": "ballybet",
+          "price_american": -109,
+          "line": 122.5,
+          "fair_prob": 0.5394,
+          "fair_american": -117,
+          "edge": 0.0343,
+          "confidence": 7,
+          "unit_size": 0.5,
+          "risk": "Lean",
+          "reasoning": [
+            "Model total 122.4 vs market 122.5",
+            "Anchored fair total 121.0 vs line 122.5"
+          ],
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "espn_event_id": "401915331",
+          "matchup": "Oregon State Beavers @ Princeton Tigers",
+          "start": "2027-01-01T18:00Z"
+        }
       ],
+      "shadow": [],
+      "pass_reasons": [],
       "model": {
         "away_score": 57.7,
         "home_score": 64.7,
@@ -264,6 +352,24 @@
         "p3_away": 32.67777777777778,
         "p2_home": 48.24444444444445,
         "p2_away": 49.766666666666666
+      },
+      "market": {
+        "spread_home": -7.5,
+        "total": 122.5,
+        "spread_src": "consensus",
+        "total_src": "consensus",
+        "pinnacle_fair_home_ml": null
+      },
+      "sigma": {
+        "spread": 11.13,
+        "total": 15.16
+      },
+      "anchored": {
+        "margin_home": 7.1,
+        "spread_shift": -0.4,
+        "total": 121.0,
+        "total_shift": -1.5,
+        "season_bias_applied": -2.23
       }
     },
     {
@@ -569,7 +675,34 @@
       "neutral_site": false,
       "status": "graded",
       "cards": [],
-      "shadow": [],
+      "shadow": [
+        {
+          "bet_label": "Under 143.5",
+          "market": "total",
+          "side": "under",
+          "book": "betmgm",
+          "price_american": -110,
+          "line": 143.5,
+          "fair_prob": 0.5367,
+          "fair_american": -116,
+          "edge": 0.0246,
+          "confidence": 6,
+          "unit_size": 0.5,
+          "risk": "Shadow",
+          "reasoning": [
+            "Model total 142.4 vs market 143.5",
+            "Anchored fair total 142.0 vs line 143.5"
+          ],
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "espn_event_id": "401922068",
+          "matchup": "Oregon Ducks @ Penn State Lady Lions",
+          "start": "2027-01-01T21:00Z"
+        }
+      ],
       "pass_reasons": [
         "no edge cleared the gates"
       ],
@@ -590,8 +723,8 @@
         "p2_away": 49.14
       },
       "market": {
-        "spread_home": 14.5,
-        "total": 147.5,
+        "spread_home": 16.5,
+        "total": 143.5,
         "spread_src": "consensus",
         "total_src": "consensus",
         "pinnacle_fair_home_ml": null
@@ -602,8 +735,8 @@
       },
       "anchored": {
         "margin_home": -15.5,
-        "spread_shift": -1.0,
-        "total": 146.0,
+        "spread_shift": 1.0,
+        "total": 142.0,
         "total_shift": -1.5,
         "season_bias_applied": -2.23
       }
