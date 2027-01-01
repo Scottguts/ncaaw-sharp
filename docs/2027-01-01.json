@@ -1,79 +1,87 @@
 {
-  "cards": [
-    {
-      "bet_label": "Oregon State Beavers +16.5",
-      "book": "espnbet",
-      "confidence": 10,
-      "edge": 0.0569,
-      "espn_event_id": "401915331",
-      "fair_american": -124,
-      "fair_prob": 0.5536,
-      "line": 16.5,
-      "market": "spread",
-      "matchup": "Oregon State Beavers @ Princeton Tigers",
-      "pass_triggers": [
-        "Key player ruled out after card is posted",
-        "Line moves through our fair value before tip",
-        "Confirmed lineup/coaching news that invalidates the Torvik profile"
-      ],
-      "price_american": -110,
-      "reasoning": [
-        "Model margin +7.1 vs market +16.5 (home)",
-        "Anchored fair margin +15.0 vs line +16.5 (away)"
-      ],
-      "risk": "Strong",
-      "side": "away",
-      "start": "2027-01-01T18:00Z",
-      "unit_size": 1.5
-    },
-    {
-      "bet_label": "Over 143.5",
-      "book": "ballybet",
-      "confidence": 7,
-      "edge": 0.0323,
-      "espn_event_id": "401922066",
-      "fair_american": -116,
-      "fair_prob": 0.536,
-      "line": 143.5,
-      "market": "total",
-      "matchup": "Iowa Hawkeyes @ Michigan State Spartans",
-      "pass_triggers": [
-        "Key player ruled out after card is posted",
-        "Line moves through our fair value before tip",
-        "Confirmed lineup/coaching news that invalidates the Torvik profile"
-      ],
-      "price_american": -108,
-      "reasoning": [
-        "Model total 148.5 vs market 143.5",
-        "Anchored fair total 145.0 vs line 143.5"
-      ],
-      "risk": "Lean",
-      "side": "over",
-      "start": "2027-01-01T19:00Z",
-      "unit_size": 0.5
-    }
-  ],
+  "cards": [],
   "date": "2027-01-01",
   "games": [
     {
       "anchored": {
-        "margin_home": -28.0,
-        "season_bias_applied": -2.18,
+        "margin_home": -26.0,
+        "season_bias_applied": -2.73,
         "spread_shift": 1.5,
-        "total": 140.0,
+        "total": 138.0,
         "total_shift": 1.5
       },
+      "away_short": "Oregon",
+      "cards": [],
+      "espn_event_id": "401922068",
+      "home_short": "Penn State",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": 27.5,
+        "spread_src": "consensus",
+        "total": 136.5,
+        "total_src": "consensus"
+      },
+      "matchup": "Oregon Ducks @ Penn State Lady Lions",
+      "model": {
+        "away_score": 79.0,
+        "games_away": 16,
+        "games_home": 14,
+        "home_score": 63.5,
+        "margin_home": -15.5,
+        "p2_away": 49.14,
+        "p2_home": 43.77777777777778,
+        "p3_away": 32.980000000000004,
+        "p3_home": 33.17777777777778,
+        "proj_poss": 70.7,
+        "rank_away": 40,
+        "rank_home": 206,
+        "spread": 15.5,
+        "total": 142.4
+      },
+      "neutral_site": false,
+      "pass_reasons": [
+        "no edge cleared the gates"
+      ],
+      "shadow": [
+        {
+          "bet_label": "Over 136.5",
+          "book": "betmgm",
+          "confidence": 6,
+          "edge": 0.0247,
+          "espn_event_id": "401922068",
+          "fair_american": -116,
+          "fair_prob": 0.5367,
+          "line": 136.5,
+          "market": "total",
+          "matchup": "Oregon Ducks @ Penn State Lady Lions",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -110,
+          "reasoning": [
+            "Model total 142.4 vs market 136.5",
+            "Anchored fair total 138.0 vs line 136.5"
+          ],
+          "risk": "Shadow",
+          "side": "over",
+          "start": "2027-01-01T21:00Z",
+          "unit_size": 0.5
+        }
+      ],
+      "sigma": {
+        "spread": 11.3,
+        "total": 16.27
+      },
+      "start": "2027-01-01T21:00Z",
+      "status": "graded"
+    },
+    {
       "away_short": "Michigan",
       "cards": [],
       "espn_event_id": "401922067",
       "home_short": "Purdue",
-      "market": {
-        "pinnacle_fair_home_ml": null,
-        "spread_home": 29.5,
-        "spread_src": "consensus",
-        "total": 138.5,
-        "total_src": "consensus"
-      },
       "matchup": "Michigan Wolverines @ Purdue Boilermakers",
       "model": {
         "away_score": 90.3,
@@ -93,14 +101,40 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no edge cleared the gates"
+        "no market line (nothing to anchor against)"
       ],
       "shadow": [],
-      "sigma": {
-        "spread": 12.57,
-        "total": 16.8
-      },
       "start": "2027-01-01T17:00Z",
+      "status": "graded"
+    },
+    {
+      "away_short": "Iowa",
+      "cards": [],
+      "espn_event_id": "401922066",
+      "home_short": "Michigan State",
+      "matchup": "Iowa Hawkeyes @ Michigan State Spartans",
+      "model": {
+        "away_score": 77.1,
+        "games_away": 14,
+        "games_home": 14,
+        "home_score": 71.4,
+        "margin_home": -5.7,
+        "p2_away": 58.388888888888886,
+        "p2_home": 56.166666666666664,
+        "p3_away": 33.922222222222224,
+        "p3_home": 31.866666666666667,
+        "proj_poss": 72.9,
+        "rank_away": 7,
+        "rank_home": 27,
+        "spread": 5.7,
+        "total": 148.5
+      },
+      "neutral_site": false,
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
+      ],
+      "shadow": [],
+      "start": "2027-01-01T19:00Z",
       "status": "graded"
     },
     {
@@ -164,24 +198,10 @@
       "status": "graded"
     },
     {
-      "anchored": {
-        "margin_home": 11.0,
-        "season_bias_applied": -2.18,
-        "spread_shift": -1.5,
-        "total": 134.0,
-        "total_shift": 1.5
-      },
       "away_short": "Siena",
       "cards": [],
       "espn_event_id": "401915677",
       "home_short": "Iona",
-      "market": {
-        "pinnacle_fair_home_ml": null,
-        "spread_home": -12.5,
-        "spread_src": "consensus",
-        "total": 132.5,
-        "total_src": "consensus"
-      },
       "matchup": "Siena Saints @ Iona Gaels",
       "model": {
         "away_score": 66.2,
@@ -201,35 +221,17 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no edge cleared the gates"
+        "no market line (nothing to anchor against)"
       ],
       "shadow": [],
-      "sigma": {
-        "spread": 11.2,
-        "total": 16.0
-      },
       "start": "2027-01-01T18:00Z",
       "status": "graded"
     },
     {
-      "anchored": {
-        "margin_home": 3.2,
-        "season_bias_applied": -2.18,
-        "spread_shift": 0.7,
-        "total": 115.0,
-        "total_shift": 1.5
-      },
       "away_short": "Marist",
       "cards": [],
       "espn_event_id": "401915604",
       "home_short": "Canisius",
-      "market": {
-        "pinnacle_fair_home_ml": null,
-        "spread_home": -2.5,
-        "spread_src": "consensus",
-        "total": 113.5,
-        "total_src": "consensus"
-      },
       "matchup": "Marist Red Foxes @ Canisius Golden Griffins",
       "model": {
         "away_score": 60.1,
@@ -249,62 +251,17 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no edge cleared the gates"
+        "no market line (nothing to anchor against)"
       ],
       "shadow": [],
-      "sigma": {
-        "spread": 11.21,
-        "total": 15.23
-      },
       "start": "2027-01-01T18:00Z",
       "status": "graded"
     },
     {
-      "anchored": {
-        "margin_home": 15.0,
-        "season_bias_applied": -2.18,
-        "spread_shift": -1.5,
-        "total": 124.0,
-        "total_shift": -1.5
-      },
       "away_short": "Oregon State",
-      "cards": [
-        {
-          "bet_label": "Oregon State Beavers +16.5",
-          "book": "espnbet",
-          "confidence": 10,
-          "edge": 0.0569,
-          "espn_event_id": "401915331",
-          "fair_american": -124,
-          "fair_prob": 0.5536,
-          "line": 16.5,
-          "market": "spread",
-          "matchup": "Oregon State Beavers @ Princeton Tigers",
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "price_american": -110,
-          "reasoning": [
-            "Model margin +7.1 vs market +16.5 (home)",
-            "Anchored fair margin +15.0 vs line +16.5 (away)"
-          ],
-          "risk": "Strong",
-          "side": "away",
-          "start": "2027-01-01T18:00Z",
-          "unit_size": 1.5
-        }
-      ],
+      "cards": [],
       "espn_event_id": "401915331",
       "home_short": "Princeton",
-      "market": {
-        "pinnacle_fair_home_ml": null,
-        "spread_home": -16.5,
-        "spread_src": "consensus",
-        "total": 125.5,
-        "total_src": "consensus"
-      },
       "matchup": "Oregon State Beavers @ Princeton Tigers",
       "model": {
         "away_score": 57.7,
@@ -323,12 +280,10 @@
         "total": 122.4
       },
       "neutral_site": false,
-      "pass_reasons": [],
+      "pass_reasons": [
+        "no market line (nothing to anchor against)"
+      ],
       "shadow": [],
-      "sigma": {
-        "spread": 11.13,
-        "total": 15.17
-      },
       "start": "2027-01-01T18:00Z",
       "status": "graded"
     },
@@ -363,24 +318,10 @@
       "status": "graded"
     },
     {
-      "anchored": {
-        "margin_home": 3.0,
-        "season_bias_applied": -2.18,
-        "spread_shift": 1.5,
-        "total": 125.0,
-        "total_shift": 1.5
-      },
       "away_short": "Elon",
       "cards": [],
       "espn_event_id": "401903582",
       "home_short": "Drexel",
-      "market": {
-        "pinnacle_fair_home_ml": null,
-        "spread_home": -1.5,
-        "spread_src": "consensus",
-        "total": 123.5,
-        "total_src": "consensus"
-      },
       "matchup": "Elon Phoenix @ Drexel Dragons",
       "model": {
         "away_score": 61.8,
@@ -400,13 +341,9 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no edge cleared the gates"
+        "no market line (nothing to anchor against)"
       ],
       "shadow": [],
-      "sigma": {
-        "spread": 11.21,
-        "total": 15.48
-      },
       "start": "2027-01-01T18:00Z",
       "status": "graded"
     },
@@ -438,106 +375,6 @@
       ],
       "shadow": [],
       "start": "2027-01-01T18:00Z",
-      "status": "graded"
-    },
-    {
-      "anchored": {
-        "margin_home": -5.7,
-        "season_bias_applied": -2.18,
-        "spread_shift": 0.8,
-        "total": 145.0,
-        "total_shift": 1.5
-      },
-      "away_short": "Iowa",
-      "cards": [
-        {
-          "bet_label": "Over 143.5",
-          "book": "ballybet",
-          "confidence": 7,
-          "edge": 0.0323,
-          "espn_event_id": "401922066",
-          "fair_american": -116,
-          "fair_prob": 0.536,
-          "line": 143.5,
-          "market": "total",
-          "matchup": "Iowa Hawkeyes @ Michigan State Spartans",
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "price_american": -108,
-          "reasoning": [
-            "Model total 148.5 vs market 143.5",
-            "Anchored fair total 145.0 vs line 143.5"
-          ],
-          "risk": "Lean",
-          "side": "over",
-          "start": "2027-01-01T19:00Z",
-          "unit_size": 0.5
-        }
-      ],
-      "espn_event_id": "401922066",
-      "home_short": "Michigan State",
-      "market": {
-        "pinnacle_fair_home_ml": null,
-        "spread_home": 6.5,
-        "spread_src": "consensus",
-        "total": 143.5,
-        "total_src": "consensus"
-      },
-      "matchup": "Iowa Hawkeyes @ Michigan State Spartans",
-      "model": {
-        "away_score": 77.1,
-        "games_away": 14,
-        "games_home": 14,
-        "home_score": 71.4,
-        "margin_home": -5.7,
-        "p2_away": 58.388888888888886,
-        "p2_home": 56.166666666666664,
-        "p3_away": 33.922222222222224,
-        "p3_home": 31.866666666666667,
-        "proj_poss": 72.9,
-        "rank_away": 7,
-        "rank_home": 27,
-        "spread": 5.7,
-        "total": 148.5
-      },
-      "neutral_site": false,
-      "pass_reasons": [],
-      "shadow": [
-        {
-          "bet_label": "Michigan State Spartans +6.5",
-          "book": "ballybet",
-          "confidence": 4,
-          "edge": 0.018,
-          "espn_event_id": "401922066",
-          "fair_american": -112,
-          "fair_prob": 0.5286,
-          "line": 6.5,
-          "market": "spread",
-          "matchup": "Iowa Hawkeyes @ Michigan State Spartans",
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "price_american": -108,
-          "reasoning": [
-            "Model margin -5.7 vs market -6.5 (home)",
-            "Anchored fair margin -5.7 vs line +6.5 (home)"
-          ],
-          "risk": "Shadow",
-          "side": "home",
-          "start": "2027-01-01T19:00Z",
-          "unit_size": 0.5
-        }
-      ],
-      "sigma": {
-        "spread": 11.17,
-        "total": 16.61
-      },
-      "start": "2027-01-01T19:00Z",
       "status": "graded"
     },
     {
@@ -645,81 +482,6 @@
       "status": "graded"
     },
     {
-      "anchored": {
-        "margin_home": -15.5,
-        "season_bias_applied": -2.18,
-        "spread_shift": 1.0,
-        "total": 142.0,
-        "total_shift": -1.5
-      },
-      "away_short": "Oregon",
-      "cards": [],
-      "espn_event_id": "401922068",
-      "home_short": "Penn State",
-      "market": {
-        "pinnacle_fair_home_ml": null,
-        "spread_home": 16.5,
-        "spread_src": "consensus",
-        "total": 143.5,
-        "total_src": "consensus"
-      },
-      "matchup": "Oregon Ducks @ Penn State Lady Lions",
-      "model": {
-        "away_score": 79.0,
-        "games_away": 16,
-        "games_home": 14,
-        "home_score": 63.5,
-        "margin_home": -15.5,
-        "p2_away": 49.14,
-        "p2_home": 43.77777777777778,
-        "p3_away": 32.980000000000004,
-        "p3_home": 33.17777777777778,
-        "proj_poss": 70.7,
-        "rank_away": 40,
-        "rank_home": 206,
-        "spread": 15.5,
-        "total": 142.4
-      },
-      "neutral_site": false,
-      "pass_reasons": [
-        "no edge cleared the gates"
-      ],
-      "shadow": [
-        {
-          "bet_label": "Penn State Lady Lions +16.5",
-          "book": "draftkings",
-          "confidence": 5,
-          "edge": 0.0219,
-          "espn_event_id": "401922068",
-          "fair_american": -115,
-          "fair_prob": 0.5353,
-          "line": 16.5,
-          "market": "spread",
-          "matchup": "Oregon Ducks @ Penn State Lady Lions",
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "price_american": -110,
-          "reasoning": [
-            "Model margin -15.5 vs market -16.5 (home)",
-            "Anchored fair margin -15.5 vs line +16.5 (home)"
-          ],
-          "risk": "Shadow",
-          "side": "home",
-          "start": "2027-01-01T21:00Z",
-          "unit_size": 0.5
-        }
-      ],
-      "sigma": {
-        "spread": 11.3,
-        "total": 16.3
-      },
-      "start": "2027-01-01T21:00Z",
-      "status": "graded"
-    },
-    {
       "away_short": "Quinnipiac",
       "cards": [],
       "espn_event_id": "401916219",
@@ -810,53 +572,27 @@
       "status": "graded"
     }
   ],
-  "generated_at": "2027-01-01T18:48:02.981813Z",
+  "generated_at": "2027-01-01T22:03:03.279947Z",
   "market_bias": {
-    "mean_spread_delta": -1.56,
-    "mean_total_delta": 4.77,
-    "n_spread_lines": 7,
-    "n_total_lines": 7
+    "mean_spread_delta": 12.0,
+    "mean_total_delta": 5.9,
+    "n_spread_lines": 1,
+    "n_total_lines": 1
   },
-  "n_cards": 2,
+  "n_cards": 0,
   "n_games": 18,
   "odds_available": true,
   "shadow_cards": [
     {
-      "bet_label": "Michigan State Spartans +6.5",
-      "book": "ballybet",
-      "confidence": 4,
-      "edge": 0.018,
-      "espn_event_id": "401922066",
-      "fair_american": -112,
-      "fair_prob": 0.5286,
-      "line": 6.5,
-      "market": "spread",
-      "matchup": "Iowa Hawkeyes @ Michigan State Spartans",
-      "pass_triggers": [
-        "Key player ruled out after card is posted",
-        "Line moves through our fair value before tip",
-        "Confirmed lineup/coaching news that invalidates the Torvik profile"
-      ],
-      "price_american": -108,
-      "reasoning": [
-        "Model margin -5.7 vs market -6.5 (home)",
-        "Anchored fair margin -5.7 vs line +6.5 (home)"
-      ],
-      "risk": "Shadow",
-      "side": "home",
-      "start": "2027-01-01T19:00Z",
-      "unit_size": 0.5
-    },
-    {
-      "bet_label": "Penn State Lady Lions +16.5",
-      "book": "draftkings",
-      "confidence": 5,
-      "edge": 0.0219,
+      "bet_label": "Over 136.5",
+      "book": "betmgm",
+      "confidence": 6,
+      "edge": 0.0247,
       "espn_event_id": "401922068",
-      "fair_american": -115,
-      "fair_prob": 0.5353,
-      "line": 16.5,
-      "market": "spread",
+      "fair_american": -116,
+      "fair_prob": 0.5367,
+      "line": 136.5,
+      "market": "total",
       "matchup": "Oregon Ducks @ Penn State Lady Lions",
       "pass_triggers": [
         "Key player ruled out after card is posted",
@@ -865,14 +601,14 @@
       ],
       "price_american": -110,
       "reasoning": [
-        "Model margin -15.5 vs market -16.5 (home)",
-        "Anchored fair margin -15.5 vs line +16.5 (home)"
+        "Model total 142.4 vs market 136.5",
+        "Anchored fair total 138.0 vs line 136.5"
       ],
       "risk": "Shadow",
-      "side": "home",
+      "side": "over",
       "start": "2027-01-01T21:00Z",
       "unit_size": 0.5
     }
   ],
-  "total_units": 2.0
+  "total_units": 0
 }
