@@ -4,7 +4,7 @@
       "bet_label": "Over 143.5",
       "book": "ballybet",
       "confidence": 7,
-      "edge": 0.0322,
+      "edge": 0.0323,
       "espn_event_id": "401922066",
       "fair_american": -116,
       "fair_prob": 0.536,
@@ -25,32 +25,6 @@
       "side": "over",
       "start": "2027-01-01T19:00Z",
       "unit_size": 0.5
-    },
-    {
-      "bet_label": "Oregon Ducks -14.5",
-      "book": "draftkings",
-      "confidence": 6,
-      "edge": 0.0309,
-      "espn_event_id": "401922068",
-      "fair_american": -115,
-      "fair_prob": 0.5353,
-      "line": -14.5,
-      "market": "spread",
-      "matchup": "Oregon Ducks @ Penn State Lady Lions",
-      "pass_triggers": [
-        "Key player ruled out after card is posted",
-        "Line moves through our fair value before tip",
-        "Confirmed lineup/coaching news that invalidates the Torvik profile"
-      ],
-      "price_american": -108,
-      "reasoning": [
-        "Model margin -15.5 vs market -14.5 (home)",
-        "Anchored fair margin -15.5 vs line -14.5 (away)"
-      ],
-      "risk": "Lean",
-      "side": "away",
-      "start": "2027-01-01T21:00Z",
-      "unit_size": 0.5
     }
   ],
   "date": "2027-01-01",
@@ -58,7 +32,7 @@
     {
       "anchored": {
         "margin_home": -24.0,
-        "season_bias_applied": -2.11,
+        "season_bias_applied": -2.23,
         "spread_shift": -1.5,
         "total": 145.0,
         "total_shift": 1.5
@@ -95,34 +69,7 @@
       "pass_reasons": [
         "no edge cleared the gates"
       ],
-      "shadow": [
-        {
-          "bet_label": "Over 143.5",
-          "book": "ballybet",
-          "confidence": 8,
-          "edge": 0.0225,
-          "espn_event_id": "401922067",
-          "fair_american": -115,
-          "fair_prob": 0.5356,
-          "line": 143.5,
-          "market": "total",
-          "matchup": "Michigan Wolverines @ Purdue Boilermakers",
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "price_american": -110,
-          "reasoning": [
-            "Model total 152.9 vs market 143.5",
-            "Anchored fair total 145.0 vs line 143.5"
-          ],
-          "risk": "Shadow",
-          "side": "over",
-          "start": "2027-01-01T17:00Z",
-          "unit_size": 0.5
-        }
-      ],
+      "shadow": [],
       "sigma": {
         "spread": 12.57,
         "total": 16.8
@@ -373,7 +320,7 @@
     {
       "anchored": {
         "margin_home": -5.7,
-        "season_bias_applied": -2.11,
+        "season_bias_applied": -2.23,
         "spread_shift": 0.8,
         "total": 145.0,
         "total_shift": 1.5
@@ -384,7 +331,7 @@
           "bet_label": "Over 143.5",
           "book": "ballybet",
           "confidence": 7,
-          "edge": 0.0322,
+          "edge": 0.0323,
           "espn_event_id": "401922066",
           "fair_american": -116,
           "fair_prob": 0.536,
@@ -577,40 +524,13 @@
     {
       "anchored": {
         "margin_home": -15.5,
-        "season_bias_applied": -2.11,
+        "season_bias_applied": -2.23,
         "spread_shift": -1.0,
         "total": 146.0,
         "total_shift": -1.5
       },
       "away_short": "Oregon",
-      "cards": [
-        {
-          "bet_label": "Oregon Ducks -14.5",
-          "book": "draftkings",
-          "confidence": 6,
-          "edge": 0.0309,
-          "espn_event_id": "401922068",
-          "fair_american": -115,
-          "fair_prob": 0.5353,
-          "line": -14.5,
-          "market": "spread",
-          "matchup": "Oregon Ducks @ Penn State Lady Lions",
-          "pass_triggers": [
-            "Key player ruled out after card is posted",
-            "Line moves through our fair value before tip",
-            "Confirmed lineup/coaching news that invalidates the Torvik profile"
-          ],
-          "price_american": -108,
-          "reasoning": [
-            "Model margin -15.5 vs market -14.5 (home)",
-            "Anchored fair margin -15.5 vs line -14.5 (away)"
-          ],
-          "risk": "Lean",
-          "side": "away",
-          "start": "2027-01-01T21:00Z",
-          "unit_size": 0.5
-        }
-      ],
+      "cards": [],
       "espn_event_id": "401922068",
       "home_short": "Penn State",
       "market": {
@@ -638,11 +558,13 @@
         "total": 142.4
       },
       "neutral_site": false,
-      "pass_reasons": [],
+      "pass_reasons": [
+        "no edge cleared the gates"
+      ],
       "shadow": [],
       "sigma": {
         "spread": 11.3,
-        "total": 16.3
+        "total": 16.29
       },
       "start": "2027-01-01T21:00Z",
       "status": "graded"
@@ -738,43 +660,17 @@
       "status": "graded"
     }
   ],
-  "generated_at": "2027-01-01T12:53:10.889682Z",
+  "generated_at": "2027-01-01T13:56:06.890187Z",
   "market_bias": {
     "mean_spread_delta": -1.8,
     "mean_total_delta": 3.1,
     "n_spread_lines": 3,
     "n_total_lines": 3
   },
-  "n_cards": 2,
+  "n_cards": 1,
   "n_games": 18,
   "odds_available": true,
   "shadow_cards": [
-    {
-      "bet_label": "Over 143.5",
-      "book": "ballybet",
-      "confidence": 8,
-      "edge": 0.0225,
-      "espn_event_id": "401922067",
-      "fair_american": -115,
-      "fair_prob": 0.5356,
-      "line": 143.5,
-      "market": "total",
-      "matchup": "Michigan Wolverines @ Purdue Boilermakers",
-      "pass_triggers": [
-        "Key player ruled out after card is posted",
-        "Line moves through our fair value before tip",
-        "Confirmed lineup/coaching news that invalidates the Torvik profile"
-      ],
-      "price_american": -110,
-      "reasoning": [
-        "Model total 152.9 vs market 143.5",
-        "Anchored fair total 145.0 vs line 143.5"
-      ],
-      "risk": "Shadow",
-      "side": "over",
-      "start": "2027-01-01T17:00Z",
-      "unit_size": 0.5
-    },
     {
       "bet_label": "Michigan State Spartans +6.5",
       "book": "ballybet",
@@ -802,5 +698,5 @@
       "unit_size": 0.5
     }
   ],
-  "total_units": 1.0
+  "total_units": 0.5
 }

@@ -1,6 +1,6 @@
 # NCAAW Betting Card — 2027-01-01
 
-**2 play(s) · 1u total**
+**1 play(s) · 0.5u total**
 
 ## Over 143.5 (-108 ballybet)
 
@@ -8,14 +8,6 @@
 - **Market:** total · **Fair:** 53.6% (-116) · **Edge:** 3.2%
 - **Confidence:** 7/10 · **Size:** 0.5u (Lean)
 - **Why:** Model total 148.5 vs market 143.5; Anchored fair total 145.0 vs line 143.5
-- **Pass if:** Key player ruled out after card is posted; Line moves through our fair value before tip; Confirmed lineup/coaching news that invalidates the Torvik profile
-
-## Oregon Ducks -14.5 (-108 draftkings)
-
-- **Game:** Oregon Ducks @ Penn State Lady Lions
-- **Market:** spread · **Fair:** 53.5% (-115) · **Edge:** 3.1%
-- **Confidence:** 6/10 · **Size:** 0.5u (Lean)
-- **Why:** Model margin -15.5 vs market -14.5 (home); Anchored fair margin -15.5 vs line -14.5 (away)
 - **Pass if:** Key player ruled out after card is posted; Line moves through our fair value before tip; Confirmed lineup/coaching news that invalidates the Torvik profile
 
 ---
@@ -36,9 +28,9 @@
 - **Rider Broncs @ Fairfield Stags** — model 51-73 (margin +22.3 home, total 123.9) · market: no line · PASS: no market line (nothing to anchor against)
 - **Hampton Lady Pirates @ North Carolina A&T Aggies** — model 55-61 (margin +6.3 home, total 116.4) · market: no line · PASS: no market line (nothing to anchor against)
 - **Towson Tigers @ Stony Brook Seawolves** — model 59-58 (margin -0.5 home, total 116.9) · market: no line · PASS: no market line (nothing to anchor against)
-- **Oregon Ducks @ Penn State Lady Lions** — model 79-64 (margin -15.5 home, total 142.4) · market: home +14.5 (consensus) · total 147.5 (consensus)
+- **Oregon Ducks @ Penn State Lady Lions** — model 79-64 (margin -15.5 home, total 142.4) · market: home +14.5 (consensus) · total 147.5 (consensus) · PASS: no edge cleared the gates
 - **Quinnipiac Bobcats @ Saint Peter's Peacocks** — model 62-59 (margin -3.0 home, total 121.5) · market: no line · PASS: no market line (nothing to anchor against)
 - **Monmouth Hawks @ UNC Wilmington Seahawks** — model 62-61 (margin -1.3 home, total 123.6) · market: no line · PASS: no market line (nothing to anchor against)
 - **Valparaiso Beacons @ Bradley Braves** — model 61-70 (margin +9.0 home, total 130.7) · market: no line · PASS: no market line (nothing to anchor against)
 
-_Generated 2027-01-01T12:53:10Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
+_Generated 2027-01-01T13:56:06Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
