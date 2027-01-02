@@ -1,5 +1,136 @@
 {
-  "cards": [],
+  "cards": [
+    {
+      "bet_label": "Indiana Hoosiers +8.5",
+      "book": "draftkings",
+      "confidence": 8,
+      "edge": 0.0566,
+      "espn_event_id": "401922070",
+      "fair_american": -124,
+      "fair_prob": 0.5535,
+      "line": 8.5,
+      "market": "spread",
+      "matchup": "Indiana Hoosiers @ Minnesota Golden Gophers",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -110,
+      "reasoning": [
+        "Model margin +5.9 vs market +8.5 (home)",
+        "Anchored fair margin +7.0 vs line +8.5 (away)"
+      ],
+      "risk": "Strong",
+      "side": "away",
+      "start": "2027-01-02T23:00Z",
+      "unit_size": 1.5
+    },
+    {
+      "bet_label": "UCLA Bruins -3.5",
+      "book": "draftkings",
+      "confidence": 6,
+      "edge": 0.0496,
+      "espn_event_id": "401922072",
+      "fair_american": -122,
+      "fair_prob": 0.5498,
+      "line": -3.5,
+      "market": "spread",
+      "matchup": "Nebraska Cornhuskers @ UCLA Bruins",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -110,
+      "reasoning": [
+        "Model margin +4.9 vs market +4.0 (home)",
+        "Anchored fair margin +4.9 vs line -3.5 (home)"
+      ],
+      "risk": "Lean",
+      "side": "home",
+      "start": "2027-01-03T01:00Z",
+      "unit_size": 0.5
+    },
+    {
+      "bet_label": "UCF Knights +15.5",
+      "book": "draftkings",
+      "confidence": 8,
+      "edge": 0.0481,
+      "espn_event_id": "401922872",
+      "fair_american": -124,
+      "fair_prob": 0.5537,
+      "line": 15.5,
+      "market": "spread",
+      "matchup": "Arizona State Sun Devils @ UCF Knights",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -112,
+      "reasoning": [
+        "Model margin -13.2 vs market -15.5 (home)",
+        "Anchored fair margin -14.0 vs line +15.5 (home)"
+      ],
+      "risk": "Standard",
+      "side": "home",
+      "start": "2027-01-02T18:00Z",
+      "unit_size": 1.0
+    },
+    {
+      "bet_label": "Texas Tech Lady Raiders +16.5",
+      "book": "draftkings",
+      "confidence": 6,
+      "edge": 0.047,
+      "espn_event_id": "401922877",
+      "fair_american": -124,
+      "fair_prob": 0.5531,
+      "line": 16.5,
+      "market": "spread",
+      "matchup": "Texas Tech Lady Raiders @ TCU Horned Frogs",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -112,
+      "reasoning": [
+        "Model margin +14.7 vs market +16.5 (home)",
+        "Anchored fair margin +15.0 vs line +16.5 (away)"
+      ],
+      "risk": "Lean",
+      "side": "away",
+      "start": "2027-01-03T00:00Z",
+      "unit_size": 0.5
+    },
+    {
+      "bet_label": "Illinois Fighting Illini -10.5",
+      "book": "ballybet",
+      "confidence": 6,
+      "edge": 0.037,
+      "espn_event_id": "401922069",
+      "fair_american": 104,
+      "fair_prob": 0.4892,
+      "line": -10.5,
+      "market": "spread",
+      "matchup": "Illinois Fighting Illini @ Rutgers Scarlet Knights",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": 112,
+      "reasoning": [
+        "Model margin -10.2 vs market -10.5 (home)",
+        "Anchored fair margin -10.2 vs line -10.5 (away)"
+      ],
+      "risk": "Lean",
+      "side": "away",
+      "start": "2027-01-02T19:00Z",
+      "unit_size": 0.5
+    }
+  ],
   "date": "2027-01-02",
   "games": [
     {
@@ -47,10 +178,51 @@
       "status": "skipped"
     },
     {
+      "anchored": {
+        "margin_home": -14.0,
+        "season_bias_applied": -2.56,
+        "spread_shift": 1.5,
+        "total": 136.44,
+        "total_shift": 0.94
+      },
       "away_short": "Arizona State",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "UCF Knights +15.5",
+          "book": "draftkings",
+          "confidence": 8,
+          "edge": 0.0481,
+          "espn_event_id": "401922872",
+          "fair_american": -124,
+          "fair_prob": 0.5537,
+          "line": 15.5,
+          "market": "spread",
+          "matchup": "Arizona State Sun Devils @ UCF Knights",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -112,
+          "reasoning": [
+            "Model margin -13.2 vs market -15.5 (home)",
+            "Anchored fair margin -14.0 vs line +15.5 (home)"
+          ],
+          "risk": "Standard",
+          "side": "home",
+          "start": "2027-01-02T18:00Z",
+          "unit_size": 1.0
+        }
+      ],
       "espn_event_id": "401922872",
       "home_short": "UCF",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": 15.5,
+        "spread_src": "consensus",
+        "total": 135.5,
+        "total_src": "consensus"
+      },
       "matchup": "Arizona State Sun Devils @ UCF Knights",
       "model": {
         "away_score": 76.1,
@@ -69,10 +241,12 @@
         "total": 139.0
       },
       "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
+      "pass_reasons": [],
       "shadow": [],
+      "sigma": {
+        "spread": 11.11,
+        "total": 16.1
+      },
       "start": "2027-01-02T18:00Z",
       "status": "graded"
     },
@@ -465,10 +639,51 @@
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": -10.2,
+        "season_bias_applied": -2.56,
+        "spread_shift": 0.3,
+        "total": 145.0,
+        "total_shift": 1.5
+      },
       "away_short": "Illinois",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "Illinois Fighting Illini -10.5",
+          "book": "ballybet",
+          "confidence": 6,
+          "edge": 0.037,
+          "espn_event_id": "401922069",
+          "fair_american": 104,
+          "fair_prob": 0.4892,
+          "line": -10.5,
+          "market": "spread",
+          "matchup": "Illinois Fighting Illini @ Rutgers Scarlet Knights",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": 112,
+          "reasoning": [
+            "Model margin -10.2 vs market -10.5 (home)",
+            "Anchored fair margin -10.2 vs line -10.5 (away)"
+          ],
+          "risk": "Lean",
+          "side": "away",
+          "start": "2027-01-02T19:00Z",
+          "unit_size": 0.5
+        }
+      ],
       "espn_event_id": "401922069",
       "home_short": "Rutgers",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": 10.5,
+        "spread_src": "consensus",
+        "total": 143.5,
+        "total_src": "consensus"
+      },
       "matchup": "Illinois Fighting Illini @ Rutgers Scarlet Knights",
       "model": {
         "away_score": 79.4,
@@ -487,10 +702,39 @@
         "total": 148.7
       },
       "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
+      "pass_reasons": [],
+      "shadow": [
+        {
+          "bet_label": "Over 143.5",
+          "book": "betmgm",
+          "confidence": 6,
+          "edge": 0.0233,
+          "espn_event_id": "401922069",
+          "fair_american": -116,
+          "fair_prob": 0.536,
+          "line": 143.5,
+          "market": "total",
+          "matchup": "Illinois Fighting Illini @ Rutgers Scarlet Knights",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -110,
+          "reasoning": [
+            "Model total 148.7 vs market 143.5",
+            "Anchored fair total 145.0 vs line 143.5"
+          ],
+          "risk": "Shadow",
+          "side": "over",
+          "start": "2027-01-02T19:00Z",
+          "unit_size": 0.5
+        }
       ],
-      "shadow": [],
+      "sigma": {
+        "spread": 11.05,
+        "total": 16.6
+      },
       "start": "2027-01-02T19:00Z",
       "status": "graded"
     },
@@ -2255,10 +2499,24 @@
       "status": "skipped"
     },
     {
+      "anchored": {
+        "margin_home": 5.6,
+        "season_bias_applied": -2.56,
+        "spread_shift": 0.1,
+        "total": 150.0,
+        "total_shift": 1.5
+      },
       "away_short": "Maryland",
       "cards": [],
       "espn_event_id": "401922071",
       "home_short": "Ohio State",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -5.5,
+        "spread_src": "consensus",
+        "total": 148.5,
+        "total_src": "consensus"
+      },
       "matchup": "Maryland Terrapins @ Ohio State Buckeyes",
       "model": {
         "away_score": 73.8,
@@ -2278,9 +2536,40 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
-      "shadow": [],
+      "shadow": [
+        {
+          "bet_label": "Over 148.5",
+          "book": "draftkings",
+          "confidence": 6,
+          "edge": 0.0225,
+          "espn_event_id": "401922071",
+          "fair_american": -115,
+          "fair_prob": 0.5356,
+          "line": 148.5,
+          "market": "total",
+          "matchup": "Maryland Terrapins @ Ohio State Buckeyes",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -110,
+          "reasoning": [
+            "Model total 153.3 vs market 148.5",
+            "Anchored fair total 150.0 vs line 148.5"
+          ],
+          "risk": "Shadow",
+          "side": "over",
+          "start": "2027-01-02T21:00Z",
+          "unit_size": 0.5
+        }
+      ],
+      "sigma": {
+        "spread": 11.17,
+        "total": 16.8
+      },
       "start": "2027-01-02T21:00Z",
       "status": "graded"
     },
@@ -2615,10 +2904,24 @@
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": 33.0,
+        "season_bias_applied": -2.56,
+        "spread_shift": -1.5,
+        "total": 142.74,
+        "total_shift": -0.76
+      },
       "away_short": "Northwestern",
       "cards": [],
       "espn_event_id": "401922073",
       "home_short": "USC",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -34.5,
+        "spread_src": "consensus",
+        "total": 143.5,
+        "total_src": "consensus"
+      },
       "matchup": "Northwestern Wildcats @ USC Trojans",
       "model": {
         "away_score": 57.4,
@@ -2638,17 +2941,35 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "shadow": [],
+      "sigma": {
+        "spread": 12.84,
+        "total": 16.43
+      },
       "start": "2027-01-02T22:00Z",
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": 16.0,
+        "season_bias_applied": -2.56,
+        "spread_shift": 1.5,
+        "total": 137.54,
+        "total_shift": 1.04
+      },
       "away_short": "Wisconsin",
       "cards": [],
       "espn_event_id": "401922074",
       "home_short": "Washington",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -14.5,
+        "spread_src": "consensus",
+        "total": 136.5,
+        "total_src": "consensus"
+      },
       "matchup": "Wisconsin Badgers @ Washington Huskies",
       "model": {
         "away_score": 61.4,
@@ -2668,9 +2989,13 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "shadow": [],
+      "sigma": {
+        "spread": 11.46,
+        "total": 16.16
+      },
       "start": "2027-01-02T22:00Z",
       "status": "graded"
     },
@@ -3109,10 +3434,51 @@
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": 7.0,
+        "season_bias_applied": -2.56,
+        "spread_shift": -1.5,
+        "total": 138.64,
+        "total_shift": 1.14
+      },
       "away_short": "Indiana",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "Indiana Hoosiers +8.5",
+          "book": "draftkings",
+          "confidence": 8,
+          "edge": 0.0566,
+          "espn_event_id": "401922070",
+          "fair_american": -124,
+          "fair_prob": 0.5535,
+          "line": 8.5,
+          "market": "spread",
+          "matchup": "Indiana Hoosiers @ Minnesota Golden Gophers",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -110,
+          "reasoning": [
+            "Model margin +5.9 vs market +8.5 (home)",
+            "Anchored fair margin +7.0 vs line +8.5 (away)"
+          ],
+          "risk": "Strong",
+          "side": "away",
+          "start": "2027-01-02T23:00Z",
+          "unit_size": 1.5
+        }
+      ],
       "espn_event_id": "401922070",
       "home_short": "Minnesota",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -8.5,
+        "spread_src": "consensus",
+        "total": 137.5,
+        "total_src": "consensus"
+      },
       "matchup": "Indiana Hoosiers @ Minnesota Golden Gophers",
       "model": {
         "away_score": 67.7,
@@ -3131,18 +3497,34 @@
         "total": 141.2
       },
       "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
+      "pass_reasons": [],
       "shadow": [],
+      "sigma": {
+        "spread": 11.16,
+        "total": 16.22
+      },
       "start": "2027-01-02T23:00Z",
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": -7.2,
+        "season_bias_applied": -2.56,
+        "spread_shift": 0.3,
+        "total": 143.5,
+        "total_shift": 1.5
+      },
       "away_short": "Baylor",
       "cards": [],
       "espn_event_id": "401922873",
       "home_short": "Colorado",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": 7.5,
+        "spread_src": "consensus",
+        "total": 142.0,
+        "total_src": "consensus"
+      },
       "matchup": "Baylor Bears @ Colorado Buffaloes",
       "model": {
         "away_score": 77.1,
@@ -3162,9 +3544,13 @@
       },
       "neutral_site": false,
       "pass_reasons": [
-        "no market line (nothing to anchor against)"
+        "no edge cleared the gates"
       ],
       "shadow": [],
+      "sigma": {
+        "spread": 11.13,
+        "total": 16.51
+      },
       "start": "2027-01-02T23:00Z",
       "status": "graded"
     },
@@ -3199,10 +3585,51 @@
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": 15.0,
+        "season_bias_applied": -2.56,
+        "spread_shift": -1.5,
+        "total": 127.0,
+        "total_shift": 1.5
+      },
       "away_short": "Texas Tech",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "Texas Tech Lady Raiders +16.5",
+          "book": "draftkings",
+          "confidence": 6,
+          "edge": 0.047,
+          "espn_event_id": "401922877",
+          "fair_american": -124,
+          "fair_prob": 0.5531,
+          "line": 16.5,
+          "market": "spread",
+          "matchup": "Texas Tech Lady Raiders @ TCU Horned Frogs",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -112,
+          "reasoning": [
+            "Model margin +14.7 vs market +16.5 (home)",
+            "Anchored fair margin +15.0 vs line +16.5 (away)"
+          ],
+          "risk": "Lean",
+          "side": "away",
+          "start": "2027-01-03T00:00Z",
+          "unit_size": 0.5
+        }
+      ],
       "espn_event_id": "401922877",
       "home_short": "TCU",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -16.5,
+        "spread_src": "consensus",
+        "total": 125.5,
+        "total_src": "consensus"
+      },
       "matchup": "Texas Tech Lady Raiders @ TCU Horned Frogs",
       "model": {
         "away_score": 58.0,
@@ -3221,10 +3648,39 @@
         "total": 130.7
       },
       "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
+      "pass_reasons": [],
+      "shadow": [
+        {
+          "bet_label": "Over 125.5",
+          "book": "draftkings",
+          "confidence": 7,
+          "edge": 0.0275,
+          "espn_event_id": "401922877",
+          "fair_american": -117,
+          "fair_prob": 0.5382,
+          "line": 125.5,
+          "market": "total",
+          "matchup": "Texas Tech Lady Raiders @ TCU Horned Frogs",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -110,
+          "reasoning": [
+            "Model total 130.7 vs market 125.5",
+            "Anchored fair total 127.0 vs line 125.5"
+          ],
+          "risk": "Shadow",
+          "side": "over",
+          "start": "2027-01-03T00:00Z",
+          "unit_size": 0.5
+        }
       ],
-      "shadow": [],
+      "sigma": {
+        "spread": 11.23,
+        "total": 15.64
+      },
       "start": "2027-01-03T00:00Z",
       "status": "graded"
     },
@@ -3289,10 +3745,51 @@
       "status": "graded"
     },
     {
+      "anchored": {
+        "margin_home": 4.9,
+        "season_bias_applied": -2.56,
+        "spread_shift": 0.9,
+        "total": 133.24,
+        "total_shift": 0.74
+      },
       "away_short": "Nebraska",
-      "cards": [],
+      "cards": [
+        {
+          "bet_label": "UCLA Bruins -3.5",
+          "book": "draftkings",
+          "confidence": 6,
+          "edge": 0.0496,
+          "espn_event_id": "401922072",
+          "fair_american": -122,
+          "fair_prob": 0.5498,
+          "line": -3.5,
+          "market": "spread",
+          "matchup": "Nebraska Cornhuskers @ UCLA Bruins",
+          "pass_triggers": [
+            "Key player ruled out after card is posted",
+            "Line moves through our fair value before tip",
+            "Confirmed lineup/coaching news that invalidates the Torvik profile"
+          ],
+          "price_american": -110,
+          "reasoning": [
+            "Model margin +4.9 vs market +4.0 (home)",
+            "Anchored fair margin +4.9 vs line -3.5 (home)"
+          ],
+          "risk": "Lean",
+          "side": "home",
+          "start": "2027-01-03T01:00Z",
+          "unit_size": 0.5
+        }
+      ],
       "espn_event_id": "401922072",
       "home_short": "UCLA",
+      "market": {
+        "pinnacle_fair_home_ml": null,
+        "spread_home": -4.0,
+        "spread_src": "consensus",
+        "total": 132.5,
+        "total_src": "consensus"
+      },
       "matchup": "Nebraska Cornhuskers @ UCLA Bruins",
       "model": {
         "away_score": 65.4,
@@ -3311,24 +3808,105 @@
         "total": 135.8
       },
       "neutral_site": false,
-      "pass_reasons": [
-        "no market line (nothing to anchor against)"
-      ],
+      "pass_reasons": [],
       "shadow": [],
+      "sigma": {
+        "spread": 11.19,
+        "total": 15.94
+      },
       "start": "2027-01-03T01:00Z",
       "status": "graded"
     }
   ],
-  "generated_at": "2027-01-02T13:02:19.861436Z",
+  "generated_at": "2027-01-02T16:49:37.220001Z",
   "market_bias": {
-    "mean_spread_delta": null,
-    "mean_total_delta": null,
-    "n_spread_lines": 0,
-    "n_total_lines": 0
+    "mean_spread_delta": -0.18,
+    "mean_total_delta": 4.01,
+    "n_spread_lines": 9,
+    "n_total_lines": 9
   },
-  "n_cards": 0,
+  "n_cards": 5,
   "n_games": 118,
   "odds_available": true,
-  "shadow_cards": [],
-  "total_units": 0
+  "shadow_cards": [
+    {
+      "bet_label": "Over 143.5",
+      "book": "betmgm",
+      "confidence": 6,
+      "edge": 0.0233,
+      "espn_event_id": "401922069",
+      "fair_american": -116,
+      "fair_prob": 0.536,
+      "line": 143.5,
+      "market": "total",
+      "matchup": "Illinois Fighting Illini @ Rutgers Scarlet Knights",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -110,
+      "reasoning": [
+        "Model total 148.7 vs market 143.5",
+        "Anchored fair total 145.0 vs line 143.5"
+      ],
+      "risk": "Shadow",
+      "side": "over",
+      "start": "2027-01-02T19:00Z",
+      "unit_size": 0.5
+    },
+    {
+      "bet_label": "Over 148.5",
+      "book": "draftkings",
+      "confidence": 6,
+      "edge": 0.0225,
+      "espn_event_id": "401922071",
+      "fair_american": -115,
+      "fair_prob": 0.5356,
+      "line": 148.5,
+      "market": "total",
+      "matchup": "Maryland Terrapins @ Ohio State Buckeyes",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -110,
+      "reasoning": [
+        "Model total 153.3 vs market 148.5",
+        "Anchored fair total 150.0 vs line 148.5"
+      ],
+      "risk": "Shadow",
+      "side": "over",
+      "start": "2027-01-02T21:00Z",
+      "unit_size": 0.5
+    },
+    {
+      "bet_label": "Over 125.5",
+      "book": "draftkings",
+      "confidence": 7,
+      "edge": 0.0275,
+      "espn_event_id": "401922877",
+      "fair_american": -117,
+      "fair_prob": 0.5382,
+      "line": 125.5,
+      "market": "total",
+      "matchup": "Texas Tech Lady Raiders @ TCU Horned Frogs",
+      "pass_triggers": [
+        "Key player ruled out after card is posted",
+        "Line moves through our fair value before tip",
+        "Confirmed lineup/coaching news that invalidates the Torvik profile"
+      ],
+      "price_american": -110,
+      "reasoning": [
+        "Model total 130.7 vs market 125.5",
+        "Anchored fair total 127.0 vs line 125.5"
+      ],
+      "risk": "Shadow",
+      "side": "over",
+      "start": "2027-01-03T00:00Z",
+      "unit_size": 0.5
+    }
+  ],
+  "total_units": 4.0
 }

@@ -1,8 +1,46 @@
 # NCAAW Betting Card — 2027-01-02
 
-## NO PLAYS
+**5 play(s) · 4u total**
 
-Nothing cleared the gates today. A quiet day is a correct day.
+## Indiana Hoosiers +8.5 (-110 draftkings)
+
+- **Game:** Indiana Hoosiers @ Minnesota Golden Gophers
+- **Market:** spread · **Fair:** 55.4% (-124) · **Edge:** 5.7%
+- **Confidence:** 8/10 · **Size:** 1.5u (Strong)
+- **Why:** Model margin +5.9 vs market +8.5 (home); Anchored fair margin +7.0 vs line +8.5 (away)
+- **Pass if:** Key player ruled out after card is posted; Line moves through our fair value before tip; Confirmed lineup/coaching news that invalidates the Torvik profile
+
+## UCLA Bruins -3.5 (-110 draftkings)
+
+- **Game:** Nebraska Cornhuskers @ UCLA Bruins
+- **Market:** spread · **Fair:** 55.0% (-122) · **Edge:** 5.0%
+- **Confidence:** 6/10 · **Size:** 0.5u (Lean)
+- **Why:** Model margin +4.9 vs market +4.0 (home); Anchored fair margin +4.9 vs line -3.5 (home)
+- **Pass if:** Key player ruled out after card is posted; Line moves through our fair value before tip; Confirmed lineup/coaching news that invalidates the Torvik profile
+
+## UCF Knights +15.5 (-112 draftkings)
+
+- **Game:** Arizona State Sun Devils @ UCF Knights
+- **Market:** spread · **Fair:** 55.4% (-124) · **Edge:** 4.8%
+- **Confidence:** 8/10 · **Size:** 1.0u (Standard)
+- **Why:** Model margin -13.2 vs market -15.5 (home); Anchored fair margin -14.0 vs line +15.5 (home)
+- **Pass if:** Key player ruled out after card is posted; Line moves through our fair value before tip; Confirmed lineup/coaching news that invalidates the Torvik profile
+
+## Texas Tech Lady Raiders +16.5 (-112 draftkings)
+
+- **Game:** Texas Tech Lady Raiders @ TCU Horned Frogs
+- **Market:** spread · **Fair:** 55.3% (-124) · **Edge:** 4.7%
+- **Confidence:** 6/10 · **Size:** 0.5u (Lean)
+- **Why:** Model margin +14.7 vs market +16.5 (home); Anchored fair margin +15.0 vs line +16.5 (away)
+- **Pass if:** Key player ruled out after card is posted; Line moves through our fair value before tip; Confirmed lineup/coaching news that invalidates the Torvik profile
+
+## Illinois Fighting Illini -10.5 (+112 ballybet)
+
+- **Game:** Illinois Fighting Illini @ Rutgers Scarlet Knights
+- **Market:** spread · **Fair:** 48.9% (+104) · **Edge:** 3.7%
+- **Confidence:** 6/10 · **Size:** 0.5u (Lean)
+- **Why:** Model margin -10.2 vs market -10.5 (home); Anchored fair margin -10.2 vs line -10.5 (away)
+- **Pass if:** Key player ruled out after card is posted; Line moves through our fair value before tip; Confirmed lineup/coaching news that invalidates the Torvik profile
 
 ---
 
@@ -10,7 +48,7 @@ Nothing cleared the gates today. A quiet day is a correct day.
 
 - **North Carolina Central Eagles @ Norfolk State Spartans** — model 59-71 (margin +12.1 home, total 129.5) · market: no line · PASS: no market line (nothing to anchor against)
 - **New Mexico State Aggies @ Florida International Panthers** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
-- **Arizona State Sun Devils @ UCF Knights** — model 76-63 (margin -13.2 home, total 139.0) · market: no line · PASS: no market line (nothing to anchor against)
+- **Arizona State Sun Devils @ UCF Knights** — model 76-63 (margin -13.2 home, total 139.0) · market: home +15.5 (consensus) · total 135.5 (consensus)
 - **Richmond Spiders @ St. Bonaventure Bonnies** — model 68-58 (margin -9.4 home, total 125.5) · market: no line · PASS: no market line (nothing to anchor against)
 - **Kentucky Christian Knights @ Morehead State Eagles** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **Mercyhurst Lakers @ Le Moyne Dolphins** — model 64-59 (margin -5.3 home, total 123.3) · market: no line · PASS: no market line (nothing to anchor against)
@@ -25,7 +63,7 @@ Nothing cleared the gates today. A quiet day is a correct day.
 - **Eastern Michigan Eagles @ Western Michigan Broncos** — model 62-67 (margin +4.7 home, total 129.5) · market: no line · PASS: no market line (nothing to anchor against)
 - **Bowling Green Falcons @ Ohio Bobcats** — model 67-74 (margin +7.2 home, total 140.4) · market: no line · PASS: no market line (nothing to anchor against)
 - **Central Michigan Chippewas @ Ball State Cardinals** — model 61-78 (margin +17.3 home, total 138.7) · market: no line · PASS: no market line (nothing to anchor against)
-- **Illinois Fighting Illini @ Rutgers Scarlet Knights** — model 79-69 (margin -10.2 home, total 148.7) · market: no line · PASS: no market line (nothing to anchor against)
+- **Illinois Fighting Illini @ Rutgers Scarlet Knights** — model 79-69 (margin -10.2 home, total 148.7) · market: home +10.5 (consensus) · total 143.5 (consensus)
 - **Bellarmine Knights @ West Georgia Wolves** — model 64-79 (margin +15.0 home, total 142.5) · market: no line · PASS: no market line (nothing to anchor against)
 - **VCU Rams @ Duquesne Dukes** — model 70-69 (margin -0.9 home, total 138.6) · market: no line · PASS: no market line (nothing to anchor against)
 - **Saint Louis Billikens @ Loyola Chicago Ramblers** — model 73-71 (margin -2.9 home, total 144.0) · market: no line · PASS: no market line (nothing to anchor against)
@@ -90,7 +128,7 @@ Nothing cleared the gates today. A quiet day is a correct day.
 - **Kennesaw State Owls @ Western Kentucky Lady Toppers** — model 60-72 (margin +11.8 home, total 131.2) · market: no line · PASS: no market line (nothing to anchor against)
 - **Jacksonville State Gamecocks @ Middle Tennessee Blue Raiders** — model 52-71 (margin +19.1 home, total 123.3) · market: no line · PASS: no market line (nothing to anchor against)
 - **Nicholls Colonels @ East Texas A&M Lions** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
-- **Maryland Terrapins @ Ohio State Buckeyes** — model 74-79 (margin +5.6 home, total 153.3) · market: no line · PASS: no market line (nothing to anchor against)
+- **Maryland Terrapins @ Ohio State Buckeyes** — model 74-79 (margin +5.6 home, total 153.3) · market: home -5.5 (consensus) · total 148.5 (consensus) · PASS: no edge cleared the gates
 - **Winthrop Eagles @ South Carolina Upstate Spartans** — model 57-62 (margin +5.3 home, total 119.8) · market: no line · PASS: no market line (nothing to anchor against)
 - **Houston Cougars @ BYU Cougars** — model 69-78 (margin +9.6 home, total 147.4) · market: no line · PASS: no market line (nothing to anchor against)
 - **Northern Illinois Huskies @ Robert Morris Colonials** — model 58-72 (margin +14.8 home, total 129.8) · market: no line · PASS: no market line (nothing to anchor against)
@@ -102,8 +140,8 @@ Nothing cleared the gates today. A quiet day is a correct day.
 - **Western Carolina Catamounts @ East Tennessee State Buccaneers** — model 53-60 (margin +7.2 home, total 113.9) · market: no line · PASS: no market line (nothing to anchor against)
 - **Massachusetts Minutewomen @ Akron Zips** — model 72-68 (margin -4.1 home, total 139.5) · market: no line · PASS: no market line (nothing to anchor against)
 - **James Madison Dukes @ Troy Trojans** — model 77-64 (margin -12.9 home, total 141.4) · market: no line · PASS: no market line (nothing to anchor against)
-- **Northwestern Wildcats @ USC Trojans** — model 57-88 (margin +30.5 home, total 145.3) · market: no line · PASS: no market line (nothing to anchor against)
-- **Wisconsin Badgers @ Washington Huskies** — model 61-79 (margin +17.4 home, total 140.1) · market: no line · PASS: no market line (nothing to anchor against)
+- **Northwestern Wildcats @ USC Trojans** — model 57-88 (margin +30.5 home, total 145.3) · market: home -34.5 (consensus) · total 143.5 (consensus) · PASS: no edge cleared the gates
+- **Wisconsin Badgers @ Washington Huskies** — model 61-79 (margin +17.4 home, total 140.1) · market: home -14.5 (consensus) · total 136.5 (consensus) · PASS: no edge cleared the gates
 - **Wyoming Cowgirls @ Nevada Wolf Pack** — model 58-64 (margin +5.8 home, total 122.1) · market: no line · PASS: no market line (nothing to anchor against)
 - **UC Riverside Highlanders @ UC Santa Barbara Gauchos** — model 49-69 (margin +20.1 home, total 118.2) · market: no line · PASS: no market line (nothing to anchor against)
 - **UTEP Miners @ UNLV Lady Rebels** — model 58-76 (margin +17.9 home, total 134.4) · market: no line · PASS: no market line (nothing to anchor against)
@@ -119,12 +157,12 @@ Nothing cleared the gates today. A quiet day is a correct day.
 - **Seattle U Redhawks @ Pepperdine Waves** — no model · market: no line · PASS: missing Torvik data (non-D-I opponent?)
 - **San Francisco Dons @ San Diego Toreros** — model 74-70 (margin -4.3 home, total 143.8) · market: no line · PASS: no market line (nothing to anchor against)
 - **Montana Lady Griz @ Portland State Vikings** — model 75-66 (margin -9.0 home, total 141.8) · market: no line · PASS: no market line (nothing to anchor against)
-- **Indiana Hoosiers @ Minnesota Golden Gophers** — model 68-74 (margin +5.9 home, total 141.2) · market: no line · PASS: no market line (nothing to anchor against)
-- **Baylor Bears @ Colorado Buffaloes** — model 77-70 (margin -7.2 home, total 147.0) · market: no line · PASS: no market line (nothing to anchor against)
+- **Indiana Hoosiers @ Minnesota Golden Gophers** — model 68-74 (margin +5.9 home, total 141.2) · market: home -8.5 (consensus) · total 137.5 (consensus)
+- **Baylor Bears @ Colorado Buffaloes** — model 77-70 (margin -7.2 home, total 147.0) · market: home +7.5 (consensus) · total 142 (consensus) · PASS: no edge cleared the gates
 - **Kansas Jayhawks @ Cincinnati Bearcats** — model 69-66 (margin -3.2 home, total 135.1) · market: no line · PASS: no market line (nothing to anchor against)
-- **Texas Tech Lady Raiders @ TCU Horned Frogs** — model 58-73 (margin +14.7 home, total 130.7) · market: no line · PASS: no market line (nothing to anchor against)
+- **Texas Tech Lady Raiders @ TCU Horned Frogs** — model 58-73 (margin +14.7 home, total 130.7) · market: home -16.5 (consensus) · total 125.5 (consensus)
 - **Long Beach State Beach @ UC San Diego Tritons** — model 57-77 (margin +19.8 home, total 133.9) · market: no line · PASS: no market line (nothing to anchor against)
 - **Kansas State Wildcats @ Utah Utes** — model 63-68 (margin +4.9 home, total 131.7) · market: no line · PASS: no market line (nothing to anchor against)
-- **Nebraska Cornhuskers @ UCLA Bruins** — model 65-70 (margin +4.9 home, total 135.8) · market: no line · PASS: no market line (nothing to anchor against)
+- **Nebraska Cornhuskers @ UCLA Bruins** — model 65-70 (margin +4.9 home, total 135.8) · market: home -4 (consensus) · total 132.5 (consensus)
 
-_Generated 2027-01-02T13:02:19Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
+_Generated 2027-01-02T16:49:37Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
