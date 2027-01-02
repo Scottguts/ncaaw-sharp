@@ -165,4 +165,4 @@
 - **Kansas State Wildcats @ Utah Utes** — model 63-68 (margin +4.9 home, total 131.7) · market: no line · PASS: no market line (nothing to anchor against)
 - **Nebraska Cornhuskers @ UCLA Bruins** — model 65-70 (margin +4.9 home, total 135.8) · market: home -4 (consensus) · total 132.5 (consensus)
 
-_Generated 2027-01-02T16:49:37Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
+_Generated 2027-01-02T17:20:50Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
