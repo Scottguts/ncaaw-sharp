@@ -127,4 +127,4 @@ Nothing cleared the gates today. A quiet day is a correct day.
 - **Kansas State Wildcats @ Utah Utes** — model 63-68 (margin +5.0 home, total 131.9) · market: no line · PASS: no market line (nothing to anchor against)
 - **Nebraska Cornhuskers @ UCLA Bruins** — model 66-70 (margin +4.9 home, total 135.9) · market: no line · PASS: no market line (nothing to anchor against)
 
-_Generated 2027-01-02T05:54:33Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
+_Generated 2027-01-02T12:37:05Z — gates: minEdge 1.8%/2.5%, maxEdge 6%, conf ≥6, caps 5 cards/6u_
